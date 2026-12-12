@@ -91,6 +91,90 @@ const socialLinks = [
 
 const generalGames: GameConfigWithTags[] = [
   {
+    id: 'tarik-tambang',
+    title: 'TARIK TAMBANG',
+    subtitle: 'Adu Kekuatan. Adu Kecerdasan.',
+    bgColor: '#DC2626',
+    isNew: true,
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/refs/heads/sibungas/MASKOT-MANDAI.webp',
+    url: 'https://tariktambang.papaninteraktif.com/',
+    description: 'MANDAI Tarik Tambang adalah game tarik tambang edukasi untuk siswa SD kelas 1–6 dan SMP kelas 7–9 dengan tema permainan tradisional 17 Agustus. Mendukung sembilan mata pelajaran (Matematika, Bahasa Indonesia, Bahasa Inggris, IPAS, IPA, IPS, Pendidikan Pancasila, PAI, dan PJOK) dengan ketersediaan materi menyesuaikan jenjang kelas, serta dapat dimainkan langsung di kelas menggunakan Interactive Flat Panel (IFP), smartboard, tablet, atau komputer dalam mode SOLO, DUEL (2 pemain), dan SQUAD (4 pemain) lokal.',
+    seoTitle: 'Tarik Tambang – Game Edukasi SD SMP Multimapel | MANDAI',
+    seoDescription: 'Mainkan MANDAI Tarik Tambang, game kuis multimapel SD dan SMP dengan mode SOLO, DUEL, dan SQUAD untuk pembelajaran interaktif di kelas dan IFP.',
+    subject: 'Multimapel SD–SMP (Matematika, Bahasa Indonesia, Bahasa Inggris, IPAS, IPA, IPS, Pendidikan Pancasila, PAI, PJOK)',
+    audience: 'SD Kelas 1–6, SMP Kelas 7–9',
+    educationLevel: 'general',
+    learningFocus: 'Latihan soal dan kuis interaktif multimapel SD–SMP, asesmen formatif, kerja sama tim, dan sportivitas melalui mode lokal SOLO, DUEL, dan SQUAD di layar sentuh IFP.',
+    howToPlay: [
+      'Buka MANDAI Tarik Tambang langsung melalui browser pada IFP, smartboard, komputer, atau tablet lanskap tanpa instalasi.',
+      'Pilih mode bermain lokal pada satu perangkat: SOLO (1 pemain lawan komputer), DUEL (1 lawan 1), atau SQUAD (2 lawan 2).',
+      'Pilih jenjang SD (kelas 1–6) atau SMP (kelas 7–9), lalu pilih mata pelajaran yang tersedia sesuai kelas dan durasi pertandingan.',
+      'Tunggu aba-aba peluit dari Pak Mandai, lalu baca pertanyaan kuis yang muncul untuk masing-masing tim.',
+      'Jawab soal dengan cepat dan tepat untuk memperkuat tarikan tali timmu hingga meraih kemenangan.'
+    ],
+    educationalBenefits: [
+      'Mendukung latihan soal lintas sembilan mata pelajaran SD dan SMP dengan cakupan materi menyesuaikan jenjang kelas di dalam game.',
+      'Cocok digunakan guru sebagai kuis interaktif, asesmen formatif ringan, maupun ice breaking bertema kemerdekaan 17 Agustus di kelas.',
+      'Melatih kerja sama kelompok, sportivitas, dan fokus cepat melalui mode SOLO, DUEL 2 pemain, dan SQUAD 4 pemain di satu layar.',
+      'Optimal dijalankan pada Interactive Flat Panel (IFP), papan interaktif, dan perangkat belajar siswa tanpa perlu instalasi.'
+    ],
+    tags: ['🔢 Numerasi', '📚 Literasi', '🐝 Bahasa Inggris', '🕌 Religion', '🏀 Sport', '🎯 Ice Breaking'],
+    categoryKeys: ['numeracy', 'literacy', 'english', 'religion', 'sport', 'ice-breaking'],
+    hashtags: [
+      '#TarikTambang',
+      '#MANDAI',
+      '#GameTarikTambangEdukasi',
+      '#GameEdukasiSDSMP',
+      '#GamePembelajaranMultimapel',
+      '#GameEdukasi2Pemain',
+      '#GameEdukasi4Pemain',
+      '#GameEdukasiIFP',
+      '#Game17Agustus',
+      '#GameKuisInteraktif'
+    ],
+    keywords: [
+      'tarik tambang',
+      'tug of war',
+      'mandai',
+      'permainan tradisional',
+      'kemerdekaan',
+      '17 agustus',
+      'game edukasi',
+      'SD',
+      'SMP',
+      'matematika',
+      'numerasi',
+      'bahasa indonesia',
+      'bahasa inggris',
+      'literasi',
+      'pendidikan pancasila',
+      'PPKn',
+      'PAI',
+      'pendidikan agama islam',
+      'PJOK',
+      'IPAS',
+      'IPA',
+      'IPS',
+      'multimapel',
+      'kuis interaktif',
+      'latihan soal',
+      'asesmen formatif',
+      'ice breaking',
+      'kerja sama',
+      'sportivitas',
+      'SOLO',
+      'DUEL',
+      'SQUAD',
+      '2 pemain',
+      '4 pemain',
+      'multiplayer lokal',
+      'IFP',
+      'smartboard',
+      'papan interaktif',
+      'layar sentuh'
+    ]
+  },
+  {
     id: 'gebuk-guling-matematika',
     title: 'GEBUK GULING MATEMATIKA',
     subtitle: 'Adu Cepat Berhitung di Atas Bambu!',
@@ -1466,8 +1550,12 @@ const App: React.FC = () => {
 
   const currentGames = gameMode === 'general' ? generalGames : kidsGames;
   const filteredGames = currentGames.filter(game => {
-    const searchLower = searchTerm.toLowerCase();
-    const matchesSearch = game.title.toLowerCase().includes(searchLower) || (game.subtitle && game.subtitle.toLowerCase().includes(searchLower));
+    const searchLower = searchTerm.trim().toLowerCase();
+    const matchesSearch =
+      !searchLower ||
+      game.title.toLowerCase().includes(searchLower) ||
+      (game.subtitle && game.subtitle.toLowerCase().includes(searchLower)) ||
+      (game.keywords && game.keywords.some(kw => kw.toLowerCase().includes(searchLower)));
     const matchesCategory = activeCategory === 'all' || (game.categoryKeys && game.categoryKeys.includes(activeCategory));
     return matchesSearch && matchesCategory;
   });

@@ -185,6 +185,11 @@ export const HubIfp: React.FC<HubIfpProps> = ({ games, onBack, navigateTo, local
 
   const verifiedAdditionalIfpGamesId = [
     {
+      id: 'tarik-tambang',
+      title: 'TARIK TAMBANG',
+      meta: 'Multimapel SD–SMP · Adu Kekuatan. Adu Kecerdasan.',
+    },
+    {
       id: 'gebuk-guling-matematika',
       title: 'GEBUK GULING MATEMATIKA',
       meta: 'Matematika · Adu Cepat Berhitung di Atas Bambu',

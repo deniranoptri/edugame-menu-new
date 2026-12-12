@@ -39,6 +39,7 @@ export interface GameConfig {
   tags?: string[];
   hashtags?: string[];
   categoryKeys?: string[];
+  keywords?: string[];
   en?: LocalizedContent;
 }
 

@@ -803,5 +803,248 @@
         "Celebrates Indonesian Independence Day traditional games while reinforcing elementary numeracy."
       ]
     }
+  },
+  {
+    "id": "tarik-tambang",
+    "title": "TARIK TAMBANG",
+    "subtitle": "Adu Kekuatan. Adu Kecerdasan.",
+    "bgColor": "#DC2626",
+    "isNew": true,
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/refs/heads/sibungas/MASKOT-MANDAI.webp",
+    "url": "https://tariktambang.papaninteraktif.com/",
+    "description": "MANDAI Tarik Tambang adalah game tarik tambang edukasi untuk siswa SD kelas 1–6 dan SMP kelas 7–9 dengan tema permainan tradisional 17 Agustus. Mendukung sembilan mata pelajaran (Matematika, Bahasa Indonesia, Bahasa Inggris, IPAS, IPA, IPS, Pendidikan Pancasila, PAI, dan PJOK) dengan ketersediaan materi menyesuaikan jenjang kelas, serta dapat dimainkan langsung di kelas menggunakan Interactive Flat Panel (IFP), smartboard, tablet, atau komputer dalam mode SOLO, DUEL (2 pemain), dan SQUAD (4 pemain) lokal.",
+    "seoTitle": "Tarik Tambang – Game Edukasi SD SMP Multimapel | MANDAI",
+    "seoDescription": "Mainkan MANDAI Tarik Tambang, game kuis multimapel SD dan SMP dengan mode SOLO, DUEL, dan SQUAD untuk pembelajaran interaktif di kelas dan IFP.",
+    "subject": "Multimapel SD–SMP (Matematika, Bahasa Indonesia, Bahasa Inggris, IPAS, IPA, IPS, Pendidikan Pancasila, PAI, PJOK)",
+    "audience": "SD Kelas 1–6, SMP Kelas 7–9",
+    "educationLevel": "general",
+    "learningFocus": "Latihan soal dan kuis interaktif multimapel SD–SMP, asesmen formatif, kerja sama tim, dan sportivitas melalui mode lokal SOLO, DUEL, dan SQUAD di layar sentuh IFP.",
+    "howToPlay": [
+      "Buka MANDAI Tarik Tambang langsung melalui browser pada IFP, smartboard, komputer, atau tablet lanskap tanpa instalasi.",
+      "Pilih mode bermain lokal pada satu perangkat: SOLO (1 pemain lawan komputer), DUEL (1 lawan 1), atau SQUAD (2 lawan 2).",
+      "Pilih jenjang SD (kelas 1–6) atau SMP (kelas 7–9), lalu pilih mata pelajaran yang tersedia sesuai kelas dan durasi pertandingan.",
+      "Tunggu aba-aba peluit dari Pak Mandai, lalu baca pertanyaan kuis yang muncul untuk masing-masing tim.",
+      "Jawab soal dengan cepat dan tepat untuk memperkuat tarikan tali timmu hingga meraih kemenangan."
+    ],
+    "educationalBenefits": [
+      "Mendukung latihan soal lintas sembilan mata pelajaran SD dan SMP dengan cakupan materi menyesuaikan jenjang kelas di dalam game.",
+      "Cocok digunakan guru sebagai kuis interaktif, asesmen formatif ringan, maupun ice breaking bertema kemerdekaan 17 Agustus di kelas.",
+      "Melatih kerja sama kelompok, sportivitas, dan fokus cepat melalui mode SOLO, DUEL 2 pemain, dan SQUAD 4 pemain di satu layar.",
+      "Optimal dijalankan pada Interactive Flat Panel (IFP), papan interaktif, dan perangkat belajar siswa tanpa perlu instalasi."
+    ],
+    "tags": ["🔢 Numerasi", "📚 Literasi", "🐝 Bahasa Inggris", "🕌 Religion", "🏀 Sport", "🎯 Ice Breaking"],
+    "categoryKeys": ["numeracy", "literacy", "english", "religion", "sport", "ice-breaking"],
+    "hashtags": [
+      "#TarikTambang",
+      "#MANDAI",
+      "#GameTarikTambangEdukasi",
+      "#GameEdukasiSDSMP",
+      "#GamePembelajaranMultimapel",
+      "#GameEdukasi2Pemain",
+      "#GameEdukasi4Pemain",
+      "#GameEdukasiIFP",
+      "#Game17Agustus",
+      "#GameKuisInteraktif"
+    ]
+  },
+  {
+    "id": "porogapit-arena",
+    "title": "Porogapit Arena",
+    "subtitle": "Tantangan Numerasi Pembagian",
+    "bgColor": "linear-gradient(135deg, #0284C7 0%, #0EA5E9 50%, #06B6D4 100%)",
+    "isNew": true,
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Porogaphit.png",
+    "url": "https://game-porogapit.papaninteraktif.com/",
+    "description": "Asah numerasi dan logika lewat tantangan aritmetika pembagian bersusun (porogapit). Kuasai langkah pembagian secara terstruktur dan interaktif.",
+    "subject": "Matematika",
+    "audience": "SD, SMP, SMA",
+    "educationLevel": "general",
+    "learningFocus": "Operasi pembagian bersusun (porogapit), aritmetika dasar, penalaran numerasi, dan ketelitian kalkulasi.",
+    "howToPlay": [
+      "Pilih tingkat kesulitan pembagian yang diinginkan.",
+      "Perhatikan bilangan yang dibagi dan bilangan pembagi pada papan porogapit.",
+      "Lakukan langkah pembagian, perkalian, dan pengurangan secara berurutan.",
+      "Tuliskan hasil bagi di atas garis hingga mencapai sisa nol atau solusi akhir."
+    ],
+    "educationalBenefits": [
+      "Memperkuat penguasaan konsep algoritma pembagian bersusun (porogapit).",
+      "Melatih ketelitian dan kecepatan kalkulasi aritmetika dasar.",
+      "Meningkatkan rasa percaya diri siswa dalam memecahkan soal matematika bertingkat.",
+      "Mengembangkan penalaran logis dan kedisiplinan alur berpikir matematis."
+    ],
+    "tags": ["🔢 Numerasi", "🧠 Logika"],
+    "categoryKeys": ["numeracy", "logic"],
+    "en": {
+      "title": "Porogapit Arena",
+      "subtitle": "Long Division Math Challenge",
+      "description": "Master long division and step-by-step arithmetic through an engaging, interactive mathematical arena.",
+      "subject": "Mathematics",
+      "audience": "Elementary, Middle, and High School",
+      "learningFocus": "Long division algorithms, arithmetic fluency, step-by-step calculation, and mathematical reasoning.",
+      "howToPlay": [
+        "Select your preferred difficulty tier.",
+        "Observe the dividend and divisor on the step-by-step division board.",
+        "Execute division, multiplication, and subtraction cycles methodically.",
+        "Complete the quotient and solve the challenge to earn mastery points."
+      ],
+      "educationalBenefits": [
+        "Strengthens algorithmic understanding of multi-digit long division.",
+        "Improves computational fluency and calculation precision.",
+        "Builds student confidence in structured arithmetic problem solving."
+      ]
+    }
+  },
+  {
+    "id": "math-domino-arena",
+    "title": "Math Domino Arena",
+    "subtitle": "Game Numerasi Interaktif",
+    "bgColor": "linear-gradient(135deg, #0F766E 0%, #14B8A6 50%, #F59E0B 100%)",
+    "isNew": true,
+    "image": "https://github.com/deniranoptri/media/blob/sibungas/Maskot_Domino_Ceria_Melompat-removebg-preview%20(1).png?raw=true",
+    "url": "https://math-games.papaninteraktif.com/",
+    "description": "Asah kemampuan numerasi, penalaran, dan strategi melalui permainan domino matematika yang interaktif dan seru.",
+    "subject": "Matematika",
+    "audience": "SD, SMP, SMA",
+    "educationLevel": "general",
+    "learningFocus": "Numerasi, penalaran matematika, strategi, dan pemecahan masalah",
+    "howToPlay": [
+      "Pilih mode permainan yang tersedia.",
+      "Amati tantangan matematika pada keping domino.",
+      "Pikirkan jawaban dan pilih keping yang sesuai.",
+      "Susun keping dengan tepat untuk melanjutkan permainan dan meraih skor."
+    ],
+    "educationalBenefits": [
+      "Melatih kemampuan numerasi dan penalaran matematika.",
+      "Meningkatkan konsentrasi dan ketelitian.",
+      "Mengembangkan strategi dan kemampuan pemecahan masalah."
+    ],
+    "tags": ["🔢 Numerasi"],
+    "categoryKeys": ["numeracy"],
+    "en": {
+      "title": "Math Domino Arena",
+      "subtitle": "Interactive Math & Numeracy Game",
+      "description": "Build numeracy, mathematical reasoning, and strategic thinking through an interactive domino math game.",
+      "subject": "Mathematics",
+      "audience": "Elementary, Middle, and High School",
+      "learningFocus": "Numeracy, mathematical reasoning, strategy, and problem solving",
+      "howToPlay": [
+        "Choose an available game mode.",
+        "Observe the math challenge on the domino tiles.",
+        "Think through the answer and choose the matching tile.",
+        "Place the correct tiles to continue the game and earn points."
+      ],
+      "educationalBenefits": [
+        "Builds numeracy and mathematical reasoning skills.",
+        "Improves concentration and accuracy.",
+        "Develops strategy and problem-solving skills."
+      ]
+    }
+  },
+  {
+    "id": "jejak-angka",
+    "title": "Jejak Angka",
+    "subtitle": "Petualangan Numerasi & Logika",
+    "bgColor": "linear-gradient(135deg, #2563EB 0%, #4F46E5 100%)",
+    "isNew": true,
+    "image": "https://github.com/deniranoptri/media/blob/sibungas/Jejak%20Angka%20.png?raw=true",
+    "url": "https://gamejejakangka.papaninteraktif.com/",
+    "description": "Game numerasi dan logika yang melatih ketelitian berhitung, strategi memilih angka, dan kemampuan mencapai jumlah target dengan pilihan yang tepat.",
+    "subject": "Numerasi",
+    "audience": "SD, SMP, SMA",
+    "educationLevel": "general",
+    "learningFocus": "Ketelitian berhitung, penjumlahan, strategi memilih angka, pengambilan keputusan, dan logika.",
+    "howToPlay": [
+      "Pilih angka pada papan secara bebas.",
+      "Setiap pilihan menambah jumlah menuju target.",
+      "Capai jumlah target dengan pilihan angka yang tepat.",
+      "Jika melewati target, gunakan undo untuk memperbaiki pilihan."
+    ],
+    "educationalBenefits": [
+      "Melatih ketelitian dalam berhitung.",
+      "Menguatkan kemampuan penjumlahan.",
+      "Melatih pengambilan keputusan.",
+      "Mengembangkan strategi dan penalaran logis.",
+      "Melatih fokus dan ketelitian melalui permainan interaktif."
+    ],
+    "tags": ["🔢 Numerasi", "🧠 Logika"],
+    "categoryKeys": ["numeracy", "logic"]
+  },
+  {
+    "id": "helirescue",
+    "title": "HELI RESCUE",
+    "subtitle": "Misi Penyelamat Hutan",
+    "bgColor": "linear-gradient(135deg, #064E3B 0%, #059669 100%)",
+    "isNew": true,
+    "image": "https://github.com/deniranoptri/media/blob/sibungas/Heli%20Hijau.png?raw=true",
+    "url": "https://helirescue.papaninteraktif.com/",
+    "description": "Terbang, temukan titik api, dan padamkan kebakaran hutan sambil belajar. Pilih misi, kendalikan helikopter, dan selamatkan lebih banyak hutan!",
+    "subject": "Umum",
+    "audience": "SD, SMP, SMA",
+    "educationLevel": "general",
+    "learningFocus": "Ketangkasan, Logika, Pengambilan Keputusan",
+    "howToPlay": [
+      "Pilih misi dari markas",
+      "Kendalikan helikopter hijau",
+      "Ambil air dan padamkan titik api",
+      "Jawab pertanyaan untuk mendapatkan skor ekstra"
+    ],
+    "educationalBenefits": [
+      "Melatih koordinasi mata dan tangan",
+      "Meningkatkan kesadaran lingkungan",
+      "Melatih kecepatan dalam mengambil keputusan"
+    ],
+    "tags": ["🔢 Numerasi", "📚 Literasi", "🎯 Ice Breaking", "🧠 Logika", "🏀 Sport"],
+    "categoryKeys": ["numeracy", "literacy", "ice-breaking", "logic", "sport"]
+  },
+  {
+    "id": "color-link-junior",
+    "title": "Color Link Junior",
+    "subtitle": "Puzzle Logika Warna",
+    "bgColor": "linear-gradient(135deg, #FFFFFF 0%, #F0F9FF 45%, #FAF5FF 100%)",
+    "variant": "light",
+    "isNew": true,
+    "image": "https://github.com/deniranoptri/media/blob/sibungas/Maskot%20Colorlink.png?raw=true",
+    "url": "https://colorlinkjunior.papaninteraktif.com/",
+    "description": "Hubungkan warna dan pecahkan jalurnya! Game puzzle warna edukatif untuk anak PAUD, TK, dan SD yang melatih pemikiran logis, pengenalan warna, dan koordinasi motorik secara menyenangkan.",
+    "subject": "Logika & Spasial",
+    "audience": "PAUD, SD",
+    "educationLevel": "paud",
+    "learningFocus": "Pengenalan warna, penalaran spasial, pemecahan masalah logika, dan koordinasi motorik halus.",
+    "howToPlay": [
+      "Pilih mode permainan (Solo 26 level, Duel, atau Squad) dan ukuran papan grid.",
+      "Sentuh titik warna dan tarik garis menuju pasangan titik dengan warna yang sama.",
+      "Pastikan setiap jalur garis warna tidak saling bersilangan atau bertubrukan.",
+      "Hubungkan seluruh warna hingga seluruh petak papan terisi penuh untuk menang!"
+    ],
+    "educationalBenefits": [
+      "Melatih penalaran logis dan pemecahan masalah sejak usia dini.",
+      "Mengasah kemampuan diskriminasi dan pengenalan warna visual.",
+      "Mengembangkan koordinasi mata-tangan dan kelenturan motorik halus pada layar sentuh.",
+      "Melatih daya konsentrasi, kesabaran, dan kemampuan berpikir strategis langkah-demi-langkah.",
+      "Mendukung pembelajaran kolaboratif di kelas interaktif melalui mode permainan bersama."
+    ],
+    "tags": ["🧠 Logika"],
+    "categoryKeys": ["logic"],
+    "en": {
+      "title": "Color Link Junior",
+      "subtitle": "Color Logic Puzzle",
+      "description": "Connect colors and clear the path! An engaging color-matching logic puzzle game for early childhood and elementary learners, designed to build spatial reasoning and fine motor skills.",
+      "subject": "Logic & Spatial Reasoning",
+      "audience": "Early Childhood, Elementary (K-5)",
+      "learningFocus": "Color discrimination, spatial reasoning, logical planning, and fine motor coordination.",
+      "howToPlay": [
+        "Select your game mode (Solo 26 levels, Duel, or Squad) and grid board size.",
+        "Touch a colored dot and drag a line to its matching colored pair.",
+        "Ensure that no color lines collide, intersect, or cross each other.",
+        "Fill every tile on the grid board to complete the puzzle challenge!"
+      ],
+      "educationalBenefits": [
+        "Fosters logical reasoning and spatial problem-solving skills at an early age.",
+        "Enhances visual perception and color recognition abilities.",
+        "Strengthens fine motor control and hand-eye coordination on touchscreen devices.",
+        "Builds focus, patience, and step-by-step strategic planning.",
+        "Promotes collaborative classroom engagement through multi-touch group modes."
+      ]
+    }
   }
 ]

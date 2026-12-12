@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { GameConfig, GameConfigWithTags } from '../types';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata, HreflangEntry } from '../seo';
@@ -15,6 +15,28 @@ interface Batch1EducationalProfile {
 }
 
 const BATCH1_EDUCATIONAL_PROFILES: Record<string, Batch1EducationalProfile> = {
+  'tarik-tambang': {
+    heading: 'Cakupan Edukasi Multimapel SD–SMP & Penggunaan Kelas IFP',
+    overview:
+      'MANDAI Tarik Tambang memadukan permainan tradisional tarik tambang bertema 17 Agustus dengan kuis interaktif lintas mata pelajaran untuk kelas SD dan SMP di layar papan interaktif (IFP), smartboard, komputer, maupun tablet lanskap.',
+    whatStudentsDo:
+      'Siswa memilih mode SOLO (lawan komputer), DUEL (1 lawan 1), atau SQUAD (2 lawan 2) pada satu perangkat, menunggu peluit Pak Mandai, lalu menjawab soal kuis secepat dan setepat mungkin untuk menarik tali ke arah timnya.',
+    learningAreas:
+      'Mendukung sembilan mata pelajaran (Matematika, Bahasa Indonesia, Bahasa Inggris, IPAS, IPA, IPS, Pendidikan Pancasila, PAI dan Budi Pekerti, serta PJOK) dengan ketersediaan materi menyesuaikan jenjang kelas di dalam game.',
+    audienceCoverage:
+      'Dirancang untuk SD kelas 1–6 dan SMP kelas 7–9 dengan mode lokal SOLO, DUEL (2 pemain), dan SQUAD (4 pemain) pada satu layar sentuh.',
+    classroomActivities:
+      'Cocok untuk latihan soal harian, asesmen formatif ringan, review materi antar-tim, dan aktivitas ice breaking bertema kemerdekaan 17 Agustus di depan kelas.',
+    factualNote:
+      'Catatan verifikasi: Dukungan sembilan mata pelajaran dan mode SOLO, DUEL, serta SQUAD terverifikasi pada aplikasi live. Ketersediaan soal tiap mata pelajaran menyesuaikan kelas yang dipilih di dalam game, dan konten pembelajaran merupakan media latihan interaktif mandiri.',
+    relatedLinks: [
+      { href: '/game-edukasi-ifp', label: 'Koleksi Game Edukasi IFP' },
+      { href: '/jurnal-guru/pembelajaran-kolaboratif-menggunakan-ifp-di-kelas', label: 'Jurnal: Pembelajaran Kolaboratif IFP' },
+      { href: '/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas', label: 'Jurnal: Asesmen Formatif IFP' },
+      { href: '/game/gebuk-guling-matematika', label: 'GEBUK GULING MATEMATIKA (Duel 2 Pemain)' },
+      { href: '/game/mancing-kata', label: 'Mancing Kata (Lintas Mata Pelajaran)' },
+    ],
+  },
   'mancing-kata': {
     heading: 'Cakupan Edukasi Lintas Mata Pelajaran & Penggunaan Kelas',
     overview:
@@ -156,6 +178,11 @@ interface GameDetailProps {
 }
 
 const GameDetail: React.FC<GameDetailProps> = ({ game, onBack, locale = "id" }) => {
+  const [hasImgError, setHasImgError] = useState(false);
+
+  useEffect(() => {
+    setHasImgError(false);
+  }, [game.id]);
 
   const isEn = locale === 'en' && game.en;
   const displayTitle = isEn ? game.en.title : game.title;
@@ -277,11 +304,27 @@ const GameDetail: React.FC<GameDetailProps> = ({ game, onBack, locale = "id" }) 
               className="w-full aspect-square max-w-[240px] rounded-3xl p-4 shadow-inner flex items-center justify-center border-4"
               style={{ background: game.bgColor, borderColor: 'rgba(255,255,255,0.5)' }}
             >
-              {game.image && (
+              {game.id === 'tarik-tambang' && hasImgError ? (
+                <div
+                  role="img"
+                  aria-label="Maskot resmi MANDAI Tarik Tambang - Game edukasi SD SMP multimapel"
+                  className="w-full h-full flex flex-col items-center justify-center p-4 text-white text-center"
+                >
+                  <svg viewBox="0 0 64 64" className="w-20 h-20 drop-shadow-md" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M8 32h48" />
+                    <path d="M26 24l-8 8 8 8" />
+                    <path d="M38 24l8 8-8 8" />
+                    <circle cx="32" cy="32" r="5" fill="#FACC15" stroke="white" strokeWidth="2.5" />
+                  </svg>
+                  <span className="mt-2 text-xs font-black uppercase tracking-widest">MANDAI TARIK TAMBANG</span>
+                </div>
+              ) : game.image && (
                 <img 
                   src={game.image} 
-                  alt={game.id === 'gebuk-guling-matematika' ? 'Maskot resmi GEBUK GULING MATEMATIKA - Game Duel Berhitung SD 2 Pemain' : `Ikon game ${game.title}`} 
-                  className={`w-full h-full ${(game.id === 'color-link-junior' || game.id === 'kata-gol' || game.id === 'junior-race-academy' || game.id === 'gebuk-guling-matematika') ? 'object-contain p-2' : 'object-cover'} rounded-xl drop-shadow-md`}
+                  alt={game.id === 'gebuk-guling-matematika' ? 'Maskot resmi GEBUK GULING MATEMATIKA - Game Duel Berhitung SD 2 Pemain' : game.id === 'tarik-tambang' ? 'Maskot resmi MANDAI Tarik Tambang - Game edukasi SD SMP multimapel' : `Ikon game ${game.title}`} 
+                  className={`w-full h-full ${(game.id === 'color-link-junior' || game.id === 'kata-gol' || game.id === 'junior-race-academy' || game.id === 'gebuk-guling-matematika' || game.id === 'tarik-tambang') ? 'object-contain p-2' : 'object-cover'} rounded-xl drop-shadow-md`}
+                  referrerPolicy="no-referrer"
+                  onError={() => { if (game.id === 'tarik-tambang') setHasImgError(true); }}
                 />
               )}
             </div>
@@ -302,7 +345,7 @@ const GameDetail: React.FC<GameDetailProps> = ({ game, onBack, locale = "id" }) 
                   Logika
                 </a>
               )}
-              {['nusaboard', 'doodle', 'adu-tarik-dino', 'puzzle', 'banua-fruit-blast', 'traditional', 'color-link-junior'].includes(game.id) && (
+              {['nusaboard', 'doodle', 'adu-tarik-dino', 'puzzle', 'banua-fruit-blast', 'traditional', 'color-link-junior', 'tarik-tambang'].includes(game.id) && (
                 <a href={isEn ? "/en/educational-games-for-interactive-flat-panels" : "/game-edukasi-ifp"} onClick={(e) => { e.preventDefault(); window.history.pushState({}, '', isEn ? '/en/educational-games-for-interactive-flat-panels' : '/game-edukasi-ifp'); window.dispatchEvent(new Event('popstate')); }} className="px-3 py-1 bg-teal-100 text-teal-800 text-xs font-black uppercase rounded-full tracking-wider hover:bg-teal-200 transition-colors cursor-pointer border-2 border-transparent hover:border-teal-300">
                   Game untuk IFP
                 </a>

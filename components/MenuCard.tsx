@@ -13,9 +13,11 @@ const PUBLISHED_EN_GAME_IDS = new Set([
 
 const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) => {
   const [isLoaded, setIsLoaded] = useState(false);
+  const [hasImgError, setHasImgError] = useState(false);
   const isColorLink = config.id === 'color-link-junior';
   const isBee = config.id === 'bee-english-arena';
   const isGebukGuling = config.id === 'gebuk-guling-matematika';
+  const isTarikTambang = config.id === 'tarik-tambang';
   const isLight = config.variant === 'light' && !isColorLink;
   const isEn = locale === 'en' && config.en;
   const displayTitle = isEn ? config.en.title : config.title;
@@ -226,14 +228,27 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
               w-full h-full
               ${config.id === 'helirescue' ? 'flex items-center justify-center relative' : `rounded-full overflow-hidden flex items-center justify-center ${iconContainerBg} border-2 md:border-[3px] ${iconBorder} shadow-sm relative`}
             `}>
-              {config.image && (
+              {isTarikTambang && hasImgError ? (
+                <div
+                  role="img"
+                  aria-label="Maskot resmi MANDAI Tarik Tambang - Game edukasi SD SMP multimapel"
+                  className="w-full h-full flex flex-col items-center justify-center p-2 text-white"
+                >
+                  <svg viewBox="0 0 64 64" className="w-10 h-10 md:w-12 md:h-12 drop-shadow-sm" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M8 32h48" />
+                    <path d="M26 24l-8 8 8 8" />
+                    <path d="M38 24l8 8-8 8" />
+                    <circle cx="32" cy="32" r="5" fill="#FACC15" stroke="white" strokeWidth="2.5" />
+                  </svg>
+                </div>
+              ) : config.image && (
                 <>
                    <div className={`absolute inset-0 bg-gray-300/20 animate-pulse transition-opacity duration-300 ${isLoaded ? 'opacity-0' : 'opacity-100'} ${config.id === 'helirescue' ? 'rounded-full' : ''}`} />
                    <img 
                     src={config.image} 
-                    alt={isColorLink ? "Maskot resmi Linki Color Link Junior - Game logika warna anak" : config.id === 'kata-gol' ? "Logo resmi KATA GOL! - Game menyusun kalimat Bahasa Indonesia" : config.id === 'wonder-math-arena' ? "Maskot resmi RAKA Wonder Math Arena - Game Matematika SD Interaktif" : config.id === 'junior-race-academy' ? "Maskot resmi JUNIOR RACE ACADEMY - Game Balap Matematika, Hitung & Kata" : isGebukGuling ? "Maskot resmi GEBUK GULING MATEMATIKA - Game Duel Berhitung SD 2 Pemain" : `${config.title} - game edukasi ${config.tags?.join(', ') || ''}`}
-                    className={`w-full h-full ${config.id === 'helirescue' ? 'object-contain scale-125 origin-bottom' : (isColorLink || config.id === 'kata-gol' || config.id === 'wonder-math-arena' || config.id === 'junior-race-academy' || isGebukGuling) ? 'object-contain p-1 transform-gpu hover:scale-110 transition-transform' : 'object-cover'} transition-opacity duration-300 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}
-                    referrerPolicy="no-referrer" loading="lazy" onLoad={() => setIsLoaded(true)}
+                    alt={isColorLink ? "Maskot resmi Linki Color Link Junior - Game logika warna anak" : config.id === 'kata-gol' ? "Logo resmi KATA GOL! - Game menyusun kalimat Bahasa Indonesia" : config.id === 'wonder-math-arena' ? "Maskot resmi RAKA Wonder Math Arena - Game Matematika SD Interaktif" : config.id === 'junior-race-academy' ? "Maskot resmi JUNIOR RACE ACADEMY - Game Balap Matematika, Hitung & Kata" : isGebukGuling ? "Maskot resmi GEBUK GULING MATEMATIKA - Game Duel Berhitung SD 2 Pemain" : isTarikTambang ? "Maskot resmi MANDAI Tarik Tambang - Game edukasi SD SMP multimapel" : `${config.title} - game edukasi ${config.tags?.join(', ') || ''}`}
+                    className={`w-full h-full ${config.id === 'helirescue' ? 'object-contain scale-125 origin-bottom' : (isColorLink || config.id === 'kata-gol' || config.id === 'wonder-math-arena' || config.id === 'junior-race-academy' || isGebukGuling || isTarikTambang) ? 'object-contain p-1 transform-gpu hover:scale-110 transition-transform' : 'object-cover'} transition-opacity duration-300 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}
+                    referrerPolicy="no-referrer" loading="lazy" onLoad={() => setIsLoaded(true)} onError={() => { if (isTarikTambang) { setHasImgError(true); setIsLoaded(true); } }}
                   />
                 </>
               )}
