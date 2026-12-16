@@ -39,14 +39,18 @@ const ArticleAssessmentIfp: React.FC<ArticleAssessmentIfpProps> = ({ onBack, nav
           "description": "Pelajari cara menggunakan IFP untuk asesmen formatif di kelas melalui kuis interaktif, drag-and-drop, diskusi, exit ticket, dan refleksi pembelajaran.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -129,7 +133,7 @@ const ArticleAssessmentIfp: React.FC<ArticleAssessmentIfpProps> = ({ onBack, nav
               </p>
 
               <p>
-                Setelah membahas implementasi IFP dalam berbagai mata pelajaran seperti <a href="/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleMathIfp', '/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Matematika</a>, <a href="/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpaIfp', '/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">IPA</a>, <a href="/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleBahasaIfp', '/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Bahasa Indonesia</a>, hingga <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">IPS</a>, kini kita beranjak ke inti dari siklus pembelajaran: Asesmen Formatif. <strong>Asesmen formatif dengan IFP</strong> memberikan kesempatan bagi guru untuk mengecek pemahaman siswa tanpa harus menunggu ulangan harian. Artikel ini akan membahas berbagai ide menggunakan IFP sebagai alat bantu evaluasi yang dinamis.
+                Setelah membahas implementasi IFP dalam berbagai mata pelajaran seperti <a href="/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleMathIfp', '/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Matematika</a>, <a href="/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpaIfp', '/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">IPA</a>, <a href="/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleBahasaIfp', '/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Bahasa Indonesia</a>, hingga <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleAktivitasIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">IPS</a>, kini kita beranjak ke inti dari siklus pembelajaran: Asesmen Formatif. <strong>Asesmen formatif dengan IFP</strong> memberikan kesempatan bagi guru untuk mengecek pemahaman siswa tanpa harus menunggu ulangan harian. Artikel ini akan membahas berbagai ide menggunakan IFP sebagai alat bantu evaluasi yang dinamis.
               </p>
 
               <h2 className="text-2xl font-black text-[#0C1A69] pt-4">Apa Itu Asesmen Formatif?</h2>

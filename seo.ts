@@ -205,17 +205,207 @@ export const applySEOMetadata = (metadata: SEOMetadata): void => {
     robotsMeta.remove();
   }
 
-  // 9. JSON-LD Structured Data
-  document.querySelectorAll('script[type="application/ld+json"][data-seo-engine="jsonld"]').forEach(el => el.remove());
-  if (metadata.jsonLd !== undefined && metadata.jsonLd !== null) {
+  // 9. JSON-LD Structured Data (reconcile prerendered data-seo-managed and stale homepage FAQPage without touching global WebSite/Organization)
+  reconcileAndInjectJsonLd(metadata.jsonLd, {
+    lang: metadata.lang || DEFAULT_LANG,
+    title: metadata.title,
+    description: metadata.description,
+    canonical: metadata.canonical,
+  });
+};
+
+const SITE_ORIGIN = 'https://papaninteraktif.com';
+const NON_GAME_APP_IDS = new Set(['nusaboard', 'rimba-pedia', 'mewarnai', 'belajar-angka']);
+
+function collectVisibleGameMentions(): Array<Record<string, any>> {
+  if (typeof document === 'undefined') return [];
+  const root = document.getElementById('root');
+  if (!root) return [];
+  const seen = new Set<string>();
+  const mentions: Array<Record<string, any>> = [];
+  const anchors = root.querySelectorAll<HTMLAnchorElement>('a[href^="/game/"], a[href^="/en/game/"]');
+  anchors.forEach((a) => {
+    const rawHref = a.getAttribute('href') || '';
+    const m = rawHref.match(/^\/(?:en\/)?game\/([^/?#]+)/);
+    if (!m) return;
+    let decodedId = m[1];
+    try {
+      decodedId = decodeURIComponent(m[1]);
+    } catch {}
+    const encodedId = encodeURIComponent(decodedId);
+    const productId = `${SITE_ORIGIN}/game/${encodedId}#app`;
+    if (seen.has(productId)) return;
+    seen.add(productId);
+    const isNonGame = NON_GAME_APP_IDS.has(decodedId);
+    const label = (a.textContent || '').trim().split('—')[0].trim();
+    const node: Record<string, any> = {
+      '@type': isNonGame ? ['WebApplication', 'LearningResource'] : ['VideoGame', 'WebApplication'],
+      '@id': productId,
+      url: `${SITE_ORIGIN}${rawHref.startsWith('/en/game/') ? '/en/game/' : '/game/'}${encodedId}`,
+    };
+    if (label && label.length <= 80) {
+      node.name = label;
+    }
+    mentions.push(node);
+  });
+  return mentions;
+}
+
+function normalizeEntityPayload(
+  payload: Record<string, any> | Array<Record<string, any>>,
+  ctx: { lang: string; title?: string; description?: string; canonical?: string }
+): Record<string, any> | Array<Record<string, any>> {
+  if (!ctx.canonical) return payload;
+  const canonical = ctx.canonical;
+  const lang = ctx.lang || DEFAULT_LANG;
+
+  // Flatten top-level array or single object into @graph nodes when Article is present so WebPage/Article/BreadcrumbList share one unified graph
+  const rawNodes: Array<Record<string, any>> = Array.isArray(payload)
+    ? payload
+    : Array.isArray((payload as any)['@graph'])
+      ? (payload as any)['@graph']
+      : [payload];
+
+  const hasArticle = rawNodes.some((n) => n && (n['@type'] === 'Article' || (Array.isArray(n['@type']) && n['@type'].includes('Article'))));
+  if (!hasArticle) {
+    return payload;
+  }
+
+  let hasWebPage = false;
+  let articleId = `${canonical}#article`;
+  let breadcrumbId: string | undefined;
+  let articleHeadline = ctx.title || '';
+  let articleDescription = ctx.description || '';
+
+  const normalizedNodes: Array<Record<string, any>> = rawNodes.map((orig) => {
+    const node: Record<string, any> = { ...orig };
+    delete node['@context'];
+
+    if (node['@type'] === 'WebPage') {
+      hasWebPage = true;
+      node['@id'] = node['@id'] || canonical;
+      node.url = node.url || canonical;
+      node.inLanguage = node.inLanguage || lang;
+      node.isPartOf = node.isPartOf || { '@id': `${SITE_ORIGIN}/#website` };
+      node.publisher = node.publisher || { '@id': `${SITE_ORIGIN}/#organization` };
+      return node;
+    }
+
+    if (node['@type'] === 'Article') {
+      articleId = node['@id'] || `${canonical}#article`;
+      node['@id'] = articleId;
+      node.url = node.url || canonical;
+      node.inLanguage = node.inLanguage || lang;
+      node.isPartOf = { '@id': `${SITE_ORIGIN}/#website` };
+      node.author = { '@id': `${SITE_ORIGIN}/#founder` };
+      node.publisher = { '@id': `${SITE_ORIGIN}/#organization` };
+      node.mainEntityOfPage = { '@id': canonical };
+      if (!articleHeadline && typeof node.headline === 'string') articleHeadline = node.headline;
+      if (!articleDescription && typeof node.description === 'string') articleDescription = node.description;
+      if (!node.mentions) {
+        const mentions = collectVisibleGameMentions();
+        if (mentions.length > 0) {
+          node.mentions = mentions;
+        }
+      }
+      return node;
+    }
+
+    if (node['@type'] === 'BreadcrumbList') {
+      breadcrumbId = node['@id'] || `${canonical}#breadcrumb`;
+      node['@id'] = breadcrumbId;
+      if (Array.isArray(node.itemListElement) && (canonical.includes('/jurnal-guru/') || canonical.includes('/en/journal/'))) {
+        const isEnJournal = canonical.includes('/en/journal/');
+        node.itemListElement = node.itemListElement.map((el: any, idx: number) => {
+          if (!el || typeof el !== 'object') return el;
+          const pos = el.position ?? idx + 1;
+          if (pos === 1) {
+            return { ...el, position: 1, item: isEnJournal ? `${SITE_ORIGIN}/en/` : `${SITE_ORIGIN}/` };
+          }
+          if (pos === 2) {
+            return { ...el, position: 2, item: isEnJournal ? `${SITE_ORIGIN}/en/journal` : `${SITE_ORIGIN}/jurnal-guru` };
+          }
+          if (pos === 3) {
+            return { ...el, position: 3, item: canonical };
+          }
+          return el;
+        });
+      }
+      return node;
+    }
+
+    return node;
+  });
+
+  if (!hasWebPage) {
+    const webPageNode: Record<string, any> = {
+      '@type': 'WebPage',
+      '@id': canonical,
+      url: canonical,
+      name: articleHeadline || ctx.title || canonical,
+      inLanguage: lang,
+      isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
+      publisher: { '@id': `${SITE_ORIGIN}/#organization` },
+      mainEntity: { '@id': articleId },
+    };
+    if (articleDescription) {
+      webPageNode.description = articleDescription;
+    }
+    if (breadcrumbId) {
+      webPageNode.breadcrumb = { '@id': breadcrumbId };
+    }
+    normalizedNodes.unshift(webPageNode);
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': normalizedNodes,
+  };
+}
+
+function reconcileAndInjectJsonLd(
+  jsonLd: SEOMetadata['jsonLd'],
+  ctx: { lang: string; title?: string; description?: string; canonical?: string }
+): void {
+  if (typeof document === 'undefined') return;
+
+  document.querySelectorAll('script[type="application/ld+json"][data-seo-engine="jsonld"], script[type="application/ld+json"][data-seo-managed="true"]').forEach(el => el.remove());
+
+  const canonicalPath = ctx.canonical
+    ? ctx.canonical.replace(/^https?:\/\/[^/]+/, '') || '/'
+    : (typeof window !== 'undefined' ? window.location.pathname : '/');
+  const isHomeRoute = canonicalPath === '/' || canonicalPath === '/index.html' || canonicalPath === '/en' || canonicalPath === '/en/';
+  if (!isHomeRoute || (jsonLd !== undefined && jsonLd !== null)) {
+    document.querySelectorAll('script[type="application/ld+json"][data-homepage-faq]').forEach(el => el.remove());
+  }
+
+  if (jsonLd !== undefined && jsonLd !== null) {
+    const finalPayload = typeof jsonLd === 'string'
+      ? jsonLd
+      : normalizeEntityPayload(jsonLd, ctx);
     const jsonLdScript = document.createElement('script');
     jsonLdScript.setAttribute('type', 'application/ld+json');
     jsonLdScript.setAttribute('data-seo-engine', 'jsonld');
-    jsonLdScript.textContent = typeof metadata.jsonLd === 'string'
-      ? metadata.jsonLd
-      : JSON.stringify(metadata.jsonLd, null, 2);
+    jsonLdScript.textContent = typeof finalPayload === 'string'
+      ? finalPayload
+      : JSON.stringify(finalPayload, null, 2);
     document.head.appendChild(jsonLdScript);
   }
+}
+
+/**
+ * Reconciles and injects normalized page JSON-LD without altering existing document title/description handling.
+ */
+export const applyJsonLd = (
+  jsonLd: Record<string, any> | Array<Record<string, any>>,
+  ctx: { lang?: string; title?: string; description?: string; canonical: string }
+): void => {
+  reconcileAndInjectJsonLd(jsonLd, {
+    lang: ctx.lang || DEFAULT_LANG,
+    title: ctx.title,
+    description: ctx.description,
+    canonical: ctx.canonical,
+  });
 };
 
 /**
@@ -224,7 +414,7 @@ export const applySEOMetadata = (metadata: SEOMetadata): void => {
  */
 export const clearEngineSEOMetadata = (): void => {
   if (typeof document === 'undefined') return;
-  document.querySelectorAll('[data-seo-engine]').forEach(el => el.remove());
+  document.querySelectorAll('[data-seo-engine], script[type="application/ld+json"][data-seo-managed="true"]').forEach(el => el.remove());
   clearHreflangs();
   setHtmlLang(DEFAULT_LANG);
 };

@@ -1,0 +1,31 @@
+# MANDAI / Papan Interaktif — Cloudflare Static Assets & Pages Cache/Security Headers
+# Phase: PR03F-08/09
+
+# Hashed Vite JS/CSS bundles — immutable 1-year browser & CDN cache
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+
+# Crawl, discovery, and manifest metadata — 1-hour cache
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
+
+/manifest.json
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
+
+/ads.txt
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
+
+# HTML documents & prerendered routes — always revalidate to prevent stale asset hashes
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: interest-cohort=()

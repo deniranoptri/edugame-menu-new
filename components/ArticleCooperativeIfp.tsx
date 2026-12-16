@@ -39,14 +39,18 @@ const ArticleCooperativeIfp: React.FC<ArticleCooperativeIfpProps> = ({ onBack, n
           "description": "Panduan memfasilitasi pembelajaran kooperatif menggunakan Interactive Flat Panel (IFP), mencakup interdependensi positif, peran siswa, dan aktivitas kelompok.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -275,7 +279,7 @@ const ArticleCooperativeIfp: React.FC<ArticleCooperativeIfpProps> = ({ onBack, n
                 <p className="text-sm md:text-base">
                   <strong>Fokus pengamatan guru:</strong> Amati bagaimana siswa berbagi giliran, menghargai pendapat rekan, dan menyikapi hasil menang/kalah—lalu tutup dengan refleksi singkat mengenai sikap gotong royong. Lanjutkan membaca{' '}
                   <a href="/jurnal-guru/pembelajaran-sosial-emosional-menggunakan-ifp" onClick={(e) => { e.preventDefault(); navigateTo('articlePseIfp', '/jurnal-guru/pembelajaran-sosial-emosional-menggunakan-ifp'); }} className="text-blue-700 hover:underline font-bold">Pembelajaran Sosial Emosional (PSE) di IFP</a>,{' '}
-                  <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPS Interaktif di IFP</a>, dan{' '}
+                  <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleAktivitasIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPS Interaktif di IFP</a>, dan{' '}
                   <a href="/game-edukasi-ifp" onClick={(e) => { e.preventDefault(); navigateTo('hubIfp', '/game-edukasi-ifp'); }} className="text-blue-700 hover:underline font-bold">Koleksi Game Edukasi IFP</a>.
                 </p>
               </section>

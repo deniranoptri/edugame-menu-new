@@ -39,14 +39,18 @@ const ArticleCollaborativeIfp: React.FC<ArticleCollaborativeIfpProps> = ({ onBac
           "description": "Panduan pembelajaran kolaboratif menggunakan IFP di kelas, lengkap dengan ide aktivitas kelompok, multi-touch, pengelolaan kelas, asesmen formatif, dan contoh pembelajaran 2 JP.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -177,7 +181,7 @@ const ArticleCollaborativeIfp: React.FC<ArticleCollaborativeIfpProps> = ({ onBac
               <h3 className="text-xl font-bold text-[#0C1A69] mt-6">2. Pemetaan Konsep (Mind Mapping)</h3>
               <p>
                 <strong>Tujuan:</strong> Membangun hubungan antaride secara visual.<br />
-                <strong>Pelaksanaan:</strong> Tuliskan topik sentral di tengah papan tulis digital. Anggota kelompok bergantian menggunakan warna pena (<em>stylus</em>) yang berbeda untuk menambahkan cabang, menambahkan gambar, atau menulis anotasi. (Sering digunakan dalam <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPS</a>).
+                <strong>Pelaksanaan:</strong> Tuliskan topik sentral di tengah papan tulis digital. Anggota kelompok bergantian menggunakan warna pena (<em>stylus</em>) yang berbeda untuk menambahkan cabang, menambahkan gambar, atau menulis anotasi. (Sering digunakan dalam <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleAktivitasIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPS</a>).
               </p>
 
               <h3 className="text-xl font-bold text-[#0C1A69] mt-6">3. Menyusun Urutan (Sequencing)</h3>

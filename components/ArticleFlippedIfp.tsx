@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleFlippedIfp: React.FC<ArticleFlippedIfpProps> = ({ onBack, navigateT
           "description": "Panduan lengkap implementasi Flipped Classroom menggunakan IFP. Ubah jam tatap muka menjadi sesi diskusi, pemecahan masalah, dan aplikasi konsep secara interaktif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -213,6 +218,28 @@ const ArticleFlippedIfp: React.FC<ArticleFlippedIfpProps> = ({ onBack, navigateT
                   <strong>Model Flipped Classroom menggunakan IFP</strong> adalah representasi paling sejati dari revolusi pedagogis abad ke-21. Kita membebaskan waktu tatap muka dari belenggu "mendikte teori" dan mengembalikannya pada esensi pendidikan: interaksi sosial, debat, pemecahan masalah (<em>problem-solving</em>), dan eksplorasi. IFP berdiri di pusat transformasi ini bukan sebagai televisi raksasa penyiar informasi, melainkan sebagai meja operasi visual, di mana guru dan siswa secara kolaboratif membedah ide, menguji konsep, dan menciptakan pemahaman baru secara nyata.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/wonder-math-arena",
+                      "title": "Wonder Math Arena",
+                      "description": "Gunakan sesi tatap muka untuk praktik aktif dan diskusi soal numerasi di IFP."
+                    },
+                    {
+                      "href": "/game/bee-english-arena",
+                      "title": "BEE ENGLISH ARENA",
+                      "description": "Latih kosakata Bahasa Inggris yang sudah dipelajari di rumah dalam duel kelas."
+                    },
+                    {
+                      "href": "/game/numeriq-math",
+                      "title": "NUMERIQ Math",
+                      "description": "Perkuat pemahaman konsep matematika melalui latihan matriks interaktif di kelas."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

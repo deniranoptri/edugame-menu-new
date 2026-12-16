@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleAuthenticAssessmentIfpEn: React.FC<ArticleAuthenticAssessmentIfpEnP
           "description": "A comprehensive guide to conducting authentic assessment using an IFP. Transform traditional testing into real-world performance tasks and digital portfolios.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -164,6 +169,28 @@ const ArticleAuthenticAssessmentIfpEn: React.FC<ArticleAuthenticAssessmentIfpEnP
                 </p>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Capture authentic student concept maps, diagrams, and group reasoning directly on the IFP."
+                    },
+                    {
+                      "href": "/en/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Observe how students connect real scientific cause-and-effect relationships in class."
+                    },
+                    {
+                      "href": "/en/game/puzzle",
+                      "title": "Image Jigsaw Puzzle",
+                      "description": "Upload curriculum diagrams or lesson visuals for hands-on visual synthesis checks."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

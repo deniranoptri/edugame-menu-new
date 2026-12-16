@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleReflectionIfp: React.FC<ArticleReflectionIfpProps> = ({ onBack, nav
           "description": "Panduan komprehensif memfasilitasi refleksi pembelajaran secara interaktif menggunakan Interactive Flat Panel (IFP), termasuk exit ticket, mood meter, dan rating pemahaman.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -260,7 +265,29 @@ const ArticleReflectionIfp: React.FC<ArticleReflectionIfpProps> = ({ onBack, nav
                 <strong>Refleksi pembelajaran dengan IFP</strong> mengubah siswa dari "konsumen" informasi menjadi "evaluator" proses kognitif mereka sendiri. Ketika teknologi digunakan dengan niat pedagogis yang jelas, layar sentuh bukan sekadar pajangan mahal, melainkan sebuah ruang merenung yang interaktif, di mana setiap anak menyadari bahwa suara, kebingungan, dan pencapaian mereka benar-benar diakui.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Kumpulkan catatan refleksi belajar siswa secara visual di akhir jam pelajaran."
+                    },
+                    {
+                      "href": "/game/doodle",
+                      "title": "Doodle AI",
+                      "description": "Ajak siswa mengekspresikan hal paling berkesan dari materi melalui sketsa cepat."
+                    },
+                    {
+                      "href": "/game/mancing-kata",
+                      "title": "Mancing Kata",
+                      "description": "Lakukan ulasan kata kunci penting sebagai penutup reflektif bersama kelas."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

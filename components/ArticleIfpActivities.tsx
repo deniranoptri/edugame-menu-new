@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { applyJsonLd } from '../seo';
 import { AdSenseInArticle } from './AdSenseInArticle';
 
 interface ArticleIfpActivitiesProps {
@@ -9,6 +10,8 @@ interface ArticleIfpActivitiesProps {
 const ArticleIfpActivities: React.FC<ArticleIfpActivitiesProps> = ({ onBack, navigateTo }) => {
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.documentElement.lang = 'id';
+    document.querySelectorAll('script[type="application/ld+json"][data-seo-engine="jsonld"], script[type="application/ld+json"][data-seo-managed="true"], script[type="application/ld+json"][data-homepage-faq]').forEach(el => el.remove());
     document.title = "Ide Aktivitas Pembelajaran Interaktif Menggunakan IFP di Kelas | Jurnal Guru";
     
     const metaDescription = document.querySelector('meta[name="description"]');
@@ -25,16 +28,10 @@ const ArticleIfpActivities: React.FC<ArticleIfpActivitiesProps> = ({ onBack, nav
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', window.location.origin + '/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas');
+    canonical.setAttribute('href', 'https://papaninteraktif.com/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas');
 
     // Structured Data for Article
-    const scriptId = 'article-ifp-activities-schema';
-    let existingScript = document.getElementById(scriptId);
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.id = scriptId;
-      script.type = 'application/ld+json';
-      script.text = JSON.stringify([
+    applyJsonLd([
         {
           "@context": "https://schema.org",
           "@type": "Article",
@@ -42,14 +39,18 @@ const ArticleIfpActivities: React.FC<ArticleIfpActivitiesProps> = ({ onBack, nav
           "description": "Berbagai ide aktivitas pembelajaran interaktif menggunakan layar sentuh IFP di kelas.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": window.location.origin + "/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -61,34 +62,33 @@ const ArticleIfpActivities: React.FC<ArticleIfpActivitiesProps> = ({ onBack, nav
               "@type": "ListItem",
               "position": 1,
               "name": "Beranda",
-              "item": window.location.origin + "/"
+              "item": "https://papaninteraktif.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Jurnal Guru",
-              "item": window.location.origin + "/jurnal-guru"
+              "item": "https://papaninteraktif.com/jurnal-guru"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Aktivitas Pembelajaran dengan IFP",
-              "item": window.location.origin + "/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas"
+              "item": "https://papaninteraktif.com/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas"
             }
           ]
         }
-      ]);
-      document.head.appendChild(script);
-    }
+      ], {
+      lang: 'id',
+      title: document.title,
+      canonical: 'https://papaninteraktif.com/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas',
+    });
 
     return () => {
       document.title = 'Game Edukasi & Media Pembelajaran Interaktif | Papan Interaktif';
       if (metaDescription) {
         metaDescription.setAttribute('content', 'Papan Interaktif menyediakan game edukasi dan media pembelajaran interaktif untuk anak, siswa, dan guru.');
       }
-      if (existingScript) existingScript.remove();
-      const addedScript = document.getElementById(scriptId);
-      if (addedScript) addedScript.remove();
     };
   }, []);
 

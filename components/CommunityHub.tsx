@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { SupportedLocale } from '../localeEngine';
+import { getTranslations, interpolate } from '../i18n';
 
 const GAS_URL = 'https://script.google.com/macros/s/AKfycbwhu2LqmjuF9lTXZjigxxCwiBxAWEzUnKhoV04I_yD4eupl25Uv7mKns5OgG8musvmD/exec'; 
 
@@ -8,7 +10,12 @@ interface Comment {
   waktu: string;
 }
 
-const CommunityHub: React.FC = () => {
+interface CommunityHubProps {
+  locale?: SupportedLocale;
+}
+
+const CommunityHub: React.FC<CommunityHubProps> = ({ locale = 'id' }) => {
+  const tr = getTranslations(locale).community;
   const [liveData, setLiveData] = useState({ count: 50, regions: ['Kalimantan Selatan'] });
   const [comments, setComments] = useState<Comment[]>([]);
   const [nama, setNama] = useState('');
@@ -85,7 +92,12 @@ const CommunityHub: React.FC = () => {
     const trimmedNama = nama.trim();
     const trimmedKomentar = komentar.trim();
 
-    if (!trimmedNama || !trimmedKomentar || isSubmitting) return;
+    if (!trimmedNama || !trimmedKomentar || isSubmitting) {
+      if (!trimmedNama || !trimmedKomentar) {
+        setSubmitFeedback({ type: 'warning', message: tr.validationRequired });
+      }
+      return;
+    }
 
     setIsSubmitting(true);
     setSubmitFeedback(null);
@@ -142,51 +154,60 @@ const CommunityHub: React.FC = () => {
         // Jika belum terkonfirmasi dalam 3 kali probe -> form dipertahankan
         setSubmitFeedback({
           type: 'warning',
-          message: 'Pesan telah terkirim ke server namun sedang dalam antrean Google Sheet. Formulir tetap dipertahankan.',
+          message: tr.submitError,
         });
       }
     } catch {
       // Jika POST gagal -> form dipertahankan dan error ditampilkan
       setSubmitFeedback({
         type: 'error',
-        message: 'Gagal terhubung ke server sapaan. Silakan periksa koneksi dan coba lagi.',
+        message: tr.submitError,
       });
     } finally {
       setIsSubmitting(false);
     }
   };
 
+  const regionText = liveData.regions.join(', ');
+
   return (
-    <div className="w-full flex flex-col items-center mt-4 gap-4 px-2">
+    <div className="w-full flex flex-col items-center mt-4 gap-4 px-2" data-testid="community-hub">
       
       {/* 1. LIVE TICKER - LEBIH TIPIS & CLEAN */}
       <div className="flex items-center gap-2 px-4 py-1.5 bg-green-50/50 border border-green-200/50 rounded-full transition-all">
-        <span className="relative flex h-2 w-2">
+        <span className="relative flex h-2 w-2" aria-hidden="true">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
           <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
         </span>
         <p className="text-[10px] md:text-xs font-bold text-green-700 uppercase tracking-wider">
-          LIVE: {liveData.count} Aktif ({liveData.regions.join(', ')})
+          {tr.livePrefix}: {interpolate(tr.activeUsers, { count: liveData.count, city: regionText })}
         </p>
       </div>
 
       {/* 2. KOLOM KOMENTAR - DESAIN RAMPING */}
       <div className="w-full bg-white/40 border border-white/60 rounded-[2rem] p-5 md:p-6 shadow-sm">
-        <div className="flex items-center justify-between mb-4">
-            <h2 className="text-lg font-black text-[#0C1A69]">💬 Ruang Sapa Guru</h2>
-            <span className="text-[9px] font-black text-[#0C1A69]/40 uppercase tracking-widest">Community Hub</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 className="text-lg font-black text-[#0C1A69]">{tr.heading}</h2>
+            <p className="text-xs font-semibold text-[#0C1A69]/65 mt-0.5">{tr.subheading}</p>
+          </div>
+          <span className="text-[9px] font-black text-[#0C1A69]/45 uppercase tracking-widest">
+            {locale === 'en' ? 'Community Hub' : 'Komunitas Guru'}
+          </span>
         </div>
         
-        <form onSubmit={handleSubmit} className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+        <form onSubmit={handleSubmit} noValidate className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
           <input 
             type="text" 
-            placeholder="Nama Bapak/Ibu..." 
+            placeholder={tr.namePlaceholder}
+            aria-label={tr.nameAriaLabel}
             className="md:col-span-1 px-4 py-2 rounded-xl border border-[#0C1A69]/10 bg-white/80 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-[#0C1A69]/20"
             value={nama} onChange={(e) => setNama(e.target.value)} required 
           />
           <input 
             type="text"
-            placeholder="Tulis pesan sapaan di sini..." 
+            placeholder={tr.messagePlaceholder}
+            aria-label={tr.messageAriaLabel}
             className="md:col-span-1 px-4 py-2 rounded-xl border border-[#0C1A69]/10 bg-white/80 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-[#0C1A69]/20"
             value={komentar} onChange={(e) => setKomentar(e.target.value)} required 
           />
@@ -195,12 +216,12 @@ const CommunityHub: React.FC = () => {
             disabled={isSubmitting}
             className="md:col-span-1 bg-[#0C1A69] text-white px-4 py-2 rounded-xl font-black text-xs shadow-md hover:bg-blue-800 transition-all disabled:opacity-50"
           >
-            {isSubmitting ? 'MENGIRIM...' : '🚀 KIRIM SAPAAN'}
+            {isSubmitting ? tr.submitSending : `🚀 ${tr.submitIdle}`}
           </button>
         </form>
 
         {submitFeedback && (
-          <div className={`mb-4 px-4 py-2 rounded-xl text-xs font-semibold ${
+          <div role="status" className={`mb-4 px-4 py-2 rounded-xl text-xs font-semibold ${
             submitFeedback.type === 'error'
               ? 'bg-rose-50 border border-rose-200 text-rose-700'
               : 'bg-amber-50 border border-amber-200 text-amber-700'
@@ -211,25 +232,27 @@ const CommunityHub: React.FC = () => {
 
         <div className="flex flex-col gap-3 max-h-[250px] overflow-y-auto pr-1 custom-scrollbar">
           {isLoading && comments.length === 0 ? (
-            <p className="text-center text-[10px] font-black text-gray-400 animate-pulse">MEMUAT DISKUSI...</p>
+            <p className="text-center text-[10px] font-black text-gray-400 animate-pulse uppercase">
+              {tr.loadingMessages}
+            </p>
           ) : error && comments.length === 0 ? (
             <div className="flex flex-col items-center justify-center py-6 text-center gap-2">
-              <p className="text-xs font-bold text-gray-500">Komunitas sementara belum dapat dimuat.</p>
-              <p className="text-[10px] font-medium text-gray-400 mb-2">Periksa koneksi internet dan coba lagi.</p>
+              <p className="text-xs font-bold text-gray-500">{tr.loadError}</p>
               <button 
+                type="button"
                 onClick={(e) => { e.preventDefault(); performSafeFetch(true); }}
                 className="px-4 py-1.5 bg-gray-100 hover:bg-gray-200 text-gray-600 rounded-full text-[10px] font-black uppercase tracking-wider transition-colors"
               >
-                Coba Lagi
+                {tr.retryButton}
               </button>
             </div>
           ) : comments.length === 0 ? (
-            <p className="text-center text-gray-400 text-xs py-4">Belum ada diskusi hari ini.</p>
+            <p className="text-center text-gray-400 text-xs py-4">{tr.emptyState}</p>
           ) : (
             comments.map((c, idx) => (
               <div key={idx} className="bg-white/60 p-3 rounded-xl border border-white/80">
                 <div className="flex justify-between items-center mb-1">
-                  <span className="font-black text-[#0C1A69] text-xs">{c.nama}</span>
+                  <span className="font-black text-[#0C1A69] text-xs">{c.nama || tr.fallbackAuthor}</span>
                   <span className="text-[9px] text-gray-400 font-bold">{c.waktu}</span>
                 </div>
                 <p className="text-gray-600 text-xs leading-relaxed font-medium">{c.komentar}</p>

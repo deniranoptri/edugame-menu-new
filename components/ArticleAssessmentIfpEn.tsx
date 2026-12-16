@@ -1,5 +1,8 @@
 import React, { useEffect } from 'react';
 import { AdSenseInArticle } from './AdSenseInArticle';
+import { applySEOMetadata } from '../seo';
+
+const OFFICIAL_LOGO_URL = 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png';
 
 interface ArticleAssessmentIfpEnProps {
   onBack: () => void;
@@ -9,82 +12,60 @@ interface ArticleAssessmentIfpEnProps {
 const ArticleAssessmentIfpEn: React.FC<ArticleAssessmentIfpEnProps> = ({ onBack, navigateTo }) => {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Formative Assessment Using Interactive Flat Panel | Jurnal Guru";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute(
-        "content",
-        "A guide to using the Interactive Flat Panel for dynamic formative assessment. Evaluate student understanding visually, instantly, and collaboratively."
-      );
-    }
-    
-    let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
-    }
-    canonical.setAttribute('href', window.location.origin + '/en/journal/formative-assessment-using-interactive-flat-panel');
+    const ORIGIN = 'https://papaninteraktif.com';
+    const idUrl = `${ORIGIN}/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas`;
+    const enUrl = `${ORIGIN}/en/journal/formative-assessment-using-interactive-flat-panel`;
+    const title = 'Formative Assessment Using Interactive Flat Panel | Jurnal Guru';
+    const description = 'A guide to using the Interactive Flat Panel for dynamic formative assessment. Evaluate student understanding visually, instantly, and collaboratively.';
 
-    const idUrl = window.location.origin + '/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas';
-    const enUrl = window.location.origin + '/en/journal/formative-assessment-using-interactive-flat-panel';
-
-    let hrefLangId = document.querySelector('link[hreflang="id"]');
-    if (!hrefLangId) {
-      hrefLangId = document.createElement('link');
-      hrefLangId.setAttribute('rel', 'alternate');
-      hrefLangId.setAttribute('hreflang', 'id');
-      document.head.appendChild(hrefLangId);
-    }
-    hrefLangId.setAttribute('href', idUrl);
-
-    let hrefLangEn = document.querySelector('link[hreflang="en"]');
-    if (!hrefLangEn) {
-      hrefLangEn = document.createElement('link');
-      hrefLangEn.setAttribute('rel', 'alternate');
-      hrefLangEn.setAttribute('hreflang', 'en');
-      document.head.appendChild(hrefLangEn);
-    }
-    hrefLangEn.setAttribute('href', enUrl);
-
-    let hrefLangDef = document.querySelector('link[hreflang="x-default"]');
-    if (!hrefLangDef) {
-      hrefLangDef = document.createElement('link');
-      hrefLangDef.setAttribute('rel', 'alternate');
-      hrefLangDef.setAttribute('hreflang', 'x-default');
-      document.head.appendChild(hrefLangDef);
-    }
-    hrefLangDef.setAttribute('href', idUrl);
-
-    const scriptId = 'article-assessment-ifp-en-schema';
-    let existingScript = document.getElementById(scriptId);
-    
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.id = scriptId;
-      script.type = 'application/ld+json';
-      script.text = JSON.stringify([
+    applySEOMetadata({
+      lang: 'en',
+      title,
+      description,
+      canonical: enUrl,
+      hreflangs: [
+        { lang: 'id', href: idUrl },
+        { lang: 'en', href: enUrl },
+        { lang: 'x-default', href: idUrl }
+      ],
+      openGraph: {
+        title,
+        description,
+        type: 'article',
+        url: enUrl,
+        locale: 'en_US',
+        siteName: 'Papan Interaktif'
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title,
+        description
+      },
+      jsonLd: [
         {
           "@context": "https://schema.org",
           "@type": "Article",
           "headline": "Formative Assessment Using Interactive Flat Panel",
-          "description": "A guide to using the Interactive Flat Panel for dynamic formative assessment. Evaluate student understanding visually, instantly, and collaboratively.",
+          "description": description,
           "author": {
             "@type": "Person",
+            "@id": `${ORIGIN}/#founder`,
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": `${ORIGIN}/#organization`,
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": window.location.origin + "/icon.svg"
+              "url": OFFICIAL_LOGO_URL,
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": window.location.origin + "/en/journal/formative-assessment-using-interactive-flat-panel"
+            "@id": enUrl
           },
           "inLanguage": "en"
         },
@@ -96,30 +77,24 @@ const ArticleAssessmentIfpEn: React.FC<ArticleAssessmentIfpEnProps> = ({ onBack,
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": window.location.origin + "/en"
+              "item": `${ORIGIN}/en/`
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Journal",
-              "item": window.location.origin + "/en/journal"
+              "item": `${ORIGIN}/en/journal`
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Formative Assessment Using IFP",
-              "item": window.location.origin + "/en/journal/formative-assessment-using-interactive-flat-panel"
+              "item": enUrl
             }
           ]
         }
-      ]);
-      document.head.appendChild(script);
-    }
-    
-    return () => {
-      const scriptToRemove = document.getElementById(scriptId);
-      if (scriptToRemove) scriptToRemove.remove();
-    };
+      ]
+    });
   }, []);
 
   const handleSpaLink = (e: React.MouseEvent<HTMLAnchorElement>, view: string, path: string) => {

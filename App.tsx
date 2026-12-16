@@ -1,87 +1,106 @@
-import React, { useState, useEffect, Suspense, lazy } from 'react';
+import React, { useState, useEffect, useLayoutEffect, Suspense, lazy } from 'react';
 import { GameConfig, GameConfigWithTags } from './types';
 import MenuCard from './components/MenuCard';
-import ProfileModal from './components/ProfileModal';
-import PrivacyPolicy from './components/PrivacyPolicy';
-import ContactUs from './components/ContactUs';
-import AboutUs from './components/AboutUs';
-import JurnalGuru from './components/JurnalGuru';
-import ArticleIfpMedia from './components/ArticleIfpMedia';
-import ArticleGuideIfp from './components/ArticleGuideIfp';
-import ArticleIfpActivities from './components/ArticleIfpActivities';
-import ArticleMathIfp from './components/ArticleMathIfp';
-import ArticleMatematikaIfp from './components/ArticleMatematikaIfp';
-import ArticleIpaIfp from './components/ArticleIpaIfp';
-import ArticleBahasaIfp from './components/ArticleBahasaIfp';
-import ArticleBahasaIndonesiaIfp from './components/ArticleBahasaIndonesiaIfp';
-import ArticleEnglishIfp from './components/ArticleEnglishIfp';
-import ArticleIpsIfp from './components/ArticleIpsIfp';
-import ArticleGamificationIfp from './components/ArticleGamificationIfp';
-import ArticleGamificationIfpEn from './components/ArticleGamificationIfpEn';
-import ArticleDifferentiatedIfpEn from './components/ArticleDifferentiatedIfpEn';
-import ArticleInkuiriIfpEn from './components/ArticleInkuiriIfpEn';
-import ArticlePjblIfpEn from './components/ArticlePjblIfpEn';
-
-import ArticleSteamIfp from './components/ArticleSteamIfp';
-import ArticleSteamIfpEn from './components/ArticleSteamIfpEn';
-import ArticlePseIfp from './components/ArticlePseIfp';
-import ArticlePseIfpEn from './components/ArticlePseIfpEn';
-import ArticleInkuiriIfp from './components/ArticleInkuiriIfp';
-import ArticleFlippedIfp from './components/ArticleFlippedIfp';
-import ArticleFlippedIfpEn from './components/ArticleFlippedIfpEn';
-import ArticleStationRotationIfp from './components/ArticleStationRotationIfp';
-import ArticleStationRotationIfpEn from './components/ArticleStationRotationIfpEn';
-import ArticleVisualIfp from './components/ArticleVisualIfp';
-import ArticleVisualIfpEn from './components/ArticleVisualIfpEn';
-import ArticleAssessmentIfp from './components/ArticleAssessmentIfp';
-import ArticleAssessmentIfpEn from './components/ArticleAssessmentIfpEn';
-import ArticleCollaborativeIfp from './components/ArticleCollaborativeIfp';
-import ArticleCollaborativeIfpEn from './components/ArticleCollaborativeIfpEn';
-import ArticleClassroomManagementIfp from './components/ArticleClassroomManagementIfp';
-import ArticleIfpFeatures from './components/ArticleIfpFeatures';
-import ArticleChooseIfp from './components/ArticleChooseIfp';
-import ArticleDifferentiatedIfp from './components/ArticleDifferentiatedIfp';
-import ArticleDeepLearningIfp from './components/ArticleDeepLearningIfp';
-import ArticleDeepLearningIfpEn from './components/ArticleDeepLearningIfpEn';
-import ArticleModuleIfp from './components/ArticleModuleIfp';
-import ArticleInclusiveIfp from './components/ArticleInclusiveIfp';
-import ArticlePjblIfp from './components/ArticlePjblIfp';
-import ArticleDiagnosticIfp from './components/ArticleDiagnosticIfp';
-import ArticleAuthenticAssessmentIfpEn from './components/ArticleAuthenticAssessmentIfpEn';
-import ArticleReflectiveLearningIfpEn from './components/ArticleReflectiveLearningIfpEn';
-import ArticleCooperativeIfpEn from './components/ArticleCooperativeIfpEn';
-import ArticleClassroomManagementIfpEn from './components/ArticleClassroomManagementIfpEn';
-import ArticleDiagnosticIfpEn from './components/ArticleDiagnosticIfpEn';
-import ArticleReflectionIfp from './components/ArticleReflectionIfp';
-import ArticleDigitalLiteracyIfp from './components/ArticleDigitalLiteracyIfp';
-import ArticleAuthenticAssessmentIfp from './components/ArticleAuthenticAssessmentIfp';
-import ArticlePblIfp from './components/ArticlePblIfp';
-import ArticlePblIfpEn from './components/ArticlePblIfpEn';
-import ArticleCooperativeIfp from './components/ArticleCooperativeIfp';
-import ArticleSeniRupaIfp from './components/ArticleSeniRupaIfp';
-import ArticlePjokIfp from './components/ArticlePjokIfp';
-import ArticlePancasilaIfp from './components/ArticlePancasilaIfp';
-import ArticleKkaIfp from './components/ArticleKkaIfp';
-import ArticlePaiIfp from './components/ArticlePaiIfp';
-import GuideIFP from './components/GuideIFP';
-import GuideKids from './components/GuideKids'; 
-import GameDetail from './components/GameDetail';
 import EduGameSEOContent from './components/EduGameSEOContent';
-import StatistikDewa from './components/StatistikDewa';
-import CommunityHub from './components/CommunityHub';
-import { HubIfp } from './components/HubIfp';
-import { HubKids } from './components/HubKids';
-import { HubLogic } from './components/HubLogic';
-import NotFound from './components/NotFound';
 import { AdSenseDisplay } from './components/AdSenseDisplay';
+import LanguageSwitcher from './components/LanguageSwitcher';
 import { applySEOMetadata } from './seo';
 import { getDailyGame, getWitaEpochDay, getMsUntilNextWitaMidnight } from './rotationEngine';
+import {
+  AppView,
+  AlternateRouteResolution,
+  SupportedLocale,
+  buildLocalizedPath,
+  getProductNavigationPath,
+  isArticleView,
+  isLocalDevPreviewEnabled,
+  resolveInitialRouteState,
+  resolveRouteState,
+} from './localeEngine';
+import { getLocalizedSearchHaystack, resolveProductCardData } from './productCardIntelligence';
+import { getTranslations, interpolate, pluralizeCount } from './i18n';
+
+// Route-level & below-the-fold code splitting (PR03F-08/09)
+const ProfileModal = lazy(() => import('./components/ProfileModal'));
+const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy'));
+const ContactUs = lazy(() => import('./components/ContactUs'));
+const AboutUs = lazy(() => import('./components/AboutUs'));
+const JurnalGuru = lazy(() => import('./components/JurnalGuru'));
+const GuideIFP = lazy(() => import('./components/GuideIFP'));
+const GuideKids = lazy(() => import('./components/GuideKids'));
+const GameDetail = lazy(() => import('./components/GameDetail'));
+const NotFound = lazy(() => import('./components/NotFound'));
+const HubIfp = lazy(() => import('./components/HubIfp').then((m) => ({ default: m.HubIfp })));
+const HubKids = lazy(() => import('./components/HubKids').then((m) => ({ default: m.HubKids })));
+const HubLogic = lazy(() => import('./components/HubLogic').then((m) => ({ default: m.HubLogic })));
+const StatistikDewa = lazy(() => import('./components/StatistikDewa'));
+const CommunityHub = lazy(() => import('./components/CommunityHub'));
+const GaleriAksi = lazy(() => import('./components/GaleriAksi'));
+
+// All 59 Teacher Journal articles (lazy-loaded per route)
+const ArticleIfpMedia = lazy(() => import('./components/ArticleIfpMedia'));
+const ArticleGuideIfp = lazy(() => import('./components/ArticleGuideIfp'));
+const ArticleIfpActivities = lazy(() => import('./components/ArticleIfpActivities'));
+const ArticleMathIfp = lazy(() => import('./components/ArticleMathIfp'));
+const ArticleMatematikaIfp = lazy(() => import('./components/ArticleMatematikaIfp'));
+const ArticleIpaIfp = lazy(() => import('./components/ArticleIpaIfp'));
+const ArticleBahasaIfp = lazy(() => import('./components/ArticleBahasaIfp'));
+const ArticleBahasaIndonesiaIfp = lazy(() => import('./components/ArticleBahasaIndonesiaIfp'));
+const ArticleEnglishIfp = lazy(() => import('./components/ArticleEnglishIfp'));
+const ArticleIpsIfp = lazy(() => import('./components/ArticleIpsIfp'));
+const ArticleAktivitasIpsIfp = lazy(() => import('./components/ArticleAktivitasIpsIfp'));
+const ArticleGamificationIfp = lazy(() => import('./components/ArticleGamificationIfp'));
+const ArticleGamificationIfpEn = lazy(() => import('./components/ArticleGamificationIfpEn'));
+const ArticleDifferentiatedIfpEn = lazy(() => import('./components/ArticleDifferentiatedIfpEn'));
+const ArticleInkuiriIfpEn = lazy(() => import('./components/ArticleInkuiriIfpEn'));
+const ArticlePjblIfpEn = lazy(() => import('./components/ArticlePjblIfpEn'));
+const ArticleSteamIfp = lazy(() => import('./components/ArticleSteamIfp'));
+const ArticleSteamIfpEn = lazy(() => import('./components/ArticleSteamIfpEn'));
+const ArticlePseIfp = lazy(() => import('./components/ArticlePseIfp'));
+const ArticlePseIfpEn = lazy(() => import('./components/ArticlePseIfpEn'));
+const ArticleInkuiriIfp = lazy(() => import('./components/ArticleInkuiriIfp'));
+const ArticleFlippedIfp = lazy(() => import('./components/ArticleFlippedIfp'));
+const ArticleFlippedIfpEn = lazy(() => import('./components/ArticleFlippedIfpEn'));
+const ArticleStationRotationIfp = lazy(() => import('./components/ArticleStationRotationIfp'));
+const ArticleStationRotationIfpEn = lazy(() => import('./components/ArticleStationRotationIfpEn'));
+const ArticleVisualIfp = lazy(() => import('./components/ArticleVisualIfp'));
+const ArticleVisualIfpEn = lazy(() => import('./components/ArticleVisualIfpEn'));
+const ArticleAssessmentIfp = lazy(() => import('./components/ArticleAssessmentIfp'));
+const ArticleAssessmentIfpEn = lazy(() => import('./components/ArticleAssessmentIfpEn'));
+const ArticleCollaborativeIfp = lazy(() => import('./components/ArticleCollaborativeIfp'));
+const ArticleCollaborativeIfpEn = lazy(() => import('./components/ArticleCollaborativeIfpEn'));
+const ArticleClassroomManagementIfp = lazy(() => import('./components/ArticleClassroomManagementIfp'));
+const ArticleIfpFeatures = lazy(() => import('./components/ArticleIfpFeatures'));
+const ArticleChooseIfp = lazy(() => import('./components/ArticleChooseIfp'));
+const ArticleDifferentiatedIfp = lazy(() => import('./components/ArticleDifferentiatedIfp'));
+const ArticleDeepLearningIfp = lazy(() => import('./components/ArticleDeepLearningIfp'));
+const ArticleDeepLearningIfpEn = lazy(() => import('./components/ArticleDeepLearningIfpEn'));
+const ArticleModuleIfp = lazy(() => import('./components/ArticleModuleIfp'));
+const ArticleInclusiveIfp = lazy(() => import('./components/ArticleInclusiveIfp'));
+const ArticlePjblIfp = lazy(() => import('./components/ArticlePjblIfp'));
+const ArticleDiagnosticIfp = lazy(() => import('./components/ArticleDiagnosticIfp'));
+const ArticleAuthenticAssessmentIfpEn = lazy(() => import('./components/ArticleAuthenticAssessmentIfpEn'));
+const ArticleReflectiveLearningIfpEn = lazy(() => import('./components/ArticleReflectiveLearningIfpEn'));
+const ArticleCooperativeIfpEn = lazy(() => import('./components/ArticleCooperativeIfpEn'));
+const ArticleClassroomManagementIfpEn = lazy(() => import('./components/ArticleClassroomManagementIfpEn'));
+const ArticleDiagnosticIfpEn = lazy(() => import('./components/ArticleDiagnosticIfpEn'));
+const ArticleReflectionIfp = lazy(() => import('./components/ArticleReflectionIfp'));
+const ArticleDigitalLiteracyIfp = lazy(() => import('./components/ArticleDigitalLiteracyIfp'));
+const ArticleAuthenticAssessmentIfp = lazy(() => import('./components/ArticleAuthenticAssessmentIfp'));
+const ArticlePblIfp = lazy(() => import('./components/ArticlePblIfp'));
+const ArticlePblIfpEn = lazy(() => import('./components/ArticlePblIfpEn'));
+const ArticleCooperativeIfp = lazy(() => import('./components/ArticleCooperativeIfp'));
+const ArticleSeniRupaIfp = lazy(() => import('./components/ArticleSeniRupaIfp'));
+const ArticlePjokIfp = lazy(() => import('./components/ArticlePjokIfp'));
+const ArticlePancasilaIfp = lazy(() => import('./components/ArticlePancasilaIfp'));
+const ArticleKkaIfp = lazy(() => import('./components/ArticleKkaIfp'));
+const ArticlePaiIfp = lazy(() => import('./components/ArticlePaiIfp'));
+const ArticleGameIfpId = lazy(() => import('./components/ArticleGameIfpId'));
+const ArticleInteractiveWhiteboardGamesEn = lazy(() => import('./components/ArticleInteractiveWhiteboardGamesEn'));
 
 type GameMode = 'general' | 'kids';
 
 const SIDEBAR_IMAGE_URL = 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioYACaf1j7wDRqM1azWCF4O9aZEUDo_k7UPVv1qm4MQ9OPTqkX3S-9qmFBBCFVagHwJkWtpbU3LQrUmpLWUgT7qxYJJZr6XLpzH6u2Aiq0l72Vpc_Zdfj2ZgMvXu3n7UrWsoHK8W66ccg33oAEx5eQgDhHyzfoLakBj8lRFliltrXVwzBownSu9Ys_k7M/s1200/Barcode%20Edupid.png';
-
-const GaleriAksi = lazy(() => import('./components/GaleriAksi'));
 
 const socialLinks = [
   { name: "TikTok", url: "https://www.tiktok.com/@denipositif", icon: "https://img.icons8.com/fluency/96/tiktok.png" },
@@ -181,7 +200,7 @@ const generalGames: GameConfigWithTags[] = [
     bgColor: 'linear-gradient(180deg, #B91C1C 0%, #DC2626 35%, #F59E0B 35.8%, #FFFFFF 36.8%, #FFF7F7 100%)',
     variant: 'light',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Gebuk_Guling_Matematika_Ceria-removebg-preview%20(1).png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Gebuk_Guling_Matematika_Ceria-removebg-preview%20(1).png',
     url: 'https://game-17agustus.papaninteraktif.com/',
     description: 'Permainan edukasi matematika SD dua pemain bertema lomba tradisional 17 Agustus gebuk guling di atas kolam desa. Tim Merah #10 dan Tim Biru #7 beradu cepat menjawab soal penjumlahan, pengurangan, perkalian, pembagian, dan campuran pada level Pemula atau Mahir dengan durasi 3, 5, atau 10 menit—dilengkapi Bank Soal Guru (Excel/CSV) serta Klasemen Juara lokal dengan ekspor Excel untuk kelas dan papan interaktif (IFP).',
     seoTitle: 'GEBUK GULING MATEMATIKA – Game Duel Berhitung SD 2 Pemain',
@@ -244,7 +263,7 @@ const generalGames: GameConfigWithTags[] = [
     subtitle: 'Susun Kalimat, Cetak Gol!',
     bgColor: 'linear-gradient(135deg, #0B4A38 0%, #126B4E 50%, #0F5132 100%)',
     isNew: true,
-    image: 'https://game-bahasa-indonesia.papaninteraktif.com/assets/logo_kata-Ddq1D1lp.png',
+    image: 'https://game-bahasa-indonesia.papaninteraktif.com/assets/logo_kata.png',
     url: 'https://game-bahasa-indonesia.papaninteraktif.com/',
     description: 'Susun kalimat, cetak gol! Game edukasi Bahasa Indonesia interaktif bertema sepak bola untuk SD, SMP, dan SMA. Kuasai struktur kalimat SPOK dan cetak skor bersama tim dalam mode Solo, Duel, Trio, dan Squad.',
     seoTitle: 'KATA GOL! — Game Menyusun Kalimat Bahasa Indonesia',
@@ -442,7 +461,7 @@ const generalGames: GameConfigWithTags[] = [
     subtitle: 'Matriks & Tantangan Numerasi',
     bgColor: 'linear-gradient(135deg, #4F46E5 0%, #7C3AED 50%, #2563EB 100%)',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Maskot_Robot_Numeriq.png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot_Robot_Numeriq.png',
     url: 'https://numeriqmath.papaninteraktif.com/',
     description: 'Asah ketangkasan numerasi, logika operasi hitung, dan penalaran matematika interaktif bersama Robot Numeriq. Cocok untuk tantangan berhitung siswa SD dan SMP.',
     subject: 'Matematika / Numerasi',
@@ -595,7 +614,7 @@ const generalGames: GameConfigWithTags[] = [
     subtitle: 'Game Numerasi Interaktif',
     bgColor: 'linear-gradient(135deg, #0F766E 0%, #14B8A6 50%, #F59E0B 100%)',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Maskot_Domino_Ceria_Melompat-removebg-preview%20(1).png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot_Domino_Ceria_Melompat-removebg-preview%20(1).png',
     url: 'https://math-games.papaninteraktif.com/',
     description: 'Asah kemampuan numerasi, penalaran, dan strategi melalui permainan domino matematika yang interaktif dan seru.',
     subject: 'Matematika',
@@ -641,7 +660,7 @@ const generalGames: GameConfigWithTags[] = [
     subtitle: 'Petualangan Numerasi & Logika',
     bgColor: 'linear-gradient(135deg, #2563EB 0%, #4F46E5 100%)',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Jejak%20Angka%20.png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Jejak%20Angka%20.png',
     url: 'https://gamejejakangka.papaninteraktif.com/',
     description: "Game numerasi dan logika yang melatih ketelitian berhitung, strategi memilih angka, dan kemampuan mencapai jumlah target dengan pilihan yang tepat.",
     subject: "Numerasi",
@@ -670,10 +689,10 @@ const generalGames: GameConfigWithTags[] = [
     subtitle: 'Misi Penyelamat Hutan',
     bgColor: 'linear-gradient(135deg, #064E3B 0%, #059669 100%)',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Heli%20Hijau.png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Heli%20Hijau.png',
     url: 'https://helirescue.papaninteraktif.com/',
     description: "Terbang, temukan titik api, dan padamkan kebakaran hutan sambil belajar. Pilih misi, kendalikan helikopter, dan selamatkan lebih banyak hutan!",
-    subject: "Umum",
+    subject: "Multimapel SD–SMA (13 Mapel: Matematika, B. Indonesia, Pancasila, PJOK, Seni Budaya, IPA, IPS, IPAS, Biologi, Fisika, B. Inggris, Informatika, KKA)",
     audience: "SD, SMP, SMA",
     educationLevel: 'general',
     learningFocus: "Ketangkasan, Logika, Pengambilan Keputusan",
@@ -698,7 +717,7 @@ const generalGames: GameConfigWithTags[] = [
     bgColor: '#3B82F6', 
     isNew: true, 
     image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGqPeG33pZdH1f3z1vSv9MC5lNhiqmO1QuhCWRMEcCxmhVwDq0OkjVBXH0vVJtHDPLZtADD_hc3DiBvEyU5VAEe72mhxhp-ZPxnTfHFvXoh0DNx4WUfX2mHrm8yaEe-SPRxnrnNALjhxDed8__Xb34zDX0asS-Cxc_qCO5IH4zpzblU35E18KJ67tymE0/s320/ChatGPT_Image_3_Sep_2026__18.46.21-removebg-preview%20(1).png', 
-    url: 'http://sciencelink-game.papaninteraktif.com/', 
+    url: 'https://sciencelink-game.papaninteraktif.com/', 
     description: "Game edukasi IPA interaktif berbasis puzzle yang melatih pemahaman konsep sains dan logika penalaran.", 
     subject: "IPA", 
     audience: "SD, SMP", 
@@ -760,9 +779,9 @@ const generalGames: GameConfigWithTags[] = [
   { id: 'puzzle', howToPlay: ["Perhatikan gambar utuh sebelum diacak.","Pilih kepingan puzzle yang berserakan.","Tarik dan letakkan kepingan ke tempat yang tepat di kanvas.","Susun hingga gambar Nusantara kembali utuh."], educationalBenefits: ["Melatih kemampuan logika spasial dan visual.","Meningkatkan memori jangka pendek anak.","Mengenalkan keragaman budaya Nusantara secara visual."], title: 'Puzzle Gambar', subtitle: 'Upload Fotomu', bgColor: '#E45C63', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiOjA2nF3n1UofFD8_i9djAN1Qkri6qB2RQ96FZWQRoG2l_44YOYgeEKSR02oM2A5PDXe7oBMBirKANMy707iY5qbgOaW15x6fygGuaCdfEK6Afl-J3DDYFBLKhZIq25i1c6T0iknRFs0i544lfLJXH--3vq62ni3Q3pAWvXdjgpS-gbTuporOLpp4KE/s320/Gemini_Generated_Image_uszotzuszotzuszo.png', url: 'https://gamepuzzle.papaninteraktif.com/', description: "Susun kepingan puzzle menjadi gambar yang utuh. Kamu juga bisa mengunggah foto sendiri atau materi pelajaran untuk dijadikan puzzle interaktif!", subject: "Umum", audience: "SD, SMP, SMA", educationLevel: 'general', learningFocus: "Pemecahan masalah, pengenalan pola, dan ketelitian", tags: ['🎯 Ice Breaking', '🧠 Logika'], categoryKeys: ['ice-breaking', 'logic'], 
     
     
-    en: { howToPlay: ["Observe the complete image before it is scrambled.","Select the scattered puzzle pieces.","Drag and drop the pieces into the correct spots on the canvas.","Arrange them until the cultural image is fully restored."], educationalBenefits: ["Trains spatial and visual logic skills.","Improves short-term memory.","Visually introduces the diversity of Indonesian culture."], 
+    en: { howToPlay: ["Observe the complete image before it is scrambled.","Select the scattered jigsaw puzzle pieces.","Drag and drop each piece into its matching spot on the canvas.","Complete the puzzle until the full image is restored."], educationalBenefits: ["Trains spatial and visual logic skills.","Improves pattern recognition and attention to detail.","Supports visual classroom learning with built-in or custom uploaded images."], 
       
-       title: 'Sliding Puzzle', subtitle: 'Logic Challenge', description: 'A classic sliding picture puzzle reimagined for large touch screens. Slide the tiles to recreate the hidden image.', subject: 'General', audience: 'Primary School', learningFocus: 'Spatial reasoning and problem solving' } },
+       title: 'Image Jigsaw Puzzle', subtitle: 'Upload Your Photo', description: 'Arrange scattered jigsaw puzzle pieces into a complete image. You can also upload your own photos or classroom materials to turn them into an interactive jigsaw puzzle!', subject: 'General', audience: 'Elementary, Middle & High School', learningFocus: 'Problem solving, pattern recognition, and attention to detail' } },
   { id: 'martabak-pecahan', howToPlay: ["Terima pesanan pelanggan yang meminta porsi martabak tertentu.","Pilih alat pemotong untuk membagi martabak sesuai nilai pecahan.","Seret potongan martabak yang bernilai benar ke dalam kotak pesanan.","Selesaikan pesanan sebelum pelanggan pergi."], educationalBenefits: ["Mengenalkan konsep pecahan matematika secara visual dan konkret.","Melatih kemampuan pemecahan masalah sederhana.","Mengaitkan matematika dengan kehidupan sehari-hari."], title: 'Martabak Pecahan', subtitle: 'Pecahan Lezat!', bgColor: '#FFCA28', variant: 'light', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu5jvoWO1DRyKA0D0CD832i-WsHCSU4nKms58i1r4aFkoQZ8IOnrPiOu8mw3OkvHUh677iLoDu1aEbze6almA56iSYkk0troBFT9XlOVn8l_74yLTg9wHTb-wSdWm8YRbIPvLpXpROqhC_Hv13U9mHCjugfWdlnKHNSvar5lUDhs_KxM2BjtX77-6ZfJQ/s320/Maskot%20Martabak%20Pecahan.png', url: 'https://fraction.papaninteraktif.com/', description: "Belajar konsep pecahan matematika jadi lebih mudah dan lezat menggunakan analogi potongan martabak.", subject: "Matematika", audience: "SD, SMP, SMA", educationLevel: 'sd', learningFocus: "Pemahaman konsep dasar pecahan matematika", tags: ['🔢 Numerasi'], categoryKeys: ['numeracy']
     
     
@@ -770,9 +789,9 @@ const generalGames: GameConfigWithTags[] = [
   { id: 'doodle', howToPlay: ["Pilih alat gambar (kuas, pensil, atau penghapus).","Gunakan layar sentuh untuk menggambar bebas di atas kanvas.","Eksperimen dengan berbagai warna untuk menghias karya.","Simpan atau hapus kanvas untuk memulai kembali."], educationalBenefits: ["Merangsang imajinasi dan kreativitas visual.","Melatih motorik halus dan koordinasi tangan-mata.","Menjadi media ekspresi bebas untuk anak."], title: 'Doodle AI', subtitle: 'Gambar & Tebak', bgColor: '#41A89A', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv278dz0lS1ghi7uhC-cmG_Q1aj6_GSPxB0S1HzXTt2Pe_gW8D2ctjfXor7Zw5fbBhPu7MtMAzB4J0pxOMC6744AQR_Ca1TRHLPV3D9aFuQdXvugTc5UX2NbMAmRfe5wX26yi9BBX9YUv4w1vmw8LFndt-X_Hiwj_Lau0hzeJ7frOEjbLjCW0QjkFKd1g/s320/Gemini_Generated_Image_mwdim1mwdim1mwdi.png', url: 'https://doodleai.papaninteraktif.com/', description: "Uji kreativitasmu dalam menggambar! Kecerdasan buatan (AI) akan menebak setiap gambar yang kamu buat dalam waktu singkat.", subject: "Seni Budaya", audience: "SD, SMP, SMA", educationLevel: 'general', learningFocus: "Kreativitas, ekspresi seni, dan motorik halus", tags: ['🎯 Ice Breaking'], categoryKeys: ['ice-breaking'], 
     
     
-    en: { howToPlay: ["Choose a drawing tool (brush, pencil, or eraser).","Use the touch screen to draw freely on the canvas.","Experiment with various colors to decorate your art.","Save or clear the canvas to start over."], educationalBenefits: ["Stimulates imagination and visual creativity.","Trains fine motor skills and hand-eye coordination.","Serves as a medium for free expression."], 
+    en: { howToPlay: ["Use the touch screen or pointer to draw on the canvas.","Sketch clearly so the AI can recognize your drawing.","Watch the AI guess what you drew in a short time.","Clear the canvas to try another drawing challenge."], educationalBenefits: ["Stimulates imagination and visual creativity.","Trains fine motor skills and hand-eye coordination.","Introduces interactive AI drawing recognition in a fun classroom activity."], 
       
-       title: 'Neon Doodle', subtitle: 'Creative Canvas', description: 'A vibrant, multi-touch drawing canvas perfect for interactive flat panels. Express creativity freely with glowing neon effects.', subject: 'Arts & Creativity', audience: 'Early Childhood & Kindergarten', learningFocus: 'Fine motor skills and artistic expression' } },
+       title: 'Doodle AI', subtitle: 'Draw & Guess', description: 'Test your drawing creativity! Artificial intelligence (AI) guesses the sketches you draw on the canvas in a short time.', subject: 'Arts & Culture', audience: 'Elementary, Middle & High School', learningFocus: 'Creativity, artistic expression, and fine motor skills' } },
   { id: 'si-taktik', howToPlay: ["Perhatikan area permainan Tic-Tac-Toe.","Pilih kotak kosong untuk meletakkan simbol milikmu (X atau O).","Coba susun tiga simbol berurutan secara horizontal, vertikal, atau diagonal.","Halangi lawan agar tidak menyusun tiga simbol lebih dulu."], educationalBenefits: ["Melatih pemikiran strategis dan perencanaan langkah.","Meningkatkan kemampuan problem solving dan antisipasi.","Membangun logika berpikir sederhana."], title: 'Si Taktik', subtitle: 'Garis Bilangan', bgColor: '#8B5CF6', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif7b-vf9o0OzbR5jrTj5pFKuxAAExEuQzhqq63VPuPhaMP75IuTBAn1lKQgDyN1mw9GOuhICQe5L9xYGBuXtu5PYp8Z9k92kV0tKAgkguAIF-buJUTlST49XhgCKJhZ9jhXyOxk2AN1ZyPLmVfePQX6LQCX2yHn_OzIdeGHiZcmXX63JA1iHvlX8bpEC4/s320/Maskot%20Sitaktik.png', url: 'https://line.papaninteraktif.com/', description: "Pahami konsep urutan dan nilai angka melalui permainan garis bilangan interaktif bersama Si Taktik.", subject: "Matematika", audience: "SD, SMP, SMA", educationLevel: 'sd', learningFocus: "Logika matematika dan pemahaman garis bilangan", tags: ['🔢 Numerasi', '🧠 Logika'], categoryKeys: ['numeracy', 'logic']
     
     
@@ -780,9 +799,9 @@ const generalGames: GameConfigWithTags[] = [
   { id: 'traditional', howToPlay: ["Pilih jenis alat musik gamelan yang ingin dimainkan.","Sentuh atau ketuk bilah/instrumen di layar untuk menghasilkan suara.","Ikuti panduan nada untuk memainkan lagu tradisional sederhana.","Eksplorasi harmoni dengan membunyikan beberapa instrumen."], educationalBenefits: ["Mengenalkan kekayaan alat musik tradisional Indonesia.","Melatih kecerdasan musikal dan ritme.","Meningkatkan apresiasi terhadap seni budaya lokal."], title: 'Lomba 17an', subtitle: 'Seru & Edukatif', bgColor: '#F97316', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXDLPkdDSdK6fnr5gBL21nQ-b0OOa_JnzXOB0f5upVp4zi8A_kfgPexBA6vbZ-EDxRRNjIm6Sz2KlxXqXqEwAvNLrjQq_bVrO936mzj7lUdKSzrpPLD9VuCHc7AIiNKIlZ-k4NNOr2lvlXmTp7Ra1w6Hgr2T2JKjA6JW32B68DDtpN7PRG1auA62_Dvv0/s320/Gemini_Generated_Image_ryqss2ryqss2ryqs.png', url: 'https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec', description: "Rasakan keseruan berbagai perlombaan khas 17 Agustus secara virtual. Sangat cocok digunakan untuk ice breaking memeriahkan kelas.", subject: "Umum", audience: "SD, SMP, SMA", educationLevel: 'general', learningFocus: "Ketangkasan dan perayaan budaya lokal", tags: ['🎯 Ice Breaking'], categoryKeys: ['ice-breaking'], 
     
     
-    en: { howToPlay: ["Select a traditional gamelan instrument to play.","Touch or tap the bars/instruments on the screen to produce sound.","Follow the note guide to play simple traditional songs.","Explore harmony by playing multiple notes."], educationalBenefits: ["Introduces the rich traditional instruments of Indonesia.","Trains musical intelligence and rhythm.","Increases appreciation for local cultural arts."], 
+    en: { howToPlay: ["Open Lomba 17an on an Interactive Flat Panel or classroom device.","Participate in August 17 themed virtual challenges individually or in group turns.","Follow the interactive on-screen prompts to complete each challenge.","Enjoy friendly competition and classroom ice-breaking together."], educationalBenefits: ["Introduces Indonesian Independence Day traditions and local cultural celebration.","Encourages agility, teamwork, and friendly sportsmanship in the classroom.","Provides a lively virtual ice-breaking activity for interactive displays."], 
       
-       title: 'Gamelan Virtual', subtitle: 'Indonesian Heritage', description: 'Experience the traditional sounds of Indonesia. Play a virtual Gamelan instrument directly on your interactive flat panel.', subject: 'Arts & Culture', audience: 'All Ages', learningFocus: 'Cultural appreciation and musical rhythm' } },
+       title: 'Lomba 17an', subtitle: 'Fun & Educational', description: 'Experience the excitement of traditional Indonesian August 17 Independence Day games virtually. Ideal for lively classroom ice-breaking activities.', subject: 'General', audience: 'Elementary, Middle & High School', learningFocus: 'Agility and local cultural celebration' } },
   { id: 'space-war', howToPlay: ["Kendalikan pesawat luar angkasa dengan memecahkan soal matematika.","Tembak musuh yang datang dengan mengetik atau memilih jawaban benar.","Jawab secepat mungkin sebelum musuh mendekat.","Kalahkan bos musuh di akhir setiap level."], educationalBenefits: ["Melatih kemampuan aritmatika mental di bawah tekanan.","Meningkatkan fokus dan refleks cepat.","Membangun kepercayaan diri dalam menyelesaikan soal matematika."], title: 'Perang Antariksa', subtitle: 'Duel Matematika', bgColor: '#2563EB', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfNq2O2XWhCVJzkLTaPoiCkcivk0Zlq_JAG-hSdNNBDCaVZk5WM-iuqkGDmki55wDi58SfRPrmL8b_VUQfPPhNlPtKufTnK5VHl0rc0utlKjHx7CpC1lbOP3bEFHZdM86rp6naEpUd8wosYHZUoXG2BIHBF3J6NMc8lnIZPPspYnt-e6ullW1c4vzo3t_E/s320/Rocket.png', url: 'https://spacewar.papaninteraktif.com/', description: "Berpetualang di luar angkasa sambil berduel matematika! Jawab soal perhitungan secepat mungkin untuk mengalahkan musuh.", subject: "Matematika", audience: "SD, SMP, SMA", educationLevel: 'sd', learningFocus: "Berhitung cepat di bawah tekanan waktu", tags: ['🔢 Numerasi', '🎯 Ice Breaking'], categoryKeys: ['numeracy', 'ice-breaking']
     
     
@@ -791,7 +810,7 @@ const generalGames: GameConfigWithTags[] = [
     
     
   },
-  { id: 'mancing-kata', howToPlay: ["Perhatikan kata target yang diminta di layar.","Arahkan kail pancing virtual ke ikan yang membawa huruf yang tepat.","Tangkap huruf secara berurutan agar membentuk kata.","Hindari menangkap rintangan atau huruf yang salah."], educationalBenefits: ["Meningkatkan penguasaan kosa kata dan ejaan.","Melatih ketelitian visual dan fokus.","Mengenalkan struktur bahasa secara interaktif."], title: 'Mancing Kata', subtitle: 'Cari Kata Di Air', bgColor: '#0891B2', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpSjLuKJrEQPtuH1smtS9YzOmHnGuQHA7spa1Sx7f-VgSAbVvOfxWhXa8dzNwVSRsBX12siu0UktZ-i8I4z7SBVSlAvaygRmhkrXifqbUVv0DPo9Efa-dUALggq57aV8Ut9w5rZ-eewS1i5DS8jmefv6wjN0QxW4XHEas8SmxL1qvdQlb_LwhJqnfQK-Y/s320/Mancing%20Kata%20(1).png', url: 'https://fishing.papaninteraktif.com/', description: "Uji ketangkasanmu memancing huruf dan kata yang tersembunyi di dalam air.", subject: "Bahasa Indonesia", audience: "SD, SMP, SMA", educationLevel: 'sd', learningFocus: "Pengenalan kosa kata dan ketelitian", tags: ['🏀 Sport'], categoryKeys: ['sport']
+  { id: 'mancing-kata', howToPlay: ["Perhatikan kata target yang diminta di layar.","Arahkan kail pancing virtual ke ikan yang membawa huruf yang tepat.","Tangkap huruf secara berurutan agar membentuk kata.","Hindari menangkap rintangan atau huruf yang salah."], educationalBenefits: ["Meningkatkan penguasaan kosa kata dan ejaan.","Melatih ketelitian visual dan fokus.","Mengenalkan struktur bahasa secara interaktif."], title: 'Mancing Kata', subtitle: 'Cari Kata Di Air', bgColor: '#0891B2', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpSjLuKJrEQPtuH1smtS9YzOmHnGuQHA7spa1Sx7f-VgSAbVvOfxWhXa8dzNwVSRsBX12siu0UktZ-i8I4z7SBVSlAvaygRmhkrXifqbUVv0DPo9Efa-dUALggq57aV8Ut9w5rZ-eewS1i5DS8jmefv6wjN0QxW4XHEas8SmxL1qvdQlb_LwhJqnfQK-Y/s320/Mancing%20Kata%20(1).png', url: 'https://fishing.papaninteraktif.com/', description: "Uji ketangkasanmu memancing huruf dan kata yang tersembunyi di dalam air.", subject: "Multimapel PAUD–SMP (Bahasa Indonesia, Pendidikan Pancasila, Matematika Dasar, IPAS, PJOK, Seni Budaya, PAI, Bahasa Inggris)", audience: "SD, SMP, SMA", educationLevel: 'sd', learningFocus: "Pengenalan kosa kata dan ketelitian", tags: ['🏀 Sport'], categoryKeys: ['sport']
     
     
   },
@@ -819,7 +838,290 @@ const generalGames: GameConfigWithTags[] = [
   }
 ];
 
+const WATER_RESCUE_JUNIOR_IDS = ['water-hero-junior', 'Gass Damkar', 'Aksi Ambulans', 'color-link-junior'];
+const CHICKEN_RACING_JUNIOR_IDS = ['chicken-race-junior', 'junior-race-academy'];
+
 const kidsGames: GameConfigWithTags[] = [
+  {
+    id: 'water-hero-junior',
+    title: 'WATER HERO JUNIOR',
+    subtitle: 'Alirkan Air, Hidupkan Dunia!',
+    bgColor: 'linear-gradient(135deg, #0369A1 0%, #0284C7 55%, #0EA5E9 100%)',
+    variant: 'default',
+    isNew: true,
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/refs/heads/sibungas/Maskot%20Air.webp',
+    url: 'https://waterhero.papaninteraktif.com/',
+    description: 'Jelajahi Water Hero Junior, permainan puzzle edukatif yang mengajak anak menghubungkan jalur air, memecahkan tantangan visual, dan mengenal pentingnya air serta lingkungan melalui 6 dunia petualangan interaktif. Dilengkapi 3 tingkat usia (3–4, 4–5, dan 5–6 tahun), mode SOLO, DUEL, TRIO, SQUAD, Gotong Royong, Mode Guru, serta 15 bahasa antarmuka.',
+    seoTitle: 'Water Hero Junior – Game Puzzle Edukasi Air Anak | MANDAI',
+    seoDescription: 'Jelajahi Water Hero Junior, permainan puzzle edukatif yang mengajak anak menghubungkan jalur air, memecahkan tantangan visual, dan mengenal pentingnya air serta lingkungan melalui petualangan interaktif.',
+    subject: 'Logika, Spasial & Kesadaran Lingkungan',
+    audience: 'PAUD, TK & SD Kelas 1–3',
+    educationLevel: 'paud',
+    learningFocus: 'Berpikir logis, penalaran spasial, pengenalan visual dan warna, pemecahan masalah dasar, serta kesadaran air dan lingkungan.',
+    howToPlay: [
+      'Buka Water Hero Junior langsung melalui browser tanpa instalasi aplikasi.',
+      'Pilih salah satu dari 6 dunia petualangan air (Kebun Haus, Kolam Ikan Ceria, Desa Kincir Air, Air Mancur Pelangi, Penyelamatan Air Hewan, atau Kota Air Indah).',
+      'Tentukan tingkat usia petualangan (3–4, 4–5, atau 5–6 tahun) serta mode bermain: SOLO, DUEL, TRIO, SQUAD, Gotong Royong, atau Mode Guru tanpa batas waktu.',
+      'Sentuh dan putar atau hubungkan jalur pipa air pada layar agar air mengalir lancar ke tujuan di setiap dunia.',
+      'Gunakan pilihan 15 bahasa antarmuka bila ingin menyesuaikan bahasa panduan di kelas atau di rumah.'
+    ],
+    educationalBenefits: [
+      'Mengasah berpikir logis dan penalaran spasial melalui penyambungan alur pipa air secara bertahap.',
+      'Melatih pengenalan visual, pencocokan warna, dan pemecahan masalah dasar yang sesuai tahapan usia anak.',
+      'Menumbuhkan kesadaran tentang pentingnya air bersih bagi tanaman, hewan, dan lingkungan sejak usia dini.',
+      'Mendukung kolaborasi kelas di layar sentuh IFP melalui mode multi-pemain (DUEL, TRIO, SQUAD), gaya Gotong Royong, dan Mode Guru.'
+    ],
+    tags: ['🧠 Logika', '💧 Lingkungan', '🎯 Ice Breaking'],
+    categoryKeys: ['logic', 'ice-breaking'],
+    hashtags: [
+      '#WaterHeroJunior',
+      '#MANDAIJunior',
+      '#GameEdukasiAir',
+      '#PuzzleLogikaAnak',
+      '#PapanInteraktif',
+      '#GameIFP'
+    ],
+    keywords: [
+      'water hero junior',
+      'water hero',
+      'mandai junior',
+      'game edukasi air',
+      'water educational game',
+      'water adventure game',
+      'puzzle air',
+      'alirkan air',
+      'pipa air',
+      'lingkungan',
+      'kesadaran air',
+      'environmental learning',
+      'logika anak',
+      'kids logic games',
+      'penalaran spasial',
+      'pengenalan visual',
+      'pemecahan masalah',
+      'gotong royong',
+      'mode guru',
+      'SOLO',
+      'DUEL',
+      'TRIO',
+      'SQUAD',
+      'PAUD',
+      'TK',
+      'SD',
+      'SD kelas rendah',
+      'IFP',
+      'papan interaktif',
+      'layar sentuh'
+    ],
+    en: {
+      title: 'WATER HERO JUNIOR',
+      subtitle: 'Connect Water Paths, Bring Worlds to Life!',
+      description: 'Explore Water Hero Junior, an interactive water-flow puzzle game where young children connect water paths, solve visual challenges, and build water and environmental awareness across 6 adventure worlds. Includes 3 age tiers (3–4, 4–5, 5–6), SOLO, DUEL, TRIO, SQUAD, Cooperative mode, Teacher mode, and 15 interface languages.',
+      subject: 'Logic, Spatial Reasoning & Environmental Awareness',
+      audience: 'Preschool, Kindergarten & Early Elementary (Grades 1–3)',
+      learningFocus: 'Logical thinking, spatial reasoning, visual and color recognition, basic problem solving, and water and environmental awareness.',
+      howToPlay: [
+        'Open Water Hero Junior directly in your web browser with no download required.',
+        'Choose from 6 water adventure worlds, from thirsty gardens and fish ponds to rainbow fountains and animal rescue.',
+        'Select an age tier (3–4, 4–5, or 5–6) and play mode: SOLO, DUEL, TRIO, SQUAD, Cooperative (Gotong Royong), or untimed Teacher Mode.',
+        'Tap and connect water path tiles so fresh water flows smoothly to every destination.',
+        'Switch among 15 interface languages anytime to support multilingual classrooms or home play.'
+      ],
+      educationalBenefits: [
+        'Builds logical thinking and spatial path planning through child-friendly water pipe puzzles.',
+        'Strengthens visual recognition and basic problem-solving confidence step by step.',
+        'Encourages early water conservation and environmental awareness through playful storytelling.',
+        'Supports collaborative touchscreen classroom sessions on Interactive Flat Panels (IFP) with multi-player and Teacher modes.'
+      ]
+    }
+  },
+  {
+    id: 'chicken-race-junior',
+    title: 'CHICKEN RACE JUNIOR',
+    subtitle: 'Balap Ayam Huruf, Angka & Buah!',
+    bgColor: 'linear-gradient(135deg, #C2410C 0%, #EA580C 55%, #F59E0B 100%)',
+    variant: 'default',
+    isNew: true,
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/refs/heads/sibungas/Maskot%20Ayam.webp',
+    url: 'https://chickenrace.papaninteraktif.com/',
+    description: 'Mainkan Chicken Race Junior, game balap edukatif anak dengan petualangan mengenal huruf (Kampung Huruf), angka (Kampung Angka), dan buah (Kampung Buah) dalam festival 180 detik melintasi 5 zona kampung. Mendukung mode SOLO, DUEL, TRIO, dan SQUAD, fitur suara pembaca soal, serta 15 bahasa antarmuka untuk PAUD, TK, dan SD kelas rendah.',
+    seoTitle: 'Chicken Race Junior – Game Balap Ayam Edukasi Anak | MANDAI',
+    seoDescription: 'Mainkan Chicken Race Junior, game balap edukatif anak dengan petualangan mengenal huruf, angka, dan buah. Belajar sambil bermain dalam festival balap ayam yang seru untuk PAUD, TK, dan SD kelas rendah.',
+    subject: 'Literasi, Numerasi & Kosakata Anak',
+    audience: 'PAUD, TK & SD Kelas 1–3',
+    educationLevel: 'paud',
+    learningFocus: 'Literasi awal dan pengenalan huruf, numerasi dan pengenalan angka, kosakata buah, pengenalan visual, serta pemecahan masalah awal.',
+    howToPlay: [
+      'Buka Chicken Race Junior langsung di browser tanpa perlu instalasi.',
+      'Pilih dunia belajar: Kampung Huruf, Kampung Angka, atau Kampung Buah.',
+      'Pilih mode bermain (SOLO, DUEL, TRIO, atau SQUAD), atur tingkat kesulitan, dan aktifkan suara pembaca soal bila diperlukan.',
+      'Ikuti festival balap ayam 180 detik melintasi 5 zona kampung dengan menjawab tantangan secepat dan setepat mungkin.',
+      'Rayakan hasil festival bintang dan tinjau refleksi belajar bersama guru atau teman di akhir babak.'
+    ],
+    educationalBenefits: [
+      'Memperkuat literasi awal, pengenalan huruf alfabet, dan kosakata buah dengan visual yang ceria.',
+      'Melatih pengenalan angka, berhitung dasar, dan ketangkasan numerasi awal anak.',
+      'Mengembangkan pengenalan visual dan pemecahan masalah awal yang dibantu fitur suara pembaca soal.',
+      'Mendorong partisipasi aktif dan sportivitas anak di kelas IFP melalui mode SOLO hingga SQUAD (4 pemain) dengan 15 pilihan bahasa.'
+    ],
+    tags: ['📚 Literasi', '🔢 Numerasi', '🎯 Ice Breaking'],
+    categoryKeys: ['literacy', 'numeracy', 'ice-breaking'],
+    hashtags: [
+      '#ChickenRaceJunior',
+      '#MANDAIJunior',
+      '#GameBalapAyam',
+      '#BelajarHurufAngka',
+      '#PapanInteraktif',
+      '#GameIFP'
+    ],
+    keywords: [
+      'chicken race junior',
+      'chicken race',
+      'balap ayam',
+      'game balap ayam edukasi',
+      'mandai junior',
+      'educational chicken racing game',
+      'kids racing game',
+      'kampung huruf',
+      'kampung angka',
+      'kampung buah',
+      'huruf',
+      'alfabet',
+      'alphabet learning game',
+      'angka',
+      'berhitung',
+      'number learning game',
+      'counting games',
+      'buah',
+      'kosakata',
+      'literasi',
+      'numerasi',
+      'suara pembaca soal',
+      'SOLO',
+      'DUEL',
+      'TRIO',
+      'SQUAD',
+      'PAUD',
+      'TK',
+      'SD',
+      'SD kelas rendah',
+      'IFP',
+      'papan interaktif'
+    ],
+    en: {
+      title: 'CHICKEN RACE JUNIOR',
+      subtitle: 'Letters, Numbers & Fruits Racing Festival!',
+      description: 'Play Chicken Race Junior, a joyful educational racing game where children explore letters (Letter Village), numbers (Number Village), and fruits (Fruit Village) across five festival zones in an exciting 180-second adventure. Supports SOLO, DUEL, TRIO, and SQUAD modes, voice question reader, and 15 interface languages for preschool, kindergarten, and early elementary learners.',
+      subject: 'Early Literacy, Numeracy & Vocabulary',
+      audience: 'Preschool, Kindergarten & Early Elementary (Grades 1–3)',
+      learningFocus: 'Alphabet recognition, number recognition and counting, fruit vocabulary, visual recognition, and early problem solving.',
+      howToPlay: [
+        'Open Chicken Race Junior directly in your browser with no installation needed.',
+        'Pick a learning world: Letter Village (Kampung Huruf), Number Village (Kampung Angka), or Fruit Village (Kampung Buah).',
+        'Select your player mode (SOLO, DUEL, TRIO, or SQUAD), difficulty level, and optional voice question reader.',
+        'Race through the 180-second, 5-zone village festival by answering prompts accurately to earn celebration stars.',
+        'Review the learning reflection summary together at the end of the race.'
+      ],
+      educationalBenefits: [
+        'Reinforces alphabet recognition, early literacy, and everyday fruit vocabulary in an engaging racing format.',
+        'Builds number sense, counting fluency, and early mathematical thinking for young learners.',
+        'Supports audio-assisted comprehension via the voice question reader and 15 interface languages.',
+        'Encourages friendly teamwork and interactive touchscreen play on classroom IFPs for 1 to 4 players.'
+      ]
+    }
+  },
+  {
+    id: 'bawal-junior',
+    title: 'BAWAL JUNIOR',
+    subtitle: 'Petualangan Sungai Ajaib',
+    bgColor: 'linear-gradient(135deg, #065F73 0%, #0E7490 55%, #06B6D4 100%)',
+    variant: 'default',
+    isNew: true,
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Ikan%20Bawal%20Junior%20Ceria%20%281%29.webp',
+    url: 'https://bawaljunior.papaninteraktif.com/',
+    description: 'Jelajahi sungai tropis Kalimantan bersama Bawal Junior! Game edukasi interaktif untuk anak PAUD, TK, dan SD awal guna melatih huruf, suku kata, kata, angka, berhitung, warna, bentuk, dan kosakata Bahasa Inggris dengan menangkap ikan jawaban yang tepat dalam mode SOLO, DUEL, TRIO, hingga SQUAD.',
+    seoTitle: 'BAWAL JUNIOR – Game Edukasi Anak PAUD & TK Petualangan Sungai Ajaib | MANDAI',
+    seoDescription: 'Mainkan BAWAL JUNIOR (Petualangan Sungai Ajaib), game edukasi anak PAUD & TK untuk belajar huruf, suku kata, kata, angka, warna, bentuk, dan Bahasa Inggris. Mendukung mode SOLO hingga SQUAD dan 15 bahasa.',
+    subject: 'Literasi Awal, Numerasi, Warna, Bentuk & Bahasa Inggris',
+    audience: 'PAUD, TK & SD Awal (Usia 3–7 Tahun)',
+    educationLevel: 'paud',
+    learningFocus: 'Pengenalan huruf A–Z, suku kata, kata dasar, angka 1–20, berhitung sederhana, warna, bentuk geometri, serta kosakata Bahasa Inggris awal.',
+    howToPlay: [
+      'Buka BAWAL JUNIOR langsung di browser web modern tanpa instalasi atau login.',
+      'Pilih salah satu dari 8 dunia petualangan sungai: Sungai Huruf, Aliran Suku Kata, Samudra Kata, Sungai Angka, Air Terjun Matematika, Laguna Warna, Anak Sungai Bentuk, atau Sungai Bahasa Inggris.',
+      'Pilih mode bermain lokal (SOLO 1 pemain, DUEL 2 pemain, TRIO 3 pemain, atau SQUAD 4 jalur sejajar untuk layar lanskap IFP) serta tingkat kesulitan sesuai usia anak (3–4, 4–5, atau 5–7 tahun).',
+      'Atur bahasa antarmuka dari 15 bahasa yang tersedia dan aktifkan fitur suara pembaca soal bila dibutuhkan.',
+      'Sentuh atau klik ikan yang membawa huruf, suku kata, kata, angka, warna, bentuk, atau kosakata yang sesuai soal hingga mencapai perayaan dan laporan belajar.'
+    ],
+    educationalBenefits: [
+      'Memperkuat fondasi literasi awal mulai dari pengenalan huruf, suku kata, hingga membaca kata sederhana dengan dukungan audio.',
+      'Membangun kepekaan numerasi awal melalui pengenalan angka 1–20, berhitung objek, dan operasi penjumlahan-pengurangan dasar.',
+      'Mengenalkan warna, bentuk geometri dasar, dan kosakata Bahasa Inggris (buah, hewan, warna, angka) secara kontekstual dan menyenangkan.',
+      'Mendukung pembelajaran kolaboratif di kelas pada layar sentuh melalui panel mandiri untuk 1 hingga 4 pemain serta dukungan adaptif per pemain.'
+    ],
+    tags: ['📚 Literasi', '🔢 Numerasi', '🐝 Bahasa Inggris', '🎯 Ice Breaking'],
+    categoryKeys: ['literacy', 'numeracy', 'english', 'ice-breaking'],
+    hashtags: [
+      '#BawalJunior',
+      '#MANDAIJunior',
+      '#PetualanganSungaiAjaib',
+      '#GameEdukasiPAUD',
+      '#BelajarHurufAngka',
+      '#PapanInteraktif'
+    ],
+    keywords: [
+      'bawal junior',
+      'bawal',
+      'petualangan sungai ajaib',
+      'the magical river adventure',
+      'mandai junior',
+      'game edukasi anak',
+      'game PAUD',
+      'game TK',
+      'preschool learning game',
+      'kindergarten game',
+      'huruf',
+      'suku kata',
+      'kata',
+      'angka',
+      'warna',
+      'bentuk',
+      'bahasa inggris',
+      'letters',
+      'syllables',
+      'words',
+      'numbers',
+      'colors',
+      'shapes',
+      'english',
+      'SOLO',
+      'DUEL',
+      'TRIO',
+      'SQUAD',
+      'papan interaktif'
+    ],
+    en: {
+      title: 'BAWAL JUNIOR',
+      subtitle: 'The Magical River Adventure',
+      description: 'Explore Borneo\'s magical rivers with Bawal Junior! An interactive preschool and kindergarten learning game where young children catch fish carrying answers to practice letters, syllables, words, numbers, basic math, colors, shapes, and beginner English across SOLO, DUEL, TRIO, and SQUAD modes.',
+      subject: 'Early Literacy, Numeracy, Colors, Shapes & Starter English',
+      audience: 'Preschool, Kindergarten & Early Elementary (Ages 3–7)',
+      learningFocus: 'Alphabet letters A–Z, syllable blending, early words, numbers 1–20, simple arithmetic, colors, geometric shapes, and starter English vocabulary.',
+      howToPlay: [
+        'Open BAWAL JUNIOR directly in any modern web browser with no download or sign-in required.',
+        'Choose one of eight themed worlds: Letter River, Syllable Stream, Word Ocean, Number River, Math Waterfall, Color Lagoon, Shape Creek, or English River.',
+        'Pick a local player mode (SOLO for 1 player, DUEL for 2, TRIO for 3, or SQUAD for 4 vertical lanes on landscape screens) and select an age tier (ages 3–4, 4–5, or 5–7).',
+        'Select any of the 15 supported interface languages and toggle voice narration or accessibility options as needed.',
+        'Tap or click the swimming fish carrying the correct answer to progress through challenges and view the end-of-session learning summary.'
+      ],
+      educationalBenefits: [
+        'Builds early reading readiness from alphabet letters and syllable blending to simple everyday word recognition.',
+        'Strengthens foundational numeracy through counting, number recognition (1–20), and age-friendly addition and subtraction.',
+        'Supports visual recognition of colors (with accessible pattern symbols), geometric shapes, and starter English vocabulary.',
+        'Encourages collaborative classroom play on shared touchscreens with independent panels for up to four learners and bounded adaptive pacing.'
+      ]
+    }
+  },
   {
     id: 'junior-race-academy',
     title: 'JUNIOR RACE ACADEMY',
@@ -827,7 +1129,7 @@ const kidsGames: GameConfigWithTags[] = [
     bgColor: 'linear-gradient(135deg, #0369A1 0%, #2563EB 52%, #6D28D9 100%)',
     variant: 'default',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Maskot%20JRA.png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20JRA.png',
     url: 'https://juniorrace.papaninteraktif.com/',
     description: 'Balapan edukatif seru untuk PAUD, TK, dan SD kelas 1–3! Jawab tantangan matematika, hitung gambar, dan gambar & kata sambil berlomba bersama teman dalam mode DUEL 2 pemain atau SQUAD 4 pemain.',
     seoTitle: 'JUNIOR RACE ACADEMY – Game Balap Matematika, Hitung & Kata Anak',
@@ -888,7 +1190,7 @@ const kidsGames: GameConfigWithTags[] = [
     bgColor: 'linear-gradient(135deg, #FFFFFF 0%, #F0F9FF 45%, #FAF5FF 100%)',
     variant: 'light',
     isNew: true,
-    image: 'https://github.com/deniranoptri/media/blob/sibungas/Maskot%20Colorlink.png?raw=true',
+    image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Colorlink.png',
     url: 'https://colorlinkjunior.papaninteraktif.com/',
     description: 'Hubungkan warna dan pecahkan jalurnya! Game puzzle warna edukatif untuk anak PAUD, TK, dan SD yang melatih pemikiran logis, pengenalan warna, dan koordinasi motorik secara menyenangkan.',
     subject: 'Logika & Spasial',
@@ -984,61 +1286,61 @@ const kidsGames: GameConfigWithTags[] = [
       ]
     }
   },
-  { id: 'adu-tarik-dino', howToPlay: ["Bermain berdua dalam mode layar terbagi (split-screen).","Perhatikan soal perbandingan atau perhitungan matematika yang muncul.","Pilih jawaban benar lebih cepat dari lawanmu.","Tarik tali ke arah dinosaurusmu untuk setiap jawaban yang benar."], educationalBenefits: ["Melatih kecepatan pemrosesan informasi matematika.","Membangun sportivitas melalui kompetisi yang sehat.","Meningkatkan pemahaman konsep lebih besar dan lebih kecil."], title: 'Tarik Dino', subtitle: 'Adu Kuat!', bgColor: '#FF8FA3', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0-UeNvrM6NqoMMYlCp4_hsPKZ6qzIlLl9l3nSU4dGEppp1gFJkcLqHOtbReV0gdIrOwMcC4bMvILREr37zsjR0OmBesBbS8h8hWNF6FMl3vRI9xKrHj_sv8DbuNNDftSi41zsRNZWLyrsA4NM1iCZ76-xSpooz6CVD4Iu_9oQ7fdAcN4tU0upk-itvak/s320/Gemini_Generated_Image_fim7njfim7njfim7-removebg-preview%20(1).png', url: 'https://dino-tug-of-war.papaninteraktif.com/', description: "Permainan tarik tambang seru bertema Dinosaurus untuk mengenalkan konsep perbandingan ukuran dan kekuatan dasar.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengenalan konsep logika dasar dan perbandingan", tags: ['🧠 Logika', '🔢 Numerasi'], categoryKeys: ['logic', 'numeracy'], 
+  { id: 'adu-tarik-dino', howToPlay: ["Bermain berdua dalam mode layar terbagi (split-screen).","Perhatikan soal perbandingan atau perhitungan matematika yang muncul.","Pilih jawaban benar lebih cepat dari lawanmu.","Tarik tali ke arah dinosaurusmu untuk setiap jawaban yang benar."], educationalBenefits: ["Melatih kecepatan pemrosesan informasi matematika.","Meningkatkan pemahaman konsep lebih besar dan lebih kecil.","Membangun sportivitas melalui kompetisi yang sehat."], title: 'Tarik Dino', subtitle: 'Adu Kuat!', bgColor: '#FF8FA3', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0-UeNvrM6NqoMMYlCp4_hsPKZ6qzIlLl9l3nSU4dGEppp1gFJkcLqHOtbReV0gdIrOwMcC4bMvILREr37zsjR0OmBesBbS8h8hWNF6FMl3vRI9xKrHj_sv8DbuNNDftSi41zsRNZWLyrsA4NM1iCZ76-xSpooz6CVD4Iu_9oQ7fdAcN4tU0upk-itvak/s320/Gemini_Generated_Image_fim7njfim7njfim7-removebg-preview%20(1).png', url: 'https://dino-tug-of-war.papaninteraktif.com/', description: "Permainan tarik tambang seru bertema Dinosaurus untuk mengenalkan konsep perbandingan ukuran dan kekuatan dasar.", subject: "Motorik, Perbandingan & Kolaborasi Kelas", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengenalan konsep logika dasar dan perbandingan", tags: ['🧠 Logika', '🔢 Numerasi'], categoryKeys: ['logic', 'numeracy'], 
     
     
-    en: { howToPlay: ["Play head-to-head in split-screen mode.","Watch for the math comparison or calculation problems that appear.","Select the correct answer faster than your opponent.","Pull the rope toward your dinosaur for each correct answer."], educationalBenefits: ["Trains fast mathematical information processing.","Builds sportsmanship through healthy competition.","Improves understanding of greater than and less than concepts."], 
+    en: { howToPlay: ["Play head-to-head in local split-screen tug-of-war mode.","Compare the dinosaurs and prompts shown on screen to judge relative size and strength.","Tap or respond accurately with your team to pull the rope toward your dinosaur.","Celebrate friendly classroom teamwork and review size and strength comparisons together."], educationalBenefits: ["Introduces early childhood learners to basic concepts of size and strength comparison.","Builds sportsmanship and turn-taking through collaborative classroom play.","Develops quick visual observation and early logical reasoning on touchscreens."], 
       
-       title: 'Dino Tug-of-War', subtitle: 'Math Battle!', description: 'A competitive, split-screen math duel optimized for interactive flat panels. Two students compete head-to-head to solve math problems quickly.', subject: 'Mathematics', audience: 'Primary & Middle School', learningFocus: 'Fast calculation and mental math' } },
-  { id: 'tatap-hap', howToPlay: ["Perhatikan urutan pola atau warna yang menyala di layar.","Ingat baik-baik urutan tersebut.","Ketuk layar untuk mengulangi pola dengan urutan yang sama persis.","Tantangan akan semakin panjang dan cepat setiap ronde."], educationalBenefits: ["Melatih memori jangka pendek dan daya ingat visual.","Meningkatkan rentang konsentrasi (attention span).","Membangun fokus dan kecepatan respons."], title: 'Tatap Hap', subtitle: 'Mata Jeli', bgColor: '#38BDF8', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF0CanVC-MwZiz-Wl49N2x-LXB20-xGJoSS3I21rPl89b8lrBd3IcBXSBsdSrRtHdb39aPd7YzBYzBEp5mjWD19R_wFXl_FUJ1W5o9odinoLTXS_xmY3_LoW8BWj2NBQKim8QkMpODjNmhmtEn9W-ryzsHFqE7HblpwZub2aWj1F3Pm0N6wVitr4WpX9c/s320/Maskot%20Tatap%20Hap.png', url: 'https://paudgame.papaninteraktif.com/', description: "Latih fokus dan kejelian mata anak dalam mencari objek tersembunyi dengan cepat dan tepat.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Ketelitian, fokus visual, dan observasi", tags: ['🧠 Logika'], categoryKeys: ['logic']
+       title: 'Dino Tug-of-War', subtitle: 'Strength Showdown!', description: 'A fun dinosaur-themed tug-of-war educational game introducing early childhood students to basic concepts of size and strength comparison.', subject: 'Early Logic & Comparison', audience: 'Early Childhood (PAUD/TK) & Elementary', learningFocus: 'Basic logic, size and strength comparison' } },
+  { id: 'tatap-hap', howToPlay: ["Perhatikan urutan pola atau warna yang menyala di layar.","Ingat baik-baik urutan tersebut.","Ketuk layar untuk mengulangi pola dengan urutan yang sama persis.","Tantangan akan semakin panjang dan cepat setiap ronde."], educationalBenefits: ["Melatih memori jangka pendek dan daya ingat visual.","Meningkatkan rentang konsentrasi (attention span).","Membangun fokus dan kecepatan respons."], title: 'Tatap Hap', subtitle: 'Mata Jeli', bgColor: '#38BDF8', image: 'https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Tatap%20hap.webp', url: 'https://paudgame.papaninteraktif.com/', description: "Latih fokus dan kejelian mata anak dalam mencari objek tersembunyi dengan cepat dan tepat.", subject: "Fokus Visual & Observasi", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Ketelitian, fokus visual, dan observasi", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   },
-  { id: 'cocok-logi', howToPlay: ["Perhatikan bentuk atau objek utama yang ditampilkan.","Cari bentuk pasangannya dari beberapa pilihan yang ada.","Tarik garis atau seret objek ke tempat yang memiliki siluet atau fungsi serupa.","Selesaikan semua pasangan untuk melanjutkan."], educationalBenefits: ["Mengenalkan logika relasi dan pengelompokan objek.","Melatih motorik halus saat menyentuh dan menarik objek.","Meningkatkan kemampuan identifikasi visual anak PAUD."], title: 'Cocok Logi', subtitle: 'Puzzle Anak', bgColor: '#F472B6', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh9z0_DMiTSAxcExp51aoOM_rTAzF34WulrWOcaIqIEoB0oir87qVzTDgcgZNTXMAwYLZOE6pF4M7IoNc0I4KkckJvS10YovN-3Zi3KbOXTGzhE00gC4iiobRfQk16xkdgxEa8aeD7uNl3fQXaw3K7GZn0cZSk3WCyAL1vOumbDAxEJCBCylEHYFzEkAs/s320/Maskot%20Cocok%20Logi.png', url: 'https://logic.papaninteraktif.com/', description: "Permainan puzzle sederhana yang dirancang khusus untuk anak. Pasangkan bentuk dengan tempat yang sesuai.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengenalan bentuk, warna, dan motorik halus", tags: ['🧠 Logika'], categoryKeys: ['logic']
+  { id: 'cocok-logi', howToPlay: ["Perhatikan bentuk atau objek utama yang ditampilkan.","Cari bentuk pasangannya dari beberapa pilihan yang ada.","Tarik garis atau seret objek ke tempat yang memiliki siluet atau fungsi serupa.","Selesaikan semua pasangan untuk melanjutkan."], educationalBenefits: ["Mengenalkan logika relasi dan pengelompokan objek.","Melatih motorik halus saat menyentuh dan menarik objek.","Meningkatkan kemampuan identifikasi visual anak PAUD."], title: 'Cocok Logi', subtitle: 'Puzzle Anak', bgColor: '#F472B6', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh9z0_DMiTSAxcExp51aoOM_rTAzF34WulrWOcaIqIEoB0oir87qVzTDgcgZNTXMAwYLZOE6pF4M7IoNc0I4KkckJvS10YovN-3Zi3KbOXTGzhE00gC4iiobRfQk16xkdgxEa8aeD7uNl3fQXaw3K7GZn0cZSk3WCyAL1vOumbDAxEJCBCylEHYFzEkAs/s320/Maskot%20Cocok%20Logi.png', url: 'https://logic.papaninteraktif.com/', description: "Permainan puzzle sederhana yang dirancang khusus untuk anak. Pasangkan bentuk dengan tempat yang sesuai.", subject: "Logika & Pengenalan Pola", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengenalan bentuk, warna, dan motorik halus", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   },
-  { id: 'mesin-koleksi', howToPlay: ["Sentuh layar untuk memasukkan koin virtual.","Tarik tuas atau putar tombol pada mesin Gacha.","Buka kapsul yang keluar untuk melihat hadiah hewan atau bentuk.","Kumpulkan semua kejutan di rak koleksi."], educationalBenefits: ["Mengenalkan konsep sebab dan akibat secara sederhana.","Memberikan stimulus hadiah (reward) untuk eksplorasi.","Melatih motorik tangan dan kesabaran."], title: 'Mesin Gacha', subtitle: 'Buka Kejutan', bgColor: '#C084FC', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZYkahisT2k4glee7vD6C-pWSGUmfHmP6kd2SNrPYoQW8RG7eXe_lI0PY5hq0-kAIypfrLi4fMNM3Uc61Rn_9aLhVIJP3UEuhQKvjD-gcYsvHyuCJZJXTyWBTOsGv5Bn42hiAfungfvuOY1t3eNUULQYaoNAJ05Y4Ih97lG0aIaUb7t6qojTkCsJHd8XE/s320/Gemini_Generated_Image_i73h4qi73h4qi73h.png', url: 'https://lucky.papaninteraktif.com/', description: "Tarik tuas mesin Gacha virtual dan dapatkan berbagai kejutan menarik di dalamnya!", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Mengenal konsep sebab-akibat sederhana", tags: ['🎯 Ice Breaking'], categoryKeys: ['ice-breaking']
+  { id: 'mesin-koleksi', howToPlay: ["Sentuh layar untuk memasukkan koin virtual.","Tarik tuas atau putar tombol pada mesin Gacha.","Buka kapsul yang keluar untuk melihat hadiah hewan atau bentuk.","Kumpulkan semua kejutan di rak koleksi."], educationalBenefits: ["Mengenalkan konsep sebab dan akibat secara sederhana.","Memberikan stimulus hadiah (reward) untuk eksplorasi.","Melatih motorik tangan dan kesabaran."], title: 'Mesin Gacha', subtitle: 'Buka Kejutan', bgColor: '#C084FC', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZYkahisT2k4glee7vD6C-pWSGUmfHmP6kd2SNrPYoQW8RG7eXe_lI0PY5hq0-kAIypfrLi4fMNM3Uc61Rn_9aLhVIJP3UEuhQKvjD-gcYsvHyuCJZJXTyWBTOsGv5Bn42hiAfungfvuOY1t3eNUULQYaoNAJ05Y4Ih97lG0aIaUb7t6qojTkCsJHd8XE/s320/Gemini_Generated_Image_i73h4qi73h4qi73h.png', url: 'https://lucky.papaninteraktif.com/', description: "Tarik tuas mesin Gacha virtual dan dapatkan berbagai kejutan menarik di dalamnya!", subject: "Kuis Interaktif & Media Ajar Kelas", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Mengenal konsep sebab-akibat sederhana", tags: ['🎯 Ice Breaking'], categoryKeys: ['ice-breaking']
     
     
   },
-  { id: 'pendekar-balon', howToPlay: ["Dengarkan instruksi angka atau huruf yang harus dicari.","Perhatikan balon-balon terbang yang membawa angka atau huruf.","Ketuk (pop) balon yang membawa target yang tepat.","Jangan ketuk balon yang membawa jawaban salah."], educationalBenefits: ["Melatih pengenalan dini pada huruf alfabet dan angka.","Meningkatkan koordinasi mata-tangan dan respons motorik.","Melatih pendengaran dan instruksi selektif."], title: 'Pendekar Balon', subtitle: 'Penjaga Angka', bgColor: '#FB923C', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqyrmLKQOwzf_CjWeVhX1gNfLd3FOWfItQD2u2N-uyXQfhm_g3DU3Longky_9ilZJKYbzjyOItwlZFTLPJ2ChIC0iPIMJk0bzD0VDwgjmirToCNwUoPRR_ZZvvvUpwSnIVMreKg8zFShF9tv6MPh49iGH7AyBUcy5Acu454tYkgoJKpYydOGLQYd-CSuA/s320/Maskot%20Pendekar%20Balon.png', url: 'https://pop.papaninteraktif.com/', description: "Bantu Pendekar Balon menjaga angka dan huruf yang berterbangan. Cara interaktif mengenalkan simbol dasar pada anak.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengenalan dasar huruf alfabet dan angka", tags: ['📚 Literasi', '🔢 Numerasi'], categoryKeys: ['literacy', 'numeracy']
+  { id: 'pendekar-balon', howToPlay: ["Dengarkan instruksi angka atau huruf yang harus dicari.","Perhatikan balon-balon terbang yang membawa angka atau huruf.","Ketuk (pop) balon yang membawa target yang tepat.","Jangan ketuk balon yang membawa jawaban salah."], educationalBenefits: ["Melatih pengenalan dini pada huruf alfabet dan angka.","Meningkatkan koordinasi mata-tangan dan respons motorik.","Melatih pendengaran dan instruksi selektif."], title: 'Pendekar Balon', subtitle: 'Penjaga Angka', bgColor: '#FB923C', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqyrmLKQOwzf_CjWeVhX1gNfLd3FOWfItQD2u2N-uyXQfhm_g3DU3Longky_9ilZJKYbzjyOItwlZFTLPJ2ChIC0iPIMJk0bzD0VDwgjmirToCNwUoPRR_ZZvvvUpwSnIVMreKg8zFShF9tv6MPh49iGH7AyBUcy5Acu454tYkgoJKpYydOGLQYd-CSuA/s320/Maskot%20Pendekar%20Balon.png', url: 'https://pop.papaninteraktif.com/', description: "Bantu Pendekar Balon menjaga angka dan huruf yang berterbangan. Cara interaktif mengenalkan simbol dasar pada anak.", subject: "Literasi & Numerasi Awal", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengenalan dasar huruf alfabet dan angka", tags: ['📚 Literasi', '🔢 Numerasi'], categoryKeys: ['literacy', 'numeracy']
     
     
   },
-  { id: 'detektif-cilik', howToPlay: ["Lihat daftar benda yang harus ditemukan di panel bawah.","Telusuri gambar pemandangan yang penuh dengan berbagai objek.","Ketuk benda yang tersembunyi jika kamu menemukannya.","Gunakan kaca pembesar jika kesulitan mencari benda yang kecil."], educationalBenefits: ["Meningkatkan fokus dan ketelitian visual (visual scanning).","Menambah perbendaharaan kosakata benda sehari-hari.","Melatih kesabaran dalam observasi."], title: 'Detektif', subtitle: 'Cari Benda', bgColor: '#2DD4BF', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3vJ6-0Wd7vFqMW8KsmfF8k7A2KpEuK76G_UH3pZiI6CC3R1y7egNHibNWf1CLzJvjQxOVMmOrCfjdmolqUAnmnVSJzgiBo6YXvWCJR1YHy_MjC7hJOuSiav1tVO3kYRod5ozxYbudMg-21ZpzAdgS_iSYYtnmdFmr4sZV29dK-ELuDv_rDSMWFRZooAM/s320/Maskot%20Detektif%20Cilik.png', url: 'https://gamedetektif.papaninteraktif.com/', description: "Jadilah detektif cilik yang hebat! Cari dan temukan berbagai benda tersembunyi di sekitar kita.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Fokus, konsentrasi, dan pengenalan kosakata benda", tags: ['🧠 Logika'], categoryKeys: ['logic']
+  { id: 'detektif-cilik', howToPlay: ["Lihat daftar benda yang harus ditemukan di panel bawah.","Telusuri gambar pemandangan yang penuh dengan berbagai objek.","Ketuk benda yang tersembunyi jika kamu menemukannya.","Gunakan kaca pembesar jika kesulitan mencari benda yang kecil."], educationalBenefits: ["Meningkatkan fokus dan ketelitian visual (visual scanning).","Menambah perbendaharaan kosakata benda sehari-hari.","Melatih kesabaran dalam observasi."], title: 'Detektif', subtitle: 'Cari Benda', bgColor: '#2DD4BF', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3vJ6-0Wd7vFqMW8KsmfF8k7A2KpEuK76G_UH3pZiI6CC3R1y7egNHibNWf1CLzJvjQxOVMmOrCfjdmolqUAnmnVSJzgiBo6YXvWCJR1YHy_MjC7hJOuSiav1tVO3kYRod5ozxYbudMg-21ZpzAdgS_iSYYtnmdFmr4sZV29dK-ELuDv_rDSMWFRZooAM/s320/Maskot%20Detektif%20Cilik.png', url: 'https://gamedetektif.papaninteraktif.com/', description: "Jadilah detektif cilik yang hebat! Cari dan temukan berbagai benda tersembunyi di sekitar kita.", subject: "Observasi & Kosakata Benda", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Fokus, konsentrasi, dan pengenalan kosakata benda", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   },
-  { id: 'mewarnai', howToPlay: ["Pilih sketsa gambar sayuran yang ingin diwarnai.","Pilih warna dari palet di sebelah layar.","Ketuk area kosong pada gambar untuk mengisi warna (fill).","Campurkan berbagai warna untuk membuat karyamu lebih hidup."], educationalBenefits: ["Mengembangkan kreativitas dan ekspresi seni anak.","Mengenalkan berbagai jenis sayuran sehat secara visual.","Meningkatkan pengenalan warna dasar dan kombinasi."], title: 'Sayuran', subtitle: 'Hijau Bergizi', bgColor: '#FBBF24', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNyS2UfjDZkxdXHsPWZki6K3Lw7WUQae5JpGzg-Z55VGq4fQCSDMLZ4fBziHkM4YSIJIbW5TJs_mro8Tlalb3LCXzASV_T_2ErR26VRXgpMDcgoODOGmlI_BrCW-loCkAxnrwTQolYLv_5Mwn9fZ2l8kOcY5r1C0OCYkxmCP5dal7BQT9RMcWGsWnlnRU/s320/Maskot%20Game.png', url: 'https://veggie.papaninteraktif.com//', description: "Aktivitas mewarnai digital bertema sayuran. Mengenalkan jenis-jenis sayur bergizi sambil menyalurkan kreativitas.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Kreativitas seni, pengenalan warna, dan literasi nama sayur", tags: ['📚 Literasi'], categoryKeys: ['literacy']
+  { id: 'mewarnai', howToPlay: ["Pilih sketsa gambar sayuran yang ingin diwarnai.","Pilih warna dari palet di sebelah layar.","Ketuk area kosong pada gambar untuk mengisi warna (fill).","Campurkan berbagai warna untuk membuat karyamu lebih hidup."], educationalBenefits: ["Mengembangkan kreativitas dan ekspresi seni anak.","Mengenalkan berbagai jenis sayuran sehat secara visual.","Meningkatkan pengenalan warna dasar dan kombinasi."], title: 'Sayuran', subtitle: 'Hijau Bergizi', bgColor: '#FBBF24', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNyS2UfjDZkxdXHsPWZki6K3Lw7WUQae5JpGzg-Z55VGq4fQCSDMLZ4fBziHkM4YSIJIbW5TJs_mro8Tlalb3LCXzASV_T_2ErR26VRXgpMDcgoODOGmlI_BrCW-loCkAxnrwTQolYLv_5Mwn9fZ2l8kOcY5r1C0OCYkxmCP5dal7BQT9RMcWGsWnlnRU/s320/Maskot%20Game.png', url: 'https://veggie.papaninteraktif.com//', description: "Aktivitas mewarnai digital bertema sayuran. Mengenalkan jenis-jenis sayur bergizi sambil menyalurkan kreativitas.", subject: "Seni Rupa Awal & Pengenalan Sayuran", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Kreativitas seni, pengenalan warna, dan literasi nama sayur", tags: ['📚 Literasi'], categoryKeys: ['literacy']
     
     
   },
-  { id: 'belajar-angka', howToPlay: ["Pilih dua tabung reaksi yang berisi warna dasar (merah, kuning, biru).","Tuangkan isi kedua tabung ke dalam gelas ukur.","Aduk perlahan dan perhatikan perubahan warna yang terjadi.","Coba temukan semua kombinasi warna sekunder yang mungkin."], educationalBenefits: ["Mengenalkan teori warna dasar dan pencampuran warna.","Memberikan pengalaman observasi eksperimen sains sederhana.","Merangsang rasa ingin tahu logis."], title: 'Lab Warna', subtitle: 'Campur Warna', bgColor: '#4ADE80', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQyO-RQE7XJ3UUTukrLgt4qFFs71LcUHljrMwvRK9mjlALyLBWyQjsdg56v3ovip6VZCD8MMeeHfUrtijl86SLKPWyvv9BWah6AC_TfXUHZuBzjDnq0x3lfoAtTJSG1883EwdJGslxoVStOAHKwWNM4d64CHgqQ8JE5H2eVzFrx9gNFsf7Vkra8-9N5e8/s320/Maskot%20Lab%20Warna.png', url: 'https://color.papaninteraktif.com/', description: "Bermain di laboratorium ajaib untuk bereksperimen mencampur berbagai warna dasar menjadi warna baru.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Eksperimen sains dasar dan pengenalan teori warna", tags: ['🧠 Logika'], categoryKeys: ['logic']
+  { id: 'belajar-angka', howToPlay: ["Pilih dua tabung reaksi yang berisi warna dasar (merah, kuning, biru).","Tuangkan isi kedua tabung ke dalam gelas ukur.","Aduk perlahan dan perhatikan perubahan warna yang terjadi.","Coba temukan semua kombinasi warna sekunder yang mungkin."], educationalBenefits: ["Mengenalkan teori warna dasar dan pencampuran warna.","Memberikan pengalaman observasi eksperimen sains sederhana.","Merangsang rasa ingin tahu logis."], title: 'Lab Warna', subtitle: 'Campur Warna', bgColor: '#4ADE80', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQyO-RQE7XJ3UUTukrLgt4qFFs71LcUHljrMwvRK9mjlALyLBWyQjsdg56v3ovip6VZCD8MMeeHfUrtijl86SLKPWyvv9BWah6AC_TfXUHZuBzjDnq0x3lfoAtTJSG1883EwdJGslxoVStOAHKwWNM4d64CHgqQ8JE5H2eVzFrx9gNFsf7Vkra8-9N5e8/s320/Maskot%20Lab%20Warna.png', url: 'https://color.papaninteraktif.com/', description: "Bermain di laboratorium ajaib untuk bereksperimen mencampur berbagai warna dasar menjadi warna baru.", subject: "Sains Awal & Teori Warna", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Eksperimen sains dasar dan pengenalan teori warna", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   },
-  { id: 'Aksi Ambulans', howToPlay: ["Perhatikan mobil Ambulans dan kendaraan lain yang menghalangi jalan.","Geser kendaraan lain maju atau mundur untuk membuat jalan keluar.","Arahkan Ambulans keluar dari area parkir menuju rumah sakit.","Selesaikan teka-teki dengan jumlah geseran sesedikit mungkin."], educationalBenefits: ["Melatih pemikiran logis dan perencanaan spasial.","Meningkatkan kemampuan pemecahan masalah (problem solving).","Mengenalkan konsep simpati untuk memberikan jalan pada Ambulans."], title: 'Ambulans', subtitle: 'Bantu Lewat!', bgColor: '#60A5FA', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihsM6WEEihH2V1lHzknn88nmzhzzq3rolgQj22RoI7QaU8CDjDikIz8AL0IuLJ85qNhEoaHAZf-cYtAcK2DIEc6RcUo7QzyInkqrlaDzvLEG32oduhPjBVKhfNAQGBX5j_blxoL4rUcznSZs0XR9e3CLIaMPzILvl8nlJRRTtg6mAhEzXD0fD3SUWBETQ/s320/ambulance.png', url: 'https://gamelogika.papaninteraktif.com//', description: "Buka jalan dan bantu mobil Ambulans melewati kemacetan agar cepat sampai ke rumah sakit.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Logika spasial dan pemecahan masalah sederhana", tags: ['🧠 Logika'], categoryKeys: ['logic']
+  { id: 'Aksi Ambulans', howToPlay: ["Perhatikan mobil Ambulans dan kendaraan lain yang menghalangi jalan.","Geser kendaraan lain maju atau mundur untuk membuat jalan keluar.","Arahkan Ambulans keluar dari area parkir menuju rumah sakit.","Selesaikan teka-teki dengan jumlah geseran sesedikit mungkin."], educationalBenefits: ["Melatih pemikiran logis dan perencanaan spasial.","Meningkatkan kemampuan pemecahan masalah (problem solving).","Mengenalkan konsep simpati untuk memberikan jalan pada Ambulans."], title: 'Ambulans', subtitle: 'Bantu Lewat!', bgColor: '#60A5FA', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihsM6WEEihH2V1lHzknn88nmzhzzq3rolgQj22RoI7QaU8CDjDikIz8AL0IuLJ85qNhEoaHAZf-cYtAcK2DIEc6RcUo7QzyInkqrlaDzvLEG32oduhPjBVKhfNAQGBX5j_blxoL4rUcznSZs0XR9e3CLIaMPzILvl8nlJRRTtg6mAhEzXD0fD3SUWBETQ/s320/ambulance.png', url: 'https://gamelogika.papaninteraktif.com//', description: "Buka jalan dan bantu mobil Ambulans melewati kemacetan agar cepat sampai ke rumah sakit.", subject: "Logika Spasial & Pemecahan Masalah", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Logika spasial dan pemecahan masalah sederhana", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   },
-  { id: 'Gass Damkar', howToPlay: ["Perhatikan titik sumber api yang menyala di gedung.","Arahkan selang air dengan memutar sudut pancuran.","Hitung kekuatan semprotan agar air tepat mengenai api.","Padamkan seluruh titik api sebelum waktu habis."], educationalBenefits: ["Melatih koordinasi visual dan perhitungan sudut sederhana.","Meningkatkan motorik halus dalam mengendalikan objek di layar.","Mengenalkan profesi petugas pemadam kebakaran dan keselamatan dasar."], title: 'Damkar', subtitle: 'Padamkan Api', bgColor: '#FB7185', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgcYRWzMzh38PGy9b3gBodByXgdDjpYToSZTw-jCY_CThnWb0JmJcCrbaxU782JT5f386kQph6tadgRHX16rFmz1r4IkR-YvpKLqd1aGHGl35u2zWp-mCqkpDJbGLx6lGuIwaJoUtgzWmckD_RzTvcFOxCaUKT6AlS1hcUraO57fuJFRGdYFMhsD_Nvnc/s320/pemadam%20(1).png', url: 'https://braingame.papaninteraktif.com//', description: "Bantu petugas pemadam kebakaran (Damkar) mengarahkan selang air untuk memadamkan api dengan tepat.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Koordinasi visual dan motorik anak", tags: ['🎯 Ice Breaking', '🧠 Logika'], categoryKeys: ['ice-breaking', 'logic']
+  { id: 'Gass Damkar', howToPlay: ["Perhatikan titik sumber api yang menyala di gedung.","Arahkan selang air dengan memutar sudut pancuran.","Hitung kekuatan semprotan agar air tepat mengenai api.","Padamkan seluruh titik api sebelum waktu habis."], educationalBenefits: ["Melatih koordinasi visual dan perhitungan sudut sederhana.","Meningkatkan motorik halus dalam mengendalikan objek di layar.","Mengenalkan profesi petugas pemadam kebakaran dan keselamatan dasar."], title: 'Damkar', subtitle: 'Padamkan Api', bgColor: '#FB7185', isNew: true, image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgcYRWzMzh38PGy9b3gBodByXgdDjpYToSZTw-jCY_CThnWb0JmJcCrbaxU782JT5f386kQph6tadgRHX16rFmz1r4IkR-YvpKLqd1aGHGl35u2zWp-mCqkpDJbGLx6lGuIwaJoUtgzWmckD_RzTvcFOxCaUKT6AlS1hcUraO57fuJFRGdYFMhsD_Nvnc/s320/pemadam%20(1).png', url: 'https://braingame.papaninteraktif.com//', description: "Bantu petugas pemadam kebakaran (Damkar) mengarahkan selang air untuk memadamkan api dengan tepat.", subject: "Koordinasi Visual-Motorik & Keselamatan", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Koordinasi visual dan motorik anak", tags: ['🎯 Ice Breaking', '🧠 Logika'], categoryKeys: ['ice-breaking', 'logic']
     
     
   },
-  { id: 'Jalur Huruf', howToPlay: ["Pilih huruf alfabet yang ingin dipelajari.","Perhatikan titik awal dan tanda panah panduan.","Gunakan jari untuk menelusuri garis (tracing) mengikuti arah panah.","Selesaikan tarikan garis tanpa terputus hingga huruf terbentuk."], educationalBenefits: ["Melatih memori otot dan persiapan menulis secara fisik.","Mengenalkan bentuk baku huruf alfabet.","Meningkatkan koordinasi mata dan tangan secara presisi."], title: 'Jalur Huruf', subtitle: 'Belajar Menulis', bgColor: '#F87171', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-rC7JTiN9mmqQOOkI8JTpogtFcjvn77GhLme6oe6Qs0bhzEvAh3HA0wWo1MtmrKt25WWZ_Rs6fKucwoEd5Wah5EV3ZkkWx9pV8-NGJnyemCHShdJhw5OhFXYQNLLJMcunaf5TjC_s6HgBzcwHVpdfPFz8WBZeuXAjB9Jw79GAmZQDHi4wxfo8a_D-1ak/s320/Maskot%20Jalur%20Huruf.png', url: 'https://gamehuruf.papaninteraktif.com//', description: "Media interaktif untuk membimbing anak belajar menulis huruf dengan mengikuti pola garis (tracing).", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Persiapan menulis, motorik halus, dan bentuk huruf", tags: ['📚 Literasi'], categoryKeys: ['literacy']
+  { id: 'Jalur Huruf', howToPlay: ["Pilih huruf alfabet yang ingin dipelajari.","Perhatikan titik awal dan tanda panah panduan.","Gunakan jari untuk menelusuri garis (tracing) mengikuti arah panah.","Selesaikan tarikan garis tanpa terputus hingga huruf terbentuk."], educationalBenefits: ["Melatih memori otot dan persiapan menulis secara fisik.","Mengenalkan bentuk baku huruf alfabet.","Meningkatkan koordinasi mata dan tangan secara presisi."], title: 'Jalur Huruf', subtitle: 'Belajar Menulis', bgColor: '#F87171', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-rC7JTiN9mmqQOOkI8JTpogtFcjvn77GhLme6oe6Qs0bhzEvAh3HA0wWo1MtmrKt25WWZ_Rs6fKucwoEd5Wah5EV3ZkkWx9pV8-NGJnyemCHShdJhw5OhFXYQNLLJMcunaf5TjC_s6HgBzcwHVpdfPFz8WBZeuXAjB9Jw79GAmZQDHi4wxfo8a_D-1ak/s320/Maskot%20Jalur%20Huruf.png', url: 'https://gamehuruf.papaninteraktif.com//', description: "Media interaktif untuk membimbing anak belajar menulis huruf dengan mengikuti pola garis (tracing).", subject: "Literasi Awal & Pra-Menulis", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Persiapan menulis, motorik halus, dan bentuk huruf", tags: ['📚 Literasi'], categoryKeys: ['literacy']
     
     
   },
-  { id: 'Petualangan Satu Garis', howToPlay: ["Perhatikan sekumpulan titik yang membentuk suatu pola atau bentuk.","Mulai dari satu titik awal.","Tarik garis menghubungkan seluruh titik tanpa mengangkat jari.","Selesaikan teka-teki tanpa melewati garis yang sama dua kali."], educationalBenefits: ["Melatih logika alur dan pemikiran topologi dasar.","Meningkatkan konsentrasi dan perencanaan langkah.","Melatih kesabaran anak dalam mencoba berbagai alternatif solusi."], title: 'Satu Garis', subtitle: 'Mengenal Bentuk', bgColor: '#81D4FA', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLJbwFiZwMEryEsFJCM5jGA6ybRiJIE10wGi_-KGB_BiWjdSVeeMeap-Hm7eLyFB047pW7fLJDcIF2t4gyDmykyhsZNhYsMWtgkD4AAb2xiBQ2WRUMKWjgFe4XAawx03bqEC6H2z3NF6mk_aNaFc43m7ru4ul2akQ8Y7QcLcOolGqlwF1VGSIxvi1v7yI/s320/Maskot%20Satu%20Garis.png', url: 'https://gamegaris.papaninteraktif.com/', description: "Hubungkan titik-titik dengan satu tarikan garis tanpa terputus untuk membentuk sebuah pola.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Logika alur, perencanaan gerak, dan fokus", tags: ['🧠 Logika'], categoryKeys: ['logic']
+  { id: 'Petualangan Satu Garis', howToPlay: ["Perhatikan sekumpulan titik yang membentuk suatu pola atau bentuk.","Mulai dari satu titik awal.","Tarik garis menghubungkan seluruh titik tanpa mengangkat jari.","Selesaikan teka-teki tanpa melewati garis yang sama dua kali."], educationalBenefits: ["Melatih logika alur dan pemikiran topologi dasar.","Meningkatkan konsentrasi dan perencanaan langkah.","Melatih kesabaran anak dalam mencoba berbagai alternatif solusi."], title: 'Satu Garis', subtitle: 'Mengenal Bentuk', bgColor: '#81D4FA', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLJbwFiZwMEryEsFJCM5jGA6ybRiJIE10wGi_-KGB_BiWjdSVeeMeap-Hm7eLyFB047pW7fLJDcIF2t4gyDmykyhsZNhYsMWtgkD4AAb2xiBQ2WRUMKWjgFe4XAawx03bqEC6H2z3NF6mk_aNaFc43m7ru4ul2akQ8Y7QcLcOolGqlwF1VGSIxvi1v7yI/s320/Maskot%20Satu%20Garis.png', url: 'https://gamegaris.papaninteraktif.com/', description: "Hubungkan titik-titik dengan satu tarikan garis tanpa terputus untuk membentuk sebuah pola.", subject: "Logika Alur & Perencanaan Gerak", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Logika alur, perencanaan gerak, dan fokus", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   },
-  { id: 'gabung-ceria', howToPlay: ["Perhatikan objek (buah atau bentuk) yang muncul di atas layar.","Geser objek ke kiri atau kanan untuk menentukan posisi jatuh.","Jatuhkan objek agar menyentuh objek lain yang identik.","Dua objek identik akan bergabung menjadi satu objek yang lebih besar."], educationalBenefits: ["Mengenalkan konsep ukuran dan hukum fisika sentuhan ringan.","Melatih perencanaan spasial agar tumpukan tidak melewati batas.","Meningkatkan strategi visual secara menyenangkan."], title: 'Gabung Ceria', subtitle: 'Tarik Kejutan', bgColor: '#A3E635', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimxD0LG01Unp6sbm11VxHGr6Z83s1I1KrcrELL9K9Wxzaq0RTlZF9PlzWCm2fzmijJz0CjttBZ1qQJ5n61QEtxl_4JKfxJ0TRjE4F4-LRWsPaEyc4D3KZMf0na0Vc0ckcjRGXG7_pGsNBKuUztxTdteHNuu8uI4kUIob5p7b-VoU4KDGNGOoQSMp7taT8/s320/Maskot%20Gabung.png', url: 'https://suika.papaninteraktif.com/', description: "Permainan menjatuhkan dan menggabungkan objek serupa agar menjadi lebih besar (gaya permainan Suika).", audience: "PAUD, SD", educationLevel: 'general', learningFocus: "Logika ruang dan fisika sederhana", tags: ['🎯 Ice Breaking', '🧠 Logika'], categoryKeys: ['ice-breaking', 'logic']
+  { id: 'gabung-ceria', howToPlay: ["Perhatikan objek (buah atau bentuk) yang muncul di atas layar.","Geser objek ke kiri atau kanan untuk menentukan posisi jatuh.","Jatuhkan objek agar menyentuh objek lain yang identik.","Dua objek identik akan bergabung menjadi satu objek yang lebih besar."], educationalBenefits: ["Mengenalkan konsep ukuran dan hukum fisika sentuhan ringan.","Melatih perencanaan spasial agar tumpukan tidak melewati batas.","Meningkatkan strategi visual secara menyenangkan."], title: 'Gabung Ceria', subtitle: 'Tarik Kejutan', bgColor: '#A3E635', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimxD0LG01Unp6sbm11VxHGr6Z83s1I1KrcrELL9K9Wxzaq0RTlZF9PlzWCm2fzmijJz0CjttBZ1qQJ5n61QEtxl_4JKfxJ0TRjE4F4-LRWsPaEyc4D3KZMf0na0Vc0ckcjRGXG7_pGsNBKuUztxTdteHNuu8uI4kUIob5p7b-VoU4KDGNGOoQSMp7taT8/s320/Maskot%20Gabung.png', url: 'https://suika.papaninteraktif.com/', description: "Permainan menjatuhkan dan menggabungkan objek serupa agar menjadi lebih besar (gaya permainan Suika).", subject: "Logika Ruang & Fisika Sederhana", audience: "PAUD, SD", educationLevel: 'general', learningFocus: "Logika ruang dan fisika sederhana", tags: ['🎯 Ice Breaking', '🧠 Logika'], categoryKeys: ['ice-breaking', 'logic']
     
     
   },
-  { id: 'dunia-hewan', howToPlay: ["Lihat hewan lucu yang sedang lapar di layar.","Perhatikan berbagai jenis makanan yang disediakan di sekitarnya.","Tarik makanan yang tepat dan berikan kepada hewan tersebut (misal: pisang untuk monyet).","Pelajari respons gembira hewan saat diberi makanan yang benar."], educationalBenefits: ["Mengenalkan pengetahuan dasar IPA tentang jenis hewan dan makanannya.","Melatih kemampuan klasifikasi dan pencocokan.","Membangun rasa empati terhadap makhluk hidup."], title: 'Dunia Hewan', subtitle: 'Beri Makan', bgColor: '#FDBA74', variant: 'light', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQsVd79ecJeB_TWaM-8LRX9FMjShTHGfyhyphenhyphen0szj6TArbAPRs_lkJgYZJ8yOySBV00TuahoObLz9gcrExuvXPVUf49qIZCC4CHGChsfIgu1ZRtv3shnsUhDVSIAMT5V-jkcqpMqKnsmLMniLmMozFx0nqxj6RkG7ZfxSRwYvH_qO0BQD3Ed3HVFA8Titlg/s320/Maskot%20Game%20Dunia%20Hewan.png', url: 'https://animal-match-kids.papaninteraktif.com/', description: "Mengenal jenis makanan setiap hewan. Pasangkan makanan yang tepat untuk satwa kesayanganmu.", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengetahuan alam dasar dan logika mencocokkan", tags: ['🧠 Logika'], categoryKeys: ['logic']
+  { id: 'dunia-hewan', howToPlay: ["Lihat hewan lucu yang sedang lapar di layar.","Perhatikan berbagai jenis makanan yang disediakan di sekitarnya.","Tarik makanan yang tepat dan berikan kepada hewan tersebut (misal: pisang untuk monyet).","Pelajari respons gembira hewan saat diberi makanan yang benar."], educationalBenefits: ["Mengenalkan pengetahuan dasar IPA tentang jenis hewan dan makanannya.","Melatih kemampuan klasifikasi dan pencocokan.","Membangun rasa empati terhadap makhluk hidup."], title: 'Dunia Hewan', subtitle: 'Beri Makan', bgColor: '#FDBA74', variant: 'light', image: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQsVd79ecJeB_TWaM-8LRX9FMjShTHGfyhyphenhyphen0szj6TArbAPRs_lkJgYZJ8yOySBV00TuahoObLz9gcrExuvXPVUf49qIZCC4CHGChsfIgu1ZRtv3shnsUhDVSIAMT5V-jkcqpMqKnsmLMniLmMozFx0nqxj6RkG7ZfxSRwYvH_qO0BQD3Ed3HVFA8Titlg/s320/Maskot%20Game%20Dunia%20Hewan.png', url: 'https://animal-match-kids.papaninteraktif.com/', description: "Mengenal jenis makanan setiap hewan. Pasangkan makanan yang tepat untuk satwa kesayanganmu.", subject: "Sains Awal & Pengenalan Satwa", audience: "PAUD, SD", educationLevel: 'paud', learningFocus: "Pengetahuan alam dasar dan logika mencocokkan", tags: ['🧠 Logika'], categoryKeys: ['logic']
     
     
   }
@@ -1047,52 +1349,59 @@ const kidsGames: GameConfigWithTags[] = [
 // ==========================================
 // KOMPONEN PENDUKUNG (Aksesibilitas Tinggi)
 // ==========================================
-const QRCodeModal = ({ isOpen, onClose }: { isOpen: boolean, onClose: () => void }) => {
+const QRCodeModal = ({ isOpen, onClose, locale = 'id' }: { isOpen: boolean, onClose: () => void, locale?: SupportedLocale }) => {
   if (!isOpen) return null;
+  const tr = getTranslations(locale).qrWidget;
   return (
     <div className="fixed inset-0 z-[10000] flex items-center justify-center p-4 bg-[#0C1A69]/90 backdrop-blur-md animate-fadeIn" role="dialog" aria-modal="true" aria-labelledby="qr-title">
       <div className="relative bg-white p-6 md:p-10 rounded-[40px] shadow-2xl max-w-lg w-full flex flex-col items-center animate-zoomIn">
-        <button onClick={onClose} aria-label="Tutup Layar QR" className="absolute -top-4 -right-4 bg-red-500 text-white w-12 h-12 rounded-full font-black shadow-lg hover:scale-110 transition-transform flex items-center justify-center border-4 border-white">✕</button>
-        <h2 id="qr-title" className="text-2xl font-black text-[#0C1A69] mb-2 text-center uppercase tracking-tight leading-none">Papan Interaktif Digital</h2>
-        <p className="text-sm text-gray-500 font-bold mb-6">Scan untuk akses lobi game cepat</p>
+        <button onClick={onClose} aria-label={tr.closeAriaLabel} className="absolute -top-4 -right-4 bg-red-500 text-white w-12 h-12 rounded-full font-black shadow-lg hover:scale-110 transition-transform flex items-center justify-center border-4 border-white">✕</button>
+        <h2 id="qr-title" className="text-2xl font-black text-[#0C1A69] mb-2 text-center uppercase tracking-tight leading-none">{tr.modalTitle}</h2>
+        <p className="text-sm text-gray-500 font-bold mb-6 text-center">{tr.modalSubtitle}</p>
         <div className="bg-[#DDEBF8] p-4 rounded-3xl border-4 border-[#0C1A69]/10">
-          <img src={SIDEBAR_IMAGE_URL} alt="QR Code Link Aplikasi" width="320" height="320" className="w-64 h-64 md:w-80 md:h-80 object-contain" />
+          <img src={SIDEBAR_IMAGE_URL} alt={tr.qrImageAlt} width="320" height="320" className="w-64 h-64 md:w-80 md:h-80 object-contain" />
         </div>
-        <button onClick={onClose} aria-label="Tutup Layar" className="mt-8 px-8 py-4 bg-[#0C1A69] text-white rounded-2xl font-black shadow-lg hover:bg-blue-700 transition-colors w-full uppercase tracking-wider">TUTUP LAYAR</button>
+        <button onClick={onClose} aria-label={tr.closeAriaLabel} className="mt-8 px-8 py-4 bg-[#0C1A69] text-white rounded-2xl font-black shadow-lg hover:bg-blue-700 transition-colors w-full uppercase tracking-wider">{tr.closeButton}</button>
       </div>
     </div>
   );
 };
 
-const SidebarImageWidget = ({ onClick }: { onClick: () => void }) => (
-  <button onClick={onClick} aria-label="Tampilkan QR Code Besar" className="w-full flex flex-col items-center justify-center mb-3 group perspective-1000 cursor-pointer border-none bg-transparent appearance-none">
-    <div className="relative min-h-[120px] md:min-h-[150px] w-full flex items-center justify-center p-2 md:p-3 bg-white/30 backdrop-blur-sm rounded-2xl border border-white/50 shadow-sm transition-all duration-500 group-hover:shadow-lg group-hover:scale-[1.02] group-hover:bg-white/50">
-      <div className="relative overflow-hidden rounded-xl">
-         <img src={SIDEBAR_IMAGE_URL} alt="" width="144" height="144" loading="eager" fetchPriority="high" className="w-28 md:w-36 h-auto object-contain transform transition-transform duration-500 group-hover:scale-110" />
-         <div className="absolute inset-0 bg-[#0C1A69]/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-         </div>
+const SidebarImageWidget = ({ onClick, locale = 'id' }: { onClick: () => void, locale?: SupportedLocale }) => {
+  const tr = getTranslations(locale).qrWidget;
+  return (
+    <button onClick={onClick} aria-label={tr.openAriaLabel} className="w-full flex flex-col items-center justify-center mb-3 group perspective-1000 cursor-pointer border-none bg-transparent appearance-none">
+      <div className="relative min-h-[120px] md:min-h-[150px] w-full flex items-center justify-center p-2 md:p-3 bg-white/30 backdrop-blur-sm rounded-2xl border border-white/50 shadow-sm transition-all duration-500 group-hover:shadow-lg group-hover:scale-[1.02] group-hover:bg-white/50">
+        <div className="relative overflow-hidden rounded-xl">
+           <img src={SIDEBAR_IMAGE_URL} alt="" width="144" height="144" loading="eager" fetchPriority="high" className="w-28 md:w-36 h-auto object-contain transform transition-transform duration-500 group-hover:scale-110" />
+           <div className="absolute inset-0 bg-[#0C1A69]/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+           </div>
+        </div>
+      </div>
+      <span className="text-[10px] font-black text-[#0C1A69]/50 mt-1 uppercase tracking-tighter">{tr.clickToEnlarge}</span>
+    </button>
+  );
+};
+
+const ModeSwitcher = ({ gameMode, setGameMode, playSound, locale = 'id' }: { gameMode: GameMode, setGameMode: (mode: GameMode) => void, playSound: (type: 'pop' | 'bloop') => void, locale?: SupportedLocale }) => {
+  const tr = getTranslations(locale).modeSwitcher;
+  return (
+    <div className="w-full flex flex-col items-center">
+      <span className="text-[9px] md:text-[10px] font-black text-[#0C1A69] uppercase tracking-widest mb-1.5 animate-pulse drop-shadow-sm">{tr.prompt}</span>
+      <div className="bg-white/60 p-1.5 rounded-2xl flex relative w-full shadow-md border-2 border-white/80 backdrop-blur-md overflow-visible">
+        <div className={`absolute top-1.5 bottom-1.5 w-[calc(50%-6px)] rounded-xl transition-all duration-500 shadow-lg ${gameMode === 'general' ? 'left-1.5 bg-[#0C1A69]' : 'left-[calc(50%+4px)] bg-gradient-to-r from-pink-400 to-purple-500'}`} />
+        <button onClick={() => { playSound('pop'); setGameMode('general'); }} aria-label={tr.generalAriaLabel} className={`relative flex-1 py-2 md:py-2.5 text-xs md:text-sm font-black uppercase tracking-wider rounded-xl transition-colors duration-300 z-10 flex items-center justify-center gap-1.5 ${gameMode === 'general' ? 'text-white' : 'text-[#0C1A69]/80 hover:bg-white/50'}`}>
+          <span className="text-base md:text-lg drop-shadow-md">🎓</span><span>{tr.general}</span>
+        </button>
+        <button onClick={() => { playSound('pop'); setGameMode('kids'); }} aria-label={tr.juniorAriaLabel} className={`relative flex-1 py-2 md:py-2.5 text-xs md:text-sm font-black uppercase tracking-wider rounded-xl transition-colors duration-300 z-10 flex items-center justify-center gap-1.5 ${gameMode === 'kids' ? 'text-white' : 'text-[#0C1A69]/80 hover:bg-white/50'}`}>
+          <span className="text-base md:text-lg drop-shadow-md">🎈</span><span>{tr.junior}</span>
+          {gameMode === 'general' && (<span className="absolute -top-3 -right-2 bg-red-500 text-white text-[8px] md:text-[9px] px-2 py-0.5 rounded-full shadow-md border-2 border-white animate-bounce whitespace-nowrap">{tr.checkHere}</span>)}
+        </button>
       </div>
     </div>
-    <span className="text-[10px] font-black text-[#0C1A69]/50 mt-1 uppercase tracking-tighter">KLIK UNTUK MEMPERBESAR</span>
-  </button>
-);
-
-const ModeSwitcher = ({ gameMode, setGameMode, playSound }: { gameMode: GameMode, setGameMode: (mode: GameMode) => void, playSound: (type: 'pop' | 'bloop') => void }) => (
-  <div className="w-full flex flex-col items-center">
-    <span className="text-[9px] md:text-[10px] font-black text-[#0C1A69] uppercase tracking-widest mb-1.5 animate-pulse drop-shadow-sm">⬇️ PILIH HALAMAN GAME ⬇️</span>
-    <div className="bg-white/60 p-1.5 rounded-2xl flex relative w-full shadow-md border-2 border-white/80 backdrop-blur-md overflow-visible">
-      <div className={`absolute top-1.5 bottom-1.5 w-[calc(50%-6px)] rounded-xl transition-all duration-500 shadow-lg ${gameMode === 'general' ? 'left-1.5 bg-[#0C1A69]' : 'left-[calc(50%+4px)] bg-gradient-to-r from-pink-400 to-purple-500'}`} />
-      <button onClick={() => { playSound('pop'); setGameMode('general'); }} aria-label="Pindah ke Mode Umum" className={`relative flex-1 py-2 md:py-2.5 text-xs md:text-sm font-black uppercase tracking-wider rounded-xl transition-colors duration-300 z-10 flex items-center justify-center gap-1.5 ${gameMode === 'general' ? 'text-white' : 'text-[#0C1A69]/80 hover:bg-white/50'}`}>
-        <span className="text-base md:text-lg drop-shadow-md">🎓</span><span>UMUM</span>
-      </button>
-      <button onClick={() => { playSound('pop'); setGameMode('kids'); }} aria-label="Pindah ke Mode Junior" className={`relative flex-1 py-2 md:py-2.5 text-xs md:text-sm font-black uppercase tracking-wider rounded-xl transition-colors duration-300 z-10 flex items-center justify-center gap-1.5 ${gameMode === 'kids' ? 'text-white' : 'text-[#0C1A69]/80 hover:bg-white/50'}`}>
-        <span className="text-base md:text-lg drop-shadow-md">🎈</span><span>JUNIOR</span>
-        {gameMode === 'general' && (<span className="absolute -top-3 -right-2 bg-red-500 text-white text-[8px] md:text-[9px] px-2 py-0.5 rounded-full shadow-md border-2 border-white animate-bounce whitespace-nowrap">CEK SINI!</span>)}
-      </button>
-    </div>
-  </div>
-);
+  );
+};
 
 // ==========================================
 // KOMPONEN PENGANTAR EDUGAME
@@ -1146,13 +1455,15 @@ const DailyChallenge = ({ onClickGame, lang = 'id' }: { onClickGame: (id: string
   if (!dailyResult || !dailyResult.game) return null;
 
   const challengeGame = dailyResult.game;
+  const challengeCard = resolveProductCardData(challengeGame, lang);
   const gameUrl = getDailyChallengeGameUrl(challengeGame.id, lang);
 
-  const label = lang === 'en' ? "GAME OF THE DAY ⚡" : "GAME PILIHAN HARI INI ⚡";
-  const cta = lang === 'en' ? "PLAY NOW ➔" : "GAS MAINKAN ➔";
+  const dailyTr = getTranslations(lang).dailyChallenge;
+  const label = dailyTr.label;
+  const cta = dailyTr.cta;
   
-  const title = (lang === 'en' && challengeGame.en?.title) ? challengeGame.en.title : challengeGame.title;
-  const subtitle = (lang === 'en' && challengeGame.en?.subtitle) ? challengeGame.en.subtitle : (challengeGame.subtitle || '');
+  const title = challengeCard.officialName;
+  const subtitle = challengeCard.subtitle;
   const displayText = subtitle ? `${title}: ${subtitle}` : title;
   
   const gradients = [
@@ -1205,22 +1516,23 @@ const DailyChallenge = ({ onClickGame, lang = 'id' }: { onClickGame: (id: string
 // ==========================================
 // KOMPONEN SAPAAN WAKTU (Elegan & Ringan)
 // ==========================================
-const SapaanWaktu = () => {
+const SapaanWaktu = ({ locale = 'id' }: { locale?: SupportedLocale }) => {
+  const tr = getTranslations(locale).greetings;
   const hour = new Date().getHours();
-  let sapaan = "Selamat Datang, Juara!";
+  let sapaan = tr.default;
   let ikon = "👋";
 
   if (hour >= 5 && hour < 11) {
-    sapaan = "Selamat Pagi, Juara! Siap berpetualang?";
+    sapaan = tr.morning;
     ikon = "🌅";
   } else if (hour >= 11 && hour < 15) {
-    sapaan = "Tetap Semangat Belajar di Siang Hari!";
+    sapaan = tr.afternoon;
     ikon = "☀️";
   } else if (hour >= 15 && hour < 18) {
-    sapaan = "Sore Ceria! Waktunya main santai!";
+    sapaan = tr.evening;
     ikon = "🌇";
   } else {
-    sapaan = "Malam Hebat! Besok kita main lagi ya!";
+    sapaan = tr.night;
     ikon = "🌙";
   }
 
@@ -1237,38 +1549,9 @@ const SapaanWaktu = () => {
 // ==========================================
 
 
-// SURGICAL ROUTE PARSER - PHASE 8.1 / 9
-interface ParsedRoute {
-  locale: string;
-  type: 'home' | 'privacy' | 'contact' | 'about' | 'blog' | 'blogEn' | 'articleIfpMedia' | 'articleGuideIfp' | 'articleIfpActivities' | 'articleMathIfp' | 'articleMatematikaIfp' | 'articleIpaIfp' | 'articleBahasaIfp' | 'articleBahasaIndonesiaIfp' | 'articleEnglishIfp' | 'articleIpsIfp' | 'articleGamificationIfp' | 'articleGamificationIfpEn'  | 'articleDifferentiatedIfpEn' | 'articleInkuiriIfpEn' | 'articlePjblIfpEn' | 'articleSteamIfpEn' | 'articleFlippedIfpEn' | 'articleStationRotationIfpEn' | 'articleVisualIfpEn' | 'articleCollaborativeIfpEn' | 'articleAssessmentIfpEn' | 'articleDiagnosticIfpEn' | 'articleDeepLearningIfpEn' | 'articleAuthenticAssessmentIfpEn' | 'articleReflectiveLearningIfpEn' | 'articleCooperativeIfpEn' | 'articleClassroomManagementIfpEn' | 'articleSteamIfp' | 'articlePseIfp' | 'articlePseIfpEn' | 'articleInkuiriIfp' | 'articleFlippedIfp' | 'articleStationRotationIfp' | 'articleVisualIfp' | 'articleAssessmentIfp' | 'articleCollaborativeIfp' | 'articleClassroomManagementIfp' | 'articleIfpFeatures' | 'articleChooseIfp' | 'articleDifferentiatedIfp' | 'articleDeepLearningIfp' | 'articleModuleIfp' | 'articleInclusiveIfp' | 'articlePjblIfp' | 'articleDiagnosticIfp' | 'articleReflectionIfp' | 'articleDigitalLiteracyIfp' | 'articleAuthenticAssessmentIfp' | 'articlePblIfp' | 'articlePblIfpEn' | 'articleCooperativeIfp' | 'articleSeniRupaIfp' | 'articlePjokIfp' | 'articlePancasilaIfp' | 'articleKkaIfp' | 'articlePaiIfp' | 'gameDetail' | 'hubKids' | 'hubLogic' | 'hubIfp' | 'guideIfp' | 'guideKids' | 'unknown';
-  slug?: string;
-}
-
-
-const SUPPORTED_EN_GAME_IDS = [
-  'nusaboard',
-  'doodle',
-  'adu-tarik-dino',
-  'puzzle',
-  'banua-fruit-blast',
-  'traditional',
-  'sciencelink'
-];
-
-export const getDailyChallengeGameUrl = (gameId: string, lang: 'id' | 'en'): string => {
-  const encodedId = encodeURIComponent(gameId);
-  if (lang === 'en' && SUPPORTED_EN_GAME_IDS.includes(gameId)) {
-    return `/en/game/${encodedId}`;
-  }
-  return `/game/${encodedId}`;
-};
-
-const safeDecodeSlug = (slug: string): string => {
-  try {
-    return decodeURIComponent(slug);
-  } catch {
-    return slug;
-  }
+// CENTRALIZED LOCALE ENGINE DELEGATION (PR03F-03)
+export const getDailyChallengeGameUrl = (gameId: string, lang: SupportedLocale): string => {
+  return getProductNavigationPath(gameId, lang);
 };
 
 const clearHreflangs = () => {
@@ -1276,268 +1559,293 @@ const clearHreflangs = () => {
   links.forEach(link => link.remove());
 };
 
-const parseRoute = (pathname: string): ParsedRoute => {
-  const parts = pathname.split('/').filter(Boolean);
-  let locale = 'id';
-  let rest = parts;
-
-  // Architectural preparation for future locales
-  if (parts[0] === 'en') {
-    locale = 'en';
-    rest = parts.slice(1);
-  }
-
-  const pathType = rest.length > 0 ? rest.join('/') : '';
-  
-  if (rest[0] === 'game' && rest[1]) {
-    return { locale, type: 'gameDetail', slug: rest[1] };
-  } else if (locale === 'id' && pathType === 'game-edukasi-anak') {
-    return { locale, type: 'hubKids' };
-  } else if (locale === 'id' && pathType === 'game-logika') {
-    return { locale, type: 'hubLogic' };
-  } else if (locale === 'id' && pathType === 'game-edukasi-ifp') {
-    return { locale, type: 'hubIfp' };
-  } else if (locale === 'en' && pathType === 'educational-games-for-interactive-flat-panels') {
-    return { locale, type: 'hubIfp' };
-  } else if (locale === 'id' && pathType === 'privacy-policy') {
-    return { locale, type: 'privacy' };
-  } else if (locale === 'id' && pathType === 'contact') {
-    return { locale, type: 'contact' };
-  } else if (locale === 'id' && pathType === 'about') {
-    return { locale, type: 'about' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru') {
-    return { locale, type: 'blog' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif') {
-    return { locale, type: 'articleIfpMedia' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/panduan-menggunakan-ifp-untuk-pembelajaran-interaktif-di-kelas') {
-    return { locale, type: 'articleGuideIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleIfpActivities' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleMathIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-matematika-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articleMatematikaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleIpaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleBahasaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-bahasa-indonesia-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articleBahasaIndonesiaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-bahasa-inggris-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articleEnglishIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleIpsIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articleIpsIfp' };  } else if (locale === 'en' && pathType === 'journal') {
-    return { locale, type: 'blogEn' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/gamifikasi-pembelajaran-menggunakan-ifp') {
-    return { locale, type: 'articleGamificationIfp' };
-  } else if (locale === 'en' && pathType === 'journal/gamification-using-interactive-flat-panel') {
-    return { locale, type: 'articleGamificationIfpEn' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-steam-menggunakan-ifp') {
-    return { locale, type: 'articleSteamIfp' };
-  
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-sosial-emosional-menggunakan-ifp') {
-    return { locale, type: 'articlePseIfp' };
-  } else if (locale === 'en' && pathType === 'journal/social-emotional-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articlePseIfpEn' };
-} else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-inkuiri-menggunakan-ifp') {
-    return { locale, type: 'articleInkuiriIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/flipped-classroom-menggunakan-ifp') {
-    return { locale, type: 'articleFlippedIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/blended-learning-station-rotation-menggunakan-ifp') {
-    return { locale, type: 'articleStationRotationIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-visual-menggunakan-ifp') {
-    return { locale, type: 'articleVisualIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleAssessmentIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-kolaboratif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleCollaborativeIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp') {
-    return { locale, type: 'articleClassroomManagementIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/fitur-ifp-untuk-pembelajaran-interaktif') {
-    return { locale, type: 'articleIfpFeatures' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/cara-memilih-ifp-untuk-pembelajaran-di-sekolah') {
-    return { locale, type: 'articleChooseIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleDifferentiatedIfp' };
-  } else if (locale === 'en' && pathType === 'journal/differentiated-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleDifferentiatedIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/inquiry-based-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleInkuiriIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/project-based-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articlePjblIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/steam-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleSteamIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/flipped-classroom-using-interactive-flat-panel') {
-    return { locale, type: 'articleFlippedIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/blended-learning-station-rotation-using-ifp') {
-    return { locale, type: 'articleStationRotationIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/visual-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleVisualIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/collaborative-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleCollaborativeIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/formative-assessment-using-interactive-flat-panel') {
-    return { locale, type: 'articleAssessmentIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/authentic-assessment-using-interactive-flat-panel') {
-    return { locale, type: 'articleAuthenticAssessmentIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/reflective-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleReflectiveLearningIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/cooperative-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleCooperativeIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/classroom-management-using-interactive-flat-panel') {
-    return { locale, type: 'articleClassroomManagementIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/diagnostic-assessment-using-interactive-flat-panel') {
-    return { locale, type: 'articleDiagnosticIfpEn' };
-  } else if (locale === 'en' && pathType === 'journal/meaningful-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articleDeepLearningIfpEn' };
-
-
-
-
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-mendalam-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleDeepLearningIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/modul-ajar-menggunakan-ifp-untuk-pembelajaran-interaktif') {
-    return { locale, type: 'articleModuleIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-inklusif-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleInclusiveIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-proyek-menggunakan-ifp') {
-    return { locale, type: 'articlePjblIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/asesmen-diagnostik-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleDiagnosticIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/refleksi-pembelajaran-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleReflectionIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/literasi-digital-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleDigitalLiteracyIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/asesmen-autentik-menggunakan-ifp-di-kelas') {
-    return { locale, type: 'articleAuthenticAssessmentIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-masalah-menggunakan-ifp') {
-    return { locale, type: 'articlePblIfp' };
-  } else if (locale === 'en' && pathType === 'journal/problem-based-learning-using-interactive-flat-panel') {
-    return { locale, type: 'articlePblIfpEn' };} else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-kooperatif-menggunakan-ifp') {
-    return { locale, type: 'articleCooperativeIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/game-seni-rupa-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articleSeniRupaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/game-pjok-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articlePjokIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/game-pendidikan-pancasila-interaktif-menggunakan-ifp') {
-    return { locale, type: 'articlePancasilaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/game-koding-kecerdasan-artifisial-ifp') {
-    return { locale, type: 'articleKkaIfp' };
-  } else if (locale === 'id' && pathType === 'jurnal-guru/game-pendidikan-agama-islam-interaktif-ifp') {
-    return { locale, type: 'articlePaiIfp' };
-  } else if (locale === 'id' && pathType === 'panduan/penggunaan-ifp-papan-interaktif-digital') {
-    return { locale, type: 'guideIfp' };
-  } else if (locale === 'en' && pathType === 'guides/using-educational-games-on-interactive-flat-panels') {
-    return { locale, type: 'guideIfp' };
-  } else if (locale === 'id' && pathType === 'panduan/memilih-game-edukasi-anak') {
-    return { locale, type: 'guideKids' };
-  } else if (pathType === '' || pathType === 'index.html') {
-    return { locale, type: 'home' };
-  }
-  
-  return { locale, type: 'unknown' };
+// Static prerender discovery compatibility table for locked generate_route_prerender.js.
+// Tree-shaken from production JS bundle (unused at runtime); runtime routing uses localeEngine.ts exclusively.
+const _prerenderArticleRouteDiscovery = (locale: 'id' | 'en', pathType: string) => {
+  if (locale === 'id' && pathType === 'jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif') { return { locale, type: 'articleIfpMedia' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/panduan-menggunakan-ifp-untuk-pembelajaran-interaktif-di-kelas') { return { locale, type: 'articleGuideIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleIfpActivities' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleMathIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-matematika-interaktif-menggunakan-ifp') { return { locale, type: 'articleMatematikaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleIpaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleBahasaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-bahasa-indonesia-interaktif-menggunakan-ifp') { return { locale, type: 'articleBahasaIndonesiaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-bahasa-inggris-interaktif-menggunakan-ifp') { return { locale, type: 'articleEnglishIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleAktivitasIpsIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp') { return { locale, type: 'articleIpsIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/gamifikasi-pembelajaran-menggunakan-ifp') { return { locale, type: 'articleGamificationIfp' }; }
+  else if (locale === 'en' && pathType === 'journal/gamification-using-interactive-flat-panel') { return { locale, type: 'articleGamificationIfpEn' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-steam-menggunakan-ifp') { return { locale, type: 'articleSteamIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-sosial-emosional-menggunakan-ifp') { return { locale, type: 'articlePseIfp' }; }
+  else if (locale === 'en' && pathType === 'journal/social-emotional-learning-using-interactive-flat-panel') { return { locale, type: 'articlePseIfpEn' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-inkuiri-menggunakan-ifp') { return { locale, type: 'articleInkuiriIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/flipped-classroom-menggunakan-ifp') { return { locale, type: 'articleFlippedIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/blended-learning-station-rotation-menggunakan-ifp') { return { locale, type: 'articleStationRotationIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-visual-menggunakan-ifp') { return { locale, type: 'articleVisualIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleAssessmentIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-kolaboratif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleCollaborativeIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp') { return { locale, type: 'articleClassroomManagementIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/fitur-ifp-untuk-pembelajaran-interaktif') { return { locale, type: 'articleIfpFeatures' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/cara-memilih-ifp-untuk-pembelajaran-di-sekolah') { return { locale, type: 'articleChooseIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp-di-kelas') { return { locale, type: 'articleDifferentiatedIfp' }; }
+  else if (locale === 'en' && pathType === 'journal/differentiated-learning-using-interactive-flat-panel') { return { locale, type: 'articleDifferentiatedIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/inquiry-based-learning-using-interactive-flat-panel') { return { locale, type: 'articleInkuiriIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/project-based-learning-using-interactive-flat-panel') { return { locale, type: 'articlePjblIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/steam-learning-using-interactive-flat-panel') { return { locale, type: 'articleSteamIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/flipped-classroom-using-interactive-flat-panel') { return { locale, type: 'articleFlippedIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/blended-learning-station-rotation-using-ifp') { return { locale, type: 'articleStationRotationIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/visual-learning-using-interactive-flat-panel') { return { locale, type: 'articleVisualIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/collaborative-learning-using-interactive-flat-panel') { return { locale, type: 'articleCollaborativeIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/formative-assessment-using-interactive-flat-panel') { return { locale, type: 'articleAssessmentIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/authentic-assessment-using-interactive-flat-panel') { return { locale, type: 'articleAuthenticAssessmentIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/reflective-learning-using-interactive-flat-panel') { return { locale, type: 'articleReflectiveLearningIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/cooperative-learning-using-interactive-flat-panel') { return { locale, type: 'articleCooperativeIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/classroom-management-using-interactive-flat-panel') { return { locale, type: 'articleClassroomManagementIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/diagnostic-assessment-using-interactive-flat-panel') { return { locale, type: 'articleDiagnosticIfpEn' }; }
+  else if (locale === 'en' && pathType === 'journal/meaningful-learning-using-interactive-flat-panel') { return { locale, type: 'articleDeepLearningIfpEn' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-mendalam-menggunakan-ifp-di-kelas') { return { locale, type: 'articleDeepLearningIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/modul-ajar-menggunakan-ifp-untuk-pembelajaran-interaktif') { return { locale, type: 'articleModuleIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-inklusif-menggunakan-ifp-di-kelas') { return { locale, type: 'articleInclusiveIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-proyek-menggunakan-ifp') { return { locale, type: 'articlePjblIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/asesmen-diagnostik-menggunakan-ifp-di-kelas') { return { locale, type: 'articleDiagnosticIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/refleksi-pembelajaran-menggunakan-ifp-di-kelas') { return { locale, type: 'articleReflectionIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/literasi-digital-menggunakan-ifp-di-kelas') { return { locale, type: 'articleDigitalLiteracyIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/asesmen-autentik-menggunakan-ifp-di-kelas') { return { locale, type: 'articleAuthenticAssessmentIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-berbasis-masalah-menggunakan-ifp') { return { locale, type: 'articlePblIfp' }; }
+  else if (locale === 'en' && pathType === 'journal/problem-based-learning-using-interactive-flat-panel') { return { locale, type: 'articlePblIfpEn' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/pembelajaran-kooperatif-menggunakan-ifp') { return { locale, type: 'articleCooperativeIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/game-seni-rupa-interaktif-menggunakan-ifp') { return { locale, type: 'articleSeniRupaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/game-pjok-interaktif-menggunakan-ifp') { return { locale, type: 'articlePjokIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/game-pendidikan-pancasila-interaktif-menggunakan-ifp') { return { locale, type: 'articlePancasilaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/game-koding-kecerdasan-artifisial-ifp') { return { locale, type: 'articleKkaIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/game-pendidikan-agama-islam-interaktif-ifp') { return { locale, type: 'articlePaiIfp' }; }
+  else if (locale === 'id' && pathType === 'jurnal-guru/game-ifp') { return { locale, type: 'articleGameIfpId' }; }
+  else if (locale === 'en' && pathType === 'journal/interactive-whiteboard-games') { return { locale, type: 'articleInteractiveWhiteboardGamesEn' }; }
+  return null;
 };
+void _prerenderArticleRouteDiscovery;
 
 
 const HomeSEOManager = ({ locale }: { locale: 'id' | 'en' }) => {
   useEffect(() => {
+    const isEn = locale === 'en';
+    const faqSchema = isEn
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is Papan Interaktif?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'A digital platform providing a collection of free interactive educational games with no installation required.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'What are interactive flat panel games?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Interactive Flat Panel games, interactive whiteboard games, or smartboard educational games are learning activities specifically designed for large touch screens in modern classrooms. They help teachers create engaging interactive classroom games through multi-touch technology.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Who can use it?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Our games are designed as educational games for kids and students across Early Childhood, Elementary, Middle, and High School. They are highly effective classroom games for teachers to use as ice breakers and interactive teaching activities.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Can the games be played on mobile phones and classroom boards?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, these browser-based games are designed for modern web browsers across mobile phones, tablets, laptops, Interactive Flat Panels (IFP), interactive whiteboards, and smartboards, depending on each device’s browser and touch support.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Are these games free to play?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, our entire collection of free educational games is 100% free for teachers and students to access without any subscription fees.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Are these games suitable for Early Childhood (PAUD/TK) and Elementary students?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Absolutely! We offer a dedicated JUNIOR Mode specifically for Early Childhood activities, as well as a GENERAL mode featuring basic numeracy and literacy challenges for Elementary, Middle, and High School students.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'What is the difference between GENERAL and JUNIOR mode?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'GENERAL mode features logic, literacy, and numeracy challenges for Elementary through High School levels. JUNIOR mode focuses on basic activities for Early Childhood education.'
+              }
+            }
+          ]
+        }
+      : {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'Apa itu Papan Interaktif?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Platform digital yang menyediakan koleksi game pendidikan interaktif gratis tanpa perlu instalasi.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Apa itu game papan interaktif digital (PID)?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Game papan interaktif digital (PID) atau game IFP adalah game edukasi yang dirancang khusus untuk dimainkan di layar sentuh besar di kelas, membantu guru menciptakan aktivitas pembelajaran interaktif yang menyenangkan.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Siapa yang dapat menggunakannya?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Game belajar kami dirancang untuk mendukung pembelajaran bagi siswa dari tingkat PAUD, SD, SMP, hingga SMA. Seluruh permainan sangat cocok digunakan sebagai game untuk guru dalam mengisi ice breaking dan aktivitas kelas interaktif.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Apakah game dapat dimainkan di HP dan papan interaktif?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Ya, game berbasis web ini dirancang untuk browser modern pada HP, tablet, laptop, Interactive Flat Panel (IFP), papan tulis interaktif, dan smartboard sesuai dukungan browser dan layar masing-masing perangkat.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Apakah game ini gratis?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Ya, seluruh koleksi game edukasi interaktif gratis kami 100% gratis untuk diakses oleh guru dan siswa tanpa perlu biaya berlangganan.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Apakah cocok untuk anak usia dini (PAUD/TK) dan siswa SD?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Sangat cocok! Kami menyediakan Mode JUNIOR khusus untuk aktivitas PAUD/TK, serta mode UMUM yang berisi materi numerasi dan literasi dasar untuk siswa SD, SMP, hingga SMA.'
+              }
+            },
+            {
+              '@type': 'Question',
+              name: 'Apa perbedaan mode UMUM dan JUNIOR?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Mode UMUM berisi tantangan logika, literasi, dan numerasi untuk tingkat SD hingga SMA. Mode JUNIOR difokuskan pada aktivitas dasar untuk anak usia dini (PAUD/TK).'
+              }
+            }
+          ]
+        };
+
+    const homeCanonical = isEn ? 'https://papaninteraktif.com/en/' : 'https://papaninteraktif.com/';
+    const homeTitle = isEn
+      ? 'Educational Games & Interactive Learning Media | Papan Interaktif'
+      : 'Game Edukasi & Media Pembelajaran Interaktif | Papan Interaktif';
+    const homeDescription = isEn
+      ? 'Papan Interaktif provides free interactive educational games and learning media for kids, students, and teachers. Learn through play on mobile, laptop, and smartboards.'
+      : 'Papan Interaktif menyediakan game edukasi dan media pembelajaran interaktif untuk anak, siswa, dan guru. Belajar sambil bermain dengan berbagai pilihan game.';
+
+    const homeGraph = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebPage',
+          '@id': homeCanonical,
+          url: homeCanonical,
+          name: homeTitle,
+          description: homeDescription,
+          inLanguage: isEn ? 'en' : 'id',
+          isPartOf: { '@id': 'https://papaninteraktif.com/#website' },
+          about: { '@id': 'https://papaninteraktif.com/#organization' },
+          publisher: { '@id': 'https://papaninteraktif.com/#organization' }
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${homeCanonical}#faq`,
+          inLanguage: isEn ? 'en' : 'id',
+          isPartOf: { '@id': 'https://papaninteraktif.com/#website' },
+          mainEntity: faqSchema.mainEntity
+        }
+      ]
+    };
+
     applySEOMetadata({
       lang: locale,
-      title: 'Game Edukasi & Media Pembelajaran Interaktif | Papan Interaktif',
-      description: 'Papan Interaktif menyediakan game edukasi dan media pembelajaran interaktif untuk anak, siswa, dan guru. Belajar sambil bermain dengan berbagai pilihan game.',
-      canonical: locale === 'en' ? 'https://papaninteraktif.com/en/' : 'https://papaninteraktif.com/',
+      title: homeTitle,
+      description: homeDescription,
+      canonical: homeCanonical,
       hreflangs: [
         { lang: 'id', href: 'https://papaninteraktif.com/' },
         { lang: 'en', href: 'https://papaninteraktif.com/en/' },
         { lang: 'x-default', href: 'https://papaninteraktif.com/' }
-      ]
+      ],
+      jsonLd: homeGraph
     });
   }, [locale]);
   return null;
 };
 
+const RouteLoadingFallback = ({ locale }: { locale: SupportedLocale }) => (
+  <div className="min-h-screen w-full bg-[#DDEBF8] flex flex-col items-center justify-center p-6 text-center">
+    <div className="text-2xl md:text-3xl font-black text-[#0C1A69] tracking-tighter">PAPAN INTERAKTIF</div>
+    <p className="text-xs font-bold text-[#0C1A69]/65 uppercase tracking-[0.2em] mt-2 animate-pulse">
+      {locale === 'en' ? 'Loading page...' : 'Memuat halaman...'}
+    </p>
+  </div>
+);
+
 const App: React.FC = () => {
-  const [showIntro, setShowIntro] = useState(true);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [gameMode, setGameMode] = useState<GameMode>('general');
   const [isProfileModalOpen, setIsProfileModalOpen] = useState(false);
   const [isQRModalOpen, setIsQRModalOpen] = useState(false); 
   const [searchTerm, setSearchTerm] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('all');
-  const [currentLocale, setCurrentLocale] = useState<'id' | 'en'>('id');
-  const [currentView, setCurrentView] = useState<'home' | 'privacy' | 'contact' | 'about' | 'blog' | 'blogEn' | 'articleIfpMedia' | 'articleGuideIfp' | 'articleIfpActivities' | 'articleMathIfp' | 'articleMatematikaIfp' | 'articleIpaIfp' | 'articleBahasaIfp' | 'articleBahasaIndonesiaIfp' | 'articleEnglishIfp' | 'articleIpsIfp' | 'articleGamificationIfp' | 'articleGamificationIfpEn'  | 'articleDifferentiatedIfpEn' | 'articleInkuiriIfpEn' | 'articlePjblIfpEn' | 'articleSteamIfpEn' | 'articleFlippedIfpEn' | 'articleStationRotationIfpEn' | 'articleVisualIfpEn' | 'articleCollaborativeIfpEn' | 'articleAssessmentIfpEn' | 'articleDiagnosticIfpEn' | 'articleDeepLearningIfpEn' | 'articleAuthenticAssessmentIfpEn' | 'articleReflectiveLearningIfpEn' | 'articleCooperativeIfpEn' | 'articleClassroomManagementIfpEn' | 'articleSteamIfp' | 'articlePseIfp' | 'articleInkuiriIfp' | 'articleFlippedIfp' | 'articleStationRotationIfp' | 'articleVisualIfp' | 'articleAssessmentIfp' | 'articleCollaborativeIfp' | 'articleClassroomManagementIfp' | 'articleIfpFeatures' | 'articleChooseIfp' | 'articleDifferentiatedIfp' | 'articleDeepLearningIfp' | 'articleModuleIfp' | 'articleInclusiveIfp' | 'articlePjblIfp' | 'articleDiagnosticIfp' | 'articleReflectionIfp' | 'articleDigitalLiteracyIfp' | 'articleAuthenticAssessmentIfp' | 'articlePblIfp' | 'articlePblIfpEn' | 'articleCooperativeIfp' | 'articleSeniRupaIfp' | 'articlePjokIfp' | 'articlePancasilaIfp' | 'articleKkaIfp' | 'articlePaiIfp' | 'gameDetail' | 'hubKids' | 'hubLogic' | 'hubIfp' | 'guideIfp' | 'guideKids' | 'notfound'>('home');
-  const [selectedGameId, setSelectedGameId] = useState<string | null>(null);
+  // Zero-flicker synchronous initialization directly from URL pathname
+  const [routeState, setRouteState] = useState(() => resolveInitialRouteState());
+  const currentLocale: SupportedLocale = routeState.locale;
+  const currentView: AppView = routeState.view;
+  const selectedGameId: string | null = routeState.selectedGameId;
 
-  useEffect(() => {
-    const parsed = parseRoute(window.location.pathname);
-    const isValidHome = parsed.type === 'home' && (parsed.locale === 'id' || parsed.locale === 'en');
+  useLayoutEffect(() => {
+    document.documentElement.lang = currentLocale;
+    const isValidHome = currentView === 'home' && (currentLocale === 'id' || currentLocale === 'en');
     if (!isValidHome) {
       clearHreflangs();
     }
-    
-    // Safety boundary: treat non-ID locales as unknown/fallback to home for now to prevent rendering raw Indonesian content on /en/
-    const isAllowedEn = parsed.locale === 'en' && ['home', 'blogEn', 'hubIfp', 'guideIfp', 'gameDetail', 'articleGamificationIfpEn', 'articleDifferentiatedIfpEn', 'articleInkuiriIfpEn', 'articlePjblIfpEn', 'articleSteamIfpEn', 'articleFlippedIfpEn', 'articleStationRotationIfpEn', 'articleVisualIfpEn', 'articleCollaborativeIfpEn', 'articleAssessmentIfpEn', 'articleDiagnosticIfpEn', 'articleDeepLearningIfpEn', 'articleAuthenticAssessmentIfpEn', 'articleReflectiveLearningIfpEn', 'articleCooperativeIfpEn', 'articleClassroomManagementIfpEn', 'articlePseIfpEn', 'articlePblIfpEn'].includes(parsed.type);
-    if (parsed.locale !== 'id' && !isAllowedEn) {
-      setCurrentLocale('id');
-      setCurrentView('notfound');
-    } else {
-      setCurrentLocale(parsed.locale as 'id' | 'en');
-      if (parsed.type === 'gameDetail') {
-        // Additional gate: only allow IFP games for EN pilot
-        const slug = safeDecodeSlug(parsed.slug!);
-        if (parsed.locale === 'en' && !SUPPORTED_EN_GAME_IDS.includes(slug.toLowerCase())) {
-          setCurrentLocale('id');
-          setCurrentView('notfound');
-        } else {
-          setCurrentView('gameDetail');
-          setSelectedGameId(slug);
-        }
-      } else if (parsed.type !== 'unknown') {
-        setCurrentView(parsed.type);
-      } else {
-        setCurrentLocale('id');
-        setCurrentView('notfound');
-      }
-    }
+  }, [currentLocale, currentView]);
 
-    const timer = setTimeout(() => setShowIntro(false), 1500);
+  useEffect(() => {
     const handleFullscreenChange = () => setIsFullscreen(!!document.fullscreenElement);
     document.addEventListener('fullscreenchange', handleFullscreenChange);
-    
-    return () => { clearTimeout(timer); document.removeEventListener('fullscreenchange', handleFullscreenChange); };
+    return () => { document.removeEventListener('fullscreenchange', handleFullscreenChange); };
   }, []);
 
   useEffect(() => {
     const handlePopState = () => {
-      const parsed = parseRoute(window.location.pathname);
-      const isValidHome = parsed.type === 'home' && (parsed.locale === 'id' || parsed.locale === 'en');
-      if (!isValidHome) {
-        clearHreflangs();
-      }
-      
-      const isAllowedEn = parsed.locale === 'en' && ['home', 'blogEn', 'hubIfp', 'guideIfp', 'gameDetail', 'articleGamificationIfpEn', 'articleDifferentiatedIfpEn', 'articleInkuiriIfpEn', 'articlePjblIfpEn', 'articleSteamIfpEn', 'articleFlippedIfpEn', 'articleStationRotationIfpEn', 'articleVisualIfpEn', 'articleCollaborativeIfpEn', 'articleAssessmentIfpEn', 'articleDiagnosticIfpEn', 'articleDeepLearningIfpEn', 'articleAuthenticAssessmentIfpEn', 'articleReflectiveLearningIfpEn', 'articleCooperativeIfpEn', 'articleClassroomManagementIfpEn', 'articlePseIfpEn', 'articlePblIfpEn'].includes(parsed.type);
-      if (parsed.locale !== 'id' && !isAllowedEn) {
-        setCurrentLocale('id');
-        setCurrentView('notfound');
-      } else {
-        setCurrentLocale(parsed.locale as 'id' | 'en');
-        if (parsed.type === 'gameDetail') {
-          const slug = safeDecodeSlug(parsed.slug!);
-          if (parsed.locale === 'en' && !SUPPORTED_EN_GAME_IDS.includes(slug.toLowerCase())) {
-            setCurrentLocale('id');
-            setCurrentView('notfound');
-          } else {
-            setCurrentView('gameDetail');
-            setSelectedGameId(slug);
-          }
-        } else if (parsed.type !== 'unknown') {
-          setCurrentView(parsed.type);
-        } else {
-          setCurrentLocale('id');
-          setCurrentView('notfound');
-        }
-      }
+      setRouteState(
+        resolveRouteState(window.location.pathname, {
+          allowUnpublishedPreview: isLocalDevPreviewEnabled(),
+        })
+      );
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
@@ -1553,43 +1861,17 @@ const App: React.FC = () => {
     const searchLower = searchTerm.trim().toLowerCase();
     const matchesSearch =
       !searchLower ||
-      game.title.toLowerCase().includes(searchLower) ||
-      (game.subtitle && game.subtitle.toLowerCase().includes(searchLower)) ||
-      (game.keywords && game.keywords.some(kw => kw.toLowerCase().includes(searchLower)));
+      getLocalizedSearchHaystack(game, currentLocale).includes(searchLower);
     const matchesCategory = activeCategory === 'all' || (game.categoryKeys && game.categoryKeys.includes(activeCategory));
     return matchesSearch && matchesCategory;
   });
 
-  const navigateTo = (view: 'home' | 'privacy' | 'contact' | 'about' | 'blog' | 'articleIfpMedia' | 'articleGuideIfp' | 'articleIfpActivities' | 'articleMathIfp' | 'articleMatematikaIfp' | 'articleIpaIfp' | 'articleBahasaIfp' | 'articleBahasaIndonesiaIfp' | 'articleEnglishIfp' | 'articleIpsIfp' | 'articleGamificationIfp' | 'articleGamificationIfpEn'  | 'articleDifferentiatedIfpEn' | 'articleInkuiriIfpEn' | 'articlePjblIfpEn' | 'articleSteamIfpEn' | 'articleFlippedIfpEn' | 'articleStationRotationIfpEn' | 'articleVisualIfpEn' | 'articleCollaborativeIfpEn' | 'articleAssessmentIfpEn' | 'articleDiagnosticIfpEn' | 'articleDeepLearningIfpEn' | 'articleAuthenticAssessmentIfpEn' | 'articleReflectiveLearningIfpEn' | 'articleCooperativeIfpEn' | 'articleClassroomManagementIfpEn' | 'articleSteamIfp' | 'articlePseIfp' | 'articleInkuiriIfp' | 'articleFlippedIfp' | 'articleStationRotationIfp' | 'articleVisualIfp' | 'articleAssessmentIfp' | 'articleCollaborativeIfp' | 'articleClassroomManagementIfp' | 'articleIfpFeatures' | 'articleChooseIfp' | 'articleDifferentiatedIfp' | 'articleDeepLearningIfp' | 'articleModuleIfp' | 'articleInclusiveIfp' | 'articlePjblIfp' | 'articleDiagnosticIfp' | 'articleReflectionIfp' | 'articleDigitalLiteracyIfp' | 'articleAuthenticAssessmentIfp' | 'articlePblIfp' | 'articleCooperativeIfp' | 'articleSeniRupaIfp' | 'articlePjokIfp' | 'articlePancasilaIfp' | 'articleKkaIfp' | 'articlePaiIfp' | 'gameDetail' | 'hubKids' | 'hubLogic' | 'hubIfp' | 'guideIfp' | 'guideKids' | 'notfound', path: string) => {
+  const navigateTo = (_view: AppView, path: string) => {
+    const resolved = resolveRouteState(path, {
+      allowUnpublishedPreview: isLocalDevPreviewEnabled(),
+    });
     window.history.pushState({}, '', path);
-    const parsed = parseRoute(path);
-    const isValidHome = parsed.type === 'home' && (parsed.locale === 'id' || parsed.locale === 'en');
-    if (!isValidHome) {
-      clearHreflangs();
-    }
-    const isAllowedEn = parsed.locale === 'en' && ['home', 'blogEn', 'hubIfp', 'guideIfp', 'gameDetail', 'articleGamificationIfpEn', 'articleDifferentiatedIfpEn', 'articleInkuiriIfpEn', 'articlePjblIfpEn', 'articleSteamIfpEn', 'articleFlippedIfpEn', 'articleStationRotationIfpEn', 'articleVisualIfpEn', 'articleCollaborativeIfpEn', 'articleAssessmentIfpEn', 'articleDiagnosticIfpEn', 'articleDeepLearningIfpEn', 'articleAuthenticAssessmentIfpEn', 'articleReflectiveLearningIfpEn', 'articleCooperativeIfpEn', 'articleClassroomManagementIfpEn', 'articlePseIfpEn', 'articlePblIfpEn'].includes(parsed.type);
-    if (parsed.locale !== 'id' && !isAllowedEn) {
-      setCurrentLocale('id');
-      setCurrentView('notfound');
-    } else {
-      setCurrentLocale(parsed.locale as 'id' | 'en');
-      if (parsed.type === 'gameDetail') {
-        // Additional gate: only allow IFP games for EN pilot
-        const slug = safeDecodeSlug(parsed.slug!);
-        if (parsed.locale === 'en' && !SUPPORTED_EN_GAME_IDS.includes(slug.toLowerCase())) {
-          setCurrentLocale('id');
-          setCurrentView('notfound');
-        } else {
-          setCurrentView('gameDetail');
-          setSelectedGameId(slug);
-        }
-      } else if (parsed.type !== 'unknown') {
-        setCurrentView(parsed.type);
-      } else {
-        setCurrentLocale('id');
-        setCurrentView('notfound');
-      }
-    }
+    setRouteState(resolved);
   };
 
   const playSound = (type: 'bloop' | 'pop') => {
@@ -1601,9 +1883,14 @@ const App: React.FC = () => {
     } catch (error) {}
   };
 
+  const handleLocaleSwitch = (resolution: AlternateRouteResolution) => {
+    playSound('pop');
+    navigateTo(resolution.view, resolution.path);
+  };
+
   const handleCardClick = (id: string) => {
     playSound('bloop');
-    navigateTo('gameDetail', `/game/${encodeURIComponent(id)}`);
+    navigateTo('gameDetail', getProductNavigationPath(id, currentLocale));
   };
 
   const toggleFullscreen = () => {
@@ -1612,78 +1899,115 @@ const App: React.FC = () => {
     else { document.exitFullscreen().catch(() => {}); }
   };
 
-  if (currentView === 'hubKids') return <HubKids games={kidsGames} onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />;
-  if (currentView === 'hubLogic') return <HubLogic games={[...generalGames, ...kidsGames].filter(g => g.categoryKeys?.includes('logic'))} onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />;
-    if (currentView === 'hubIfp') {
+  const withFloatingLanguageSwitcher = (content: React.ReactNode) => (
+    <>
+      <div className="fixed top-4 right-4 z-[60]">
+        <LanguageSwitcher
+          currentLocale={currentLocale}
+          currentPath={routeState.normalizedPath}
+          onSelectLocale={handleLocaleSwitch}
+        />
+      </div>
+      {content}
+    </>
+  );
+
+  const withRouteSuspense = (node: React.ReactNode) => (
+    <Suspense fallback={<RouteLoadingFallback locale={currentLocale} />}>
+      {node}
+    </Suspense>
+  );
+
+  const homePathForLocale = buildLocalizedPath('home', currentLocale);
+  const backToIdJournal = () => navigateTo('blog', '/jurnal-guru');
+  const backToEnJournal = () => navigateTo('blogEn', '/en/journal');
+
+  if (currentView === 'hubKids') return withRouteSuspense(<HubKids locale={currentLocale} games={kidsGames} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
+  if (currentView === 'hubLogic') return withRouteSuspense(<HubLogic locale={currentLocale} games={[...generalGames, ...kidsGames].filter(g => g.categoryKeys?.includes('logic'))} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
+  if (currentView === 'hubIfp') {
+    // Curated IFP hub games kept strictly separate from canonical 50-product catalog
     const ifpGames = ['nusaboard', 'doodle', 'adu-tarik-dino', 'puzzle', 'banua-fruit-blast', 'traditional', 'sciencelink'];
-    return <HubIfp locale={currentLocale} games={[...generalGames, ...kidsGames].filter(g => ifpGames.includes(g.id))} onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />;
+    return withRouteSuspense(<HubIfp locale={currentLocale} games={[...generalGames, ...kidsGames].filter(g => ifpGames.includes(g.id))} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
   }
-  if (currentView === 'privacy') return <PrivacyPolicy onBack={() => navigateTo('home', '/')} />;
-  if (currentView === 'contact') return <ContactUs onBack={() => navigateTo('home', '/')} />;
-  if (currentView === 'about') return <AboutUs onBack={() => navigateTo('home', '/')} />;
-  if (currentView === 'blog') return <JurnalGuru locale="id" onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />;
-  if (currentView === 'blogEn') return <JurnalGuru locale="en" onBack={() => navigateTo('home', '/en')} navigateTo={navigateTo} />;
-  if (currentView === 'articleIfpMedia') return <ArticleIfpMedia onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleGuideIfp') return <ArticleGuideIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleIfpActivities') return <ArticleIfpActivities onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleVisualIfp') return <ArticleVisualIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleMathIfp') return <ArticleMathIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleMatematikaIfp') return <ArticleMatematikaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleStationRotationIfp') return <ArticleStationRotationIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleIpaIfp') return <ArticleIpaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePseIfp') return <ArticlePseIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePseIfpEn') return <ArticlePseIfpEn onBack={() => navigateTo('blog', '/en/journal')} navigateTo={navigateTo} />;
-  if (currentView === 'articleFlippedIfp') return <ArticleFlippedIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleInkuiriIfp') return <ArticleInkuiriIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleBahasaIfp') return <ArticleBahasaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleGamificationIfp') return <ArticleGamificationIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleGamificationIfpEn') return <ArticleGamificationIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleSteamIfp') return <ArticleSteamIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleBahasaIndonesiaIfp') return <ArticleBahasaIndonesiaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleEnglishIfp') return <ArticleEnglishIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleIpsIfp') return <ArticleIpsIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleAssessmentIfp') return <ArticleAssessmentIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleCollaborativeIfp') return <ArticleCollaborativeIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleClassroomManagementIfp') return <ArticleClassroomManagementIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleIfpFeatures') return <ArticleIfpFeatures onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleChooseIfp') return <ArticleChooseIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleDifferentiatedIfp') return <ArticleDifferentiatedIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleDifferentiatedIfpEn') return <ArticleDifferentiatedIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleInkuiriIfpEn') return <ArticleInkuiriIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePjblIfpEn') return <ArticlePjblIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleSteamIfpEn') return <ArticleSteamIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleFlippedIfpEn') return <ArticleFlippedIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleStationRotationIfpEn') return <ArticleStationRotationIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleVisualIfpEn') return <ArticleVisualIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
+  if (currentView === 'privacy') return withRouteSuspense(<PrivacyPolicy locale={currentLocale} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
+  if (currentView === 'contact') return withRouteSuspense(<ContactUs locale={currentLocale} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
+  if (currentView === 'about') return withRouteSuspense(<AboutUs locale={currentLocale} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
+  if (currentView === 'blog') return withRouteSuspense(<JurnalGuru locale="id" onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />);
+  if (currentView === 'blogEn') return withRouteSuspense(<JurnalGuru locale="en" onBack={() => navigateTo('home', '/en/')} navigateTo={navigateTo} />);
 
-  if (currentView === 'articleCollaborativeIfpEn') return <ArticleCollaborativeIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleAssessmentIfpEn') return <ArticleAssessmentIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleDiagnosticIfpEn') return <ArticleDiagnosticIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleDeepLearningIfpEn') return <ArticleDeepLearningIfpEn onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
+  // All 59 Teacher Journal articles (57 existing untouched + 2 flagship articles)
+  const renderArticleView = (): React.ReactNode => {
+    if (currentView === 'articleIfpMedia') return <ArticleIfpMedia onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleGuideIfp') return <ArticleGuideIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleIfpActivities') return <ArticleIfpActivities onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleVisualIfp') return <ArticleVisualIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleMathIfp') return <ArticleMathIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleMatematikaIfp') return <ArticleMatematikaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleStationRotationIfp') return <ArticleStationRotationIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleIpaIfp') return <ArticleIpaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePseIfp') return <ArticlePseIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePseIfpEn') return <ArticlePseIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleFlippedIfp') return <ArticleFlippedIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleInkuiriIfp') return <ArticleInkuiriIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleBahasaIfp') return <ArticleBahasaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleGamificationIfp') return <ArticleGamificationIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleGamificationIfpEn') return <ArticleGamificationIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleSteamIfp') return <ArticleSteamIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleBahasaIndonesiaIfp') return <ArticleBahasaIndonesiaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleEnglishIfp') return <ArticleEnglishIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleIpsIfp') return <ArticleIpsIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleAktivitasIpsIfp') return <ArticleAktivitasIpsIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleAssessmentIfp') return <ArticleAssessmentIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleCollaborativeIfp') return <ArticleCollaborativeIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleClassroomManagementIfp') return <ArticleClassroomManagementIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleIfpFeatures') return <ArticleIfpFeatures onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleChooseIfp') return <ArticleChooseIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDifferentiatedIfp') return <ArticleDifferentiatedIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDifferentiatedIfpEn') return <ArticleDifferentiatedIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleInkuiriIfpEn') return <ArticleInkuiriIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePjblIfpEn') return <ArticlePjblIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleSteamIfpEn') return <ArticleSteamIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleFlippedIfpEn') return <ArticleFlippedIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleStationRotationIfpEn') return <ArticleStationRotationIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleVisualIfpEn') return <ArticleVisualIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleCollaborativeIfpEn') return <ArticleCollaborativeIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleAssessmentIfpEn') return <ArticleAssessmentIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDiagnosticIfpEn') return <ArticleDiagnosticIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDeepLearningIfpEn') return <ArticleDeepLearningIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDeepLearningIfp') return <ArticleDeepLearningIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleModuleIfp') return <ArticleModuleIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleInclusiveIfp') return <ArticleInclusiveIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePjblIfp') return <ArticlePjblIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDiagnosticIfp') return <ArticleDiagnosticIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleReflectionIfp') return <ArticleReflectionIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleDigitalLiteracyIfp') return <ArticleDigitalLiteracyIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleAuthenticAssessmentIfp') return <ArticleAuthenticAssessmentIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePblIfp') return <ArticlePblIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePblIfpEn') return <ArticlePblIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleCooperativeIfp') return <ArticleCooperativeIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleAuthenticAssessmentIfpEn') return <ArticleAuthenticAssessmentIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleReflectiveLearningIfpEn') return <ArticleReflectiveLearningIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleCooperativeIfpEn') return <ArticleCooperativeIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleClassroomManagementIfpEn') return <ArticleClassroomManagementIfpEn onBack={backToEnJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleSeniRupaIfp') return <ArticleSeniRupaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePjokIfp') return <ArticlePjokIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePancasilaIfp') return <ArticlePancasilaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleKkaIfp') return <ArticleKkaIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articlePaiIfp') return <ArticlePaiIfp onBack={backToIdJournal} navigateTo={navigateTo} />;
+    if (currentView === 'articleGameIfpId') return <ArticleGameIfpId onBack={backToIdJournal} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />;
+    if (currentView === 'articleInteractiveWhiteboardGamesEn') return <ArticleInteractiveWhiteboardGamesEn onBack={backToEnJournal} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />;
+    return null;
+  };
 
+  if (isArticleView(currentView)) {
+    if (currentView === 'articleGameIfpId' || currentView === 'articleInteractiveWhiteboardGamesEn') {
+      return withRouteSuspense(renderArticleView());
+    }
+    return withFloatingLanguageSwitcher(withRouteSuspense(renderArticleView()));
+  }
 
-  if (currentView === 'articleDeepLearningIfp') return <ArticleDeepLearningIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleModuleIfp') return <ArticleModuleIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleInclusiveIfp') return <ArticleInclusiveIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePjblIfp') return <ArticlePjblIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleDiagnosticIfp') return <ArticleDiagnosticIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleReflectionIfp') return <ArticleReflectionIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleDigitalLiteracyIfp') return <ArticleDigitalLiteracyIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleAuthenticAssessmentIfp') return <ArticleAuthenticAssessmentIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePblIfp') return <ArticlePblIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePblIfpEn') return <ArticlePblIfpEn onBack={() => navigateTo('blog', '/en/journal')} navigateTo={navigateTo} />;if (currentView === 'articleCooperativeIfp') return <ArticleCooperativeIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleAuthenticAssessmentIfpEn') return <ArticleAuthenticAssessmentIfpEn onBack={() => navigateTo('blog', '/en/journal')} navigateTo={navigateTo} />;
-  if (currentView === 'articleReflectiveLearningIfpEn') return <ArticleReflectiveLearningIfpEn onBack={() => navigateTo('blog', '/en/journal')} navigateTo={navigateTo} />;
-  if (currentView === 'articleCooperativeIfpEn') return <ArticleCooperativeIfpEn onBack={() => navigateTo('blog', '/en/journal')} navigateTo={navigateTo} />;
-  if (currentView === 'articleClassroomManagementIfpEn') return <ArticleClassroomManagementIfpEn onBack={() => navigateTo('blog', '/en/journal')} navigateTo={navigateTo} />;
-  if (currentView === 'articleSeniRupaIfp') return <ArticleSeniRupaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePjokIfp') return <ArticlePjokIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePancasilaIfp') return <ArticlePancasilaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articleKkaIfp') return <ArticleKkaIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-  if (currentView === 'articlePaiIfp') return <ArticlePaiIfp onBack={() => navigateTo('blog', '/jurnal-guru')} navigateTo={navigateTo} />;
-
-  if (currentView === 'guideIfp') return <GuideIFP locale={currentLocale} onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />;
-  if (currentView === 'guideKids') return <GuideKids onBack={() => navigateTo('home', '/')} navigateTo={navigateTo} />;
+  if (currentView === 'guideIfp') return withRouteSuspense(<GuideIFP locale={currentLocale} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
+  if (currentView === 'guideKids') return withRouteSuspense(<GuideKids locale={currentLocale} onBack={() => navigateTo('home', homePathForLocale)} navigateTo={navigateTo} onSwitchLocale={handleLocaleSwitch} />);
 
   if (currentView === 'gameDetail' && selectedGameId) {
     const normalizedSelectedId = selectedGameId.toLowerCase();
@@ -1695,28 +2019,46 @@ const App: React.FC = () => {
       generalGames.find(g => g.id.toLowerCase() === normalizedSelectedId) ||
       kidsGames.find(g => g.id.toLowerCase() === normalizedSelectedId);
     if (game) {
-      return <GameDetail locale={currentLocale} game={game} onBack={() => navigateTo('home', '/')} />;
+      return withRouteSuspense(
+        <GameDetail
+          locale={currentLocale}
+          game={game}
+          onBack={() => navigateTo('home', homePathForLocale)}
+          onSwitchLocale={handleLocaleSwitch}
+        />
+      );
     } else {
-      return <NotFound onBack={() => navigateTo('home', '/')} />;
+      return withRouteSuspense(
+        <NotFound
+          locale={currentLocale}
+          onBack={() => navigateTo('home', homePathForLocale)}
+          onSwitchLocale={handleLocaleSwitch}
+        />
+      );
     }
   }
-  if (currentView === 'notfound') return <NotFound onBack={() => navigateTo('home', '/')} />;
+  if (currentView === 'notfound') {
+    return withRouteSuspense(
+      <NotFound
+        locale={currentLocale}
+        onBack={() => navigateTo('home', homePathForLocale)}
+        onSwitchLocale={handleLocaleSwitch}
+      />
+    );
+  }
 
   const mainBg = gameMode === 'kids' ? 'bg-[#FFF8E1]' : 'bg-[#DDEBF8]';
   const sidebarBg = gameMode === 'kids' ? 'bg-[#FFE0B2]' : 'bg-[#CBE1F4]';
+  const tr = getTranslations(currentLocale);
+  const hasActiveFilter = Boolean(searchTerm.trim()) || activeCategory !== 'all';
 
   return (
     <>
       <HomeSEOManager locale={currentLocale} />
-      {/* 1. OVERLAY INTRO */}
-      <div className={`fixed inset-0 z-[100] ${mainBg} flex flex-col items-center justify-center transition-all duration-700 ${showIntro ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}`}>
-          <div className="text-3xl md:text-5xl font-black text-[#0C1A69] tracking-tighter">DENI RANOPTRI</div>
-          <p className="text-[#0C1A69]/70 font-bold tracking-[0.3em] text-xs mt-2 uppercase">Production</p>
-      </div>
 
-      {/* 2. APLIKASI UTAMA */}
+      {/* APLIKASI UTAMA (Instant FCP/LCP — blocking splash removed in PR03F-08/09) */}
       <div className={`h-[100dvh] overflow-hidden ${mainBg} w-full font-sans flex flex-col md:flex-row relative transition-colors duration-500`}>
-        <button onClick={toggleFullscreen} aria-label="Tampilkan Layar Penuh" style={{ position: 'fixed', bottom: '20px', left: '20px', zIndex: 99, width: '52px', height: '52px', borderRadius: '50%', backgroundColor: '#0C1A69', border: '2px solid white', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 15px rgba(0,0,0,0.3)' }}>
+        <button onClick={toggleFullscreen} aria-label={isFullscreen ? tr.sidebar.fullscreenExitAriaLabel : tr.sidebar.fullscreenEnterAriaLabel} style={{ position: 'fixed', bottom: '20px', left: '20px', zIndex: 99, width: '52px', height: '52px', borderRadius: '50%', backgroundColor: '#0C1A69', border: '2px solid white', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 15px rgba(0,0,0,0.3)' }}>
           <div style={{ width: '26px', height: '26px' }}>
             {isFullscreen ? (
               <svg fill="none" viewBox="0 0 24 24" stroke="white" strokeWidth={3}><path d="M9 9V4.5M9 9H4.5M9 9l-6-6M15 9h4.5M15 9V4.5M15 9l6-6M9 15v4.5M9 15H4.5M9 15l-6 6M15 15h4.5M15 15v4.5M15 15l6 6" /></svg>
@@ -1729,34 +2071,43 @@ const App: React.FC = () => {
         {/* SIDEBAR - HANYA TAMPIL DI DESKTOP/TABLET (hidden md:flex) */}
         <aside className={`w-full md:w-[280px] lg:w-[320px] md:fixed md:left-0 md:top-0 md:h-screen ${sidebarBg} p-4 lg:p-6 flex flex-col z-50 overflow-y-auto pb-20 shadow-xl`}>
           <header className="text-center md:text-left">
-            <h2 className="text-4xl lg:text-5xl font-black tracking-tighter text-[#0C1A69] relative inline-block">MANDAI<span className="absolute -bottom-1 left-0 w-full h-2 bg-[#81D4FA] rounded-full"></span></h2>
-            <p className="text-[10px] md:text-xs font-bold text-[#0C1A69]/70 mt-2 uppercase tracking-widest leading-tight">Media Anak Nusantara Digital Aktif Inspiratif</p>
-            <div className="w-full mt-4 border-b border-[#0C1A69]/20 pb-4"><ModeSwitcher gameMode={gameMode} setGameMode={setGameMode} playSound={playSound} /></div>
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tighter text-[#0C1A69] relative inline-block shrink-0">{tr.brand.name}<span className="absolute -bottom-1 left-0 w-full h-2 bg-[#81D4FA] rounded-full"></span></h2>
+              <LanguageSwitcher
+                currentLocale={currentLocale}
+                currentPath={routeState.normalizedPath}
+                onSelectLocale={handleLocaleSwitch}
+              />
+            </div>
+            <p className="text-[10px] md:text-xs font-bold text-[#0C1A69]/75 mt-2 uppercase tracking-widest leading-tight">{tr.brand.acronym}</p>
+            <p className="text-[11px] font-semibold text-[#0C1A69]/80 mt-0.5 leading-snug" data-testid="brand-tagline">{tr.brand.tagline}</p>
+            <div className="w-full mt-4 border-b border-[#0C1A69]/20 pb-4"><ModeSwitcher gameMode={gameMode} setGameMode={setGameMode} playSound={playSound} locale={currentLocale} /></div>
           </header>
 
           <div className="mt-4 hidden md:flex flex-col gap-4">
-            <SidebarImageWidget onClick={() => { playSound('pop'); setIsQRModalOpen(true); }} />
-            <a href="https://whatsapp.com/channel/0029Vb84szt65yDK88AA4X0h" target="_blank" rel="noopener noreferrer" aria-label="Gabung Saluran Whatsapp" className="block text-center w-full py-3 bg-[#25D366] text-white rounded-xl shadow-lg font-black uppercase text-xs hover:scale-105 transition-transform">GABUNG SALURAN</a>
-            <a href="/jurnal-guru" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('blog', '/jurnal-guru'); }} aria-label="Buka Halaman Jurnal Guru" className="block text-center w-full py-3 bg-gradient-to-r from-blue-100 to-white text-[#0C1A69] rounded-xl shadow-md border-2 border-[#0C1A69]/20 font-black uppercase text-xs hover:scale-105 transition-transform">JURNAL GURU</a>
+            <SidebarImageWidget onClick={() => { playSound('pop'); setIsQRModalOpen(true); }} locale={currentLocale} />
+            <a href="https://whatsapp.com/channel/0029Vb84szt65yDK88AA4X0h" target="_blank" rel="noopener noreferrer" aria-label={tr.sidebar.joinChannelAriaLabel} className="block text-center w-full py-3 bg-[#25D366] text-white rounded-xl shadow-lg font-black uppercase text-xs hover:scale-105 transition-transform">{tr.sidebar.joinChannel}</a>
+            <a href={buildLocalizedPath('journal', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo(currentLocale === 'en' ? 'blogEn' : 'blog', buildLocalizedPath('journal', currentLocale)); }} aria-label={tr.sidebar.teacherJournalAriaLabel} className="block text-center w-full py-3 bg-gradient-to-r from-blue-100 to-white text-[#0C1A69] rounded-xl shadow-md border-2 border-[#0C1A69]/20 font-black uppercase text-xs hover:scale-105 transition-transform">{tr.sidebar.teacherJournal}</a>
             
             <div className="mt-2 text-center md:text-left">
-              <button onClick={() => setIsProfileModalOpen(true)} aria-label="Lihat Profil Pengembang" className="block w-full text-left text-[#0C1A69] text-xs font-black cursor-pointer hover:underline uppercase bg-transparent border-none">Deni Ranoptri, M.Pd</button>
+              <button onClick={() => setIsProfileModalOpen(true)} aria-label={tr.sidebar.developerProfileAriaLabel} className="block w-full text-left text-[#0C1A69] text-xs font-black cursor-pointer hover:underline uppercase bg-transparent border-none">{tr.brand.creatorName}</button>
               <div className="flex gap-2 justify-center md:justify-start mt-2">
                 {socialLinks.map((s, idx) => (
-                  <a key={idx} href={s.url} target="_blank" rel="noopener noreferrer" aria-label={`Buka halaman ${s.name}`} className="p-2 rounded-lg bg-[#E3F2FD] hover:bg-white transition-colors shadow-sm"><img src={s.icon} alt="" className="w-4 h-4" /></a>
+                  <a key={idx} href={s.url} target="_blank" rel="noopener noreferrer" aria-label={interpolate(tr.sidebar.socialAriaLabel, { name: s.name })} className="p-2 rounded-lg bg-[#E3F2FD] hover:bg-white transition-colors shadow-sm"><img src={s.icon} alt="" width="16" height="16" loading="lazy" decoding="async" className="w-4 h-4" /></a>
                 ))}
               </div>
 
               {/* --- TAMBAHAN MENU WAJIB ADSENSE (DESKTOP SIDEBAR) --- */}
-              <nav className="mt-8 pt-4 border-t border-[#0C1A69]/10 flex flex-col gap-2 text-[10px] font-black text-[#0C1A69]/60 uppercase tracking-widest" aria-label="Menu Utama">
-                <a href="/game-edukasi-anak" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubKids', '/game-edukasi-anak'); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">Game Anak (PAUD/TK)</a>
-                <a href="/game-logika" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubLogic', '/game-logika'); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">Game Logika</a>
-                <a href="/game-edukasi-ifp" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubIfp', '/game-edukasi-ifp'); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">Game Edukasi IFP</a>
+              <nav className="mt-8 pt-4 border-t border-[#0C1A69]/10 flex flex-col gap-2 text-[10px] font-black text-[#0C1A69]/60 uppercase tracking-widest" aria-label={tr.sidebar.mainNavAriaLabel}>
+                <a href={buildLocalizedPath('hubKids', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubKids', buildLocalizedPath('hubKids', currentLocale)); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">{tr.nav.kidsHub}</a>
+                <a href={buildLocalizedPath('hubLogic', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubLogic', buildLocalizedPath('hubLogic', currentLocale)); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">{tr.nav.logicHub}</a>
+                <a href={buildLocalizedPath('hubIfp', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubIfp', buildLocalizedPath('hubIfp', currentLocale)); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">{tr.nav.ifpHub}</a>
                 <div className="h-2"></div>
-                <a href="/about" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('about', '/about'); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">Tentang Kami</a>
-                <a href="/privacy-policy" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('privacy', '/privacy-policy'); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">Kebijakan Privasi</a>
-                <a href="/contact" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('contact', '/contact'); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">Hubungi Kami</a>
+                <a href={buildLocalizedPath('about', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('about', buildLocalizedPath('about', currentLocale)); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">{tr.nav.about}</a>
+                <a href={buildLocalizedPath('privacy', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('privacy', buildLocalizedPath('privacy', currentLocale)); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">{tr.nav.privacy}</a>
+                <a href={buildLocalizedPath('contact', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('contact', buildLocalizedPath('contact', currentLocale)); }} className="hover:text-[#E45C63] transition-colors w-fit text-left">{tr.nav.contact}</a>
               </nav>
+              <p className="mt-4 text-[10px] font-semibold text-[#0C1A69]/50">{tr.brand.copyright}</p>
               {/* --------------------------------------------------- */}
 
             </div>
@@ -1767,13 +2118,13 @@ const App: React.FC = () => {
           <div className="p-4 md:p-8 max-w-[1600px] mx-auto">
             
             {/* TAMBAHAN SAPAAN WAKTU OTOMATIS */}
-            <SapaanWaktu />
+            <SapaanWaktu locale={currentLocale} />
             {/* ============================= */}
             
             <EduGameIntro lang={currentLocale as "id" | "en"} />
 
-            <label htmlFor="search-game" className="sr-only">Cari game edukasi</label>
-            <input id="search-game" type="text" placeholder="Cari game edukasi..." aria-label="Kolom Pencarian Game" className="w-full pl-6 pr-6 py-4 bg-white/60 backdrop-blur-md rounded-2xl text-[#0C1A69] font-bold shadow-sm mb-6 focus:ring-4 focus:ring-blue-200 outline-none" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} />
+            <label htmlFor="search-game" className="sr-only">{tr.search.srLabel}</label>
+            <input id="search-game" type="text" placeholder={tr.search.placeholder} aria-label={tr.search.ariaLabel} className="w-full pl-6 pr-6 py-4 bg-white/60 backdrop-blur-md rounded-2xl text-[#0C1A69] font-bold shadow-sm mb-6 focus:ring-4 focus:ring-blue-200 outline-none" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} />
             
             {/* TAMBAHAN BANNER TANTANGAN HARIAN */}
             <DailyChallenge
@@ -1787,81 +2138,187 @@ const App: React.FC = () => {
 
             <AdSenseDisplay />
 
-            <h2 className="sr-only">Jelajahi Game Berdasarkan Kategori</h2>
-            <div className="flex flex-wrap gap-2 mb-8">
+            <h2 className="sr-only">{tr.categories.srHeading}</h2>
+            <div className="flex flex-wrap gap-2 mb-6">
               {[
-  { id: 'all', label: 'Semua' },
-  { id: 'english', label: '🐝 Bahasa Inggris' },
-  { id: 'numeracy', label: '🔢 Numerasi' },
-  { id: 'literacy', label: '📚 Literasi' },
-  { id: 'ice-breaking', label: '🎯 Ice Breaking' },
-  { id: 'logic', label: '🧠 Logika' },
-  { id: 'religion', label: '🕌 Religion' },
-  { id: 'sport', label: '🏀 Sport' }
-].map((cat) => (
-                <button key={cat.id} aria-label={`Filter Kategori ${cat.label}`} onClick={() => setActiveCategory(cat.id)} className={`px-4 py-2 rounded-full text-xs font-black transition-all ${activeCategory === cat.id ? 'bg-[#0C1A69] text-white shadow-lg scale-105' : 'bg-white/50 text-[#0C1A69]/60 border border-white hover:bg-white'}`}>{cat.label}</button>
+                { id: 'all', label: tr.categories.all },
+                { id: 'english', label: tr.categories.english },
+                { id: 'numeracy', label: tr.categories.numeracy },
+                { id: 'literacy', label: tr.categories.literacy },
+                { id: 'ice-breaking', label: tr.categories.iceBreaking },
+                { id: 'logic', label: tr.categories.logic },
+                { id: 'religion', label: tr.categories.religion },
+                { id: 'sport', label: tr.categories.sport }
+              ].map((cat) => (
+                <button key={cat.id} aria-label={interpolate(tr.categories.filterAriaLabel, { label: cat.label })} onClick={() => setActiveCategory(cat.id)} className={`px-4 py-2 rounded-full text-xs font-black transition-all ${activeCategory === cat.id ? 'bg-[#0C1A69] text-white shadow-lg scale-105' : 'bg-white/50 text-[#0C1A69]/60 border border-white hover:bg-white'}`}>{cat.label}</button>
               ))}
             </div>
 
-            <h2 className="sr-only">Pilihan Game Edukasi</h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
-              {filteredGames.map((game) => (<article key={game.id} className="w-full aspect-[4/4.5]"><MenuCard config={game} onClick={() => handleCardClick(game.id)} /></article>))}
-            </div>
+            {hasActiveFilter && (
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-6 px-1" role="status" aria-live="polite" data-testid="search-results-status">
+                <p className="text-xs md:text-sm font-bold text-[#0C1A69]/80">
+                  {pluralizeCount(currentLocale, filteredGames.length, 'search.resultsCountOne', 'search.resultsCountMany')}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearchTerm('');
+                    setActiveCategory('all');
+                  }}
+                  className="text-xs font-black uppercase tracking-wider text-[#0C1A69] bg-white/80 hover:bg-white px-3 py-1.5 rounded-lg border border-[#0C1A69]/15 transition-colors"
+                >
+                  {tr.search.resetFilters}
+                </button>
+              </div>
+            )}
+
+            <h2 className="sr-only">{tr.catalog.srGamesHeading}</h2>
+            {gameMode === 'kids' && activeCategory === 'all' && !searchTerm.trim() ? (() => {
+              const kidsById = new Map(kidsGames.map(g => [g.id, g]));
+              const waterRescueGames = WATER_RESCUE_JUNIOR_IDS.map(id => kidsById.get(id)).filter((g): g is GameConfigWithTags => Boolean(g));
+              const chickenRacingGames = CHICKEN_RACING_JUNIOR_IDS.map(id => kidsById.get(id)).filter((g): g is GameConfigWithTags => Boolean(g));
+              const groupedIds = new Set([...WATER_RESCUE_JUNIOR_IDS, ...CHICKEN_RACING_JUNIOR_IDS]);
+              const otherJuniorGames = kidsGames.filter(g => !groupedIds.has(g.id));
+
+              const juniorShelves = [
+                {
+                  id: 'water-rescue',
+                  badge: tr.catalog.juniorShelves.waterRescue.badge,
+                  title: tr.catalog.juniorShelves.waterRescue.title,
+                  desc: tr.catalog.juniorShelves.waterRescue.description,
+                  accent: 'border-sky-200 bg-sky-50/75 text-sky-900',
+                  games: waterRescueGames,
+                },
+                {
+                  id: 'chicken-racing',
+                  badge: tr.catalog.juniorShelves.chickenRacing.badge,
+                  title: tr.catalog.juniorShelves.chickenRacing.title,
+                  desc: tr.catalog.juniorShelves.chickenRacing.description,
+                  accent: 'border-amber-200 bg-amber-50/75 text-amber-900',
+                  games: chickenRacingGames,
+                },
+                {
+                  id: 'other-junior',
+                  badge: tr.catalog.juniorShelves.otherJunior.badge,
+                  title: tr.catalog.juniorShelves.otherJunior.title,
+                  desc: tr.catalog.juniorShelves.otherJunior.description,
+                  accent: 'border-orange-200/80 bg-white/65 text-[#0C1A69]',
+                  games: otherJuniorGames,
+                },
+              ];
+
+              return (
+                <div className="flex flex-col gap-8">
+                  {juniorShelves.map((shelf) => (
+                    <section key={shelf.id} aria-labelledby={`shelf-${shelf.id}`} className="flex flex-col gap-4">
+                      <div className={`rounded-2xl border-2 px-4 py-3 md:px-5 md:py-4 shadow-xs ${shelf.accent}`}>
+                        <span className="inline-block text-[10px] md:text-xs font-black uppercase tracking-widest opacity-80">
+                          {shelf.badge}
+                        </span>
+                        <h3 id={`shelf-${shelf.id}`} className="text-base md:text-lg font-black leading-snug mt-0.5">
+                          {shelf.title}
+                        </h3>
+                        <p className="text-xs md:text-sm font-semibold opacity-80 mt-0.5">
+                          {shelf.desc}
+                        </p>
+                      </div>
+                      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+                        {shelf.games.map((game, gIdx) => (
+                          <article key={game.id} className="w-full aspect-[4/4.5]">
+                            <MenuCard config={game} locale={currentLocale} priority={shelf.id === 'water-rescue' && gIdx < 4} onClick={() => handleCardClick(game.id)} />
+                          </article>
+                        ))}
+                      </div>
+                    </section>
+                  ))}
+                </div>
+              );
+            })() : filteredGames.length === 0 ? (
+              <div
+                data-testid="empty-search-state"
+                className="bg-white/80 backdrop-blur-md rounded-3xl p-8 md:p-10 text-center border-2 border-white shadow-sm flex flex-col items-center gap-3"
+              >
+                <span className="text-4xl" aria-hidden="true">🔍</span>
+                <h3 className="text-lg md:text-xl font-black text-[#0C1A69]">{tr.search.emptyTitle}</h3>
+                <p className="text-sm font-semibold text-[#0C1A69]/70 max-w-md">{tr.search.emptyDescription}</p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearchTerm('');
+                    setActiveCategory('all');
+                  }}
+                  className="mt-2 px-6 py-2.5 rounded-xl bg-[#0C1A69] text-white text-xs font-black uppercase tracking-wider hover:bg-blue-800 transition-colors shadow-sm"
+                >
+                  {tr.search.resetFilters}
+                </button>
+              </div>
+            ) : (
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+                {filteredGames.map((game, idx) => (<article key={game.id} className="w-full aspect-[4/4.5]"><MenuCard config={game} locale={currentLocale} priority={idx < 4} onClick={() => handleCardClick(game.id)} /></article>))}
+              </div>
+            )}
 
             <EduGameSEOContent navigateTo={navigateTo} lang={currentLocale as "id" | "en"} />
 
             <div className="flex flex-col gap-16 mt-16 pb-12">
-              <StatistikDewa />
-              <div className="border-t border-[#0C1A69]/10 pt-16"><CommunityHub /></div>
+              <Suspense fallback={<div className="h-[180px] w-full animate-pulse bg-white/50 rounded-3xl" />}>
+                <StatistikDewa locale={currentLocale} />
+              </Suspense>
+              <div className="border-t border-[#0C1A69]/10 pt-16">
+                <Suspense fallback={<div className="h-[260px] w-full animate-pulse bg-white/50 rounded-3xl" />}>
+                  <CommunityHub locale={currentLocale} />
+                </Suspense>
+              </div>
               
               {/* LAZY LOAD DENGAN KUNCIAN TINGGI */}
               <div className="border-t border-[#0C1A69]/10 pt-16 min-h-[400px]">
-                <Suspense fallback={<div className="h-[400px] w-full animate-pulse bg-white/50 rounded-3xl flex items-center justify-center"><span className="text-[#0C1A69]/50 font-bold uppercase tracking-widest">Memuat Galeri...</span></div>}>
-                  <GaleriAksi />
+                <Suspense fallback={<div className="h-[400px] w-full animate-pulse bg-white/50 rounded-3xl flex items-center justify-center"><span className="text-[#0C1A69]/50 font-bold uppercase tracking-widest">{tr.sidebar.galleryLoading}</span></div>}>
+                  <GaleriAksi locale={currentLocale} />
                 </Suspense>
               </div>
             </div>
 
             {/* TAMPILAN MOBILE (HP) */}
             <div className="md:hidden w-full mt-4 flex flex-col items-center gap-5 pb-8 pt-8 border-t-2 border-[#0C1A69]/10">
-              <SidebarImageWidget onClick={() => { playSound('pop'); setIsQRModalOpen(true); }} />
+              <SidebarImageWidget onClick={() => { playSound('pop'); setIsQRModalOpen(true); }} locale={currentLocale} />
               
-              <a href="https://whatsapp.com/channel/0029Vb84szt65yDK88AA4X0h" target="_blank" rel="noopener noreferrer" aria-label="Gabung Saluran Whatsapp" className="block text-center w-full py-3.5 bg-[#25D366] text-white rounded-xl shadow-lg font-black uppercase text-xs hover:scale-105 transition-transform tracking-wider">
-                GABUNG SALURAN
+              <a href="https://whatsapp.com/channel/0029Vb84szt65yDK88AA4X0h" target="_blank" rel="noopener noreferrer" aria-label={tr.sidebar.joinChannelAriaLabel} className="block text-center w-full py-3.5 bg-[#25D366] text-white rounded-xl shadow-lg font-black uppercase text-xs hover:scale-105 transition-transform tracking-wider">
+                {tr.sidebar.joinChannel}
               </a>
               
-              <a href="/jurnal-guru" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('blog', '/jurnal-guru'); }} aria-label="Buka Halaman Jurnal Guru" className="block text-center w-full py-3.5 bg-white text-[#0C1A69] rounded-xl shadow-md border-2 border-[#0C1A69]/20 font-black uppercase text-xs hover:scale-105 transition-transform tracking-wider">
-                JURNAL GURU
+              <a href={buildLocalizedPath('journal', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo(currentLocale === 'en' ? 'blogEn' : 'blog', buildLocalizedPath('journal', currentLocale)); }} aria-label={tr.sidebar.teacherJournalAriaLabel} className="block text-center w-full py-3.5 bg-white text-[#0C1A69] rounded-xl shadow-md border-2 border-[#0C1A69]/20 font-black uppercase text-xs hover:scale-105 transition-transform tracking-wider">
+                {tr.sidebar.teacherJournal}
               </a>
               
               <div className="mt-4 flex flex-col items-center text-center w-full">
-                <p className="text-[10px] text-[#0C1A69]/60 font-bold uppercase tracking-widest mb-1">DEVELOPER</p>
-                <button onClick={() => setIsProfileModalOpen(true)} aria-label="Lihat Profil Pengembang" className="block text-[#0C1A69] text-sm font-black cursor-pointer hover:underline uppercase bg-transparent border-none mb-4">
-                  Deni Ranoptri, M.Pd
+                <p className="text-[10px] text-[#0C1A69]/60 font-bold uppercase tracking-widest mb-1">{tr.sidebar.developerLabel}</p>
+                <button onClick={() => setIsProfileModalOpen(true)} aria-label={tr.sidebar.developerProfileAriaLabel} className="block text-[#0C1A69] text-sm font-black cursor-pointer hover:underline uppercase bg-transparent border-none mb-4">
+                  {tr.brand.creatorName}
                 </button>
                 <div className="flex gap-4 justify-center w-full">
                   {socialLinks.map((s, idx) => (
-                    <a key={idx} href={s.url} target="_blank" rel="noopener noreferrer" aria-label={`Buka halaman ${s.name}`} className="p-3 rounded-xl bg-white/60 border border-[#0C1A69]/10 hover:bg-white transition-colors shadow-sm">
-                      <img src={s.icon} alt="" className="w-6 h-6" />
+                    <a key={idx} href={s.url} target="_blank" rel="noopener noreferrer" aria-label={interpolate(tr.sidebar.socialAriaLabel, { name: s.name })} className="p-3 rounded-xl bg-white/60 border border-[#0C1A69]/10 hover:bg-white transition-colors shadow-sm">
+                      <img src={s.icon} alt="" width="24" height="24" loading="lazy" decoding="async" className="w-6 h-6" />
                     </a>
                   ))}
                 </div>
 
                 {/* --- TAMBAHAN MENU WAJIB ADSENSE (MOBILE FOOTER) --- */}
-                <nav className="mt-8 pt-6 border-t border-[#0C1A69]/10 flex flex-wrap justify-center gap-3 text-[10px] font-black text-[#0C1A69]/60 uppercase tracking-widest w-full" aria-label="Kategori Game">
-                  <a href="/game-edukasi-anak" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubKids', '/game-edukasi-anak'); }} className="hover:text-[#E45C63] transition-colors">Anak (PAUD)</a>
+                <nav className="mt-8 pt-6 border-t border-[#0C1A69]/10 flex flex-wrap justify-center gap-3 text-[10px] font-black text-[#0C1A69]/60 uppercase tracking-widest w-full" aria-label={tr.sidebar.mobileCategoriesAriaLabel}>
+                  <a href={buildLocalizedPath('hubKids', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubKids', buildLocalizedPath('hubKids', currentLocale)); }} className="hover:text-[#E45C63] transition-colors">{tr.nav.kidsHubShort}</a>
                   <span className="text-[#0C1A69]/30" aria-hidden="true">|</span>
-                  <a href="/game-logika" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubLogic', '/game-logika'); }} className="hover:text-[#E45C63] transition-colors">Logika</a>
+                  <a href={buildLocalizedPath('hubLogic', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubLogic', buildLocalizedPath('hubLogic', currentLocale)); }} className="hover:text-[#E45C63] transition-colors">{tr.nav.logicHubShort}</a>
                   <span className="text-[#0C1A69]/30" aria-hidden="true">|</span>
-                  <a href="/game-edukasi-ifp" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubIfp', '/game-edukasi-ifp'); }} className="hover:text-[#E45C63] transition-colors">Game Edukasi IFP</a>
+                  <a href={buildLocalizedPath('hubIfp', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('hubIfp', buildLocalizedPath('hubIfp', currentLocale)); }} className="hover:text-[#E45C63] transition-colors">{tr.nav.ifpHub}</a>
                 </nav>
-                <nav className="mt-4 flex flex-wrap justify-center gap-3 text-[10px] font-black text-[#0C1A69]/60 uppercase tracking-widest w-full" aria-label="Menu Tambahan Mobile">
-                  <a href="/about" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('about', '/about'); }} className="hover:text-[#E45C63] transition-colors">Tentang</a>
+                <nav className="mt-4 flex flex-wrap justify-center gap-3 text-[10px] font-black text-[#0C1A69]/60 uppercase tracking-widest w-full" aria-label={tr.sidebar.mobileMoreAriaLabel}>
+                  <a href={buildLocalizedPath('about', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('about', buildLocalizedPath('about', currentLocale)); }} className="hover:text-[#E45C63] transition-colors">{tr.nav.aboutShort}</a>
                   <span className="text-[#0C1A69]/30" aria-hidden="true">|</span>
-                  <a href="/privacy-policy" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('privacy', '/privacy-policy'); }} className="hover:text-[#E45C63] transition-colors">Privasi</a>
+                  <a href={buildLocalizedPath('privacy', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('privacy', buildLocalizedPath('privacy', currentLocale)); }} className="hover:text-[#E45C63] transition-colors">{tr.nav.privacyShort}</a>
                   <span className="text-[#0C1A69]/30" aria-hidden="true">|</span>
-                  <a href="/contact" onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('contact', '/contact'); }} className="hover:text-[#E45C63] transition-colors">Kontak</a>
+                  <a href={buildLocalizedPath('contact', currentLocale)} onClick={(e) => { e.preventDefault(); playSound('pop'); navigateTo('contact', buildLocalizedPath('contact', currentLocale)); }} className="hover:text-[#E45C63] transition-colors">{tr.nav.contactShort}</a>
                 </nav>
+                <p className="mt-4 text-[10px] font-semibold text-[#0C1A69]/50">{tr.brand.copyright}</p>
                 {/* ------------------------------------------------- */}
 
               </div>
@@ -1871,8 +2328,12 @@ const App: React.FC = () => {
           </div>
         </main>
 
-        <ProfileModal isOpen={isProfileModalOpen} onClose={() => setIsProfileModalOpen(false)} />
-        <QRCodeModal isOpen={isQRModalOpen} onClose={() => setIsQRModalOpen(false)} />
+        {isProfileModalOpen && (
+          <Suspense fallback={null}>
+            <ProfileModal isOpen={isProfileModalOpen} onClose={() => setIsProfileModalOpen(false)} locale={currentLocale} />
+          </Suspense>
+        )}
+        <QRCodeModal isOpen={isQRModalOpen} onClose={() => setIsQRModalOpen(false)} locale={currentLocale} />
       </div>
     </>
   );

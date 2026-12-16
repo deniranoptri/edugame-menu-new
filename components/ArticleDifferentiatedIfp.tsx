@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleDifferentiatedIfp: React.FC<ArticleDifferentiatedIfpProps> = ({ onB
           "description": "Panduan lengkap pembelajaran berdiferensiasi menggunakan IFP. Pelajari strategi diferensiasi konten, proses, dan produk melalui media layar interaktif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -247,6 +252,28 @@ const ArticleDifferentiatedIfp: React.FC<ArticleDifferentiatedIfpProps> = ({ onB
                   Keberhasilan <strong>pembelajaran berdiferensiasi menggunakan IFP</strong> sangat bergantung pada kesadaran guru bahwa teknologi adalah fasilitator, bukan guru itu sendiri. IFP menyajikan fleksibilitas visual, kemampuan memecah layar, dan menu pilihan yang membuat diferensiasi konten, proses, dan produk tidak lagi menjadi beban administrasi yang berat. Ketika setiap anak—terlepas dari kesiapan dan profil belajarnya—merasa terfasilitasi untuk menyentuh, bergeser, dan membuktikan pemahaman mereka di layar yang sama, di situlah keadilan pendidikan yang sesungguhnya terjadi.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/tarik-tambang",
+                      "title": "TARIK TAMBANG",
+                      "description": "Sesuaikan jenjang SD–SMP dan topik soal lintas mapel sesuai kesiapan kelompok."
+                    },
+                    {
+                      "href": "/game/wonder-math-arena",
+                      "title": "Wonder Math Arena",
+                      "description": "Sediakan pilihan 17 topik numerasi bertingkat untuk diferensiasi kelas."
+                    },
+                    {
+                      "href": "/game/chicken-race-junior",
+                      "title": "CHICKEN RACE JUNIOR",
+                      "description": "Dukung diferensiasi anak usia dini lewat pilihan zona huruf, angka, dan buah."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

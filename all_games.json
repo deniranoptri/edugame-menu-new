@@ -5,15 +5,21 @@
     "subtitle": "Matriks & Tantangan Numerasi",
     "bgColor": "linear-gradient(135deg, #4F46E5 0%, #7C3AED 50%, #2563EB 100%)",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Maskot_Robot_Numeriq.png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot_Robot_Numeriq.png",
     "url": "https://numeriqmath.papaninteraktif.com/",
     "description": "Asah ketangkasan numerasi, logika operasi hitung, dan penalaran matematika interaktif bersama Robot Numeriq. Cocok untuk tantangan berhitung siswa SD dan SMP.",
     "subject": "Matematika / Numerasi",
     "audience": "SD, SMP",
     "educationLevel": "general",
     "learningFocus": "Operasi aritmetika, penalaran numerasi, logika matriks angka, dan pemecahan masalah matematika",
-    "tags": ["🔢 Numerasi", "🧠 Logika"],
-    "categoryKeys": ["numeracy", "logic"],
+    "tags": [
+      "🔢 Numerasi",
+      "🧠 Logika"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "logic"
+    ],
     "en": {
       "title": "NUMERIQ Math",
       "subtitle": "Interactive Math & Numeracy Challenge",
@@ -21,7 +27,19 @@
       "subject": "Mathematics",
       "audience": "Primary & Middle School",
       "learningFocus": "Arithmetic fluency, numeracy reasoning, and structured problem solving"
-    }
+    },
+    "howToPlay": [
+      "Pilih tingkat kesulitan tantangan numerasi yang diinginkan.",
+      "Amati matriks angka dan soal operasi hitung pada papan interaktif.",
+      "Hitung dengan teliti dan pilih solusi angka yang paling tepat.",
+      "Selesaikan setiap ronde untuk mengumpulkan skor dan naik level."
+    ],
+    "educationalBenefits": [
+      "Memperkuat penguasaan konsep aritmetika dan operasi hitung matematika.",
+      "Melatih kecepatan berhitung mental dan ketangkasan penalaran numerasi.",
+      "Meningkatkan konsentrasi, ketelitian, dan pemecahan masalah terstruktur.",
+      "Membangun rasa percaya diri siswa SD & SMP dalam menyelesaikan soal matematika."
+    ]
   },
   {
     "id": "kata-gol",
@@ -29,7 +47,7 @@
     "subtitle": "Susun Kalimat, Cetak Gol!",
     "bgColor": "linear-gradient(135deg, #0B4A38 0%, #126B4E 50%, #0F5132 100%)",
     "isNew": true,
-    "image": "https://game-bahasa-indonesia.papaninteraktif.com/assets/logo_kata-Ddq1D1lp.png",
+    "image": "https://game-bahasa-indonesia.papaninteraktif.com/assets/logo_kata.png",
     "url": "https://game-bahasa-indonesia.papaninteraktif.com/",
     "description": "Susun kalimat, cetak gol! Game edukasi Bahasa Indonesia interaktif bertema sepak bola untuk SD, SMP, dan SMA. Kuasai struktur kalimat SPOK dan cetak skor bersama tim dalam mode Solo, Duel, Trio, dan Squad.",
     "seoTitle": "KATA GOL! — Game Menyusun Kalimat Bahasa Indonesia",
@@ -38,8 +56,16 @@
     "audience": "SD 1–6, SMP 7–9, SMA 10–12",
     "educationLevel": "general",
     "learningFocus": "Menyusun kalimat Bahasa Indonesia yang benar, struktur SPOK, pengayaan kosakata, dan ketangkasan berbahasa melalui simulasi sepak bola interaktif.",
-    "tags": ["📚 Literasi", "🧠 Logika", "🏀 Sport"],
-    "categoryKeys": ["literacy", "logic", "sport"],
+    "tags": [
+      "📚 Literasi",
+      "🧠 Logika",
+      "🏀 Sport"
+    ],
+    "categoryKeys": [
+      "literacy",
+      "logic",
+      "sport"
+    ],
     "hashtags": [
       "#PapanInteraktif",
       "#KataGol",
@@ -57,7 +83,21 @@
       "subject": "Indonesian Language & Literacy",
       "audience": "Elementary, Middle & High School",
       "learningFocus": "Sentence structure (SPOK), vocabulary enrichment, syntax accuracy, and rapid language processing through soccer gamification."
-    }
+    },
+    "howToPlay": [
+      "Pilih mode permainan: Solo, Duel, Trio, atau Squad sesuai jumlah pemain di kelas.",
+      "Amati kartu kata acak yang muncul di layar lapangan sepak bola.",
+      "Susun kata-kata acak menjadi struktur kalimat Bahasa Indonesia yang gramatikal dan padu (SPOK).",
+      "Setiap susunan kalimat yang benar akan menghasilkan tendangan ke gawang dan mencetak gol!",
+      "Kumpulkan skor tertinggi dan raih trofi juara sepak bola literasi kelas."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan pemahaman tata bahasa dan struktur kalimat bahasa Indonesia baku (Subjek-Predikat-Objek-Keterangan).",
+      "Memperkaya perbendaharaan kosakata dan pemahaman sintaksis secara kontekstual.",
+      "Melatih kecepatan berpikir, ketelitian verbal, dan keterampilan pemecahan masalah berbasis bahasa.",
+      "Membangun sportivitas, kolaborasi kelompok, dan keterlibatan aktif dalam pembelajaran di layar sentuh interaktif (IFP).",
+      "Menjadikan pelajaran literasi dan bahasa Indonesia lebih dinamis, seru, dan menyenangkan melalui gamifikasi olahraga."
+    ]
   },
   {
     "id": "ketapel-sakti",
@@ -72,8 +112,18 @@
     "audience": "SD, SMP, SMA",
     "educationLevel": "general",
     "learningFocus": "Literasi, numerasi, logika penalaran, latihan akademik, dan persiapan Tes Kemampuan Akademik (TKA)",
-    "tags": ["🎯 Ice Breaking", "🧠 Logika", "🔢 Numerasi", "📚 Literasi"],
-    "categoryKeys": ["literacy", "numeracy", "logic", "ice-breaking"],
+    "tags": [
+      "🎯 Ice Breaking",
+      "🧠 Logika",
+      "🔢 Numerasi",
+      "📚 Literasi"
+    ],
+    "categoryKeys": [
+      "literacy",
+      "numeracy",
+      "logic",
+      "ice-breaking"
+    ],
     "en": {
       "title": "KETAPEL SAKTI",
       "subtitle": "Aim Your Answer, Conquer the Challenge!",
@@ -81,7 +131,22 @@
       "subject": "Literacy, Numeracy, Logic",
       "audience": "Primary, Middle, and High School",
       "learningFocus": "Literacy comprehension, numerical reasoning, logical analysis, academic practice, and TKA question fluency"
-    }
+    },
+    "howToPlay": [
+      "Pilih jenjang, mata pelajaran, dan mode permainan yang tersedia.",
+      "Baca dan pahami pertanyaan dengan cermat.",
+      "Tentukan keranjang jawaban yang benar.",
+      "Tarik dan arahkan ketapel virtual ke sasaran.",
+      "Lepaskan tembakan dan kumpulkan skor tertinggi!"
+    ],
+    "educationalBenefits": [
+      "Literasi: melatih pemahaman bacaan, pemahaman informasi, dan ketelitian dalam menentukan jawaban.",
+      "Numerasi: mendukung latihan memahami angka, perhitungan, dan penalaran matematis sesuai materi yang tersedia.",
+      "Logika: melatih pemikiran runtut, analisis pilihan jawaban, dan pengambilan keputusan.",
+      "Latihan akademik: menyediakan pengalaman latihan yang interaktif bagi siswa SD, SMP, dan SMA.",
+      "Persiapan Tes Kemampuan Akademik (TKA): mendukung latihan dan pembiasaan menghadapi soal akademik yang relevan, sesuai konten yang tersedia dalam game.",
+      "Pembelajaran kolaboratif: mode Solo, Duel, dan Trio dapat dimanfaatkan untuk aktivitas mandiri maupun kelompok."
+    ]
   },
   {
     "id": "wonder-math-arena",
@@ -115,8 +180,16 @@
       "Mengenalkan kekayaan geografi dan budaya nusantara melalui penyingkapan petunjuk destinasi wisata Indonesia di setiap babak.",
       "Panduan Guru IFP: Manfaatkan mode DUEL atau SQUAD pada layar sentuh interaktif (IFP) sebagai ice breaking dan asesmen formatif interaktif tanpa hambatan multi-touch."
     ],
-    "tags": ["🔢 Numerasi", "🧠 Logika", "⚡ Ice Breaking"],
-    "categoryKeys": ["numeracy", "logic", "ice-breaking"],
+    "tags": [
+      "🔢 Numerasi",
+      "🧠 Logika",
+      "⚡ Ice Breaking"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "logic",
+      "ice-breaking"
+    ],
     "hashtags": [
       "#PapanInteraktif",
       "#WonderMathArena",
@@ -164,8 +237,16 @@
     "audience": "SD, SMP, SMA",
     "educationLevel": "general",
     "learningFocus": "Memperkaya kosakata Bahasa Inggris, melatih kemampuan mengeja, dan memahami makna kata.",
-    "tags": ["🐝 Bahasa Inggris", "📚 Literasi", "🎯 Ice Breaking"],
-    "categoryKeys": ["english", "literacy", "ice-breaking"],
+    "tags": [
+      "🐝 Bahasa Inggris",
+      "📚 Literasi",
+      "🎯 Ice Breaking"
+    ],
+    "categoryKeys": [
+      "english",
+      "literacy",
+      "ice-breaking"
+    ],
     "en": {
       "title": "BEE ENGLISH ARENA",
       "subtitle": "Interactive English Word Challenge for SD, SMP & SMA",
@@ -173,7 +254,19 @@
       "subject": "English Language",
       "audience": "Elementary, Middle, and High School",
       "learningFocus": "English vocabulary enrichment, spelling accuracy, and word comprehension."
-    }
+    },
+    "howToPlay": [
+      "Pilih jenjang SD, SMP, atau SMA.",
+      "Pilih mode Solo, Duel, Trio, atau Squad.",
+      "Pilih durasi permainan.",
+      "Susun huruf menjadi kata Bahasa Inggris.",
+      "Jawab tantangan dan kumpulkan poin."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan keterlibatan belajar, ketelitian, dan kerja sama siswa.",
+      "Memperkaya kosakata Bahasa Inggris, melatih kemampuan mengeja, dan memahami makna kata.",
+      "Mendukung pembelajaran interaktif mandiri dan kelompok melalui mode Solo, Duel, Trio, dan Squad."
+    ]
   },
   {
     "id": "sciencelink",
@@ -181,7 +274,7 @@
     "subtitle": "Hubungkan. Pikirkan. Pecahkan.",
     "bgColor": "#3B82F6",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGqPeG33pZdH1f3z1vSv9MC5lNhiqmO1QuhCWRMEcCxmhVwDq0OkjVBXH0vVJtHDPLZtADD_hc3DiBvEyU5VAEe72mhxhp-ZPxnTfHFvXoh0DNx4WUfX2mHrm8yaEe-SPRxnrnNALjhxDed8__Xb34zDX0asS-Cxc_qCO5IH4zpzblU35E18KJ67tymE0/s320/ChatGPT_Image_3_Sep_2026__18.46.21-removebg-preview%20(1).png",
-    "url": "http://sciencelink-game.papaninteraktif.com/",
+    "url": "https://sciencelink-game.papaninteraktif.com/",
     "description": "Game edukasi IPA interaktif berbasis puzzle yang melatih pemahaman konsep sains dan logika penalaran.",
     "subject": "IPA",
     "audience": "SD, SMP",
@@ -194,7 +287,17 @@
       "subject": "Science",
       "audience": "SD, SMP",
       "learningFocus": "Science concept understanding and reasoning skills"
-    }
+    },
+    "howToPlay": [
+      "Amati kepingan puzzle sains yang tersedia.",
+      "Hubungkan konsep yang memiliki keterkaitan.",
+      "Pecahkan teka-teki logika untuk menyelesaikan level."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan daya nalar logika analitis.",
+      "Memperkuat pemahaman konsep dasar sains.",
+      "Melatih kemampuan literasi dan memecahkan masalah."
+    ]
   },
   {
     "id": "banua-fruit-blast",
@@ -216,7 +319,19 @@
       "subject": "Mathematics",
       "audience": "Primary & Middle School",
       "learningFocus": "Rapid arithmetic and hand-eye coordination"
-    }
+    },
+    "howToPlay": [
+      "Perhatikan soal matematika yang muncul di layar utama.",
+      "Tunggu buah-buahan melayang yang membawa berbagai pilihan angka.",
+      "Ayunkan tangan untuk mengiris buah yang membawa jawaban yang benar.",
+      "Hindari mengiris bom atau buah dengan jawaban yang salah.",
+      "Kumpulkan skor tertinggi sebelum batas waktu berakhir."
+    ],
+    "educationalBenefits": [
+      "Melatih kemampuan berhitung cepat (aritmatika dasar).",
+      "Meningkatkan koordinasi mata dan motorik tangan.",
+      "Melatih fokus dan konsentrasi di bawah tekanan waktu."
+    ]
   },
   {
     "id": "si-pemanah",
@@ -229,7 +344,18 @@
     "subject": "Matematika",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Ketangkasan operasi hitung matematika"
+    "learningFocus": "Ketangkasan operasi hitung matematika",
+    "howToPlay": [
+      "Lihat target angka atau soal matematika yang diberikan.",
+      "Arahkan busur panah ke jawaban yang paling tepat.",
+      "Tarik dan lepaskan anak panah untuk menembak target.",
+      "Lanjutkan ke level berikutnya dengan tingkat kesulitan yang meningkat."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan kecepatan dan ketepatan menghitung.",
+      "Melatih fokus visual dan akurasi.",
+      "Membangun pemahaman konsep angka secara interaktif."
+    ]
   },
   {
     "id": "rimba-pedia",
@@ -242,7 +368,18 @@
     "subject": "Ilmu Pengetahuan Alam (IPA)",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Pengenalan hewan dan kemampuan literasi dasar"
+    "learningFocus": "Pengenalan hewan dan kemampuan literasi dasar",
+    "howToPlay": [
+      "Jelajahi peta virtual hutan Nusantara.",
+      "Cari dan temukan berbagai hewan langka yang bersembunyi.",
+      "Pilih hewan yang ditemukan untuk membaca ensiklopedia informasinya.",
+      "Jawab pertanyaan singkat terkait hewan tersebut untuk mendapatkan poin."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan literasi membaca melalui informasi ensiklopedia.",
+      "Menambah wawasan tentang keanekaragaman hayati Indonesia.",
+      "Melatih ketelitian visual dalam mencari objek."
+    ]
   },
   {
     "id": "celestial-weaver",
@@ -256,7 +393,18 @@
     "subject": "Pendidikan Agama Islam",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Menyusun dan menghafal ayat Al-Qur'an"
+    "learningFocus": "Menyusun dan menghafal ayat Al-Qur'an",
+    "howToPlay": [
+      "Pilih tantangan menenun dari motif tradisional yang tersedia.",
+      "Perhatikan pola warna dan bentuk pada panduan.",
+      "Tarik benang virtual dan ikuti pola yang sesuai.",
+      "Selesaikan tenunan hingga membentuk kain tradisional yang utuh."
+    ],
+    "educationalBenefits": [
+      "Melatih pengenalan pola dan logika algoritmik dasar.",
+      "Menumbuhkan apresiasi terhadap seni budaya tradisional.",
+      "Meningkatkan ketelitian dan motorik halus."
+    ]
   },
   {
     "id": "tanzib",
@@ -270,7 +418,18 @@
     "subject": "Pendidikan Agama Islam",
     "audience": "SD, SMP, SMA",
     "educationLevel": "paud",
-    "learningFocus": "Logika dan pengetahuan dasar agama Islam"
+    "learningFocus": "Logika dan pengetahuan dasar agama Islam",
+    "howToPlay": [
+      "Pilih tingkat kesulitan kuis seputar sejarah Islam.",
+      "Baca pertanyaan yang ditampilkan di layar.",
+      "Pilih jawaban yang paling tepat dari opsi yang tersedia.",
+      "Pelajari penjelasan sejarah setelah menjawab pertanyaan."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan wawasan literasi sejarah kebudayaan Islam.",
+      "Melatih kemampuan membaca dan pemahaman teks.",
+      "Membangun karakter dan nilai moral dari tokoh sejarah."
+    ]
   },
   {
     "id": "puzzle",
@@ -285,13 +444,24 @@
     "educationLevel": "general",
     "learningFocus": "Pemecahan masalah, pengenalan pola, dan ketelitian",
     "en": {
-      "title": "Sliding Puzzle",
-      "subtitle": "Logic Challenge",
-      "description": "A classic sliding picture puzzle reimagined for large touch screens. Slide the tiles to recreate the hidden image.",
+      "title": "Image Jigsaw Puzzle",
+      "subtitle": "Upload Your Photo",
+      "description": "Arrange scattered jigsaw puzzle pieces into a complete image. You can also upload your own photos or classroom materials to turn them into an interactive jigsaw puzzle!",
       "subject": "General",
-      "audience": "Primary School",
-      "learningFocus": "Spatial reasoning and problem solving"
-    }
+      "audience": "Elementary, Middle & High School",
+      "learningFocus": "Problem solving, pattern recognition, and attention to detail"
+    },
+    "howToPlay": [
+      "Perhatikan gambar utuh sebelum diacak.",
+      "Pilih kepingan puzzle yang berserakan.",
+      "Tarik dan letakkan kepingan ke tempat yang tepat di kanvas.",
+      "Susun hingga gambar Nusantara kembali utuh."
+    ],
+    "educationalBenefits": [
+      "Melatih kemampuan logika spasial dan visual.",
+      "Meningkatkan memori jangka pendek anak.",
+      "Mengenalkan keragaman budaya Nusantara secara visual."
+    ]
   },
   {
     "id": "martabak-pecahan",
@@ -305,7 +475,18 @@
     "subject": "Matematika",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Pemahaman konsep dasar pecahan matematika"
+    "learningFocus": "Pemahaman konsep dasar pecahan matematika",
+    "howToPlay": [
+      "Terima pesanan pelanggan yang meminta porsi martabak tertentu.",
+      "Pilih alat pemotong untuk membagi martabak sesuai nilai pecahan.",
+      "Seret potongan martabak yang bernilai benar ke dalam kotak pesanan.",
+      "Selesaikan pesanan sebelum pelanggan pergi."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan konsep pecahan matematika secara visual dan konkret.",
+      "Melatih kemampuan pemecahan masalah sederhana.",
+      "Mengaitkan matematika dengan kehidupan sehari-hari."
+    ]
   },
   {
     "id": "doodle",
@@ -320,13 +501,24 @@
     "educationLevel": "general",
     "learningFocus": "Kreativitas, ekspresi seni, dan motorik halus",
     "en": {
-      "title": "Neon Doodle",
-      "subtitle": "Creative Canvas",
-      "description": "A vibrant, multi-touch drawing canvas perfect for interactive flat panels. Express creativity freely with glowing neon effects.",
-      "subject": "Arts & Creativity",
-      "audience": "Early Childhood & Kindergarten",
-      "learningFocus": "Fine motor skills and artistic expression"
-    }
+      "title": "Doodle AI",
+      "subtitle": "Draw & Guess",
+      "description": "Test your drawing creativity! Artificial intelligence (AI) guesses the sketches you draw on the canvas in a short time.",
+      "subject": "Arts & Culture",
+      "audience": "Elementary, Middle & High School",
+      "learningFocus": "Creativity, artistic expression, and fine motor skills"
+    },
+    "howToPlay": [
+      "Pilih alat gambar (kuas, pensil, atau penghapus).",
+      "Gunakan layar sentuh untuk menggambar bebas di atas kanvas.",
+      "Eksperimen dengan berbagai warna untuk menghias karya.",
+      "Simpan atau hapus kanvas untuk memulai kembali."
+    ],
+    "educationalBenefits": [
+      "Merangsang imajinasi dan kreativitas visual.",
+      "Melatih motorik halus dan koordinasi tangan-mata.",
+      "Menjadi media ekspresi bebas untuk anak."
+    ]
   },
   {
     "id": "si-taktik",
@@ -339,7 +531,18 @@
     "subject": "Matematika",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Logika matematika dan pemahaman garis bilangan"
+    "learningFocus": "Logika matematika dan pemahaman garis bilangan",
+    "howToPlay": [
+      "Perhatikan area permainan Tic-Tac-Toe.",
+      "Pilih kotak kosong untuk meletakkan simbol milikmu (X atau O).",
+      "Coba susun tiga simbol berurutan secara horizontal, vertikal, atau diagonal.",
+      "Halangi lawan agar tidak menyusun tiga simbol lebih dulu."
+    ],
+    "educationalBenefits": [
+      "Melatih pemikiran strategis dan perencanaan langkah.",
+      "Meningkatkan kemampuan problem solving dan antisipasi.",
+      "Membangun logika berpikir sederhana."
+    ]
   },
   {
     "id": "traditional",
@@ -354,13 +557,24 @@
     "educationLevel": "general",
     "learningFocus": "Ketangkasan dan perayaan budaya lokal",
     "en": {
-      "title": "Gamelan Virtual",
-      "subtitle": "Indonesian Heritage",
-      "description": "Experience the traditional sounds of Indonesia. Play a virtual Gamelan instrument directly on your interactive flat panel.",
-      "subject": "Arts & Culture",
-      "audience": "All Ages",
-      "learningFocus": "Cultural appreciation and musical rhythm"
-    }
+      "title": "Lomba 17an",
+      "subtitle": "Fun & Educational",
+      "description": "Experience the excitement of traditional Indonesian August 17 Independence Day games virtually. Ideal for lively classroom ice-breaking activities.",
+      "subject": "General",
+      "audience": "Elementary, Middle & High School",
+      "learningFocus": "Agility and local cultural celebration"
+    },
+    "howToPlay": [
+      "Pilih jenis alat musik gamelan yang ingin dimainkan.",
+      "Sentuh atau ketuk bilah/instrumen di layar untuk menghasilkan suara.",
+      "Ikuti panduan nada untuk memainkan lagu tradisional sederhana.",
+      "Eksplorasi harmoni dengan membunyikan beberapa instrumen."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan kekayaan alat musik tradisional Indonesia.",
+      "Melatih kecerdasan musikal dan ritme.",
+      "Meningkatkan apresiasi terhadap seni budaya lokal."
+    ]
   },
   {
     "id": "space-war",
@@ -373,7 +587,18 @@
     "subject": "Matematika",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Berhitung cepat di bawah tekanan waktu"
+    "learningFocus": "Berhitung cepat di bawah tekanan waktu",
+    "howToPlay": [
+      "Kendalikan pesawat luar angkasa dengan memecahkan soal matematika.",
+      "Tembak musuh yang datang dengan mengetik atau memilih jawaban benar.",
+      "Jawab secepat mungkin sebelum musuh mendekat.",
+      "Kalahkan bos musuh di akhir setiap level."
+    ],
+    "educationalBenefits": [
+      "Melatih kemampuan aritmatika mental di bawah tekanan.",
+      "Meningkatkan fokus dan refleks cepat.",
+      "Membangun kepercayaan diri dalam menyelesaikan soal matematika."
+    ]
   },
   {
     "id": "ai-basketball",
@@ -386,7 +611,18 @@
     "subject": "Pendidikan Jasmani Olahraga dan Kesehatan (PJOK)",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Aktivitas fisik, koordinasi gerak, dan motorik kasar"
+    "learningFocus": "Aktivitas fisik, koordinasi gerak, dan motorik kasar",
+    "howToPlay": [
+      "Berdiri di depan kamera panel interaktif.",
+      "Ikuti instruksi gerakan (seperti melompat atau melempar) untuk memasukkan bola.",
+      "Sinkronkan gerakan fisikmu dengan timing di layar.",
+      "Kumpulkan poin terbanyak dari setiap tembakan sukses."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan aktivitas fisik dan kesehatan tubuh.",
+      "Melatih koordinasi motorik kasar dan ketepatan gerak.",
+      "Memberikan pengalaman olahraga secara imersif dan interaktif."
+    ]
   },
   {
     "id": "mancing-kata",
@@ -396,10 +632,21 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpSjLuKJrEQPtuH1smtS9YzOmHnGuQHA7spa1Sx7f-VgSAbVvOfxWhXa8dzNwVSRsBX12siu0UktZ-i8I4z7SBVSlAvaygRmhkrXifqbUVv0DPo9Efa-dUALggq57aV8Ut9w5rZ-eewS1i5DS8jmefv6wjN0QxW4XHEas8SmxL1qvdQlb_LwhJqnfQK-Y/s320/Mancing%20Kata%20(1).png",
     "url": "https://fishing.papaninteraktif.com/",
     "description": "Uji ketangkasanmu memancing huruf dan kata yang tersembunyi di dalam air.",
-    "subject": "Bahasa Indonesia",
+    "subject": "Multimapel PAUD–SMP (Bahasa Indonesia, Pendidikan Pancasila, Matematika Dasar, IPAS, PJOK, Seni Budaya, PAI, Bahasa Inggris)",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Pengenalan kosa kata dan ketelitian"
+    "learningFocus": "Pengenalan kosa kata dan ketelitian",
+    "howToPlay": [
+      "Perhatikan kata target yang diminta di layar.",
+      "Arahkan kail pancing virtual ke ikan yang membawa huruf yang tepat.",
+      "Tangkap huruf secara berurutan agar membentuk kata.",
+      "Hindari menangkap rintangan atau huruf yang salah."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan penguasaan kosa kata dan ejaan.",
+      "Melatih ketelitian visual dan fokus.",
+      "Mengenalkan struktur bahasa secara interaktif."
+    ]
   },
   {
     "id": "kancil",
@@ -412,7 +659,18 @@
     "subject": "Umum",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Berpikir komputasional dan pemecahan masalah"
+    "learningFocus": "Berpikir komputasional dan pemecahan masalah",
+    "howToPlay": [
+      "Perhatikan peta labirin atau rintangan di layar.",
+      "Rancang jalur pergerakan menggunakan blok-blok perintah arah.",
+      "Susun algoritma (maju, belok kiri, belok kanan) agar Kancil mencapai tujuan.",
+      "Jalankan program dan perbaiki jika Kancil menabrak rintangan."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan dasar-dasar pemikiran komputasional (coding).",
+      "Melatih pemecahan masalah (problem solving) secara logis.",
+      "Membangun kemampuan perencanaan dan prediksi."
+    ]
   },
   {
     "id": "nusaboard",
@@ -434,7 +692,18 @@
       "subject": "General",
       "audience": "Middle School & Teachers",
       "learningFocus": "Idea organization and visual collaboration"
-    }
+    },
+    "howToPlay": [
+      "Buka kanvas kosong interaktif NusaBoard.",
+      "Tambahkan teks, bentuk, atau gambar untuk memulai diskusi.",
+      "Tarik garis penghubung antar elemen untuk membuat peta pikiran (mind map).",
+      "Gunakan bersama teman dalam sesi kolaborasi kelas."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan kemampuan pengorganisasian ide dan informasi.",
+      "Melatih kreativitas presentasi visual.",
+      "Mendukung kerja sama tim dan kolaborasi ide secara real-time."
+    ]
   },
   {
     "id": "jagoan-kata",
@@ -447,7 +716,18 @@
     "subject": "Bahasa Indonesia",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Penguasaan kosa kata dan ejaan baku"
+    "learningFocus": "Penguasaan kosa kata dan ejaan baku",
+    "howToPlay": [
+      "Lihat serangkaian huruf acak yang diberikan.",
+      "Geser dan rangkai huruf-huruf tersebut menjadi sebuah kata baku.",
+      "Temukan sebanyak mungkin kombinasi kata tersembunyi.",
+      "Selesaikan teka-teki sebelum waktu habis."
+    ],
+    "educationalBenefits": [
+      "Memperkaya perbendaharaan kosa kata Bahasa Indonesia.",
+      "Melatih kemampuan anagram dan pemrosesan bahasa.",
+      "Meningkatkan kemampuan mengeja kata dengan benar."
+    ]
   },
   {
     "id": "geo-squad",
@@ -460,7 +740,18 @@
     "subject": "Matematika",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Pengenalan bentuk ruang dan bangun datar"
+    "learningFocus": "Pengenalan bentuk ruang dan bangun datar",
+    "howToPlay": [
+      "Perhatikan properti bangun datar atau ruang yang diminta (contoh: cari yang memiliki 4 sisi).",
+      "Pilih karakter Geo Squad yang merepresentasikan bentuk yang tepat.",
+      "Pasangkan bentuk dengan bayangan atau slot yang sesuai.",
+      "Selesaikan level untuk mempelajari karakteristik bangun geometri baru."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan konsep geometri dasar secara visual.",
+      "Melatih kemampuan klasifikasi dan pencocokan bentuk.",
+      "Meningkatkan pemahaman tentang sifat-sifat bangun datar."
+    ]
   },
   {
     "id": "ruang-io",
@@ -474,7 +765,18 @@
     "subject": "Matematika",
     "audience": "SD, SMP, SMA",
     "educationLevel": "sd",
-    "learningFocus": "Pemahaman bangun ruang dan spasial 3D"
+    "learningFocus": "Pemahaman bangun ruang dan spasial 3D",
+    "howToPlay": [
+      "Pilih objek bangun ruang 3D yang ingin dieksplorasi.",
+      "Gunakan jari untuk memutar objek ke segala arah (360 derajat).",
+      "Perhatikan jumlah sisi, rusuk, dan titik sudut dari objek tersebut.",
+      "Buka jaring-jaring bangun ruang untuk melihat struktur datarnya."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan kemampuan spasial dan visualisasi 3D.",
+      "Membantu pemahaman konsep jaring-jaring bangun ruang.",
+      "Mempermudah abstraksi materi matematika geometri."
+    ]
   },
   {
     "id": "adu-tarik-dino",
@@ -489,24 +791,48 @@
     "learningFocus": "Pengenalan konsep logika dasar dan perbandingan",
     "en": {
       "title": "Dino Tug-of-War",
-      "subtitle": "Math Battle!",
-      "description": "A competitive, split-screen math duel optimized for interactive flat panels. Two students compete head-to-head to solve math problems quickly.",
-      "subject": "Mathematics",
-      "audience": "Primary & Middle School",
-      "learningFocus": "Fast calculation and mental math"
-    }
+      "subtitle": "Strength Showdown!",
+      "description": "A fun dinosaur-themed tug-of-war educational game introducing early childhood students to basic concepts of size and strength comparison.",
+      "subject": "Early Logic & Comparison",
+      "audience": "Early Childhood (PAUD/TK) & Elementary",
+      "learningFocus": "Introduction to basic logic, size, and strength comparison"
+    },
+    "subject": "Motorik, Perbandingan & Kolaborasi Kelas",
+    "howToPlay": [
+      "Bermain berdua dalam mode layar terbagi (split-screen).",
+      "Perhatikan soal perbandingan atau perhitungan matematika yang muncul.",
+      "Pilih jawaban benar lebih cepat dari lawanmu.",
+      "Tarik tali ke arah dinosaurusmu untuk setiap jawaban yang benar."
+    ],
+    "educationalBenefits": [
+      "Melatih kecepatan pemrosesan informasi matematika.",
+      "Membangun sportivitas melalui kompetisi yang sehat.",
+      "Meningkatkan pemahaman konsep lebih besar dan lebih kecil."
+    ]
   },
   {
     "id": "tatap-hap",
     "title": "Tatap Hap",
     "subtitle": "Mata Jeli",
     "bgColor": "#38BDF8",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF0CanVC-MwZiz-Wl49N2x-LXB20-xGJoSS3I21rPl89b8lrBd3IcBXSBsdSrRtHdb39aPd7YzBYzBEp5mjWD19R_wFXl_FUJ1W5o9odinoLTXS_xmY3_LoW8BWj2NBQKim8QkMpODjNmhmtEn9W-ryzsHFqE7HblpwZub2aWj1F3Pm0N6wVitr4WpX9c/s320/Maskot%20Tatap%20Hap.png",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Tatap%20hap.webp",
     "url": "https://paudgame.papaninteraktif.com/",
     "description": "Latih fokus dan kejelian mata anak dalam mencari objek tersembunyi dengan cepat dan tepat.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Ketelitian, fokus visual, dan observasi"
+    "learningFocus": "Ketelitian, fokus visual, dan observasi",
+    "subject": "Fokus Visual & Observasi",
+    "howToPlay": [
+      "Perhatikan urutan pola atau warna yang menyala di layar.",
+      "Ingat baik-baik urutan tersebut.",
+      "Ketuk layar untuk mengulangi pola dengan urutan yang sama persis.",
+      "Tantangan akan semakin panjang dan cepat setiap ronde."
+    ],
+    "educationalBenefits": [
+      "Melatih memori jangka pendek dan daya ingat visual.",
+      "Meningkatkan rentang konsentrasi (attention span).",
+      "Membangun fokus dan kecepatan respons."
+    ]
   },
   {
     "id": "cocok-logi",
@@ -518,7 +844,19 @@
     "description": "Permainan puzzle sederhana yang dirancang khusus untuk anak. Pasangkan bentuk dengan tempat yang sesuai.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Pengenalan bentuk, warna, dan motorik halus"
+    "learningFocus": "Pengenalan bentuk, warna, dan motorik halus",
+    "subject": "Logika & Pengenalan Pola",
+    "howToPlay": [
+      "Perhatikan bentuk atau objek utama yang ditampilkan.",
+      "Cari bentuk pasangannya dari beberapa pilihan yang ada.",
+      "Tarik garis atau seret objek ke tempat yang memiliki siluet atau fungsi serupa.",
+      "Selesaikan semua pasangan untuk melanjutkan."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan logika relasi dan pengelompokan objek.",
+      "Melatih motorik halus saat menyentuh dan menarik objek.",
+      "Meningkatkan kemampuan identifikasi visual anak PAUD."
+    ]
   },
   {
     "id": "mesin-koleksi",
@@ -530,7 +868,19 @@
     "description": "Tarik tuas mesin Gacha virtual dan dapatkan berbagai kejutan menarik di dalamnya!",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Mengenal konsep sebab-akibat sederhana"
+    "learningFocus": "Mengenal konsep sebab-akibat sederhana",
+    "subject": "Kuis Interaktif & Media Ajar Kelas",
+    "howToPlay": [
+      "Sentuh layar untuk memasukkan koin virtual.",
+      "Tarik tuas atau putar tombol pada mesin Gacha.",
+      "Buka kapsul yang keluar untuk melihat hadiah hewan atau bentuk.",
+      "Kumpulkan semua kejutan di rak koleksi."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan konsep sebab dan akibat secara sederhana.",
+      "Memberikan stimulus hadiah (reward) untuk eksplorasi.",
+      "Melatih motorik tangan dan kesabaran."
+    ]
   },
   {
     "id": "pendekar-balon",
@@ -542,7 +892,19 @@
     "description": "Bantu Pendekar Balon menjaga angka dan huruf yang berterbangan. Cara interaktif mengenalkan simbol dasar pada anak.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Pengenalan dasar huruf alfabet dan angka"
+    "learningFocus": "Pengenalan dasar huruf alfabet dan angka",
+    "subject": "Literasi & Numerasi Awal",
+    "howToPlay": [
+      "Dengarkan instruksi angka atau huruf yang harus dicari.",
+      "Perhatikan balon-balon terbang yang membawa angka atau huruf.",
+      "Ketuk (pop) balon yang membawa target yang tepat.",
+      "Jangan ketuk balon yang membawa jawaban salah."
+    ],
+    "educationalBenefits": [
+      "Melatih pengenalan dini pada huruf alfabet dan angka.",
+      "Meningkatkan koordinasi mata-tangan dan respons motorik.",
+      "Melatih pendengaran dan instruksi selektif."
+    ]
   },
   {
     "id": "detektif-cilik",
@@ -554,7 +916,19 @@
     "description": "Jadilah detektif cilik yang hebat! Cari dan temukan berbagai benda tersembunyi di sekitar kita.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Fokus, konsentrasi, dan pengenalan kosakata benda"
+    "learningFocus": "Fokus, konsentrasi, dan pengenalan kosakata benda",
+    "subject": "Observasi & Kosakata Benda",
+    "howToPlay": [
+      "Lihat daftar benda yang harus ditemukan di panel bawah.",
+      "Telusuri gambar pemandangan yang penuh dengan berbagai objek.",
+      "Ketuk benda yang tersembunyi jika kamu menemukannya.",
+      "Gunakan kaca pembesar jika kesulitan mencari benda yang kecil."
+    ],
+    "educationalBenefits": [
+      "Meningkatkan fokus dan ketelitian visual (visual scanning).",
+      "Menambah perbendaharaan kosakata benda sehari-hari.",
+      "Melatih kesabaran dalam observasi."
+    ]
   },
   {
     "id": "mewarnai",
@@ -566,7 +940,19 @@
     "description": "Aktivitas mewarnai digital bertema sayuran. Mengenalkan jenis-jenis sayur bergizi sambil menyalurkan kreativitas.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Kreativitas seni, pengenalan warna, dan literasi nama sayur"
+    "learningFocus": "Kreativitas seni, pengenalan warna, dan literasi nama sayur",
+    "subject": "Seni Rupa Awal & Pengenalan Sayuran",
+    "howToPlay": [
+      "Pilih sketsa gambar sayuran yang ingin diwarnai.",
+      "Pilih warna dari palet di sebelah layar.",
+      "Ketuk area kosong pada gambar untuk mengisi warna (fill).",
+      "Campurkan berbagai warna untuk membuat karyamu lebih hidup."
+    ],
+    "educationalBenefits": [
+      "Mengembangkan kreativitas dan ekspresi seni anak.",
+      "Mengenalkan berbagai jenis sayuran sehat secara visual.",
+      "Meningkatkan pengenalan warna dasar dan kombinasi."
+    ]
   },
   {
     "id": "belajar-angka",
@@ -578,7 +964,19 @@
     "description": "Bermain di laboratorium ajaib untuk bereksperimen mencampur berbagai warna dasar menjadi warna baru.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Eksperimen sains dasar dan pengenalan teori warna"
+    "learningFocus": "Eksperimen sains dasar dan pengenalan teori warna",
+    "subject": "Sains Awal & Teori Warna",
+    "howToPlay": [
+      "Pilih dua tabung reaksi yang berisi warna dasar (merah, kuning, biru).",
+      "Tuangkan isi kedua tabung ke dalam gelas ukur.",
+      "Aduk perlahan dan perhatikan perubahan warna yang terjadi.",
+      "Coba temukan semua kombinasi warna sekunder yang mungkin."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan teori warna dasar dan pencampuran warna.",
+      "Memberikan pengalaman observasi eksperimen sains sederhana.",
+      "Merangsang rasa ingin tahu logis."
+    ]
   },
   {
     "id": "Aksi Ambulans",
@@ -590,7 +988,19 @@
     "description": "Buka jalan dan bantu mobil Ambulans melewati kemacetan agar cepat sampai ke rumah sakit.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Logika spasial dan pemecahan masalah sederhana"
+    "learningFocus": "Logika spasial dan pemecahan masalah sederhana",
+    "subject": "Logika Spasial & Pemecahan Masalah",
+    "howToPlay": [
+      "Perhatikan mobil Ambulans dan kendaraan lain yang menghalangi jalan.",
+      "Geser kendaraan lain maju atau mundur untuk membuat jalan keluar.",
+      "Arahkan Ambulans keluar dari area parkir menuju rumah sakit.",
+      "Selesaikan teka-teki dengan jumlah geseran sesedikit mungkin."
+    ],
+    "educationalBenefits": [
+      "Melatih pemikiran logis dan perencanaan spasial.",
+      "Meningkatkan kemampuan pemecahan masalah (problem solving).",
+      "Mengenalkan konsep simpati untuk memberikan jalan pada Ambulans."
+    ]
   },
   {
     "id": "Gass Damkar",
@@ -602,7 +1012,19 @@
     "description": "Bantu petugas pemadam kebakaran (Damkar) mengarahkan selang air untuk memadamkan api dengan tepat.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Koordinasi visual dan motorik anak"
+    "learningFocus": "Koordinasi visual dan motorik anak",
+    "subject": "Koordinasi Visual-Motorik & Keselamatan",
+    "howToPlay": [
+      "Perhatikan titik sumber api yang menyala di gedung.",
+      "Arahkan selang air dengan memutar sudut pancuran.",
+      "Hitung kekuatan semprotan agar air tepat mengenai api.",
+      "Padamkan seluruh titik api sebelum waktu habis."
+    ],
+    "educationalBenefits": [
+      "Melatih koordinasi visual dan perhitungan sudut sederhana.",
+      "Meningkatkan motorik halus dalam mengendalikan objek di layar.",
+      "Mengenalkan profesi petugas pemadam kebakaran dan keselamatan dasar."
+    ]
   },
   {
     "id": "Jalur Huruf",
@@ -614,7 +1036,19 @@
     "description": "Media interaktif untuk membimbing anak belajar menulis huruf dengan mengikuti pola garis (tracing).",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Persiapan menulis, motorik halus, dan bentuk huruf"
+    "learningFocus": "Persiapan menulis, motorik halus, dan bentuk huruf",
+    "subject": "Literasi Awal & Pra-Menulis",
+    "howToPlay": [
+      "Pilih huruf alfabet yang ingin dipelajari.",
+      "Perhatikan titik awal dan tanda panah panduan.",
+      "Gunakan jari untuk menelusuri garis (tracing) mengikuti arah panah.",
+      "Selesaikan tarikan garis tanpa terputus hingga huruf terbentuk."
+    ],
+    "educationalBenefits": [
+      "Melatih memori otot dan persiapan menulis secara fisik.",
+      "Mengenalkan bentuk baku huruf alfabet.",
+      "Meningkatkan koordinasi mata dan tangan secara presisi."
+    ]
   },
   {
     "id": "Petualangan Satu Garis",
@@ -626,7 +1060,19 @@
     "description": "Hubungkan titik-titik dengan satu tarikan garis tanpa terputus untuk membentuk sebuah pola.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Logika alur, perencanaan gerak, dan fokus"
+    "learningFocus": "Logika alur, perencanaan gerak, dan fokus",
+    "subject": "Logika Alur & Perencanaan Gerak",
+    "howToPlay": [
+      "Perhatikan sekumpulan titik yang membentuk suatu pola atau bentuk.",
+      "Mulai dari satu titik awal.",
+      "Tarik garis menghubungkan seluruh titik tanpa mengangkat jari.",
+      "Selesaikan teka-teki tanpa melewati garis yang sama dua kali."
+    ],
+    "educationalBenefits": [
+      "Melatih logika alur dan pemikiran topologi dasar.",
+      "Meningkatkan konsentrasi dan perencanaan langkah.",
+      "Melatih kesabaran anak dalam mencoba berbagai alternatif solusi."
+    ]
   },
   {
     "id": "gabung-ceria",
@@ -638,7 +1084,19 @@
     "description": "Permainan menjatuhkan dan menggabungkan objek serupa agar menjadi lebih besar (gaya permainan Suika).",
     "audience": "PAUD, SD",
     "educationLevel": "general",
-    "learningFocus": "Logika ruang dan fisika sederhana"
+    "learningFocus": "Logika ruang dan fisika sederhana",
+    "subject": "Logika Ruang & Fisika Sederhana",
+    "howToPlay": [
+      "Perhatikan objek (buah atau bentuk) yang muncul di atas layar.",
+      "Geser objek ke kiri atau kanan untuk menentukan posisi jatuh.",
+      "Jatuhkan objek agar menyentuh objek lain yang identik.",
+      "Dua objek identik akan bergabung menjadi satu objek yang lebih besar."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan konsep ukuran dan hukum fisika sentuhan ringan.",
+      "Melatih perencanaan spasial agar tumpukan tidak melewati batas.",
+      "Meningkatkan strategi visual secara menyenangkan."
+    ]
   },
   {
     "id": "dunia-hewan",
@@ -651,7 +1109,19 @@
     "description": "Mengenal jenis makanan setiap hewan. Pasangkan makanan yang tepat untuk satwa kesayanganmu.",
     "audience": "PAUD, SD",
     "educationLevel": "paud",
-    "learningFocus": "Pengetahuan alam dasar dan logika mencocokkan"
+    "learningFocus": "Pengetahuan alam dasar dan logika mencocokkan",
+    "subject": "Sains Awal & Pengenalan Satwa",
+    "howToPlay": [
+      "Lihat hewan lucu yang sedang lapar di layar.",
+      "Perhatikan berbagai jenis makanan yang disediakan di sekitarnya.",
+      "Tarik makanan yang tepat dan berikan kepada hewan tersebut (misal: pisang untuk monyet).",
+      "Pelajari respons gembira hewan saat diberi makanan yang benar."
+    ],
+    "educationalBenefits": [
+      "Mengenalkan pengetahuan dasar IPA tentang jenis hewan dan makanannya.",
+      "Melatih kemampuan klasifikasi dan pencocokan.",
+      "Membangun rasa empati terhadap makhluk hidup."
+    ]
   },
   {
     "id": "basket-angka-junior",
@@ -668,8 +1138,16 @@
     "audience": "PAUD/TK, SD Kelas 1–3",
     "educationLevel": "paud",
     "learningFocus": "Pengenalan bilangan, urutan angka, penjumlahan & pengurangan dasar, dan koordinasi motorik.",
-    "tags": ["🔢 Numerasi", "🏀 Sport", "🎯 Ice Breaking"],
-    "categoryKeys": ["numeracy", "sport", "ice-breaking"],
+    "tags": [
+      "🔢 Numerasi",
+      "🏀 Sport",
+      "🎯 Ice Breaking"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "sport",
+      "ice-breaking"
+    ],
     "en": {
       "title": "Junior Math Basketball",
       "subtitle": "Learn Numbers While Shooting Hoops!",
@@ -677,7 +1155,19 @@
       "subject": "Mathematics & Numeracy",
       "audience": "Early Childhood, Elementary Grades 1–3",
       "learningFocus": "Number recognition, basic addition and subtraction, fast arithmetic, and hand-eye coordination."
-    }
+    },
+    "howToPlay": [
+      "Pilih jenjang kelas (PAUD/TK, Kelas 1, 2, atau 3) dan mode bermain (Solo, Duel, Trio, atau Squad).",
+      "Perhatikan tantangan angka atau soal matematika yang muncul di layar ring basket.",
+      "Pilih jawaban yang benar untuk melakukan tembakan bola otomatis ke keranjang basket (SWISH!).",
+      "Raih kombo beruntun dan kumpulkan skor tertinggi di papan juara Champions Arena!"
+    ],
+    "educationalBenefits": [
+      "Mengenalkan konsep bilangan dan urutan angka secara visual dan interaktif.",
+      "Melatih kecepatan berhitung dan ketangkasan mental anak sejak usia dini.",
+      "Mendukung aktivitas interaktif di layar sentuh IFP (Interactive Flat Panel) untuk kolaborasi kelas.",
+      "Membangun sportivitas dan kerjasama tim melalui mode multipemain (Duel, Trio, dan Squad)."
+    ]
   },
   {
     "id": "junior-race-academy",
@@ -686,7 +1176,7 @@
     "bgColor": "linear-gradient(135deg, #0369A1 0%, #2563EB 52%, #6D28D9 100%)",
     "variant": "default",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Maskot%20JRA.png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20JRA.png",
     "url": "https://juniorrace.papaninteraktif.com/",
     "description": "Balapan edukatif seru untuk PAUD, TK, dan SD kelas 1–3! Jawab tantangan matematika, hitung gambar, dan gambar & kata sambil berlomba bersama teman dalam mode DUEL 2 pemain atau SQUAD 4 pemain.",
     "seoTitle": "JUNIOR RACE ACADEMY – Game Balap Matematika, Hitung & Kata Anak",
@@ -708,8 +1198,18 @@
       "Mendukung pembelajaran aktif dan ice breaking kelas menggunakan mode DUEL 2 pemain maupun SQUAD 4 pemain pada layar sentuh IFP.",
       "Meningkatkan fokus, ketelitian, dan sportivitas berkompetisi secara positif sejak usia PAUD/TK dan SD kelas 1–3."
     ],
-    "tags": ["🔢 Numerasi", "📚 Literasi", "🎯 Ice Breaking", "🏎️ Sport"],
-    "categoryKeys": ["numeracy", "literacy", "ice-breaking", "sport"],
+    "tags": [
+      "🔢 Numerasi",
+      "📚 Literasi",
+      "🎯 Ice Breaking",
+      "🏎️ Sport"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "literacy",
+      "ice-breaking",
+      "sport"
+    ],
     "hashtags": [
       "#JuniorRaceAcademy",
       "#GameJunior",
@@ -747,7 +1247,7 @@
     "bgColor": "linear-gradient(180deg, #B91C1C 0%, #DC2626 35%, #F59E0B 35.8%, #FFFFFF 36.8%, #FFF7F7 100%)",
     "variant": "light",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Gebuk_Guling_Matematika_Ceria-removebg-preview%20(1).png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Gebuk_Guling_Matematika_Ceria-removebg-preview%20(1).png",
     "url": "https://game-17agustus.papaninteraktif.com/",
     "description": "Permainan edukasi matematika SD dua pemain bertema lomba tradisional 17 Agustus gebuk guling di atas kolam desa. Tim Merah #10 dan Tim Biru #7 beradu cepat menjawab soal penjumlahan, pengurangan, perkalian, pembagian, dan campuran pada level Pemula atau Mahir dengan durasi 3, 5, atau 10 menit—dilengkapi Bank Soal Guru (Excel/CSV) serta Klasemen Juara lokal dengan ekspor Excel untuk kelas dan papan interaktif (IFP).",
     "seoTitle": "GEBUK GULING MATEMATIKA – Game Duel Berhitung SD 2 Pemain",
@@ -770,8 +1270,16 @@
       "Memudahkan dokumentasi capaian lomba kelas dengan pencatatan Klasemen Juara lokal dan fitur ekspor hasil ke Excel (.xlsx).",
       "Mengangkat nuansa kebersamaan lomba tradisional 17 Agustus Indonesia ke dalam aktivitas pembelajaran numerasi di kelas."
     ],
-    "tags": ["🔢 Numerasi", "🎯 Ice Breaking", "🏀 Sport"],
-    "categoryKeys": ["numeracy", "ice-breaking", "sport"],
+    "tags": [
+      "🔢 Numerasi",
+      "🎯 Ice Breaking",
+      "🏀 Sport"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "ice-breaking",
+      "sport"
+    ],
     "hashtags": [
       "#GebukGulingMatematika",
       "#PapanInteraktif",
@@ -832,8 +1340,22 @@
       "Melatih kerja sama kelompok, sportivitas, dan fokus cepat melalui mode SOLO, DUEL 2 pemain, dan SQUAD 4 pemain di satu layar.",
       "Optimal dijalankan pada Interactive Flat Panel (IFP), papan interaktif, dan perangkat belajar siswa tanpa perlu instalasi."
     ],
-    "tags": ["🔢 Numerasi", "📚 Literasi", "🐝 Bahasa Inggris", "🕌 Religion", "🏀 Sport", "🎯 Ice Breaking"],
-    "categoryKeys": ["numeracy", "literacy", "english", "religion", "sport", "ice-breaking"],
+    "tags": [
+      "🔢 Numerasi",
+      "📚 Literasi",
+      "🐝 Bahasa Inggris",
+      "🕌 Religion",
+      "🏀 Sport",
+      "🎯 Ice Breaking"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "literacy",
+      "english",
+      "religion",
+      "sport",
+      "ice-breaking"
+    ],
     "hashtags": [
       "#TarikTambang",
       "#MANDAI",
@@ -872,8 +1394,14 @@
       "Meningkatkan rasa percaya diri siswa dalam memecahkan soal matematika bertingkat.",
       "Mengembangkan penalaran logis dan kedisiplinan alur berpikir matematis."
     ],
-    "tags": ["🔢 Numerasi", "🧠 Logika"],
-    "categoryKeys": ["numeracy", "logic"],
+    "tags": [
+      "🔢 Numerasi",
+      "🧠 Logika"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "logic"
+    ],
     "en": {
       "title": "Porogapit Arena",
       "subtitle": "Long Division Math Challenge",
@@ -900,7 +1428,7 @@
     "subtitle": "Game Numerasi Interaktif",
     "bgColor": "linear-gradient(135deg, #0F766E 0%, #14B8A6 50%, #F59E0B 100%)",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Maskot_Domino_Ceria_Melompat-removebg-preview%20(1).png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot_Domino_Ceria_Melompat-removebg-preview%20(1).png",
     "url": "https://math-games.papaninteraktif.com/",
     "description": "Asah kemampuan numerasi, penalaran, dan strategi melalui permainan domino matematika yang interaktif dan seru.",
     "subject": "Matematika",
@@ -918,8 +1446,12 @@
       "Meningkatkan konsentrasi dan ketelitian.",
       "Mengembangkan strategi dan kemampuan pemecahan masalah."
     ],
-    "tags": ["🔢 Numerasi"],
-    "categoryKeys": ["numeracy"],
+    "tags": [
+      "🔢 Numerasi"
+    ],
+    "categoryKeys": [
+      "numeracy"
+    ],
     "en": {
       "title": "Math Domino Arena",
       "subtitle": "Interactive Math & Numeracy Game",
@@ -946,7 +1478,7 @@
     "subtitle": "Petualangan Numerasi & Logika",
     "bgColor": "linear-gradient(135deg, #2563EB 0%, #4F46E5 100%)",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Jejak%20Angka%20.png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Jejak%20Angka%20.png",
     "url": "https://gamejejakangka.papaninteraktif.com/",
     "description": "Game numerasi dan logika yang melatih ketelitian berhitung, strategi memilih angka, dan kemampuan mencapai jumlah target dengan pilihan yang tepat.",
     "subject": "Numerasi",
@@ -966,8 +1498,14 @@
       "Mengembangkan strategi dan penalaran logis.",
       "Melatih fokus dan ketelitian melalui permainan interaktif."
     ],
-    "tags": ["🔢 Numerasi", "🧠 Logika"],
-    "categoryKeys": ["numeracy", "logic"]
+    "tags": [
+      "🔢 Numerasi",
+      "🧠 Logika"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "logic"
+    ]
   },
   {
     "id": "helirescue",
@@ -975,10 +1513,10 @@
     "subtitle": "Misi Penyelamat Hutan",
     "bgColor": "linear-gradient(135deg, #064E3B 0%, #059669 100%)",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Heli%20Hijau.png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Heli%20Hijau.png",
     "url": "https://helirescue.papaninteraktif.com/",
     "description": "Terbang, temukan titik api, dan padamkan kebakaran hutan sambil belajar. Pilih misi, kendalikan helikopter, dan selamatkan lebih banyak hutan!",
-    "subject": "Umum",
+    "subject": "Multimapel SD–SMA (13 Mapel: Matematika, B. Indonesia, Pancasila, PJOK, Seni Budaya, IPA, IPS, IPAS, Biologi, Fisika, B. Inggris, Informatika, KKA)",
     "audience": "SD, SMP, SMA",
     "educationLevel": "general",
     "learningFocus": "Ketangkasan, Logika, Pengambilan Keputusan",
@@ -993,8 +1531,20 @@
       "Meningkatkan kesadaran lingkungan",
       "Melatih kecepatan dalam mengambil keputusan"
     ],
-    "tags": ["🔢 Numerasi", "📚 Literasi", "🎯 Ice Breaking", "🧠 Logika", "🏀 Sport"],
-    "categoryKeys": ["numeracy", "literacy", "ice-breaking", "logic", "sport"]
+    "tags": [
+      "🔢 Numerasi",
+      "📚 Literasi",
+      "🎯 Ice Breaking",
+      "🧠 Logika",
+      "🏀 Sport"
+    ],
+    "categoryKeys": [
+      "numeracy",
+      "literacy",
+      "ice-breaking",
+      "logic",
+      "sport"
+    ]
   },
   {
     "id": "color-link-junior",
@@ -1003,7 +1553,7 @@
     "bgColor": "linear-gradient(135deg, #FFFFFF 0%, #F0F9FF 45%, #FAF5FF 100%)",
     "variant": "light",
     "isNew": true,
-    "image": "https://github.com/deniranoptri/media/blob/sibungas/Maskot%20Colorlink.png?raw=true",
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Colorlink.png",
     "url": "https://colorlinkjunior.papaninteraktif.com/",
     "description": "Hubungkan warna dan pecahkan jalurnya! Game puzzle warna edukatif untuk anak PAUD, TK, dan SD yang melatih pemikiran logis, pengenalan warna, dan koordinasi motorik secara menyenangkan.",
     "subject": "Logika & Spasial",
@@ -1023,8 +1573,12 @@
       "Melatih daya konsentrasi, kesabaran, dan kemampuan berpikir strategis langkah-demi-langkah.",
       "Mendukung pembelajaran kolaboratif di kelas interaktif melalui mode permainan bersama."
     ],
-    "tags": ["🧠 Logika"],
-    "categoryKeys": ["logic"],
+    "tags": [
+      "🧠 Logika"
+    ],
+    "categoryKeys": [
+      "logic"
+    ],
     "en": {
       "title": "Color Link Junior",
       "subtitle": "Color Logic Puzzle",
@@ -1044,6 +1598,311 @@
         "Strengthens fine motor control and hand-eye coordination on touchscreen devices.",
         "Builds focus, patience, and step-by-step strategic planning.",
         "Promotes collaborative classroom engagement through multi-touch group modes."
+      ]
+    }
+  },
+  {
+    "id": "water-hero-junior",
+    "title": "WATER HERO JUNIOR",
+    "subtitle": "Alirkan Air, Hidupkan Dunia!",
+    "bgColor": "linear-gradient(135deg, #0369A1 0%, #0284C7 55%, #0EA5E9 100%)",
+    "variant": "default",
+    "isNew": true,
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/refs/heads/sibungas/Maskot%20Air.webp",
+    "url": "https://waterhero.papaninteraktif.com/",
+    "description": "Jelajahi Water Hero Junior, permainan puzzle edukatif yang mengajak anak menghubungkan jalur air, memecahkan tantangan visual, dan mengenal pentingnya air serta lingkungan melalui 6 dunia petualangan interaktif. Dilengkapi 3 tingkat usia (3–4, 4–5, dan 5–6 tahun), mode SOLO, DUEL, TRIO, SQUAD, Gotong Royong, Mode Guru, serta 15 bahasa antarmuka.",
+    "seoTitle": "Water Hero Junior – Game Puzzle Edukasi Air Anak | MANDAI",
+    "seoDescription": "Jelajahi Water Hero Junior, permainan puzzle edukatif yang mengajak anak menghubungkan jalur air, memecahkan tantangan visual, dan mengenal pentingnya air serta lingkungan melalui petualangan interaktif.",
+    "subject": "Logika, Spasial & Kesadaran Lingkungan",
+    "audience": "PAUD, TK & SD Kelas 1–3",
+    "educationLevel": "paud",
+    "learningFocus": "Berpikir logis, penalaran spasial, pengenalan visual dan warna, pemecahan masalah dasar, serta kesadaran air dan lingkungan.",
+    "howToPlay": [
+      "Buka Water Hero Junior langsung melalui browser tanpa instalasi aplikasi.",
+      "Pilih salah satu dari 6 dunia petualangan air (Kebun Haus, Kolam Ikan Ceria, Desa Kincir Air, Air Mancur Pelangi, Penyelamatan Air Hewan, atau Kota Air Indah).",
+      "Tentukan tingkat usia petualangan (3–4, 4–5, atau 5–6 tahun) serta mode bermain: SOLO, DUEL, TRIO, SQUAD, Gotong Royong, atau Mode Guru tanpa batas waktu.",
+      "Sentuh dan putar atau hubungkan jalur pipa air pada layar agar air mengalir lancar ke tujuan di setiap dunia.",
+      "Gunakan pilihan 15 bahasa antarmuka bila ingin menyesuaikan bahasa panduan di kelas atau di rumah."
+    ],
+    "educationalBenefits": [
+      "Mengasah berpikir logis dan penalaran spasial melalui penyambungan alur pipa air secara bertahap.",
+      "Melatih pengenalan visual, pencocokan warna, dan pemecahan masalah dasar yang sesuai tahapan usia anak.",
+      "Menumbuhkan kesadaran tentang pentingnya air bersih bagi tanaman, hewan, dan lingkungan sejak usia dini.",
+      "Mendukung kolaborasi kelas di layar sentuh IFP melalui mode multi-pemain (DUEL, TRIO, SQUAD), gaya Gotong Royong, dan Mode Guru."
+    ],
+    "tags": [
+      "🧠 Logika",
+      "💧 Lingkungan",
+      "🎯 Ice Breaking"
+    ],
+    "categoryKeys": [
+      "logic",
+      "ice-breaking"
+    ],
+    "hashtags": [
+      "#WaterHeroJunior",
+      "#MANDAIJunior",
+      "#GameEdukasiAir",
+      "#PuzzleLogikaAnak",
+      "#PapanInteraktif",
+      "#GameIFP"
+    ],
+    "keywords": [
+      "water hero junior",
+      "water hero",
+      "mandai junior",
+      "game edukasi air",
+      "water educational game",
+      "water adventure game",
+      "puzzle air",
+      "alirkan air",
+      "pipa air",
+      "lingkungan",
+      "kesadaran air",
+      "environmental learning",
+      "logika anak",
+      "kids logic games",
+      "penalaran spasial",
+      "pengenalan visual",
+      "pemecahan masalah",
+      "gotong royong",
+      "mode guru",
+      "SOLO",
+      "DUEL",
+      "TRIO",
+      "SQUAD",
+      "PAUD",
+      "TK",
+      "SD",
+      "SD kelas rendah",
+      "IFP",
+      "papan interaktif",
+      "layar sentuh"
+    ],
+    "en": {
+      "title": "WATER HERO JUNIOR",
+      "subtitle": "Connect Water Paths, Bring Worlds to Life!",
+      "description": "Explore Water Hero Junior, an interactive water-flow puzzle game where young children connect water paths, solve visual challenges, and build water and environmental awareness across 6 adventure worlds. Includes 3 age tiers (3–4, 4–5, 5–6), SOLO, DUEL, TRIO, SQUAD, Cooperative mode, Teacher mode, and 15 interface languages.",
+      "subject": "Logic, Spatial Reasoning & Environmental Awareness",
+      "audience": "Preschool, Kindergarten & Early Elementary (Grades 1–3)",
+      "learningFocus": "Logical thinking, spatial reasoning, visual and color recognition, basic problem solving, and water and environmental awareness.",
+      "howToPlay": [
+        "Open Water Hero Junior directly in your web browser with no download required.",
+        "Choose from 6 water adventure worlds, from thirsty gardens and fish ponds to rainbow fountains and animal rescue.",
+        "Select an age tier (3–4, 4–5, or 5–6) and play mode: SOLO, DUEL, TRIO, SQUAD, Cooperative (Gotong Royong), or untimed Teacher Mode.",
+        "Tap and connect water path tiles so fresh water flows smoothly to every destination.",
+        "Switch among 15 interface languages anytime to support multilingual classrooms or home play."
+      ],
+      "educationalBenefits": [
+        "Builds logical thinking and spatial path planning through child-friendly water pipe puzzles.",
+        "Strengthens visual recognition and basic problem-solving confidence step by step.",
+        "Encourages early water conservation and environmental awareness through playful storytelling.",
+        "Supports collaborative touchscreen classroom sessions on Interactive Flat Panels (IFP) with multi-player and Teacher modes."
+      ]
+    }
+  },
+  {
+    "id": "chicken-race-junior",
+    "title": "CHICKEN RACE JUNIOR",
+    "subtitle": "Balap Ayam Huruf, Angka & Buah!",
+    "bgColor": "linear-gradient(135deg, #C2410C 0%, #EA580C 55%, #F59E0B 100%)",
+    "variant": "default",
+    "isNew": true,
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/refs/heads/sibungas/Maskot%20Ayam.webp",
+    "url": "https://chickenrace.papaninteraktif.com/",
+    "description": "Mainkan Chicken Race Junior, game balap edukatif anak dengan petualangan mengenal huruf (Kampung Huruf), angka (Kampung Angka), dan buah (Kampung Buah) dalam festival 180 detik melintasi 5 zona kampung. Mendukung mode SOLO, DUEL, TRIO, dan SQUAD, fitur suara pembaca soal, serta 15 bahasa antarmuka untuk PAUD, TK, dan SD kelas rendah.",
+    "seoTitle": "Chicken Race Junior – Game Balap Ayam Edukasi Anak | MANDAI",
+    "seoDescription": "Mainkan Chicken Race Junior, game balap edukatif anak dengan petualangan mengenal huruf, angka, dan buah. Belajar sambil bermain dalam festival balap ayam yang seru untuk PAUD, TK, dan SD kelas rendah.",
+    "subject": "Literasi, Numerasi & Kosakata Anak",
+    "audience": "PAUD, TK & SD Kelas 1–3",
+    "educationLevel": "paud",
+    "learningFocus": "Literasi awal dan pengenalan huruf, numerasi dan pengenalan angka, kosakata buah, pengenalan visual, serta pemecahan masalah awal.",
+    "howToPlay": [
+      "Buka Chicken Race Junior langsung di browser tanpa perlu instalasi.",
+      "Pilih dunia belajar: Kampung Huruf, Kampung Angka, atau Kampung Buah.",
+      "Pilih mode bermain (SOLO, DUEL, TRIO, atau SQUAD), atur tingkat kesulitan, dan aktifkan suara pembaca soal bila diperlukan.",
+      "Ikuti festival balap ayam 180 detik melintasi 5 zona kampung dengan menjawab tantangan secepat dan setepat mungkin.",
+      "Rayakan hasil festival bintang dan tinjau refleksi belajar bersama guru atau teman di akhir babak."
+    ],
+    "educationalBenefits": [
+      "Memperkuat literasi awal, pengenalan huruf alfabet, dan kosakata buah dengan visual yang ceria.",
+      "Melatih pengenalan angka, berhitung dasar, dan ketangkasan numerasi awal anak.",
+      "Mengembangkan pengenalan visual dan pemecahan masalah awal yang dibantu fitur suara pembaca soal.",
+      "Mendorong partisipasi aktif dan sportivitas anak di kelas IFP melalui mode SOLO hingga SQUAD (4 pemain) dengan 15 pilihan bahasa."
+    ],
+    "tags": [
+      "📚 Literasi",
+      "🔢 Numerasi",
+      "🎯 Ice Breaking"
+    ],
+    "categoryKeys": [
+      "literacy",
+      "numeracy",
+      "ice-breaking"
+    ],
+    "hashtags": [
+      "#ChickenRaceJunior",
+      "#MANDAIJunior",
+      "#GameBalapAyam",
+      "#BelajarHurufAngka",
+      "#PapanInteraktif",
+      "#GameIFP"
+    ],
+    "keywords": [
+      "chicken race junior",
+      "chicken race",
+      "balap ayam",
+      "game balap ayam edukasi",
+      "mandai junior",
+      "educational chicken racing game",
+      "kids racing game",
+      "kampung huruf",
+      "kampung angka",
+      "kampung buah",
+      "huruf",
+      "alfabet",
+      "alphabet learning game",
+      "angka",
+      "berhitung",
+      "number learning game",
+      "counting games",
+      "buah",
+      "kosakata",
+      "literasi",
+      "numerasi",
+      "suara pembaca soal",
+      "SOLO",
+      "DUEL",
+      "TRIO",
+      "SQUAD",
+      "PAUD",
+      "TK",
+      "SD",
+      "SD kelas rendah",
+      "IFP",
+      "papan interaktif"
+    ],
+    "en": {
+      "title": "CHICKEN RACE JUNIOR",
+      "subtitle": "Letters, Numbers & Fruits Racing Festival!",
+      "description": "Play Chicken Race Junior, a joyful educational racing game where children explore letters (Letter Village), numbers (Number Village), and fruits (Fruit Village) across five festival zones in an exciting 180-second adventure. Supports SOLO, DUEL, TRIO, and SQUAD modes, voice question reader, and 15 interface languages for preschool, kindergarten, and early elementary learners.",
+      "subject": "Early Literacy, Numeracy & Vocabulary",
+      "audience": "Preschool, Kindergarten & Early Elementary (Grades 1–3)",
+      "learningFocus": "Alphabet recognition, number recognition and counting, fruit vocabulary, visual recognition, and early problem solving.",
+      "howToPlay": [
+        "Open Chicken Race Junior directly in your browser with no installation needed.",
+        "Pick a learning world: Letter Village (Kampung Huruf), Number Village (Kampung Angka), or Fruit Village (Kampung Buah).",
+        "Select your player mode (SOLO, DUEL, TRIO, or SQUAD), difficulty level, and optional voice question reader.",
+        "Race through the 180-second, 5-zone village festival by answering prompts accurately to earn celebration stars.",
+        "Review the learning reflection summary together at the end of the race."
+      ],
+      "educationalBenefits": [
+        "Reinforces alphabet recognition, early literacy, and everyday fruit vocabulary in an engaging racing format.",
+        "Builds number sense, counting fluency, and early mathematical thinking for young learners.",
+        "Supports audio-assisted comprehension via the voice question reader and 15 interface languages.",
+        "Encourages friendly teamwork and interactive touchscreen play on classroom IFPs for 1 to 4 players."
+      ]
+    }
+  },
+  {
+    "id": "bawal-junior",
+    "title": "BAWAL JUNIOR",
+    "subtitle": "Petualangan Sungai Ajaib",
+    "bgColor": "linear-gradient(135deg, #065F73 0%, #0E7490 55%, #06B6D4 100%)",
+    "variant": "default",
+    "isNew": true,
+    "image": "https://raw.githubusercontent.com/deniranoptri/media/sibungas/Maskot%20Ikan%20Bawal%20Junior%20Ceria%20%281%29.webp",
+    "url": "https://bawaljunior.papaninteraktif.com/",
+    "description": "Jelajahi sungai tropis Kalimantan bersama Bawal Junior! Game edukasi interaktif untuk anak PAUD, TK, dan SD awal guna melatih huruf, suku kata, kata, angka, berhitung, warna, bentuk, dan kosakata Bahasa Inggris dengan menangkap ikan jawaban yang tepat dalam mode SOLO, DUEL, TRIO, hingga SQUAD.",
+    "seoTitle": "BAWAL JUNIOR – Game Edukasi Anak PAUD & TK Petualangan Sungai Ajaib | MANDAI",
+    "seoDescription": "Mainkan BAWAL JUNIOR (Petualangan Sungai Ajaib), game edukasi anak PAUD & TK untuk belajar huruf, suku kata, kata, angka, warna, bentuk, dan Bahasa Inggris. Mendukung mode SOLO hingga SQUAD dan 15 bahasa.",
+    "subject": "Literasi Awal, Numerasi, Warna, Bentuk & Bahasa Inggris",
+    "audience": "PAUD, TK & SD Awal (Usia 3–7 Tahun)",
+    "educationLevel": "paud",
+    "learningFocus": "Pengenalan huruf A–Z, suku kata, kata dasar, angka 1–20, berhitung sederhana, warna, bentuk geometri, serta kosakata Bahasa Inggris awal.",
+    "howToPlay": [
+      "Buka BAWAL JUNIOR langsung di browser web modern tanpa instalasi atau login.",
+      "Pilih salah satu dari 8 dunia petualangan sungai: Sungai Huruf, Aliran Suku Kata, Samudra Kata, Sungai Angka, Air Terjun Matematika, Laguna Warna, Anak Sungai Bentuk, atau Sungai Bahasa Inggris.",
+      "Pilih mode bermain lokal (SOLO 1 pemain, DUEL 2 pemain, TRIO 3 pemain, atau SQUAD 4 jalur sejajar untuk layar lanskap IFP) serta tingkat kesulitan sesuai usia anak (3–4, 4–5, atau 5–7 tahun).",
+      "Atur bahasa antarmuka dari 15 bahasa yang tersedia dan aktifkan fitur suara pembaca soal bila dibutuhkan.",
+      "Sentuh atau klik ikan yang membawa huruf, suku kata, kata, angka, warna, bentuk, atau kosakata yang sesuai soal hingga mencapai perayaan dan laporan belajar."
+    ],
+    "educationalBenefits": [
+      "Memperkuat fondasi literasi awal mulai dari pengenalan huruf, suku kata, hingga membaca kata sederhana dengan dukungan audio.",
+      "Membangun kepekaan numerasi awal melalui pengenalan angka 1–20, berhitung objek, dan operasi penjumlahan-pengurangan dasar.",
+      "Mengenalkan warna, bentuk geometri dasar, dan kosakata Bahasa Inggris (buah, hewan, warna, angka) secara kontekstual dan menyenangkan.",
+      "Mendukung pembelajaran kolaboratif di kelas pada layar sentuh melalui panel mandiri untuk 1 hingga 4 pemain serta dukungan adaptif per pemain."
+    ],
+    "tags": [
+      "📚 Literasi",
+      "🔢 Numerasi",
+      "🐝 Bahasa Inggris",
+      "🎯 Ice Breaking"
+    ],
+    "categoryKeys": [
+      "literacy",
+      "numeracy",
+      "english",
+      "ice-breaking"
+    ],
+    "hashtags": [
+      "#BawalJunior",
+      "#MANDAIJunior",
+      "#PetualanganSungaiAjaib",
+      "#GameEdukasiPAUD",
+      "#BelajarHurufAngka",
+      "#PapanInteraktif"
+    ],
+    "keywords": [
+      "bawal junior",
+      "bawal",
+      "petualangan sungai ajaib",
+      "the magical river adventure",
+      "mandai junior",
+      "game edukasi anak",
+      "game PAUD",
+      "game TK",
+      "preschool learning game",
+      "kindergarten game",
+      "huruf",
+      "suku kata",
+      "kata",
+      "angka",
+      "warna",
+      "bentuk",
+      "bahasa inggris",
+      "letters",
+      "syllables",
+      "words",
+      "numbers",
+      "colors",
+      "shapes",
+      "english",
+      "SOLO",
+      "DUEL",
+      "TRIO",
+      "SQUAD",
+      "papan interaktif"
+    ],
+    "en": {
+      "title": "BAWAL JUNIOR",
+      "subtitle": "The Magical River Adventure",
+      "description": "Explore Borneo's magical rivers with Bawal Junior! An interactive preschool and kindergarten learning game where young children catch fish carrying answers to practice letters, syllables, words, numbers, basic math, colors, shapes, and beginner English across SOLO, DUEL, TRIO, and SQUAD modes.",
+      "subject": "Early Literacy, Numeracy, Colors, Shapes & Starter English",
+      "audience": "Preschool, Kindergarten & Early Elementary (Ages 3–7)",
+      "learningFocus": "Alphabet letters A–Z, syllable blending, early words, numbers 1–20, simple arithmetic, colors, geometric shapes, and starter English vocabulary.",
+      "howToPlay": [
+        "Open BAWAL JUNIOR directly in any modern web browser with no download or sign-in required.",
+        "Choose one of eight themed worlds: Letter River, Syllable Stream, Word Ocean, Number River, Math Waterfall, Color Lagoon, Shape Creek, or English River.",
+        "Pick a local player mode (SOLO for 1 player, DUEL for 2, TRIO for 3, or SQUAD for 4 vertical lanes on landscape screens) and select an age tier (ages 3–4, 4–5, or 5–7).",
+        "Select any of the 15 supported interface languages and toggle voice narration or accessibility options as needed.",
+        "Tap or click the swimming fish carrying the correct answer to progress through challenges and view the end-of-session learning summary."
+      ],
+      "educationalBenefits": [
+        "Builds early reading readiness from alphabet letters and syllable blending to simple everyday word recognition.",
+        "Strengthens foundational numeracy through counting, number recognition (1–20), and age-friendly addition and subtraction.",
+        "Supports visual recognition of colors (with accessible pattern symbols), geometric shapes, and starter English vocabulary.",
+        "Encourages collaborative classroom play on shared touchscreens with independent panels for up to four learners and bounded adaptive pacing."
       ]
     }
   }

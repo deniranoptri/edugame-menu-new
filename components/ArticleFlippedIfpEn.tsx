@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleFlippedIfpEn: React.FC<ArticleFlippedIfpEnProps> = ({ onBack, navig
           "description": "A comprehensive guide to implementing the Flipped Classroom model using an IFP. Transform face-to-face hours into interactive discussion, problem-solving, and concept application sessions.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -181,6 +186,28 @@ const ArticleFlippedIfpEn: React.FC<ArticleFlippedIfpEnProps> = ({ onBack, navig
                 </ul>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Use in-class IFP time to apply science concepts previewed before class."
+                    },
+                    {
+                      "href": "/en/game/banua-fruit-blast",
+                      "title": "Fruit Blast",
+                      "description": "Turn face-to-face math review into active, high-energy arithmetic practice."
+                    },
+                    {
+                      "href": "/en/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Synthesize pre-class notes and student questions collaboratively on the smartboard."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

@@ -1,5 +1,11 @@
 [
   {
+    "url": "/jurnal-guru/game-ifp",
+    "type": "articleGameIfpId",
+    "title": "Game Edukasi IFP untuk Papan Interaktif Digital: Panduan Lengkap bagi Guru",
+    "desc": "Panduan lengkap guru menggunakan game edukasi IFP pada Papan Interaktif Digital (PID) dan smartboard, lengkap dengan mode bermain lokal dan daftar game MANDAI."
+  },
+  {
     "url": "/jurnal-guru/pembelajaran-berbasis-visual-menggunakan-ifp",
     "type": "articleVisualIfp",
     "title": "Pembelajaran Berbasis Visual (Visual Thinking) Menggunakan IFP",
@@ -169,7 +175,7 @@
   },
   {
     "url": "/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas",
-    "type": "articleIpsIfp",
+    "type": "articleAktivitasIpsIfp",
     "title": "Ide Aktivitas IPS Interaktif Menggunakan IFP di Kelas",
     "desc": "Temukan berbagai ide aktivitas IPS interaktif menggunakan IFP di kelas, mulai dari peta interaktif hingga keberagaman budaya."
   },

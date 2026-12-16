@@ -1,4 +1,6 @@
 import React, { useEffect } from 'react';
+import { applyJsonLd } from '../seo';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 
 interface ArticleIfpMediaProps {
@@ -9,6 +11,8 @@ interface ArticleIfpMediaProps {
 const ArticleIfpMedia: React.FC<ArticleIfpMediaProps> = ({ onBack, navigateTo }) => {
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.documentElement.lang = 'id';
+    document.querySelectorAll('script[type="application/ld+json"][data-seo-engine="jsonld"], script[type="application/ld+json"][data-seo-managed="true"], script[type="application/ld+json"][data-homepage-faq]').forEach(el => el.remove());
     document.title = "Cara Memaksimalkan IFP sebagai Media Pembelajaran Interaktif | Jurnal Guru";
     
     const metaDescription = document.querySelector('meta[name="description"]');
@@ -25,16 +29,10 @@ const ArticleIfpMedia: React.FC<ArticleIfpMediaProps> = ({ onBack, navigateTo })
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', window.location.origin + '/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif');
+    canonical.setAttribute('href', 'https://papaninteraktif.com/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif');
 
     // Structured Data for Article
-    const scriptId = 'article-structured-data';
-    let existingScript = document.getElementById(scriptId);
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.id = scriptId;
-      script.type = 'application/ld+json';
-      script.text = JSON.stringify([
+    applyJsonLd([
         {
           "@context": "https://schema.org",
           "@type": "Article",
@@ -42,14 +40,18 @@ const ArticleIfpMedia: React.FC<ArticleIfpMediaProps> = ({ onBack, navigateTo })
           "description": "Panduan lengkap memanfaatkan layar sentuh besar di kelas untuk aktivitas pembelajaran interaktif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": window.location.origin + "/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -61,34 +63,33 @@ const ArticleIfpMedia: React.FC<ArticleIfpMediaProps> = ({ onBack, navigateTo })
               "@type": "ListItem",
               "position": 1,
               "name": "Beranda",
-              "item": window.location.origin + "/"
+              "item": "https://papaninteraktif.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Jurnal Guru",
-              "item": window.location.origin + "/jurnal-guru"
+              "item": "https://papaninteraktif.com/jurnal-guru"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Cara Memaksimalkan IFP",
-              "item": window.location.origin + "/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif"
+              "item": "https://papaninteraktif.com/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif"
             }
           ]
         }
-      ]);
-      document.head.appendChild(script);
-    }
+      ], {
+      lang: 'id',
+      title: document.title,
+      canonical: 'https://papaninteraktif.com/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif',
+    });
 
     return () => {
       document.title = 'Game Edukasi & Media Pembelajaran Interaktif | Papan Interaktif';
       if (metaDescription) {
         metaDescription.setAttribute('content', 'Papan Interaktif menyediakan game edukasi dan media pembelajaran interaktif untuk anak, siswa, dan guru.');
       }
-      if (existingScript) existingScript.remove();
-      const addedScript = document.getElementById(scriptId);
-      if (addedScript) addedScript.remove();
     };
   }, []);
 
@@ -195,7 +196,29 @@ const ArticleIfpMedia: React.FC<ArticleIfpMediaProps> = ({ onBack, navigateTo })
                 IFP di kelas adalah investasi besar yang potensinya baru akan terbuka maksimal apabila digunakan secara tepat. Dengan menggeser paradigma dari "alat bantu presentasi" menjadi "media pembelajaran interaktif IFP", pendidik dapat menciptakan ekosistem kelas yang modern, ramah anak, dan sejalan dengan kebutuhan perkembangan digital. Guru, mari maksimalkan setiap inci dari layar tersebut untuk merangsang rasa ingin tahu siswa!
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/tarik-tambang",
+                      "title": "TARIK TAMBANG",
+                      "description": "Media evaluasi interaktif multimapel yang siap dipakai di papan interaktif kelas."
+                    },
+                    {
+                      "href": "/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Media visual interaktif untuk melatih pemahaman dan penalaran konsep sains."
+                    },
+                    {
+                      "href": "/game/ruang-io",
+                      "title": "Ruang.io",
+                      "description": "Media pembelajaran visual 3D interaktif untuk materi geometri matematika."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

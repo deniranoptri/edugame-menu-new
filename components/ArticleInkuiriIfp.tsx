@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleInkuiriIfp: React.FC<ArticleInkuiriIfpProps> = ({ onBack, navigateT
           "description": "Panduan lengkap implementasi Pembelajaran Berbasis Inkuiri menggunakan IFP. Fasilitasi penyelidikan, pengujian hipotesis, dan pemecahan masalah secara interaktif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -220,6 +225,28 @@ const ArticleInkuiriIfp: React.FC<ArticleInkuiriIfpProps> = ({ onBack, navigateT
                   Mengintegrasikan <strong>Pembelajaran Berbasis Inkuiri menggunakan IFP</strong> berarti mengubah kelas dari sekadar ruang dengar menjadi sebuah laboratorium eksplorasi. IFP memungkinkan pengujian hipotesis dilakukan dengan cepat, visual, dan aman, mengurangi kebutuhan atas alat-alat fisik yang rentan rusak atau mahal. Ketika siswa berdiri di depan layar besar, berdebat tentang anomali data, memanipulasi variabel fisika secara maya, dan membuktikan sendiri hukum-hukum alam, guru telah sukses menanamkan benih nalar kritis (<em>critical thinking</em>) yang akan bertahan seumur hidup.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Latih penalaran inkuiri dengan menghubungkan bukti dan konsep sains."
+                    },
+                    {
+                      "href": "/game/rimba-pedia",
+                      "title": "Rimba Pedia",
+                      "description": "Eksplorasi fakta satwa dan klasifikasi alam sebagai pemantik investigasi IPA."
+                    },
+                    {
+                      "href": "/game/geo-squad",
+                      "title": "Geo Squad",
+                      "description": "Selidiki sifat dan pola bangun geometri secara interaktif di layar kelas."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

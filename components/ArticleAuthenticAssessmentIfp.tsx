@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleAuthenticAssessmentIfp: React.FC<ArticleAuthenticAssessmentIfpProps
           "description": "Panduan memfasilitasi asesmen autentik menggunakan Interactive Flat Panel (IFP), mengumpulkan bukti belajar, rubrik, portofolio digital, dan unjuk kerja siswa secara interaktif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -296,7 +301,29 @@ const ArticleAuthenticAssessmentIfp: React.FC<ArticleAuthenticAssessmentIfpProps
                 <strong>Asesmen autentik menggunakan IFP</strong> membantu guru mendobrak batas-batas kertas ujian. IFP memindahkan proses penilaian menjadi sebuah perayaan (<em>celebration of learning</em>), di mana karya siswa diapresiasi secara visual, diulas secara konstruktif bersama <em>peers</em>, dan dievaluasi secara komprehensif. Pada akhirnya, instrumen utama asesmen tetaplah mata dan nalar pedagogis guru, dan IFP menyediakan panggung terbaik untuk mengamatinya.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/kata-gol",
+                      "title": "KATA GOL!",
+                      "description": "Evaluasi keterampilan menyusun kalimat SPOK secara autentik melalui tantangan sepak bola literasi."
+                    },
+                    {
+                      "href": "/game/porogapit-arena",
+                      "title": "Porogapit Arena",
+                      "description": "Observasi langkah pembagian bersusun siswa secara langsung di papan interaktif."
+                    },
+                    {
+                      "href": "/game/mancing-kata",
+                      "title": "Mancing Kata",
+                      "description": "Cek pemahaman lintas mata pelajaran dengan bank soal custom guru."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

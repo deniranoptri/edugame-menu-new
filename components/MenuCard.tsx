@@ -1,33 +1,94 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { MenuCardProps } from '../types';
+import {
+  getProductNavigationPath,
+  SupportedLocale,
+} from '../localeEngine';
+import { resolveProductCardData } from '../productCardIntelligence';
+import { getTranslations, interpolate } from '../i18n';
 
-const PUBLISHED_EN_GAME_IDS = new Set([
-  'nusaboard',
-  'doodle',
-  'adu-tarik-dino',
-  'puzzle',
-  'banua-fruit-blast',
-  'traditional',
-  'sciencelink',
-]);
+type ImageLifecycleStatus = 'loading' | 'loaded' | 'error';
 
-const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) => {
-  const [isLoaded, setIsLoaded] = useState(false);
-  const [hasImgError, setHasImgError] = useState(false);
+const MenuCard: React.FC<MenuCardProps & { priority?: boolean }> = ({ config, onClick, locale = "id", priority = false }) => {
+  const activeLocale: SupportedLocale = locale === 'en' ? 'en' : 'id';
+  const tr = getTranslations(activeLocale).menuCard;
+  const cardData = resolveProductCardData(config, activeLocale);
+  const imageSrc = config.image || '';
+  const imageRef = useRef<HTMLImageElement | null>(null);
+  const activeSrcRef = useRef<string>(imageSrc);
+  const [imgState, setImgState] = useState<{ src: string; status: ImageLifecycleStatus }>(() => ({
+    src: imageSrc,
+    status: imageSrc ? 'loading' : 'error',
+  }));
+
+  activeSrcRef.current = imageSrc;
+
+  const effectiveStatus: ImageLifecycleStatus = !imageSrc
+    ? 'error'
+    : imgState.src === imageSrc
+    ? imgState.status
+    : 'loading';
+  const isLoaded = effectiveStatus === 'loaded';
+  const hasImgError = effectiveStatus === 'error';
+
+  const setStatusForSrc = (src: string, status: ImageLifecycleStatus) => {
+    setImgState((prev) =>
+      prev.src === src && prev.status === status ? prev : { src, status }
+    );
+  };
+
+  useEffect(() => {
+    activeSrcRef.current = imageSrc;
+    if (!imageSrc) {
+      setStatusForSrc('', 'error');
+      return;
+    }
+
+    const img = imageRef.current;
+    if (img && img.getAttribute('src') === imageSrc && img.complete) {
+      if (img.naturalWidth > 0) {
+        setStatusForSrc(imageSrc, 'loaded');
+      } else {
+        setStatusForSrc(imageSrc, 'error');
+      }
+      return;
+    }
+
+    setStatusForSrc(imageSrc, 'loading');
+  }, [imageSrc]);
+
+  const handleImageLoad = (e: React.SyntheticEvent<HTMLImageElement>) => {
+    const target = e.currentTarget;
+    if (activeSrcRef.current !== imageSrc || target.getAttribute('src') !== imageSrc) {
+      return;
+    }
+    if (target.naturalWidth > 0) {
+      setStatusForSrc(imageSrc, 'loaded');
+    } else {
+      setStatusForSrc(imageSrc, 'error');
+    }
+  };
+
+  const handleImageError = (e: React.SyntheticEvent<HTMLImageElement>) => {
+    const target = e.currentTarget;
+    if (activeSrcRef.current !== imageSrc || target.getAttribute('src') !== imageSrc) {
+      return;
+    }
+    setStatusForSrc(imageSrc, 'error');
+  };
   const isColorLink = config.id === 'color-link-junior';
   const isBee = config.id === 'bee-english-arena';
   const isGebukGuling = config.id === 'gebuk-guling-matematika';
   const isTarikTambang = config.id === 'tarik-tambang';
+  const isChickenRace = config.id === 'chicken-race-junior';
+  const isWaterHero = config.id === 'water-hero-junior';
+  const isBawalJunior = config.id === 'bawal-junior';
+  const isJuniorMascot = isChickenRace || isWaterHero;
   const isLight = config.variant === 'light' && !isColorLink;
-  const isEn = locale === 'en' && config.en;
-  const displayTitle = isEn ? config.en.title : config.title;
-  const displaySubtitle = isEn ? config.en.subtitle : config.subtitle;
-  const displayAudience = isEn ? config.en.audience : config.audience;
-  const displaySubject = isEn ? config.en.subject : config.subject;
-  const hasPublishedEnRoute = locale === 'en' && PUBLISHED_EN_GAME_IDS.has(config.id.toLowerCase());
-  const cardHref = hasPublishedEnRoute
-    ? `/en/game/${encodeURIComponent(config.id)}`
-    : `/game/${encodeURIComponent(config.id)}`;
+  const displayTitle = cardData.officialName;
+  const displaySubtitle = cardData.subtitle;
+  const cardHref = getProductNavigationPath(config.id, activeLocale);
+  const isIndonesianOnlyRoute = cardData.isIndonesianOnlyRoute;
 
   const isComingSoon = config.isComingSoon;
   
@@ -104,29 +165,40 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
   const handleShare = (e: React.MouseEvent) => {
     e.stopPropagation(); // Cegah kartu game terklik saat pencet tombol share
     e.preventDefault();
+    const shareUrl = `https://papaninteraktif.com${cardHref}`;
     const message = encodeURIComponent(
-      `Halo! Cobain game edukasi "${config.title}" ini buat ice breaking di kelas. \n\nMainkan gratis di MANDAI: https://papaninteraktif.com/`
+      interpolate(tr.shareWhatsAppText, { title: displayTitle, url: shareUrl })
     );
     window.open(`https://wa.me/?text=${message}`, '_blank');
   };
 
   return (
-    <div className={`relative group w-full h-full select-none touch-manipulation backface-hidden ${isComingSoon ? 'opacity-80' : ''}`}>
+    <div data-menu-card={config.id} className={`relative group w-full h-full select-none touch-manipulation backface-hidden ${isComingSoon ? 'opacity-80' : ''}`}>
       
-      {/* BADGES KANAN ATAS (HOT! / SEGERA) */}
+      {/* BADGES KANAN ATAS (HOT! / SEGERA / ID FALLBACK) */}
       <div className="absolute top-2 right-2 md:top-3 md:right-3 z-40 flex flex-col gap-1 items-end pointer-events-none">
         {config.isNew && !isComingSoon && (
           <span className="relative flex h-7 w-7 sm:h-9 sm:w-9 md:h-10 md:w-10">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-60 duration-1000"></span>
             <span className="relative inline-flex rounded-full h-7 w-7 sm:h-9 sm:w-9 md:h-10 md:w-10 bg-gradient-to-br from-red-500 via-orange-500 to-yellow-400 border-2 border-white items-center justify-center shadow-[0_0_15px_rgba(239,68,68,0.8)] transform rotate-12 transition-transform hover:rotate-0">
-               <span className="text-[7px] sm:text-[9px] md:text-[10px] font-black text-white leading-none drop-shadow-md">HOT!</span>
+               <span className="text-[7px] sm:text-[9px] md:text-[10px] font-black text-white leading-none drop-shadow-md">{tr.hotBadge}</span>
             </span>
           </span>
         )}
         {isComingSoon && (
            <span className="relative inline-flex rounded-full px-2 py-0.5 sm:px-2.5 sm:py-1 bg-slate-700/90 border-2 border-white items-center justify-center shadow-lg transform rotate-6">
-              <span className="text-[7px] sm:text-[9px] font-black text-white leading-none tracking-wider">SEGERA</span>
+              <span className="text-[7px] sm:text-[9px] font-black text-white leading-none tracking-wider">{tr.soonBadge}</span>
            </span>
+        )}
+        {isIndonesianOnlyRoute && !isComingSoon && (
+          <span
+            data-locale-fallback="id"
+            title={tr.indonesianOnlyTooltip}
+            aria-label={tr.indonesianOnlyTooltip}
+            className="inline-flex items-center justify-center rounded-md px-1.5 py-0.5 bg-[#0C1A69]/80 text-white border border-white/70 text-[7px] sm:text-[8px] font-black tracking-wider shadow-xs"
+          >
+            {tr.indonesianOnlyBadge}
+          </span>
         )}
       </div>
 
@@ -135,7 +207,7 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
         <div className="absolute top-2 left-2 md:top-3 md:left-3 z-40 flex flex-col gap-1 items-start">
           <button 
             onClick={handleShare}
-            aria-label="Bagikan Game"
+            aria-label={interpolate(tr.shareAriaLabel, { title: displayTitle })}
             className={`w-7 h-7 sm:w-8 sm:h-8 md:w-9 md:h-9 rounded-full ${isColorLink ? 'bg-white/80 border-2 border-indigo-200 text-[#0C1A69] shadow-sm hover:bg-[#25D366] hover:border-white hover:text-white' : 'bg-white/20 backdrop-blur-sm border-2 border-white/50 text-white shadow-sm hover:bg-[#25D366] hover:border-white'} flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none`}
           >
             <svg 
@@ -180,7 +252,7 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
                   e.preventDefault();
                   onClick(config.id);
                 },
-                "aria-label": `${config.title} - ${config.subtitle}`
+                "aria-label": cardData.accessibleName
               }
             : {
                 onClick: () => !isComingSoon && onClick(config.id),
@@ -193,7 +265,7 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
                 role: "button",
                 tabIndex: isComingSoon ? -1 : 0,
                 "aria-disabled": isComingSoon,
-                "aria-label": `${config.title} - ${config.subtitle}`
+                "aria-label": cardData.accessibleName
               }),
           className: `
             relative w-full h-full
@@ -231,7 +303,7 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
               {isTarikTambang && hasImgError ? (
                 <div
                   role="img"
-                  aria-label="Maskot resmi MANDAI Tarik Tambang - Game edukasi SD SMP multimapel"
+                  aria-label={tr.tarikTambangAlt}
                   className="w-full h-full flex flex-col items-center justify-center p-2 text-white"
                 >
                   <svg viewBox="0 0 64 64" className="w-10 h-10 md:w-12 md:h-12 drop-shadow-sm" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -241,14 +313,69 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
                     <circle cx="32" cy="32" r="5" fill="#FACC15" stroke="white" strokeWidth="2.5" />
                   </svg>
                 </div>
-              ) : config.image && (
+              ) : isChickenRace && hasImgError ? (
+                <div
+                  role="img"
+                  aria-label={tr.chickenRaceAlt}
+                  className="w-full h-full flex flex-col items-center justify-center p-2 text-white"
+                >
+                  <svg viewBox="0 0 64 64" className="w-10 h-10 md:w-12 md:h-12 drop-shadow-sm" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="32" cy="36" r="18" fill="#FACC15" stroke="white" />
+                    <path d="M26 16c0-3 3-5 6-5s6 2 6 5" fill="#EF4444" stroke="white" />
+                    <polygon points="28,38 36,38 32,44" fill="#EA580C" stroke="white" strokeWidth="2" />
+                    <circle cx="26" cy="32" r="2.2" fill="#0F172A" stroke="none" />
+                    <circle cx="38" cy="32" r="2.2" fill="#0F172A" stroke="none" />
+                  </svg>
+                </div>
+              ) : isWaterHero && hasImgError ? (
+                <div
+                  role="img"
+                  aria-label={tr.waterHeroAlt}
+                  className="w-full h-full flex flex-col items-center justify-center p-2 text-white"
+                >
+                  <svg viewBox="0 0 64 64" className="w-10 h-10 md:w-12 md:h-12 drop-shadow-sm" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M32 10C32 10 14 29 14 40a18 18 0 0 0 36 0C50 29 32 10 32 10Z" fill="#38BDF8" stroke="white" />
+                    <circle cx="26" cy="38" r="2.2" fill="#0C1A69" stroke="none" />
+                    <circle cx="38" cy="38" r="2.2" fill="#0C1A69" stroke="none" />
+                    <path d="M27 45c2 2 8 2 10 0" stroke="#0C1A69" strokeWidth="2.5" />
+                  </svg>
+                </div>
+              ) : hasImgError ? (
+                <div
+                  role="img"
+                  aria-label={displayTitle}
+                  data-image-fallback="generic"
+                  className={`w-full h-full flex flex-col items-center justify-center p-2 ${textColorClass}`}
+                >
+                  <span className="text-base sm:text-lg md:text-xl font-black tracking-tight leading-none opacity-90 select-none">
+                    {displayTitle
+                      .split(/\s+/)
+                      .filter(Boolean)
+                      .slice(0, 2)
+                      .map((word) => word[0])
+                      .join('')
+                      .toUpperCase() || 'M'}
+                  </span>
+                </div>
+              ) : imageSrc && (
                 <>
-                   <div className={`absolute inset-0 bg-gray-300/20 animate-pulse transition-opacity duration-300 ${isLoaded ? 'opacity-0' : 'opacity-100'} ${config.id === 'helirescue' ? 'rounded-full' : ''}`} />
-                   <img 
-                    src={config.image} 
-                    alt={isColorLink ? "Maskot resmi Linki Color Link Junior - Game logika warna anak" : config.id === 'kata-gol' ? "Logo resmi KATA GOL! - Game menyusun kalimat Bahasa Indonesia" : config.id === 'wonder-math-arena' ? "Maskot resmi RAKA Wonder Math Arena - Game Matematika SD Interaktif" : config.id === 'junior-race-academy' ? "Maskot resmi JUNIOR RACE ACADEMY - Game Balap Matematika, Hitung & Kata" : isGebukGuling ? "Maskot resmi GEBUK GULING MATEMATIKA - Game Duel Berhitung SD 2 Pemain" : isTarikTambang ? "Maskot resmi MANDAI Tarik Tambang - Game edukasi SD SMP multimapel" : `${config.title} - game edukasi ${config.tags?.join(', ') || ''}`}
-                    className={`w-full h-full ${config.id === 'helirescue' ? 'object-contain scale-125 origin-bottom' : (isColorLink || config.id === 'kata-gol' || config.id === 'wonder-math-arena' || config.id === 'junior-race-academy' || isGebukGuling || isTarikTambang) ? 'object-contain p-1 transform-gpu hover:scale-110 transition-transform' : 'object-cover'} transition-opacity duration-300 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}
-                    referrerPolicy="no-referrer" loading="lazy" onLoad={() => setIsLoaded(true)} onError={() => { if (isTarikTambang) { setHasImgError(true); setIsLoaded(true); } }}
+                   <div
+                    data-image-placeholder="true"
+                    className={`absolute inset-0 bg-gray-300/20 ${!isLoaded && !isJuniorMascot ? 'animate-pulse' : ''} transition-opacity duration-300 ${isLoaded ? 'opacity-0 pointer-events-none' : 'opacity-100'} ${config.id === 'helirescue' ? 'rounded-full' : ''}`}
+                   />
+                   <img
+                    ref={imageRef}
+                    src={imageSrc}
+                    alt={cardData.imageAlt}
+                    width={isJuniorMascot ? 1254 : isBawalJunior ? 1536 : 256}
+                    height={isJuniorMascot ? 1254 : isBawalJunior ? 1024 : 256}
+                    className={`w-full h-full ${config.id === 'helirescue' ? 'object-contain scale-125 origin-bottom' : isJuniorMascot ? 'object-contain p-1.5' : (isColorLink || config.id === 'kata-gol' || config.id === 'wonder-math-arena' || config.id === 'junior-race-academy' || isGebukGuling || isTarikTambang) ? 'object-contain p-1 transform-gpu hover:scale-110 transition-transform' : 'object-cover'} transition-opacity duration-300 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}
+                    referrerPolicy="no-referrer"
+                    loading={priority ? 'eager' : 'lazy'}
+                    fetchPriority={priority ? 'high' : 'auto'}
+                    decoding="async"
+                    onLoad={handleImageLoad}
+                    onError={handleImageError}
                   />
                 </>
               )}
@@ -263,9 +390,9 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
             {isColorLink && (
               <div className="flex items-center justify-center gap-1 my-0.5 shrink-0">
                 <span className="inline-flex items-center px-1.5 py-0.2 sm:px-2 sm:py-0.5 rounded-full text-[6.5px] sm:text-[7.5px] xl:text-[8.5px] font-black tracking-wider bg-indigo-50/90 text-indigo-700 border border-indigo-200/70 shadow-2xs whitespace-nowrap">
-                  🧠 LOGIKA
+                  {tr.logicBadge}
                 </span>
-                <div className="flex items-center gap-0.5 opacity-90 shrink-0" aria-hidden="true" title="Node warna Color Link">
+                <div className="flex items-center gap-0.5 opacity-90 shrink-0" aria-hidden="true" title={tr.logicNodesTitle}>
                   <span className="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-[#8B5CF6]"></span>
                   <span className="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-[#3B82F6]"></span>
                   <span className="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-[#06B6D4]"></span>
@@ -282,13 +409,13 @@ const MenuCard: React.FC<MenuCardProps> = ({ config, onClick, locale = "id" }) =
           {/* ACTION BUTTON */}
           <div className={`shrink-0 mt-auto pt-1 mb-1 flex flex-wrap items-center justify-center gap-1.5 z-20 ${subTextColorClass}`}>
              <span className={`${pillBg} px-2.5 py-0.5 sm:px-3 sm:py-1 md:px-4 md:py-1.5 rounded-md md:rounded-lg text-[7px] sm:text-[8px] md:text-[10px] uppercase font-black whitespace-nowrap shadow-sm tracking-widest`}>
-              {isComingSoon ? 'Segera' : 'MAIN'}
+              {isComingSoon ? tr.soon : tr.play}
             </span>
             {config.requiresCamera && (
               <span className={`${pillBg} px-1.5 py-0.5 sm:px-2 sm:py-1 md:px-3 md:py-1.5 rounded-md md:rounded-lg text-[7px] sm:text-[8px] md:text-[10px] uppercase font-black shadow-sm flex items-center gap-1`}>
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-2.5 h-2.5 sm:w-3 sm:h-3"><path d="M12 9a3.75 3.75 0 100 7.5A3.75 3.75 0 0012 9z" /><path fillRule="evenodd" d="M9.344 3.071a4.993 4.993 0 015.312 0l.205.096a6.993 6.993 0 003.433 2.914l.18.066a3 3 0 012.306 3.01v6.242a3 3 0 01-3 3H6.22a3 3 0 01-3-3V9.157a3 3 0 012.306-3.01l.18-.066a6.993 6.993 0 003.433-2.914l.205-.096zM12 7.5a5.25 5.25 0 100 10.5 5.25 5.25 0 000-10.5z" clipRule="evenodd" /></svg>
-                <span className="hidden sm:inline">KAMERA</span>
-                <span className="sm:hidden">CAM</span>
+                <span className="hidden sm:inline">{tr.camera}</span>
+                <span className="sm:hidden">{tr.cameraShort}</span>
               </span>
             )}
           </div>

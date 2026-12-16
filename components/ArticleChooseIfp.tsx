@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -38,14 +39,18 @@ const ArticleChooseIfp: React.FC<ArticleChooseIfpProps> = ({ onBack, navigateTo 
           "description": "Panduan memilih IFP untuk pembelajaran di sekolah berdasarkan kebutuhan kelas, ukuran ruang, interaksi siswa, konektivitas, visual, dan kesiapan guru.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -287,7 +292,29 @@ const ArticleChooseIfp: React.FC<ArticleChooseIfpProps> = ({ onBack, navigateTo 
                 <strong>Cara memilih IFP untuk pembelajaran</strong> harus selalu diletakkan pada fondasi pedagogi, bukan semata-mata pameran teknologi (<em>tech show-off</em>). Pertimbangkan ukuran ruang kelas, kenyamanan visual, kemudahan antarmuka bagi guru, serta daya tahan perangkat. Ketika spesifikasi teknis selaras dengan kebutuhan edukasi, Interactive Flat Panel akan bertransformasi dari sekadar alat mahal menjadi katalis utama pendorong proses belajar mengajar yang interaktif, kolaboratif, dan inklusif.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Uji responsivitas layar sentuh dan anotasi papan tulis digital kolaboratif."
+                    },
+                    {
+                      "href": "/game/tarik-tambang",
+                      "title": "TARIK TAMBANG",
+                      "description": "Uji performa multi-touch 2 pemain secara simultan untuk kuis kelas multimapel."
+                    },
+                    {
+                      "href": "/game/water-hero-junior",
+                      "title": "WATER HERO JUNIOR",
+                      "description": "Uji kenyamanan sentuh layar lebar untuk siswa PAUD, TK, dan SD awal."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

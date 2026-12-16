@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,18 +40,20 @@ const ArticlePblIfpEn: React.FC<ArticlePblIfpEnProps> = ({ onBack, navigateTo })
           "description": "A practical guide to implementing Problem-Based Learning (PBL) using an Interactive Flat Panel. Learn how to foster critical thinking, collaboration, and real-world problem-solving.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
-          "datePublished": "2024-01-22",
-          "dateModified": "2024-01-22",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://papaninteraktif.com/en/journal/problem-based-learning-using-interactive-flat-panel"
@@ -64,7 +67,7 @@ const ArticlePblIfpEn: React.FC<ArticlePblIfpEnProps> = ({ onBack, navigateTo })
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://papaninteraktif.com/en"
+              "item": "https://papaninteraktif.com/en/"
             },
             {
               "@type": "ListItem",
@@ -208,6 +211,28 @@ const ArticlePblIfpEn: React.FC<ArticlePblIfpEnProps> = ({ onBack, navigateTo })
                 </p>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Challenge teams to solve structured science logic problems collaboratively."
+                    },
+                    {
+                      "href": "/en/game/puzzle",
+                      "title": "Image Jigsaw Puzzle",
+                      "description": "Strengthen spatial problem solving and pattern analysis with custom lesson images."
+                    },
+                    {
+                      "href": "/en/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Break down complex problems into visual cause-effect maps on the classroom panel."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

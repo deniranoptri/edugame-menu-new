@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,18 +40,20 @@ const ArticlePseIfpEn: React.FC<ArticlePseIfpEnProps> = ({ onBack, navigateTo })
           "description": "A practical guide to facilitating Social-Emotional Learning (SEL) using an Interactive Flat Panel. Explore interactive strategies for self-awareness and empathy.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
-          "datePublished": "2024-01-20",
-          "dateModified": "2024-01-20",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://papaninteraktif.com/en/journal/social-emotional-learning-using-interactive-flat-panel"
@@ -64,7 +67,7 @@ const ArticlePseIfpEn: React.FC<ArticlePseIfpEnProps> = ({ onBack, navigateTo })
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://papaninteraktif.com/en"
+              "item": "https://papaninteraktif.com/en/"
             },
             {
               "@type": "ListItem",
@@ -207,6 +210,28 @@ const ArticlePseIfpEn: React.FC<ArticlePseIfpEnProps> = ({ onBack, navigateTo })
                 </p>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/traditional",
+                      "title": "Lomba 17an",
+                      "description": "Build sportsmanship, empathy, and joyful group belonging through shared classroom games."
+                    },
+                    {
+                      "href": "/en/game/adu-tarik-dino",
+                      "title": "Dino Tug-of-War",
+                      "description": "Practice emotional regulation, fair play, and supportive teamwork during friendly duels."
+                    },
+                    {
+                      "href": "/en/game/doodle",
+                      "title": "Doodle AI",
+                      "description": "Invite creative self-expression and light-hearted peer encouragement on the front screen."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

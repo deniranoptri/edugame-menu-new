@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -37,21 +38,22 @@ const ArticleGamificationIfpEn: React.FC<ArticleGamificationIfpEnProps> = ({ onB
           "@type": "Article",
           "headline": "Gamification Using Interactive Flat Panel",
           "description": "A complete guide to learning gamification using Interactive Flat Panels. Learn how to implement points, badges, leaderboards, and educational competitive activities in the classroom.",
-          "image": "https://papaninteraktif.com/gamifikasi-ifp.jpg",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
-          "datePublished": "2024-02-14",
-          "dateModified": "2024-02-14",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://papaninteraktif.com/en/journal/gamification-using-interactive-flat-panel"
@@ -65,13 +67,13 @@ const ArticleGamificationIfpEn: React.FC<ArticleGamificationIfpEnProps> = ({ onB
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://papaninteraktif.com"
+              "item": "https://papaninteraktif.com/en/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Teacher Journal",
-              "item": "https://papaninteraktif.com/jurnal-guru"
+              "item": "https://papaninteraktif.com/en/journal"
             },
             {
               "@type": "ListItem",
@@ -201,15 +203,15 @@ const ArticleGamificationIfpEn: React.FC<ArticleGamificationIfpEnProps> = ({ onB
                     <li><strong>C. Mission 1: Ecosystem Drag and Drop (15 Min):</strong> Each faction sends a delegate to the IFP. Using split-screen, they must quickly match animals to their habitats. The fastest team wins 100 Crystals.</li>
                     <li><strong>D. Mission 2: Microscopic Investigation (15 Min):</strong> The IFP displays a heavily zoomed-in plant cell. Factions discuss for 2 minutes, then one representative races to the IFP to circle (annotate) the chloroplasts. Correct answers yield 150 Crystals.</li>
                     <li><strong>E. Mission 3: Buzzer Quiz (15 Min):</strong> The teacher reads a short essay question. The group ready to answer raises a flag. If correct, the teacher hits the "Level Up" button on the IFP, triggering celebratory sound effects.</li>
-                    <li><strong>F. Final Evaluation & Reward (10 Min):</strong> All faction scores are tallied on the IFP. If the total exceeds 500 Crystals, Earth turns green again on the IFP (visual reward). As a form of <a href="/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleAssessmentIfp', '/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">formative assessment</a>, the highly interactive whiteboard canvas is exported to PDF.</li>
+                    <li><strong>F. Final Evaluation & Reward (10 Min):</strong> All faction scores are tallied on the IFP. If the total exceeds 500 Crystals, Earth turns green again on the IFP (visual reward). As a form of <a href="/en/journal/formative-assessment-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleAssessmentIfpEn', '/en/journal/formative-assessment-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">formative assessment</a>, the highly interactive whiteboard canvas is exported to PDF.</li>
                   </ul>
                 </div>
 
                 <h2 className="text-2xl font-black text-[#0C1A69] pt-4">Common Challenges and Mistakes</h2>
                 <ul className="list-disc pl-6 space-y-3">
                   <li><strong>Focusing Too Much on the Game, Forgetting the Material:</strong> This is the biggest trap. Kids have fun competing but miss the core concepts. Ensure game mechanics (timers, running to the IFP) are just the <em>trigger</em>, while the core question still demands high-level academic reasoning.</li>
-                  <li><strong>Skill Discrepancy (Demotivation):</strong> If the smartest group constantly dominates the IFP leaderboard, others will give up. Counter this by awarding "Character Points" for teamwork or bravery, not just correct answers. Apply <a href="/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp" onClick={(e) => { e.preventDefault(); navigateTo('articleDifferentiatedIfp', '/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp'); }} className="text-blue-700 hover:underline font-bold">differentiated instruction</a> principles when assigning challenge questions.</li>
-                  <li><strong>Chaotic Classrooms:</strong> Gamification often leads to noise due to high enthusiasm. You must combine it with strong <a href="/jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp" onClick={(e) => { e.preventDefault(); navigateTo('articleClassroomManagementIfp', '/jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp'); }} className="text-blue-700 hover:underline font-bold">classroom management strategies</a>, such as a rule: "Any team that shouts out of turn loses 50 points on the screen."</li>
+                  <li><strong>Skill Discrepancy (Demotivation):</strong> If the smartest group constantly dominates the IFP leaderboard, others will give up. Counter this by awarding "Character Points" for teamwork or bravery, not just correct answers. Apply <a href="/en/journal/differentiated-learning-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleDifferentiatedIfpEn', '/en/journal/differentiated-learning-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">differentiated instruction</a> principles when assigning challenge questions.</li>
+                  <li><strong>Chaotic Classrooms:</strong> Gamification often leads to noise due to high enthusiasm. You must combine it with strong <a href="/en/journal/classroom-management-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleClassroomManagementIfpEn', '/en/journal/classroom-management-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">classroom management strategies</a>, such as a rule: "Any team that shouts out of turn loses 50 points on the screen."</li>
                 </ul>
 
                 <h2 className="text-2xl font-black text-[#0C1A69] pt-4">Teacher Preparation Checklist (Pre-Gamification)</h2>
@@ -225,6 +227,28 @@ const ArticleGamificationIfpEn: React.FC<ArticleGamificationIfpEnProps> = ({ onB
                   Integrating <strong>learning gamification using an IFP</strong> is not about lowering academic standards into a mere playground. Rather, it's about designing the psychology of engagement. When the giant screen at the front of the class responds to a student's touch with flashing points, achievement animations, and instant auditory praise, you are igniting their intrinsic motivation. Students no longer feel tested; they feel like they are fighting alongside their team to complete an important mission from their teacher.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/banua-fruit-blast",
+                      "title": "Fruit Blast",
+                      "description": "Add arcade-style math slicing challenges to energize arithmetic review sessions."
+                    },
+                    {
+                      "href": "/en/game/adu-tarik-dino",
+                      "title": "Dino Tug-of-War",
+                      "description": "Motivate teams with friendly head-to-head classroom tug-of-war competitions."
+                    },
+                    {
+                      "href": "/en/game/doodle",
+                      "title": "Doodle AI",
+                      "description": "Spark instant classroom engagement as AI guesses students’ live drawings."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

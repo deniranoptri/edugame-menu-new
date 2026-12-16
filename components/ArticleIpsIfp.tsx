@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { applyJsonLd } from '../seo';
 import { AdSenseInArticle } from './AdSenseInArticle';
 
 interface ArticleIpsIfpProps {
@@ -9,6 +10,8 @@ interface ArticleIpsIfpProps {
 const ArticleIpsIfp: React.FC<ArticleIpsIfpProps> = ({ onBack, navigateTo }) => {
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.documentElement.lang = 'id';
+    document.querySelectorAll('script[type="application/ld+json"][data-seo-engine="jsonld"], script[type="application/ld+json"][data-seo-managed="true"], script[type="application/ld+json"][data-homepage-faq]').forEach(el => el.remove());
     document.title = "Pembelajaran IPS Interaktif Menggunakan IFP | Jurnal Guru";
     
     const metaDescription = document.querySelector('meta[name="description"]');
@@ -25,15 +28,9 @@ const ArticleIpsIfp: React.FC<ArticleIpsIfpProps> = ({ onBack, navigateTo }) => 
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', window.location.origin + '/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp');
+    canonical.setAttribute('href', 'https://papaninteraktif.com/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp');
 
-    const scriptId = 'article-ips-ifp-schema';
-    let existingScript = document.getElementById(scriptId);
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.id = scriptId;
-      script.type = 'application/ld+json';
-      script.text = JSON.stringify([
+    applyJsonLd([
         {
           "@context": "https://schema.org",
           "@type": "Article",
@@ -41,20 +38,25 @@ const ArticleIpsIfp: React.FC<ArticleIpsIfpProps> = ({ onBack, navigateTo }) => 
           "description": "Panduan lengkap pembelajaran IPS interaktif menggunakan IFP. Temukan 10 aktivitas visual kontekstual, skenario analisis sosial, dan eksplorasi peta interaktif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": window.location.origin + "/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": window.location.origin + "/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp"
-          }
+            "@id": "https://papaninteraktif.com/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp"
+          },
+          "inLanguage": "id"
         },
         {
           "@context": "https://schema.org",
@@ -64,34 +66,27 @@ const ArticleIpsIfp: React.FC<ArticleIpsIfpProps> = ({ onBack, navigateTo }) => 
               "@type": "ListItem",
               "position": 1,
               "name": "Beranda",
-              "item": window.location.origin + "/"
+              "item": "https://papaninteraktif.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Jurnal Guru",
-              "item": window.location.origin + "/jurnal-guru"
+              "item": "https://papaninteraktif.com/jurnal-guru"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Pembelajaran IPS Interaktif Menggunakan IFP",
-              "item": window.location.origin + "/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp"
+              "item": "https://papaninteraktif.com/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp"
             }
           ]
         }
-      ]);
-      document.head.appendChild(script);
-    }
-
-    return () => {
-      if (existingScript) {
-        existingScript.remove();
-      } else {
-        const scriptToRemove = document.getElementById(scriptId);
-        if (scriptToRemove) scriptToRemove.remove();
-      }
-    };
+      ], {
+      lang: 'id',
+      title: document.title,
+      canonical: 'https://papaninteraktif.com/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp',
+    });
   }, []);
 
   return (

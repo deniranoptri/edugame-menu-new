@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleVisualIfpEn: React.FC<ArticleVisualIfpEnProps> = ({ onBack, navigat
           "description": "A comprehensive guide to implementing Visual Learning strategies using an IFP. Translate complex concepts into spatial diagrams, mind maps, and interactive visual structures.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -179,6 +184,28 @@ const ArticleVisualIfpEn: React.FC<ArticleVisualIfpEnProps> = ({ onBack, navigat
                   Embrace the principle of <strong>Negative Space</strong>. Do not be afraid to leave 60% of your IFP screen pure white. That empty space naturally guides the students' eyes directly to the object or model being analyzed, reducing cognitive overload.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/puzzle",
+                      "title": "Image Jigsaw Puzzle",
+                      "description": "Turn uploaded photos, maps, and diagrams into interactive visual jigsaw puzzles."
+                    },
+                    {
+                      "href": "/en/game/doodle",
+                      "title": "Doodle AI",
+                      "description": "Encourage visual thinking and sketch-based concept recall with instant AI feedback."
+                    },
+                    {
+                      "href": "/en/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Build clear visual mind maps and annotated concept diagrams on the large display."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

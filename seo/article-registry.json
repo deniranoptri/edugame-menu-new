@@ -1,5 +1,17 @@
 [
   {
+    "idSlug": "game-ifp",
+    "enSlug": "interactive-whiteboard-games",
+    "idUrl": "https://papaninteraktif.com/jurnal-guru/game-ifp",
+    "enUrl": "https://papaninteraktif.com/en/journal/interactive-whiteboard-games",
+    "articleKey": "gameIfpInteractiveWhiteboardGames",
+    "languagePair": true,
+    "availableLocales": [
+      "id",
+      "en"
+    ]
+  },
+  {
     "idSlug": "memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif",
     "enSlug": null,
     "idUrl": "https://papaninteraktif.com/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif",

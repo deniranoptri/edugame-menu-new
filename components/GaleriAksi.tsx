@@ -1,4 +1,6 @@
 import React from 'react';
+import { SupportedLocale } from '../localeEngine';
+import { getTranslations, interpolate } from '../i18n';
 
 const galeriData = [
   // Foto Paling Baru (Update)
@@ -29,19 +31,25 @@ const galeriData = [
   "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcjWv3EJ1E_5MU-eZTXPP2T-9ak2vW2q83WH-ywdB29kQrgHMNLgZt8uOp3ATgfwlpAnDlexfFZU6gLPa05zd7JJw991WEZLBrjG91ks5fE6lQwDSRDAQPkLLttpSCFnd6W_2zhUh_bOP3pSdJvMP59Mn5wb3uN3kk-cvrH9UiIZ5WIc3x2yZNQYo2uUI/s320/ezgif-frame-034%20(1).jpg"
 ];
 
-const GaleriAksi: React.FC = () => {
+interface GaleriAksiProps {
+  locale?: SupportedLocale;
+}
+
+const GaleriAksi: React.FC<GaleriAksiProps> = ({ locale = 'id' }) => {
+  const tr = getTranslations(locale).gallery;
+
   return (
-    <div className="w-full mt-12 mb-8">
+    <div className="w-full mt-12 mb-8" data-testid="action-gallery">
       <div className="flex items-center gap-3 mb-6 px-1">
         <div className="p-2.5 bg-[#0C1A69] rounded-2xl shadow-lg transform -rotate-3">
-          <span className="text-xl">📸</span>
+          <span className="text-xl" aria-hidden="true">📸</span>
         </div>
         <div>
           <h2 className="text-xl md:text-2xl font-black text-[#0C1A69] uppercase tracking-tighter leading-none">
-            Galeri Aksi MANDAI
+            {tr.heading}
           </h2>
           <p className="text-[10px] md:text-xs font-bold text-[#0C1A69]/60 mt-1.5 uppercase tracking-widest">
-            Bukti Nyata Keseruan Belajar di Kelas
+            {tr.subheading}
           </p>
         </div>
       </div>
@@ -54,7 +62,7 @@ const GaleriAksi: React.FC = () => {
           >
             <img 
               src={imgUrl} 
-              alt={`Momen MANDAI ${index + 1}`}
+              alt={interpolate(tr.imageAlt, { index: index + 1 })}
               className="w-full h-full object-cover"
               loading="lazy"
             />
@@ -66,7 +74,9 @@ const GaleriAksi: React.FC = () => {
         <div className="w-16 h-1.5 bg-[#0C1A69]/10 rounded-full overflow-hidden">
           <div className="w-1/2 h-full bg-[#0C1A69] animate-pulse"></div>
         </div>
-        <span className="text-[9px] font-black text-[#0C1A69] uppercase tracking-[0.3em] animate-pulse">Geser Untuk Inspirasi</span>
+        <span className="text-[9px] font-black text-[#0C1A69] uppercase tracking-[0.3em] animate-pulse">
+          {tr.swipeHint}
+        </span>
       </div>
     </div>
   );

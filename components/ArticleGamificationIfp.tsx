@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleGamificationIfp: React.FC<ArticleGamificationIfpProps> = ({ onBack,
           "description": "Panduan lengkap gamifikasi pembelajaran menggunakan IFP. Pelajari cara menerapkan poin, badge, papan peringkat, dan aktivitas kompetitif yang edukatif di kelas.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -131,7 +136,7 @@ const ArticleGamificationIfp: React.FC<ArticleGamificationIfpProps> = ({ onBack,
 
                 <h2 className="text-2xl font-black text-[#0C1A69] pt-4">1. Apa Itu Gamifikasi Pembelajaran?</h2>
                 <p>
-                  Sering terjadi miskonsepsi bahwa gamifikasi sama dengan <em>Game-Based Learning</em> (belajar melalui bermain game utuh, seperti yang tersedia di <a href="/game-edukasi-ifp" onClick={(e) => { e.preventDefault(); navigateTo('hubKids', '/game-edukasi-ifp'); }} className="text-blue-700 hover:underline font-bold">Koleksi Game Edukasi</a>). Walau beririsan, gamifikasi lebih spesifik pada "penyematan elemen game ke dalam aktivitas non-game". Anda tetap mengajar materi reguler (misal: Matematika atau IPS), tetapi siswa harus menyelesaikan "misi" untuk mendapatkan "poin" atau "badge" di akhir pelajaran.
+                  Sering terjadi miskonsepsi bahwa gamifikasi sama dengan <em>Game-Based Learning</em> (belajar melalui bermain game utuh, seperti yang tersedia di <a href="/game-edukasi-ifp" onClick={(e) => { e.preventDefault(); navigateTo('hubIfp', '/game-edukasi-ifp'); }} className="text-blue-700 hover:underline font-bold">Koleksi Game Edukasi</a>). Walau beririsan, gamifikasi lebih spesifik pada "penyematan elemen game ke dalam aktivitas non-game". Anda tetap mengajar materi reguler (misal: Matematika atau IPS), tetapi siswa harus menyelesaikan "misi" untuk mendapatkan "poin" atau "badge" di akhir pelajaran.
                 </p>
 
                 <h2 className="text-2xl font-black text-[#0C1A69] pt-4">2. Mengapa IFP adalah Medium Sempurna untuk Gamifikasi?</h2>
@@ -203,7 +208,7 @@ const ArticleGamificationIfp: React.FC<ArticleGamificationIfpProps> = ({ onBack,
                 <h2 className="text-2xl font-black text-[#0C1A69] pt-4">Tantangan dan Kesalahan Umum Gamifikasi</h2>
                 <ul className="list-disc pl-6 space-y-3">
                   <li><strong>Terlalu Fokus pada Game, Lupa Materi:</strong> Ini adalah jebakan terbesar. Anak-anak bersenang-senang berkompetisi tetapi tidak mengerti konsep dasarnya. Pastikan mekanika game (seperti <em>timer</em> atau kompetisi lari ke IFP) hanya digunakan sebagai *pemicu*, sementara inti soalnya tetap menuntut nalar akademik tingkat tinggi (HOTS).</li>
-                  <li><strong>Ketimpangan Kemampuan (Demotivasi):</strong> Jika kelompok yang pandai terus-menerus memenangkan papan peringkat di IFP, kelompok lain akan menyerah. Siasati dengan memberikan "Poin Karakter" di IFP untuk kerjasama tim atau keberanian mencoba, bukan hanya untuk jawaban benar. Terapkan prinsip <a href="/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp" onClick={(e) => { e.preventDefault(); navigateTo('articleDifferentiatedIfp', '/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp'); }} className="text-blue-700 hover:underline font-bold">pembelajaran berdiferensiasi</a> dalam mendistribusikan soal tantangan.</li>
+                  <li><strong>Ketimpangan Kemampuan (Demotivasi):</strong> Jika kelompok yang pandai terus-menerus memenangkan papan peringkat di IFP, kelompok lain akan menyerah. Siasati dengan memberikan "Poin Karakter" di IFP untuk kerjasama tim atau keberanian mencoba, bukan hanya untuk jawaban benar. Terapkan prinsip <a href="/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleDifferentiatedIfp', '/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">pembelajaran berdiferensiasi</a> dalam mendistribusikan soal tantangan.</li>
                   <li><strong>Kondisi Kelas Tidak Terkendali:</strong> Gamifikasi rentan menimbulkan kebisingan karena siswa sangat antusias. Anda wajib mengkombinasikannya dengan <a href="/jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp" onClick={(e) => { e.preventDefault(); navigateTo('articleClassroomManagementIfp', '/jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp'); }} className="text-blue-700 hover:underline font-bold">strategi pengelolaan kelas</a> yang kuat, misalnya menetapkan aturan: "Tim yang berteriak saat bukan gilirannya, dikurangi 50 poin di layar."</li>
                 </ul>
 
@@ -220,6 +225,28 @@ const ArticleGamificationIfp: React.FC<ArticleGamificationIfpProps> = ({ onBack,
                   Mengintegrasikan <strong>gamifikasi pembelajaran menggunakan IFP</strong> bukanlah tentang merendahkan standar akademik menjadi sekadar wahana bermain. Sebaliknya, ini adalah tentang merancang psikologi keterlibatan (<em>engagement</em>). Ketika layar raksasa di depan kelas merespons sentuhan murid dengan kilatan poin, animasi pencapaian, dan suara apresiasi instan, Anda sedang memantik motivasi intrinsik mereka. Siswa tidak lagi merasa sedang diuji, melainkan sedang berjuang bersama timnya menyelesaikan misi penting dari guru mereka.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/tarik-tambang",
+                      "title": "TARIK TAMBANG",
+                      "description": "Gamifikasi kuis multimapel dengan mekanik duel tim yang seru di layar IFP."
+                    },
+                    {
+                      "href": "/game/gebuk-guling-matematika",
+                      "title": "GEBUK GULING MATEMATIKA",
+                      "description": "Duel berhitung 2 pemain dengan papan skor lokal dan Bank Soal Guru."
+                    },
+                    {
+                      "href": "/game/kata-gol",
+                      "title": "KATA GOL!",
+                      "description": "Gamifikasi literasi Bahasa Indonesia bertema pertandingan sepak bola."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

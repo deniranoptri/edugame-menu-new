@@ -1,4 +1,6 @@
 import React, { useEffect } from 'react';
+import { applyJsonLd } from '../seo';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 
 interface ArticleMathIfpProps {
@@ -9,6 +11,8 @@ interface ArticleMathIfpProps {
 const ArticleMathIfp: React.FC<ArticleMathIfpProps> = ({ onBack, navigateTo }) => {
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.documentElement.lang = 'id';
+    document.querySelectorAll('script[type="application/ld+json"][data-seo-engine="jsonld"], script[type="application/ld+json"][data-seo-managed="true"], script[type="application/ld+json"][data-homepage-faq]').forEach(el => el.remove());
     document.title = "Ide Aktivitas Matematika Interaktif Menggunakan IFP di Kelas | Jurnal Guru";
     
     const metaDescription = document.querySelector('meta[name="description"]');
@@ -25,16 +29,10 @@ const ArticleMathIfp: React.FC<ArticleMathIfpProps> = ({ onBack, navigateTo }) =
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', window.location.origin + '/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas');
+    canonical.setAttribute('href', 'https://papaninteraktif.com/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas');
 
     // Structured Data for Article
-    const scriptId = 'article-math-ifp-schema';
-    let existingScript = document.getElementById(scriptId);
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.id = scriptId;
-      script.type = 'application/ld+json';
-      script.text = JSON.stringify([
+    applyJsonLd([
         {
           "@context": "https://schema.org",
           "@type": "Article",
@@ -42,14 +40,18 @@ const ArticleMathIfp: React.FC<ArticleMathIfpProps> = ({ onBack, navigateTo }) =
           "description": "Berbagai ide aktivitas matematika interaktif menggunakan layar sentuh besar IFP di kelas untuk meningkatkan pemahaman siswa.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": window.location.origin + "/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -61,34 +63,33 @@ const ArticleMathIfp: React.FC<ArticleMathIfpProps> = ({ onBack, navigateTo }) =
               "@type": "ListItem",
               "position": 1,
               "name": "Beranda",
-              "item": window.location.origin + "/"
+              "item": "https://papaninteraktif.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Jurnal Guru",
-              "item": window.location.origin + "/jurnal-guru"
+              "item": "https://papaninteraktif.com/jurnal-guru"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Aktivitas Matematika dengan IFP",
-              "item": window.location.origin + "/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas"
+              "item": "https://papaninteraktif.com/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas"
             }
           ]
         }
-      ]);
-      document.head.appendChild(script);
-    }
+      ], {
+      lang: 'id',
+      title: document.title,
+      canonical: 'https://papaninteraktif.com/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas',
+    });
 
     return () => {
       document.title = 'Game Edukasi & Media Pembelajaran Interaktif | Papan Interaktif';
       if (metaDescription) {
         metaDescription.setAttribute('content', 'Papan Interaktif menyediakan game edukasi dan media pembelajaran interaktif untuk anak, siswa, dan guru.');
       }
-      if (existingScript) existingScript.remove();
-      const addedScript = document.getElementById(scriptId);
-      if (addedScript) addedScript.remove();
     };
   }, []);
 
@@ -241,7 +242,34 @@ const ArticleMathIfp: React.FC<ArticleMathIfpProps> = ({ onBack, navigateTo }) =
                 <strong>Interactive Flat Panel untuk matematika</strong> sangat menjanjikan untuk menghapus stigma bahwa pelajaran ini kaku dan membosankan. Melalui visualisasi dinamis, manipulasi interaktif, dan kolaborasi langsung di layar sentuh, aktivitas kelas menjadi lebih hidup. Dengan memadukan strategi <em>problem solving</em> dan permainan yang relevan, IFP membantu siswa memahami konsep-konsep angka dengan lebih bermakna dan terobservasi secara langsung oleh guru.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/gebuk-guling-matematika",
+                      "title": "GEBUK GULING MATEMATIKA",
+                      "description": "Duel berhitung 2 pemain dengan Bank Soal Guru untuk latihan operasi hitung SD."
+                    },
+                    {
+                      "href": "/game/banua-fruit-blast",
+                      "title": "Banua Fruit Blast",
+                      "description": "Aktivitas ice breaking berhitung cepat dengan mekanik mengiris buah di layar sentuh."
+                    },
+                    {
+                      "href": "/game/si-pemanah",
+                      "title": "Si Pemanah",
+                      "description": "Latih ketepatan dan kecepatan operasi hitung lewat tantangan memanah target angka."
+                    },
+                    {
+                      "href": "/game/space-war",
+                      "title": "Perang Antariksa",
+                      "description": "Duel aritmatika cepat bertema luar angkasa untuk menjaga fokus numerasi siswa."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

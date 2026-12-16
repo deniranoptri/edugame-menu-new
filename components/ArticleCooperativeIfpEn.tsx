@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleCooperativeIfpEn: React.FC<ArticleCooperativeIfpEnProps> = ({ onBac
           "description": "Master cooperative learning with an IFP. Discover how to structure group work, assign roles, and ensure positive interdependence using an interactive display.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -169,6 +174,28 @@ const ArticleCooperativeIfpEn: React.FC<ArticleCooperativeIfpEnProps> = ({ onBac
                 </p>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/adu-tarik-dino",
+                      "title": "Dino Tug-of-War",
+                      "description": "Support cooperative team rounds where students cheer and strategize together."
+                    },
+                    {
+                      "href": "/en/game/puzzle",
+                      "title": "Image Jigsaw Puzzle",
+                      "description": "Have small groups assemble shared visual puzzles using uploaded lesson imagery."
+                    },
+                    {
+                      "href": "/en/game/traditional",
+                      "title": "Lomba 17an",
+                      "description": "Promote teamwork and shared celebration through interactive classroom challenges."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleStationRotationIfp: React.FC<ArticleStationRotationIfpProps> = ({ o
           "description": "Panduan implementasi Station Rotation (Blended Learning) menggunakan IFP. Solusi mengoptimalkan 1 layar interaktif untuk 30 siswa melalui rotasi kolaboratif.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -224,6 +229,28 @@ const ArticleStationRotationIfp: React.FC<ArticleStationRotationIfpProps> = ({ o
                   <strong>Model Station Rotation dalam kerangka Blended Learning</strong> menyelamatkan sekolah dari mitos bahwa setiap anak harus memiliki gawainya masing-masing (1:1 <em>device ratio</em>) untuk merasakan pendidikan digital. Dengan mengkoreografi kelas ke dalam zona-zona aktivitas, guru berhasil memaksimalkan utilitas satu perangkat IFP yang mahal untuk melayani 30 siswa secara bergilir, intim, dan sangat interaktif. Pada akhirnya, IFP berhenti menjadi pajangan pasif di depan kelas dan berevolusi menjadi stasiun lokakarya tempat ide-ide siswa menjadi nyata di ujung jari mereka.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/tarik-tambang",
+                      "title": "TARIK TAMBANG",
+                      "description": "Jadikan Stasiun IFP sebagai pos tantangan tim multimapel bergilir."
+                    },
+                    {
+                      "href": "/game/color-link-junior",
+                      "title": "Color Link Junior",
+                      "description": "Ideal untuk pos latihan logika dan pola visual mandiri pada kelas awal."
+                    },
+                    {
+                      "href": "/game/math-domino-arena",
+                      "title": "Math Domino Arena",
+                      "description": "Cocok untuk stasiun latihan strategi dan numerasi dalam kelompok kecil."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

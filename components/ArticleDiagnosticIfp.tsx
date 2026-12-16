@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleDiagnosticIfp: React.FC<ArticleDiagnosticIfpProps> = ({ onBack, nav
           "description": "Panduan komprehensif menggunakan Interactive Flat Panel (IFP) untuk asesmen diagnostik, memetakan pengetahuan awal dan miskonsepsi siswa sebelum pembelajaran dimulai.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -281,7 +286,29 @@ const ArticleDiagnosticIfp: React.FC<ArticleDiagnosticIfpProps> = ({ onBack, nav
                 Media interaktif sehebat apa pun tidak dapat menggantikan intuisi seorang guru. <strong>Asesmen diagnostik menggunakan IFP</strong> memberikan data yang cepat, visual, dan menarik, tetapi langkah krusial berikutnya—menyesuaikan cara kita mengajar—sepenuhnya berada di tangan pendidik. Jadikan IFP sebagai cermin yang memantulkan kondisi kognitif kelas Anda yang sebenarnya.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/tarik-tambang",
+                      "title": "TARIK TAMBANG",
+                      "description": "Pemetaan cepat kesiapan belajar siswa lintas mata pelajaran di awal sesi."
+                    },
+                    {
+                      "href": "/game/kata-gol",
+                      "title": "KATA GOL!",
+                      "description": "Deteksi penguasaan struktur kalimat Bahasa Indonesia siswa sebelum materi inti."
+                    },
+                    {
+                      "href": "/game/numeriq-math",
+                      "title": "NUMERIQ Math",
+                      "description": "Cek cepat kesiapan numerasi dasar dan ketelitian berhitung siswa SD–SMP."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

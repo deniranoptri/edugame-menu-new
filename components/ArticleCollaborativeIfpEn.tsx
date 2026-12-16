@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleCollaborativeIfpEn: React.FC<ArticleCollaborativeIfpEnProps> = ({ o
           "description": "A guide to implementing Collaborative Learning using an IFP. Transform your classroom from a passive listening environment into an interactive workspace.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -163,6 +168,28 @@ const ArticleCollaborativeIfpEn: React.FC<ArticleCollaborativeIfpEnProps> = ({ o
                   Collaborative Learning on the IFP pairs exceptionally well with other methodologies. For example, you can implement <a href="/en/journal/differentiated-learning-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleDifferentiatedIfpEn', '/en/journal/differentiated-learning-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">Differentiated Learning</a> by providing different levels of digital scaffolds on the IFP for different groups. Alternatively, you can use the IFP's collaborative canvas to conduct <a href="/en/journal/formative-assessment-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleAssessmentIfpEn', '/en/journal/formative-assessment-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">Formative Assessment</a>, observing how groups negotiate answers in real-time.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/adu-tarik-dino",
+                      "title": "Dino Tug-of-War",
+                      "description": "Engage paired teams in simultaneous split-screen interactive classroom challenges."
+                    },
+                    {
+                      "href": "/en/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Co-create mind maps and shared group ideas directly on an Interactive Flat Panel."
+                    },
+                    {
+                      "href": "/en/game/traditional",
+                      "title": "Lomba 17an",
+                      "description": "Encourage collaborative turn-taking and team spirit through virtual group games."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

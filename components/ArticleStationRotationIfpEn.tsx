@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleStationRotationIfpEn: React.FC<ArticleStationRotationIfpEnProps> = 
           "description": "A complete guide to implementing the Blended Learning Station Rotation model using an Interactive Flat Panel to maximize classroom management and student engagement.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -188,6 +193,28 @@ const ArticleStationRotationIfpEn: React.FC<ArticleStationRotationIfpEnProps> = 
                 </ul>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/banua-fruit-blast",
+                      "title": "Fruit Blast",
+                      "description": "Run a high-energy numeracy practice station at the classroom interactive panel."
+                    },
+                    {
+                      "href": "/en/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Set up an independent or small-group science reasoning station on the IFP."
+                    },
+                    {
+                      "href": "/en/game/puzzle",
+                      "title": "Image Jigsaw Puzzle",
+                      "description": "Offer a tactile visual-matching station using lesson images uploaded by the teacher."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

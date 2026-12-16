@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleClassroomManagementIfpEn: React.FC<ArticleClassroomManagementIfpEnP
           "description": "Effective classroom management strategies when using an IFP. Learn how to control transitions, manage student participation, and maintain focus with interactive displays.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -164,6 +169,28 @@ const ArticleClassroomManagementIfpEn: React.FC<ArticleClassroomManagementIfpEnP
                 </p>
 
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/adu-tarik-dino",
+                      "title": "Dino Tug-of-War",
+                      "description": "Channel whole-class energy into structured, turn-based split-screen team challenges."
+                    },
+                    {
+                      "href": "/en/game/traditional",
+                      "title": "Lomba 17an",
+                      "description": "Run lively group ice breakers on the front display to reset focus and build sportsmanship."
+                    },
+                    {
+                      "href": "/en/game/nusaboard",
+                      "title": "NusaBoard",
+                      "description": "Organize group turns, classroom agreements, and visual boards on one shared screen."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>

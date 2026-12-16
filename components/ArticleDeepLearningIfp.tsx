@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticleDeepLearningIfp: React.FC<ArticleDeepLearningIfpProps> = ({ onBack,
           "description": "Panduan praktis pembelajaran mendalam menggunakan IFP untuk membantu siswa memahami, mengaplikasikan, dan merefleksikan pembelajaran melalui pengalaman yang berkesadaran, bermakna, dan menggembirakan.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -234,7 +239,7 @@ const ArticleDeepLearningIfp: React.FC<ArticleDeepLearningIfpProps> = ({ onBack,
                 <li><strong>IPA:</strong> Menyimulasikan hukum gravitasi. Siswa memanipulasi variabel massa pada layar sentuh, mencatat hasilnya, dan merefleksikan perbedaannya dengan kondisi nyata. Baca: <a href="/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpaIfp', '/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPA Interaktif</a>.</li>
                 <li><strong>Matematika:</strong> Memecahkan pecahan menggunakan representasi visual. Siswa membelah bangun datar virtual untuk memahami makna penyebut. Baca: <a href="/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleMathIfp', '/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas Matematika Interaktif</a>.</li>
                 <li><strong>Bahasa Indonesia:</strong> Merekonstruksi alur cerita acak menjadi paragraf padu dengan fitur sentuh. Baca: <a href="/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleBahasaIfp', '/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas Bahasa Interaktif</a>.</li>
-                <li><strong>IPS:</strong> Menelusuri jalur perdagangan nusantara di peta interaktif, lalu mengaplikasikan konsep dengan menebak komoditas tiap daerah. Baca: <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPS Interaktif</a>.</li>
+                <li><strong>IPS:</strong> Menelusuri jalur perdagangan nusantara di peta interaktif, lalu mengaplikasikan konsep dengan menebak komoditas tiap daerah. Baca: <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleAktivitasIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">Aktivitas IPS Interaktif</a>.</li>
               </ul>
 
               <h2 className="text-2xl font-black text-[#0C1A69] pt-4">11. Kesalahan yang Sering Terjadi</h2>
@@ -273,7 +278,29 @@ const ArticleDeepLearningIfp: React.FC<ArticleDeepLearningIfpProps> = ({ onBack,
                 Pembelajaran mendalam bukan tentang menggunakan teknologi sebanyak mungkin. Sebaliknya, ini tentang menciptakan pengalaman belajar yang lebih bermakna. Mengadopsi <strong>pengalaman belajar mendalam dengan IFP</strong> mengharuskan kita menggeser fokus dari <em>"Apa yang bisa dilakukan IFP?"</em> menjadi <em>"Apa yang bisa siswa lakukan dengan IFP untuk memahami, mengaplikasikan, dan merefleksikan pengetahuan mereka?"</em> Ketika perspektif ini bergeser, Anda akan menyadari bahwa layar interaktif tersebut bukan lagi sekadar pajangan, melainkan panggung bagi penalaran dan penemuan anak-anak Anda.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Dorong penalaran hubungan sebab-akibat konsep IPA secara mendalam."
+                    },
+                    {
+                      "href": "/game/martabak-pecahan",
+                      "title": "Martabak Pecahan",
+                      "description": "Bangun pemahaman konseptual pecahan melalui analogi visual yang bermakna."
+                    },
+                    {
+                      "href": "/game/ruang-io",
+                      "title": "Ruang.io",
+                      "description": "Eksplorasi konsep geometri bangun ruang 3D secara konkret di layar interaktif."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

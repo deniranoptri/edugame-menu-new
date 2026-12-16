@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -39,14 +40,18 @@ const ArticlePblIfp: React.FC<ArticlePblIfpProps> = ({ onBack, navigateTo }) => 
           "description": "Panduan komprehensif memfasilitasi Pembelajaran Berbasis Masalah (PBL) menggunakan Interactive Flat Panel (IFP), dari identifikasi masalah hingga presentasi solusi.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           }
         },
@@ -283,7 +288,29 @@ const ArticlePblIfp: React.FC<ArticlePblIfpProps> = ({ onBack, navigateTo }) => 
                 Menerapkan <strong>problem based learning dengan IFP</strong> mengubah orientasi kelas dari "apa jawaban yang benar" menjadi "bagaimana cara kita menemukan jawaban yang masuk akal". Ketika digabungkan dengan desain modul ajar (seperti <a href="/jurnal-guru/modul-ajar-menggunakan-ifp-untuk-pembelajaran-interaktif" onClick={(e) => { e.preventDefault(); navigateTo('articleModuleIfp', '/jurnal-guru/modul-ajar-menggunakan-ifp-untuk-pembelajaran-interaktif'); }} className="text-blue-700 hover:underline font-bold">merancang modul ajar interaktif</a>) yang kuat, IFP secara efektif membongkar kerangka pemikiran abstrak menjadi visualisasi yang kolaboratif dan transparan, membekali siswa dengan <em>skill set</em> abad 21 yang paling krusial.
               </p>
             </div>
-          </article>
+          
+                <ArticleGameRecommendations
+                  locale="id"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/game/jejak-angka",
+                      "title": "Jejak Angka",
+                      "description": "Latih pemecahan masalah numerasi dan perencanaan strategi menuju angka target."
+                    },
+                    {
+                      "href": "/game/kancil",
+                      "title": "Jalan Kancil",
+                      "description": "Asah pemecahan masalah jalur dan berpikir algoritmik dalam mode Solo hingga Squad."
+                    },
+                    {
+                      "href": "/game/water-hero-junior",
+                      "title": "WATER HERO JUNIOR",
+                      "description": "Pemecahan masalah jalur air dan kesadaran lingkungan untuk anak usia dini."
+                    }
+                  ]}
+                />
+            </article>
         </div>
       </div>
     </div>

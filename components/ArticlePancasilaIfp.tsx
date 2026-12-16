@@ -35,14 +35,18 @@ const ArticlePancasilaIfp: React.FC<ArticlePancasilaIfpProps> = ({ onBack, navig
           "description": "Strategi pembelajaran Pendidikan Pancasila dan budaya Indonesia di IFP menggunakan Lomba 17an, Mancing Kata, HELI RESCUE, dan NusaBoard untuk kelas SD–SMA.",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/icon.svg"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
           "mainEntityOfPage": {
@@ -263,7 +267,7 @@ const ArticlePancasilaIfp: React.FC<ArticlePancasilaIfpProps> = ({ onBack, navig
                       </a>
                     </li>
                     <li>
-                      <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => handleLink(e, 'articleIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas')} className="text-blue-700 hover:underline">
+                      <a href="/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas" onClick={(e) => handleLink(e, 'articleAktivitasIpsIfp', '/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas')} className="text-blue-700 hover:underline">
                         Ide Aktivitas IPS Interaktif Menggunakan IFP di Kelas &rarr;
                       </a>
                     </li>

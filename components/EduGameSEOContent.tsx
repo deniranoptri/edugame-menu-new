@@ -110,12 +110,12 @@ const EduGameSEOContent: React.FC<Props> = ({ navigateTo, lang = 'id' }) => (
             </li>
             <li>
               <strong className="block text-sm font-black text-[#E45C63]">
-                                {lang === 'en' ? 'Can the games be played on mobile phones?' : 'Apakah game dapat dimainkan di HP?'}
+                {lang === 'en' ? 'Can the games be played on mobile phones and classroom boards?' : 'Apakah game dapat dimainkan di HP dan papan interaktif?'}
               </strong>
               <span className="text-sm opacity-80 font-medium">
                 {lang === 'en' 
-                   ? 'Yes, all games are fully accessible and optimized for mobile phones, tablets, laptops, Interactive Flat Panels (IFP), and Smartboards.' 
-                   : 'Ya, semua game dapat diakses dan dimainkan dengan optimal melalui HP, tablet, laptop, hingga Interactive Flat Panel (IFP) dan Smartboard.'}
+                   ? 'Yes, these browser-based games are designed for modern web browsers across mobile phones, tablets, laptops, Interactive Flat Panels (IFP), interactive whiteboards, and smartboards, depending on each device’s browser and touch support.' 
+                   : 'Ya, game berbasis web ini dirancang untuk browser modern pada HP, tablet, laptop, Interactive Flat Panel (IFP), papan tulis interaktif, dan smartboard sesuai dukungan browser dan layar masing-masing perangkat.'}
               </span>
             </li>
             <li>
@@ -124,18 +124,18 @@ const EduGameSEOContent: React.FC<Props> = ({ navigateTo, lang = 'id' }) => (
               </strong>
               <span className="text-sm opacity-80 font-medium">
                 {lang === 'en' 
-                   ? 'Yes, our entire collection of free educational games is 100% free for teachers and students to access without any subscription fees.' 
-                   : 'Ya, seluruh koleksi game edukasi interaktif gratis kami 100% gratis untuk diakses oleh guru dan siswa tanpa perlu biaya berlangganan.'}
+                   ? 'Yes, our collection of free educational games can be accessed in the browser by teachers and students without subscription fees.' 
+                   : 'Ya, seluruh koleksi game edukasi interaktif kami dapat diakses gratis melalui browser oleh guru dan siswa tanpa biaya berlangganan.'}
               </span>
             </li>
             <li>
               <strong className="block text-sm font-black text-[#E45C63]">
-                {lang === 'en' ? 'Are these games suitable for Early Childhood (PAUD/TK) and Elementary students?' : 'Apakah cocok untuk anak usia dini (PAUD/TK) dan siswa SD?'}
+                {lang === 'en' ? 'Are these games suitable for Early Childhood (Preschool/Kindergarten) and Elementary students?' : 'Apakah cocok untuk anak usia dini (PAUD/TK) dan siswa SD?'}
               </strong>
               <span className="text-sm opacity-80 font-medium">
                 {lang === 'en' 
-                   ? 'Absolutely! We offer a dedicated JUNIOR Mode specifically for Early Childhood activities, as well as a GENERAL mode featuring basic numeracy and literacy challenges for Elementary, Middle, and High School students.' 
-                   : 'Sangat cocok! Kami menyediakan Mode JUNIOR khusus untuk aktivitas PAUD/TK, serta mode UMUM yang berisi materi numerasi dan literasi dasar untuk siswa SD, SMP, hingga SMA.'}
+                   ? 'Yes! We offer a dedicated JUNIOR Mode for Early Childhood, Preschool, and Kindergarten—including BAWAL JUNIOR—as well as a GENERAL mode featuring numeracy, math, literacy, science, and logic challenges for Elementary, Primary, Middle, and High School students.' 
+                   : 'Sangat cocok! Kami menyediakan Mode JUNIOR khusus untuk aktivitas PAUD/TK—termasuk BAWAL JUNIOR—serta mode UMUM yang berisi materi numerasi, literasi, sains, dan logika untuk siswa SD, SMP, hingga SMA.'}
               </span>
             </li>
             <li>
@@ -144,8 +144,8 @@ const EduGameSEOContent: React.FC<Props> = ({ navigateTo, lang = 'id' }) => (
               </strong>
               <span className="text-sm opacity-80 font-medium">
                 {lang === 'en' 
-                  ? 'GENERAL mode features logic, literacy, and numeracy challenges for Elementary through High School levels. JUNIOR mode focuses on basic activities for Early Childhood education.' 
-                  : 'Mode UMUM berisi tantangan logika, literasi, dan numerasi untuk tingkat SD hingga SMA. Mode JUNIOR difokuskan pada aktivitas dasar untuk anak usia dini (PAUD/TK).'}
+                  ? 'GENERAL mode features logic, literacy, numeracy, and multi-subject challenges for Elementary/Primary through High School levels. JUNIOR mode focuses on foundational early years activities for Preschool, Kindergarten, and early Elementary learners.' 
+                  : 'Mode UMUM berisi tantangan logika, literasi, dan numerasi untuk tingkat SD hingga SMA. Mode JUNIOR difokuskan pada aktivitas dasar untuk anak usia dini (PAUD/TK) dan SD kelas awal.'}
               </span>
             </li>
           </ul>
@@ -155,23 +155,72 @@ const EduGameSEOContent: React.FC<Props> = ({ navigateTo, lang = 'id' }) => (
       {/* FULL WIDTH BOTTOM ROW */}
       <article className="col-span-1 md:col-span-2 mt-4 pt-6 border-t border-[#0C1A69]/10">
         <h2 className="text-lg md:text-xl font-black mb-4 text-[#E45C63]">
-          {lang === 'en' ? 'Interactive Learning Guides' : 'Panduan Pembelajaran Interaktif'}
+          {lang === 'en' ? 'Interactive Learning Guides & Flagship Articles' : 'Panduan Pembelajaran Interaktif & Artikel Utama'}
         </h2>
-        <div className="flex flex-col sm:flex-row gap-4">
-          <a href="/panduan/penggunaan-ifp-papan-interaktif-digital" onClick={(e) => { e.preventDefault(); navigateTo('guideIfp', '/panduan/penggunaan-ifp-papan-interaktif-digital'); }} className="flex-1 bg-white/50 p-5 rounded-2xl border border-white hover:bg-white transition-all shadow-sm hover:shadow-md group">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <a
+            href={lang === 'en' ? '/en/journal/interactive-whiteboard-games' : '/jurnal-guru/game-ifp'}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              navigateTo(
+                lang === 'en' ? 'articleInteractiveWhiteboardGamesEn' : 'articleGameIfpId',
+                lang === 'en' ? '/en/journal/interactive-whiteboard-games' : '/jurnal-guru/game-ifp'
+              );
+            }}
+            className="bg-blue-50/80 p-5 rounded-2xl border border-blue-200 hover:bg-white transition-all shadow-sm hover:shadow-md group"
+          >
             <strong className="block text-sm font-black mb-1.5 group-hover:text-[#E45C63] transition-colors">
-              {lang === 'en' ? 'IFP & Interactive Board Game Guide' : 'Panduan Game IFP & Papan Interaktif'}
+              {lang === 'en' ? 'Interactive Whiteboard & Smartboard Games Guide' : 'Panduan Lengkap Game IFP untuk Papan Interaktif'}
             </strong>
             <span className="text-xs opacity-80 font-medium leading-relaxed block">
-              {lang === 'en' ? 'How to maximize large touch screens for classroom ice breaking.' : 'Cara memaksimalkan layar sentuh besar untuk ice breaking kelas.'}
+              {lang === 'en'
+                ? 'Practical teacher guide to IWB, IFP, smartboard terminology, local multiplayer modes, and classroom play.'
+                : 'Panduan lengkap guru untuk memahami IFP, PID, smartboard, mode bermain lokal, dan skenario kelas.'}
             </span>
           </a>
-          <a href="/panduan/memilih-game-edukasi-anak" onClick={(e) => { e.preventDefault(); navigateTo('guideKids', '/panduan/memilih-game-edukasi-anak'); }} className="flex-1 bg-white/50 p-5 rounded-2xl border border-white hover:bg-white transition-all shadow-sm hover:shadow-md group">
+          <a
+            href={lang === 'en' ? '/en/guides/using-educational-games-on-interactive-flat-panels' : '/panduan/penggunaan-ifp-papan-interaktif-digital'}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              navigateTo(
+                'guideIfp',
+                lang === 'en'
+                  ? '/en/guides/using-educational-games-on-interactive-flat-panels'
+                  : '/panduan/penggunaan-ifp-papan-interaktif-digital'
+              );
+            }}
+            className="bg-white/50 p-5 rounded-2xl border border-white hover:bg-white transition-all shadow-sm hover:shadow-md group"
+          >
             <strong className="block text-sm font-black mb-1.5 group-hover:text-[#E45C63] transition-colors">
-              {lang === 'en' ? 'Guide to Choosing Children\'s Games' : 'Panduan Memilih Game Anak (PAUD/TK)'}
+              {lang === 'en' ? 'IFP & Interactive Board Classroom Guide' : 'Panduan Game IFP & Papan Interaktif'}
             </strong>
             <span className="text-xs opacity-80 font-medium leading-relaxed block">
-              {lang === 'en' ? 'Tips on selecting educational games for early childhood.' : 'Tips memilih game edukasi sesuai usia golden age.'}
+              {lang === 'en' ? 'How to organize large touch screen sessions, rotation, and classroom warm-ups.' : 'Cara memaksimalkan layar sentuh besar untuk aktivitas dan ice breaking kelas.'}
+            </span>
+          </a>
+          <a
+            href={lang === 'en' ? '/en/guides/choosing-educational-games-for-kids' : '/panduan/memilih-game-edukasi-anak'}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              navigateTo(
+                'guideKids',
+                lang === 'en'
+                  ? '/en/guides/choosing-educational-games-for-kids'
+                  : '/panduan/memilih-game-edukasi-anak'
+              );
+            }}
+            className="bg-white/50 p-5 rounded-2xl border border-white hover:bg-white transition-all shadow-sm hover:shadow-md group"
+          >
+            <strong className="block text-sm font-black mb-1.5 group-hover:text-[#E45C63] transition-colors">
+              {lang === 'en' ? 'Guide to Choosing Educational Games for Kids' : 'Panduan Memilih Game Anak (PAUD/TK)'}
+            </strong>
+            <span className="text-xs opacity-80 font-medium leading-relaxed block">
+              {lang === 'en'
+                ? 'Age-appropriate tips for early years, kindergarten, and primary touchscreen play—including BAWAL JUNIOR.'
+                : 'Tips memilih game edukasi sesuai usia PAUD, TK, dan SD awal—termasuk BAWAL JUNIOR.'}
             </span>
           </a>
         </div>

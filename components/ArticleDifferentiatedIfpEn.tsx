@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import ArticleGameRecommendations from './ArticleGameRecommendations';
 import { AdSenseInArticle } from './AdSenseInArticle';
 import { applySEOMetadata } from '../seo';
 
@@ -37,21 +38,22 @@ const ArticleDifferentiatedIfpEn: React.FC<ArticleDifferentiatedIfpEnProps> = ({
           "@type": "Article",
           "headline": "Differentiated Learning Using Interactive Flat Panel",
           "description": "A practical guide to implementing differentiated learning using Interactive Flat Panels. Discover content, process, and product differentiation strategies for diverse classrooms.",
-          "image": "https://papaninteraktif.com/diferensiasi-ifp.jpg",
           "author": {
             "@type": "Person",
+            "@id": "https://papaninteraktif.com/#founder",
             "name": "Deni Ranoptri, M.Pd"
           },
           "publisher": {
             "@type": "Organization",
+            "@id": "https://papaninteraktif.com/#organization",
             "name": "Papan Interaktif",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://papaninteraktif.com/logo.png"
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png",
+              "width": 512,
+              "height": 512
             }
           },
-          "datePublished": "2024-02-14",
-          "dateModified": "2024-02-14",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://papaninteraktif.com/en/journal/differentiated-learning-using-interactive-flat-panel"
@@ -65,13 +67,13 @@ const ArticleDifferentiatedIfpEn: React.FC<ArticleDifferentiatedIfpEnProps> = ({
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://papaninteraktif.com"
+              "item": "https://papaninteraktif.com/en/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Teacher Journal",
-              "item": "https://papaninteraktif.com/jurnal-guru"
+              "item": "https://papaninteraktif.com/en/journal"
             },
             {
               "@type": "ListItem",
@@ -212,7 +214,7 @@ const ArticleDifferentiatedIfpEn: React.FC<ArticleDifferentiatedIfpEnProps> = ({
                         <br/>- <em>Group C</em>: Receives a complex case study ("What happens if frogs go completely extinct?") and formulates a written predictive analysis.
                     </li>
                     <li><strong>D. Product Differentiation (20 Min):</strong> Each group presents their findings. Group A presents the visual chain they built on the IFP. Group B draws a mind map directly on the whiteboard. Group C presents their extinction prediction report.</li>
-                    <li><strong>E. Evaluation & Reflection (10 Min):</strong> The teacher exports the annotated IFP canvas to a PDF as part of <a href="/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleAssessmentIfp', '/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">formative assessment</a>. Students conclude by participating in a <a href="/jurnal-guru/refleksi-pembelajaran-menggunakan-ifp-di-kelas" onClick={(e) => { e.preventDefault(); navigateTo('articleReflectionIfp', '/jurnal-guru/refleksi-pembelajaran-menggunakan-ifp-di-kelas'); }} className="text-blue-700 hover:underline font-bold">learning reflection</a>, placing virtual emoji sticky notes on the IFP to express how they felt about the lesson's difficulty.</li>
+                    <li><strong>E. Evaluation & Reflection (10 Min):</strong> The teacher exports the annotated IFP canvas to a PDF as part of <a href="/en/journal/formative-assessment-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleAssessmentIfpEn', '/en/journal/formative-assessment-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">formative assessment</a>. Students conclude by participating in a <a href="/en/journal/reflective-learning-using-interactive-flat-panel" onClick={(e) => { e.preventDefault(); navigateTo('articleReflectiveLearningIfpEn', '/en/journal/reflective-learning-using-interactive-flat-panel'); }} className="text-blue-700 hover:underline font-bold">learning reflection</a>, placing virtual emoji sticky notes on the IFP to express how they felt about the lesson's difficulty.</li>
                   </ul>
                 </div>
 
@@ -232,6 +234,28 @@ const ArticleDifferentiatedIfpEn: React.FC<ArticleDifferentiatedIfpEnProps> = ({
                   The success of <strong>differentiated learning using an Interactive Flat Panel</strong> relies heavily on the teacher's realization that technology is a facilitator, not the teacher itself. The IFP provides visual flexibility, split-screen capabilities, and choice menus that make differentiating content, process, and product manageable rather than burdensome. When every child—regardless of their readiness or learning profile—feels equipped to touch, swipe, and prove their understanding on the same giant screen, true educational equity is achieved.
                 </p>
               </div>
+            
+                <ArticleGameRecommendations
+                  locale="en"
+                  navigateTo={navigateTo}
+                  items={[
+                    {
+                      "href": "/en/game/puzzle",
+                      "title": "Image Jigsaw Puzzle",
+                      "description": "Adapt visual complexity and upload custom images tailored to different learner groups."
+                    },
+                    {
+                      "href": "/en/game/doodle",
+                      "title": "Doodle AI",
+                      "description": "Engage visual and kinesthetic learners through interactive AI drawing prompts."
+                    },
+                    {
+                      "href": "/en/game/sciencelink",
+                      "title": "SCIENCELINK",
+                      "description": "Support tiered reasoning challenges for elementary and middle school science learners."
+                    }
+                  ]}
+                />
             </article>
           </div>
         </div>
