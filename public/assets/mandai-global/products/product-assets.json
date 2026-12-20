@@ -1,0 +1,363 @@
+{
+  "schemaVersion": "1.0.0",
+  "variant": "catalog-lite",
+  "assetCount": 50,
+  "totalBytes": 1212149,
+  "budgetExceptionCandidates": [
+    "jejak-angka",
+    "tarik-tambang",
+    "water-hero-junior"
+  ],
+  "assets": {
+    "numeriq-math": {
+      "src": "/assets/mandai-global/products/numeriq-math.avif",
+      "width": 320,
+      "height": 213,
+      "bytes": 30105,
+      "sha256": "a2da7d955b5765dd4d3678cb0461c15028400371131b4633b4443d4fca08409d"
+    },
+    "kata-gol": {
+      "src": "/assets/mandai-global/products/kata-gol.avif",
+      "width": 320,
+      "height": 160,
+      "bytes": 29869,
+      "sha256": "1238813ab25c3a625daebf071df428fa3958f559ba843813a77079c795b973e3"
+    },
+    "ketapel-sakti": {
+      "src": "/assets/mandai-global/products/ketapel-sakti.avif",
+      "width": 320,
+      "height": 291,
+      "bytes": 30472,
+      "sha256": "24293e4c15098e5976144c826c11895207ba0a93c6c7244633e8a7970ae611c8"
+    },
+    "wonder-math-arena": {
+      "src": "/assets/mandai-global/products/wonder-math-arena.avif",
+      "width": 308,
+      "height": 320,
+      "bytes": 29257,
+      "sha256": "3657a165271dd3a85c267404d1b1c588f5eeeb23a52bce1043d68cae29e27ce1"
+    },
+    "bee-english-arena": {
+      "src": "/assets/mandai-global/products/bee-english-arena.avif",
+      "width": 285,
+      "height": 320,
+      "bytes": 29483,
+      "sha256": "0d6f1dcc4d911a23446f65307d5922d0b6c0becc49d16a777f555d82b433d298"
+    },
+    "sciencelink": {
+      "src": "/assets/mandai-global/products/sciencelink.avif",
+      "width": 254,
+      "height": 320,
+      "bytes": 30189,
+      "sha256": "e806ded11c9c26fe780eb85566e437fed2d9e485d1ecc3e486cb4d1826374581"
+    },
+    "banua-fruit-blast": {
+      "src": "/assets/mandai-global/products/banua-fruit-blast.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 29931,
+      "sha256": "2b2ab6ce63ef6731b930c1a117a190d76508ea22413392e15a3e2764c256435e"
+    },
+    "si-pemanah": {
+      "src": "/assets/mandai-global/products/si-pemanah.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 29895,
+      "sha256": "4ff393c4cada1c2dc81177a044ea6a7796989320eb2a9b24a00c00fb023a77ab"
+    },
+    "rimba-pedia": {
+      "src": "/assets/mandai-global/products/rimba-pedia.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 28145,
+      "sha256": "8b2b830eb8968aa1ea83e1caaa3d8fafc7398a7b14eb5522fbb6e3f8d41897e3"
+    },
+    "celestial-weaver": {
+      "src": "/assets/mandai-global/products/celestial-weaver.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 29279,
+      "sha256": "2d78ddc9c8755c3af65d3ff552ef7140327f38f5bf00f9e1231d1c2052142470"
+    },
+    "tanzib": {
+      "src": "/assets/mandai-global/products/tanzib.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 14853,
+      "sha256": "54f21ad281b766201aa9d9db1d89290d47d60d7eb8775957ef7566e1bd679a7d"
+    },
+    "puzzle": {
+      "src": "/assets/mandai-global/products/puzzle.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 16491,
+      "sha256": "d5e2514723a20d7f6732d8f7c5203a9a3ec693ea57e11c0057b8391adc894d7c"
+    },
+    "martabak-pecahan": {
+      "src": "/assets/mandai-global/products/martabak-pecahan.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 30037,
+      "sha256": "f573c89c971c453db12f6e37b0fc6ebd99caec8c1d4fa1c115e023d587766e85"
+    },
+    "doodle": {
+      "src": "/assets/mandai-global/products/doodle.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 14551,
+      "sha256": "0589c112fd221fb0a23579d1eb136f17c1b714e424b610989ed22cc6fab58e80"
+    },
+    "si-taktik": {
+      "src": "/assets/mandai-global/products/si-taktik.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 16821,
+      "sha256": "2a86d28600c37eaad11be1542424b23881542fc11fdc688419c5102eac05eb2e"
+    },
+    "traditional": {
+      "src": "/assets/mandai-global/products/traditional.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 19402,
+      "sha256": "8be29ef30acac1afcaaab7e236d8a438cdf07272f67aa319760f260ee1c3212c"
+    },
+    "space-war": {
+      "src": "/assets/mandai-global/products/space-war.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 6976,
+      "sha256": "786f5314d1d172d8985f9c358e1b927c88562b88ccbdc54c1fba6172e9822967"
+    },
+    "ai-basketball": {
+      "src": "/assets/mandai-global/products/ai-basketball.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 28485,
+      "sha256": "359cdc9b739fb0ccd1cc268bc7b1d8dc18f1fbbce545f2a7bf9f1570e582a1d6"
+    },
+    "mancing-kata": {
+      "src": "/assets/mandai-global/products/mancing-kata.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 28616,
+      "sha256": "68beecc8b52c3439b3fbc1d13ea0bb49a44e4605384f1793676f520838a5aae3"
+    },
+    "kancil": {
+      "src": "/assets/mandai-global/products/kancil.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 13993,
+      "sha256": "735e4f34e487280dfb3f8ea061f3b28d869b2d74dbae9c616e8263c67cd55d90"
+    },
+    "nusaboard": {
+      "src": "/assets/mandai-global/products/nusaboard.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 25903,
+      "sha256": "73607d2e51661a351a1b03a692c5325ec6f40034662a809404b445e7b3538e32"
+    },
+    "jagoan-kata": {
+      "src": "/assets/mandai-global/products/jagoan-kata.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 17469,
+      "sha256": "68599cbfbb4249f35fbfb57b4b50ec70445c582b2f9efad8e9e7bea61549d72d"
+    },
+    "geo-squad": {
+      "src": "/assets/mandai-global/products/geo-squad.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 11446,
+      "sha256": "52d5a71e15d9f9edf5d7e546c23d14e1d0b185427f38e74b312e4014e29c0798"
+    },
+    "ruang-io": {
+      "src": "/assets/mandai-global/products/ruang-io.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 15641,
+      "sha256": "b2b220c33b8910718141a906fbad5ba30734ca9844be964b586631ea52564cff"
+    },
+    "adu-tarik-dino": {
+      "src": "/assets/mandai-global/products/adu-tarik-dino.avif",
+      "width": 320,
+      "height": 166,
+      "bytes": 13136,
+      "sha256": "71905d2d6ad597902aec750bd848ba4ad7dbd5722e7f41cbb5982b0e0d8a53b2"
+    },
+    "tatap-hap": {
+      "src": "/assets/mandai-global/products/tatap-hap.avif",
+      "width": 320,
+      "height": 292,
+      "bytes": 28654,
+      "sha256": "859a105b7130856b9d0543e7c42a458fde91055e09ce57cc1cf52e40fb491bf0"
+    },
+    "cocok-logi": {
+      "src": "/assets/mandai-global/products/cocok-logi.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 12451,
+      "sha256": "5ebcdeab10e441866f3ad4aecaa507998c248bb53e178304cbeb8f1586fe1658"
+    },
+    "mesin-koleksi": {
+      "src": "/assets/mandai-global/products/mesin-koleksi.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 12247,
+      "sha256": "9b8dfbce89bfd41266b154b6baa976884ec600b107f247d30b449dec3af99a83"
+    },
+    "pendekar-balon": {
+      "src": "/assets/mandai-global/products/pendekar-balon.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 22703,
+      "sha256": "a9402ea339ab2d64bd6a638aa93f172ede0a2a08a3a9eba15bc97d623d1f9b54"
+    },
+    "detektif-cilik": {
+      "src": "/assets/mandai-global/products/detektif-cilik.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 20350,
+      "sha256": "79a6650ac56b7c8686c9dfa6a05f49745c54c21900019d5dcfed8ada332eff43"
+    },
+    "mewarnai": {
+      "src": "/assets/mandai-global/products/mewarnai.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 19603,
+      "sha256": "177b7f567068b99cd635877b2fb53d85610c0cf28c6f3bfab451ba7720452c2d"
+    },
+    "belajar-angka": {
+      "src": "/assets/mandai-global/products/belajar-angka.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 25343,
+      "sha256": "4fba54aed2c40a2398863b385609eb7189daebde3e7fb31e516ebcae14c394c4"
+    },
+    "Aksi Ambulans": {
+      "src": "/assets/mandai-global/products/aksi-ambulans.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 11406,
+      "sha256": "f8e42d3cc2e4ed0c1ba991a95fe4d49c1dd84923e9e58aedb18cc593580164db"
+    },
+    "Gass Damkar": {
+      "src": "/assets/mandai-global/products/gass-damkar.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 25544,
+      "sha256": "2ed3551e5e1e393fc9949554b9587bf20d5a375449dad10c7ea26198c2469b4e"
+    },
+    "Jalur Huruf": {
+      "src": "/assets/mandai-global/products/jalur-huruf.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 24522,
+      "sha256": "57cecc99efabb869c24b72eb478012b26e389f104bfea4d875edf6931145cb5c"
+    },
+    "Petualangan Satu Garis": {
+      "src": "/assets/mandai-global/products/petualangan-satu-garis.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 27946,
+      "sha256": "c40b3004c7be7ab03516e0da29640d2f50969410eebb57080372d7aeee67d998"
+    },
+    "gabung-ceria": {
+      "src": "/assets/mandai-global/products/gabung-ceria.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 21178,
+      "sha256": "15bf08c338ffcb491382a31a527f209389e582a34f90b09b8d823becf570a538"
+    },
+    "dunia-hewan": {
+      "src": "/assets/mandai-global/products/dunia-hewan.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 25287,
+      "sha256": "cb5ba1f4a41c5278e65bf821ad4d54b6a80d53611370a074d76e75cb807b82ba"
+    },
+    "basket-angka-junior": {
+      "src": "/assets/mandai-global/products/basket-angka-junior.avif",
+      "width": 320,
+      "height": 292,
+      "bytes": 27790,
+      "sha256": "3515076e0aa323b0dac591bfbd7be69bad918ce69c0ba2938f03fcc8a162b973"
+    },
+    "junior-race-academy": {
+      "src": "/assets/mandai-global/products/junior-race-academy.avif",
+      "width": 320,
+      "height": 213,
+      "bytes": 29326,
+      "sha256": "787bb94f9437f534612b05267e52a2599cb1c8593c29f45827692f9675b6d46b"
+    },
+    "gebuk-guling-matematika": {
+      "src": "/assets/mandai-global/products/gebuk-guling-matematika.avif",
+      "width": 320,
+      "height": 213,
+      "bytes": 28455,
+      "sha256": "364f4c4d7f1ba4164c3c2995932e8a1a695b06740975d72225853265726d3a19"
+    },
+    "tarik-tambang": {
+      "src": "/assets/mandai-global/products/tarik-tambang.avif",
+      "width": 320,
+      "height": 260,
+      "bytes": 37263,
+      "sha256": "4a70d64f0aee0f19846338cf13ab84a5ed0902ca40ea92c1cd3eb9a4be71340e"
+    },
+    "porogapit-arena": {
+      "src": "/assets/mandai-global/products/porogapit-arena.avif",
+      "width": 320,
+      "height": 308,
+      "bytes": 29444,
+      "sha256": "5e1f5056ae8bf0749935ac58b0cfa1ce4c7edaf6991ecfb6d5dce3f8461f2dd7"
+    },
+    "math-domino-arena": {
+      "src": "/assets/mandai-global/products/math-domino-arena.avif",
+      "width": 320,
+      "height": 287,
+      "bytes": 28485,
+      "sha256": "4d68855241991a9785d6fb2c9e4b4d327097cf1a979ea4d197355db87b796df2"
+    },
+    "jejak-angka": {
+      "src": "/assets/mandai-global/products/jejak-angka.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 32166,
+      "sha256": "48910835aab56ef28bc4152c60f63e18167990d604550114b4c9a15f6d4074db"
+    },
+    "helirescue": {
+      "src": "/assets/mandai-global/products/helirescue.avif",
+      "width": 213,
+      "height": 320,
+      "bytes": 28831,
+      "sha256": "62240bbc45819996e560409d89c4cc3344ef7b97a66ee59de65ce14f7572ace0"
+    },
+    "color-link-junior": {
+      "src": "/assets/mandai-global/products/color-link-junior.avif",
+      "width": 320,
+      "height": 283,
+      "bytes": 30072,
+      "sha256": "0c61bbd02547ff38a4c6289e7a7cec54abedc23525f78c0bece2d2782905e052"
+    },
+    "water-hero-junior": {
+      "src": "/assets/mandai-global/products/water-hero-junior.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 33343,
+      "sha256": "75b6c8c421867bb9727807b3b129891e201750283a0a77d938dfe57cb8a5e861"
+    },
+    "chicken-race-junior": {
+      "src": "/assets/mandai-global/products/chicken-race-junior.avif",
+      "width": 320,
+      "height": 320,
+      "bytes": 30461,
+      "sha256": "332fba8460542d08fdb1f828c7f0e8f8326c2823e8a5f4e0624b9dd5b877f7e6"
+    },
+    "bawal-junior": {
+      "src": "/assets/mandai-global/products/bawal-junior.avif",
+      "width": 320,
+      "height": 213,
+      "bytes": 28834,
+      "sha256": "c079531f9b5460a13ca238b49b2a0e31ad3308fc35acf7323913cadab9c3f920"
+    }
+  }
+}

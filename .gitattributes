@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+public/** -text -filter -ident -working-tree-encoding
+netlify.toml -text -filter -ident -working-tree-encoding
+.gitattributes -text -filter -ident -working-tree-encoding
+.gitignore -text -filter -ident -working-tree-encoding

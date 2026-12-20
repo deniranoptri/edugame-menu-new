@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0-r2",
+  "indexVersion": "1.0.0-r2.1",
+  "productionCutoverAuthorized": false,
+  "upstreamHashLocks": {
+    "baseShadowRegistrySha256": "39764e6095aafd7cf752d373e9caee26432bc6602d09d7871e73b0f981dc516f",
+    "taxonomyOverlaySha256": "f33debe7e1b291e7facd64008b2b8c5e8214849e14f173118aeb6e1e6f36ec2b",
+    "governanceOverlaySha256": "5bb98e1de992b89e73a58f20aa7db0a8381337c3c6858222d72e3adbdc84b357",
+    "seoOverlaySha256": "e67b4e57a7905c3ad9baabd3b24ffe66b0aaabd3d75b11445581843d4495f85f",
+    "publicationOverlaySha256": "e7d1d1c984dda6b7fb5d6c5ba0aa714dc35d876c9e589769db00aa6af696a898"
+  },
+  "corpusCounts": {
+    "totalIndexedEntities": 90,
+    "productsIndexed": 50,
+    "articlesIndexed": 40,
+    "discoveryHubsIndexed": 0,
+    "curatedDiscoveryHubRoutesReconciled": 12,
+    "excludedUtilityAnd404Routes": 9,
+    "totalLocalizedProductArticleRoutes": 159,
+    "totalManifestsReconciled": 111,
+    "categoryCounts": {
+      "educational_games": 45,
+      "interactive_learning_media": 3,
+      "virtual_laboratories": 0,
+      "interactive_cinema": 0,
+      "teaching_tools": 2,
+      "teacher_journal": 40
+    }
+  },
+  "files": {
+    "sharedCoreFile": "shared-core.json",
+    "localeIdFile": "locale-id.json",
+    "localeEnFile": "locale-en.json",
+    "fileSha256": {
+      "shared-core.json": "cc5dae4293180741b966226d139638e022180e337c3fea3c2a79f83186e5635a",
+      "locale-id.json": "939925e627700173ffa703f6f09624dacf0ad1413637804c46e66242dc25c250",
+      "locale-en.json": "4f4e5386947eea961a88df849af710b12e8090e73abfbff3c3aacb2cb33a9d1b"
+    }
+  },
+  "combinedIndexSha256": "e5c6a29a4692f939ebbfbdbb7932f588ce5efc403aea362a8c4f1cc36ce4cc73",
+  "baseR1CombinedIndexSha256": "1c0fdcaa2f07ae52720fd3dae6e70427047a761c11760ddad083e55a07d411f4",
+  "overlayPath": "shadow-registry/search-overlay/v1.0.0-r2/educational-evidence-overlay.json",
+  "overlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e",
+  "counts": {
+    "verifiedFourPlayerProducts": 9,
+    "overlayCorrectionsCount": 3
+  }
+}

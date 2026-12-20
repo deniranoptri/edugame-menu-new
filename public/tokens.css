@@ -1,0 +1,105 @@
+/**
+ * MANDAI GLOBAL — PHASE 10D-01V
+ * Semantic CSS Custom Properties (Light-First Accessible Sky-Blue System)
+ * Zero external font CDN requests; system fallbacks ensure instant zero-CLS rendering.
+ */
+:root {
+  /* Core Canvas & Surfaces (60-30-10) */
+  --color-canvas: #f5faff;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #eff6ff;
+  --color-hero-sky-start: #d8f0ff;
+  --color-hero-sky-mid: #eaf6ff;
+  --color-hero-sky-end: #ffffff;
+  --color-border-hairline: #dce7f3;
+  --color-border-strong: #bfd3e8;
+
+  /* Text Hierarchy (WCAG AA/AAA verified) */
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #475569;
+
+  /* Brand Sky Accent */
+  --color-accent: #0369a1;
+  --color-accent-hover: #075985;
+  --color-accent-soft: #e0f2fe;
+  --color-accent-text-soft: #0c4a6e;
+
+  /* Six Primary Category Accents (blue, purple, green, orange, teal, yellow) */
+  --cat-blue-bg: #eff6ff;
+  --cat-blue-border: #bfdbfe;
+  --cat-blue-fg: #1d4ed8;
+  --cat-purple-bg: #f5f3ff;
+  --cat-purple-border: #ddd6fe;
+  --cat-purple-fg: #6d28d9;
+  --cat-green-bg: #ecfdf5;
+  --cat-green-border: #a7f3d0;
+  --cat-green-fg: #047857;
+  --cat-orange-bg: #fff7ed;
+  --cat-orange-border: #fed7aa;
+  --cat-orange-fg: #c2410c;
+  --cat-teal-bg: #f0fdfa;
+  --cat-teal-border: #99f6e4;
+  --cat-teal-fg: #0f766e;
+  --cat-yellow-bg: #fffbeb;
+  --cat-yellow-border: #fde68a;
+  --cat-yellow-fg: #b45309;
+
+  /* Semantic States */
+  --color-success: #047857;
+  --color-success-bg: #ecfdf5;
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fee2e2;
+  --color-focus: #0284c7;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-hero: clamp(2rem, 3.6vw, 3.35rem);
+  --text-section: clamp(1.375rem, 2.2vw, 1.9rem);
+  --text-card-title: 1.0625rem;
+  --text-body: 1rem;
+  --text-body-sm: 0.9375rem;
+  --text-meta: 0.8125rem;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.25rem;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Restrained Single-Level Elevation */
+  --shadow-subtle: 0 2px 8px -2px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 12px 28px -10px rgba(3, 105, 161, 0.16);
+
+  /* Focus, Motion & Touch */
+  --focus-ring: 3px solid var(--color-focus);
+  --focus-offset: 2px;
+  --duration-fast: 140ms;
+  --duration-base: 190ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --touch-min: 44px;
+  --touch-ifp: 48px;
+  --container-max: 1320px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+  }
+}

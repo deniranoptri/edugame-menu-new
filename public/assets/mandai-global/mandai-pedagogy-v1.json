@@ -1,0 +1,691 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": "R2C-02B-03C",
+  "sourceAuditSha256": "3316f9b800f8de42f0c24f1a6c1d3aef1cf51810544782941997212885e2222f",
+  "productCount": 50,
+  "publicationStatus": "LOCAL_CANDIDATE",
+  "products": {
+    "gabung-ceria": {
+      "id": [
+        "Pencocokan objek",
+        "Logika ruang",
+        "Strategi penggabungan"
+      ],
+      "en": [
+        "Object matching",
+        "Spatial reasoning",
+        "Merge strategy"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "Gass Damkar": {
+      "id": [
+        "Koordinasi mata dan tangan",
+        "Ketepatan arah",
+        "Kesadaran keselamatan"
+      ],
+      "en": [
+        "Hand-eye coordination",
+        "Directional aiming",
+        "Safety awareness"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "Petualangan Satu Garis": {
+      "id": [
+        "Logika jalur",
+        "Perencanaan langkah",
+        "Konsentrasi"
+      ],
+      "en": [
+        "Path logic",
+        "Move planning",
+        "Concentration"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "cocok-logi": {
+      "id": [
+        "Bentuk dan warna",
+        "Pencocokan pola",
+        "Motorik halus"
+      ],
+      "en": [
+        "Shapes and colors",
+        "Pattern matching",
+        "Fine motor skills"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "nusaboard": {
+      "id": [
+        "Pemetaan konsep",
+        "Organisasi ide",
+        "Visualisasi pembelajaran"
+      ],
+      "en": [
+        "Concept mapping",
+        "Idea organization",
+        "Learning visualization"
+      ],
+      "sourceEvidenceState": "PENDING_OWNER_CONFIRMATION",
+      "reviewStatus": "HOLD_OWNER_REVIEW"
+    },
+    "banua-fruit-blast": {
+      "id": [
+        "Berhitung cepat",
+        "Pengenalan buah Kalimantan"
+      ],
+      "en": [
+        "Mental arithmetic",
+        "Kalimantan fruit recognition"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "bawal-junior": {
+      "id": [
+        "Literasi awal",
+        "Numerasi",
+        "Warna dan bentuk",
+        "Bahasa Inggris dasar"
+      ],
+      "en": [
+        "Early literacy",
+        "Numeracy",
+        "Colors and shapes",
+        "Basic English"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "geo-squad": {
+      "id": [
+        "Bangun datar",
+        "Luas",
+        "Keliling"
+      ],
+      "en": [
+        "2D shapes",
+        "Area",
+        "Perimeter"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "tanzib": {
+      "id": [
+        "Angka Arab",
+        "Kosakata bahasa Arab"
+      ],
+      "en": [
+        "Arabic numbers",
+        "Arabic vocabulary"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "kata-gol": {
+      "id": [
+        "Penyusunan kalimat",
+        "Struktur SPOK",
+        "Kosakata"
+      ],
+      "en": [
+        "Sentence building",
+        "Sentence structure",
+        "Vocabulary"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "celestial-weaver": {
+      "id": [
+        "Susunan ayat",
+        "Surah pendek Juz 30",
+        "Pemahaman terjemahan"
+      ],
+      "en": [
+        "Verse sequencing",
+        "Short Juz 30 surahs",
+        "Translation comprehension"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "sciencelink": {
+      "id": [
+        "Konsep sains",
+        "Hubungan antarkonsep",
+        "Penalaran ilmiah"
+      ],
+      "en": [
+        "Science concepts",
+        "Concept connections",
+        "Scientific reasoning"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "mancing-kata": {
+      "id": [
+        "Pengenalan huruf dan kata",
+        "Kuis lintas mata pelajaran"
+      ],
+      "en": [
+        "Letter and word recognition",
+        "Cross-curricular quizzes"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "tatap-hap": {
+      "id": [
+        "Memori visual",
+        "Konsentrasi",
+        "Ketelitian"
+      ],
+      "en": [
+        "Visual memory",
+        "Concentration",
+        "Attention to detail"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "wonder-math-arena": {
+      "id": [
+        "Numerasi",
+        "Matematika dasar",
+        "Pengenalan destinasi Nusantara"
+      ],
+      "en": [
+        "Numeracy",
+        "Elementary mathematics",
+        "Indonesian destinations"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "Aksi Ambulans": {
+      "id": [
+        "Logika spasial",
+        "Perencanaan jalur",
+        "Pemecahan masalah"
+      ],
+      "en": [
+        "Spatial logic",
+        "Path planning",
+        "Problem solving"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "jagoan-kata": {
+      "id": [
+        "Membaca",
+        "Suku kata",
+        "Penyusunan kata"
+      ],
+      "en": [
+        "Reading",
+        "Syllables",
+        "Word building"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "pendekar-balon": {
+      "id": [
+        "Pengenalan huruf",
+        "Pengenalan angka"
+      ],
+      "en": [
+        "Letter recognition",
+        "Number recognition"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "mewarnai": {
+      "id": [
+        "Kreativitas warna",
+        "Pengenalan sayuran"
+      ],
+      "en": [
+        "Color creativity",
+        "Vegetable recognition"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "si-taktik": {
+      "id": [
+        "Garis bilangan",
+        "Urutan bilangan",
+        "Bilangan positif dan negatif"
+      ],
+      "en": [
+        "Number lines",
+        "Number ordering",
+        "Positive and negative numbers"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "jejak-angka": {
+      "id": [
+        "Penjumlahan",
+        "Strategi jalur angka",
+        "Ketelitian berhitung"
+      ],
+      "en": [
+        "Addition",
+        "Number-path strategy",
+        "Arithmetic accuracy"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "numeriq-math": {
+      "id": [
+        "Nilai tempat",
+        "Bilangan bulat",
+        "Desimal"
+      ],
+      "en": [
+        "Place value",
+        "Whole numbers",
+        "Decimals"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "porogapit-arena": {
+      "id": [
+        "Pembagian bersusun",
+        "Perkalian bersusun",
+        "Penjumlahan dan pengurangan"
+      ],
+      "en": [
+        "Long division",
+        "Written multiplication",
+        "Addition and subtraction"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "basket-angka-junior": {
+      "id": [
+        "Pengenalan bilangan",
+        "Urutan angka",
+        "Penjumlahan dan pengurangan"
+      ],
+      "en": [
+        "Number recognition",
+        "Number sequencing",
+        "Addition and subtraction"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "chicken-race-junior": {
+      "id": [
+        "Huruf",
+        "Angka",
+        "Kosakata buah"
+      ],
+      "en": [
+        "Letters",
+        "Numbers",
+        "Fruit vocabulary"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "ai-basketball": {
+      "id": [
+        "Koordinasi gerak",
+        "Aktivitas jasmani"
+      ],
+      "en": [
+        "Movement coordination",
+        "Physical activity"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "tarik-tambang": {
+      "id": [
+        "Kuis lintas mata pelajaran",
+        "Penguatan materi"
+      ],
+      "en": [
+        "Cross-curricular quizzes",
+        "Lesson reinforcement"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "gebuk-guling-matematika": {
+      "id": [
+        "Penjumlahan dan pengurangan",
+        "Perkalian dan pembagian",
+        "Operasi campuran"
+      ],
+      "en": [
+        "Addition and subtraction",
+        "Multiplication and division",
+        "Mixed operations"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "water-hero-junior": {
+      "id": [
+        "Logika alur air",
+        "Penalaran spasial",
+        "Kesadaran lingkungan"
+      ],
+      "en": [
+        "Water-flow logic",
+        "Spatial reasoning",
+        "Environmental awareness"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "math-domino-arena": {
+      "id": [
+        "Operasi hitung",
+        "Pecahan",
+        "Geometri",
+        "Soal kontekstual"
+      ],
+      "en": [
+        "Arithmetic",
+        "Fractions",
+        "Geometry",
+        "Word problems"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "helirescue": {
+      "id": [
+        "Kuis lintas mata pelajaran",
+        "Penguatan materi"
+      ],
+      "en": [
+        "Cross-curricular quizzes",
+        "Lesson reinforcement"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "puzzle": {
+      "id": [
+        "Pengenalan pola",
+        "Ketelitian visual",
+        "Pemecahan masalah"
+      ],
+      "en": [
+        "Pattern recognition",
+        "Visual attention",
+        "Problem solving"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "bee-english-arena": {
+      "id": [
+        "Kosakata bahasa Inggris",
+        "Ejaan",
+        "Makna kata"
+      ],
+      "en": [
+        "English vocabulary",
+        "Spelling",
+        "Word meanings"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "adu-tarik-dino": {
+      "id": [
+        "Perbandingan ukuran",
+        "Koordinasi motorik",
+        "Sportivitas"
+      ],
+      "en": [
+        "Size comparison",
+        "Motor coordination",
+        "Sportsmanship"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "junior-race-academy": {
+      "id": [
+        "Matematika dasar",
+        "Menghitung gambar",
+        "Literasi gambar dan kata"
+      ],
+      "en": [
+        "Basic mathematics",
+        "Picture counting",
+        "Picture and word literacy"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "ruang-io": {
+      "id": [
+        "Bangun ruang",
+        "Visualisasi geometri 3D"
+      ],
+      "en": [
+        "Geometric solids",
+        "3D geometry visualization"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "rimba-pedia": {
+      "id": [
+        "Klasifikasi hewan",
+        "Habitat",
+        "Keanekaragaman satwa"
+      ],
+      "en": [
+        "Animal classification",
+        "Habitats",
+        "Animal diversity"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "doodle": {
+      "id": [
+        "Kreativitas visual",
+        "Menggambar",
+        "Pengenalan pola AI"
+      ],
+      "en": [
+        "Visual creativity",
+        "Drawing",
+        "AI pattern recognition"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "mesin-koleksi": {
+      "id": [
+        "Sebab-akibat",
+        "Kuis kelas"
+      ],
+      "en": [
+        "Cause and effect",
+        "Classroom quizzes"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "ketapel-sakti": {
+      "id": [
+        "Literasi",
+        "Numerasi",
+        "Penalaran logis"
+      ],
+      "en": [
+        "Literacy",
+        "Numeracy",
+        "Logical reasoning"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "Jalur Huruf": {
+      "id": [
+        "Pra-menulis",
+        "Bentuk huruf",
+        "Menelusuri garis"
+      ],
+      "en": [
+        "Pre-writing",
+        "Letter shapes",
+        "Letter tracing"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "detektif-cilik": {
+      "id": [
+        "Observasi visual",
+        "Konsentrasi",
+        "Kosakata benda"
+      ],
+      "en": [
+        "Visual observation",
+        "Concentration",
+        "Object vocabulary"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "dunia-hewan": {
+      "id": [
+        "Pengenalan hewan",
+        "Jenis makanan hewan",
+        "Pencocokan"
+      ],
+      "en": [
+        "Animal recognition",
+        "Animal diets",
+        "Matching"
+      ],
+      "sourceEvidenceState": "PARTIALLY_VERIFIED",
+      "reviewStatus": "HOLD_OWNER_REVIEW"
+    },
+    "si-pemanah": {
+      "id": [
+        "Matematika",
+        "Latihan berhitung"
+      ],
+      "en": [
+        "Mathematics",
+        "Arithmetic practice"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "traditional": {
+      "id": [
+        "Budaya Indonesia",
+        "Kebersamaan",
+        "Sportivitas"
+      ],
+      "en": [
+        "Indonesian culture",
+        "Togetherness",
+        "Sportsmanship"
+      ],
+      "sourceEvidenceState": "PENDING_OWNER_CONFIRMATION",
+      "reviewStatus": "HOLD_OWNER_REVIEW"
+    },
+    "space-war": {
+      "id": [
+        "Operasi hitung",
+        "Pangkat",
+        "Akar"
+      ],
+      "en": [
+        "Arithmetic operations",
+        "Powers",
+        "Roots"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "kancil": {
+      "id": [
+        "Berpikir komputasional",
+        "Urutan langkah",
+        "Logika jalur"
+      ],
+      "en": [
+        "Computational thinking",
+        "Step sequencing",
+        "Path logic"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "martabak-pecahan": {
+      "id": [
+        "Konsep pecahan",
+        "Pecahan senilai",
+        "Penjumlahan pecahan"
+      ],
+      "en": [
+        "Fraction concepts",
+        "Equivalent fractions",
+        "Fraction addition"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "color-link-junior": {
+      "id": [
+        "Pencocokan warna",
+        "Logika jalur",
+        "Penalaran spasial"
+      ],
+      "en": [
+        "Color matching",
+        "Path logic",
+        "Spatial reasoning"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    },
+    "belajar-angka": {
+      "id": [
+        "Warna dasar",
+        "Pencampuran warna",
+        "Eksperimen sederhana"
+      ],
+      "en": [
+        "Primary colors",
+        "Color mixing",
+        "Simple experiments"
+      ],
+      "sourceEvidenceState": "VERIFIED",
+      "reviewStatus": "CATALOG_CURATED"
+    }
+  }
+}

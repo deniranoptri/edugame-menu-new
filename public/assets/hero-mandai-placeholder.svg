@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="mandaiHeroTitle mandaiHeroDesc">
+  <title id="mandaiHeroTitle">MANDAI Local Concept Visual Placeholder</title>
+  <desc id="mandaiHeroDesc">Original bright-sky vector concept illustration with a globe, subtle orbits, and three simplified friendly learner icons representing future 3D WebP/AVIF hero art.</desc>
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFF2FF"/>
+      <stop offset="65%" stop-color="#F2F9FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#FFF4C2" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFF4C2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="globeGrad" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#skyBg)"/>
+  <rect width="800" height="500" rx="24" fill="url(#sunGlow)"/>
+
+  <!-- Soft clouds -->
+  <g fill="#FFFFFF" opacity="0.92">
+    <path d="M88 158c0-20 16-36 36-36 5-20 23-35 45-35 23 0 42 16 46 38 18 2 32 17 32 33 0 18-15 32-34 32H122c-19 0-34-14-34-32Z"/>
+    <path d="M558 122c0-15 12-28 28-28 4-15 18-26 35-26 18 0 33 13 36 30 14 2 24 12 24 24 0 14-12 25-26 25h-72c-14 0-25-11-25-25Z"/>
+    <path d="M622 365c0-13 11-24 24-24 4-13 15-22 29-22 15 0 28 11 30 25 11 2 20 10 20 21 0 12-10 21-22 21h-60c-12 0-21-9-21-21Z"/>
+  </g>
+
+  <!-- Subtle orbit rings -->
+  <ellipse cx="400" cy="264" rx="248" ry="86" transform="rotate(-12 400 264)" fill="none" stroke="#BAE6FD" stroke-width="2" stroke-dasharray="8 8"/>
+  <ellipse cx="400" cy="264" rx="196" ry="62" transform="rotate(9 400 264)" fill="none" stroke="#E0F2FE" stroke-width="1.5"/>
+
+  <!-- Central globe -->
+  <g transform="translate(400 262)">
+    <ellipse cx="0" cy="144" rx="116" ry="18" fill="#0F172A" opacity="0.06"/>
+    <circle r="122" fill="url(#globeGrad)"/>
+    <clipPath id="globeClip">
+      <circle r="122"/>
+    </clipPath>
+    <g clip-path="url(#globeClip)">
+      <path d="M-84 -42c24-22 66-26 86-8 16 14 2 34-18 42-22 9-28 28-20 48 6 16-14 34-38 22-24-12-34-48-28-72 2-10 9-24 18-32Z" fill="url(#landGrad)" opacity="0.95"/>
+      <path d="M36 -66c32-10 68 8 78 40 8 24-6 58-34 62-22 3-34-14-30-34 4-18-8-26-22-30-16-5-16-31 8-38Z" fill="url(#landGrad)" opacity="0.9"/>
+      <path d="M-12 72c18-10 46-4 54 14 6 14-8 32-28 32s-36-14-34-26c1-8 3-16 8-20Z" fill="url(#landGrad)" opacity="0.88"/>
+      <circle cx="-46" cy="-58" r="76" fill="#FFFFFF" opacity="0.1"/>
+      <ellipse cx="0" cy="0" rx="122" ry="42" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="58" ry="122" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- Original simplified learner emblem 1: girl in hijab (concept placeholder) -->
+  <g transform="translate(178 266)">
+    <circle cx="0" cy="0" r="56" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <path d="M-26 26c0-28 12-48 26-48s26 20 26 48v8H-26v-8Z" fill="#0369A1"/>
+    <circle cx="0" cy="-8" r="17" fill="#FCD5B5"/>
+    <path d="M-17 -12c5-12 29-12 34 0 0 10-3 18-17 20-14-2-17-10-17-20Z" fill="none" stroke="#0369A1" stroke-width="4"/>
+    <circle cx="-5.5" cy="-9" r="2" fill="#0F172A"/>
+    <circle cx="5.5" cy="-9" r="2" fill="#0F172A"/>
+    <path d="M-5 -2c3 3 7 3 10 0" fill="none" stroke="#9A3412" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="-15" y="20" width="30" height="16" rx="4" fill="#E0F2FE"/>
+    <path d="M0 20v16" stroke="#0369A1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Original simplified learner emblem 2: aviator boy (concept placeholder) -->
+  <g transform="translate(620 226)">
+    <circle cx="0" cy="0" r="54" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <path d="M-22 24c0-14 10-22 22-22s22 8 22 22v10h-44V24Z" fill="#0284C7"/>
+    <circle cx="0" cy="-6" r="17" fill="#FBD3B3"/>
+    <path d="M-18 -11c2-15 34-15 36 0v3h-36v-3Z" fill="#92400E"/>
+    <rect x="-15" y="-17" width="12" height="8" rx="4" fill="#E0F2FE" stroke="#0C4A6E" stroke-width="1.8"/>
+    <rect x="3" y="-17" width="12" height="8" rx="4" fill="#E0F2FE" stroke="#0C4A6E" stroke-width="1.8"/>
+    <path d="M-3 -13h6" stroke="#0C4A6E" stroke-width="1.8"/>
+    <circle cx="-5.5" cy="-4" r="2" fill="#0F172A"/>
+    <circle cx="5.5" cy="-4" r="2" fill="#0F172A"/>
+    <path d="M-5 3c3 3 7 3 10 0" fill="none" stroke="#9A3412" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Original simplified learner emblem 3: young scientist (concept placeholder) -->
+  <g transform="translate(558 368)">
+    <circle cx="0" cy="0" r="46" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <path d="M-19 20c0-11 9-18 19-18s19 7 19 18v8h-38v-8Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="0" cy="-6" r="14" fill="#FCD5B5"/>
+    <path d="M-14 -10c4-11 24-11 28 0" fill="#1E293B"/>
+    <circle cx="-5" cy="-6" r="5" fill="none" stroke="#0F172A" stroke-width="1.6"/>
+    <circle cx="5" cy="-6" r="5" fill="none" stroke="#0F172A" stroke-width="1.6"/>
+    <path d="M16 2h6v6l5 12a3 3 0 0 1-3 4H14a3 3 0 0 1-3-4l5-12V2Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Small clean geometric accents (books / compass / star) -->
+  <g transform="translate(262 128)" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <path d="M0 16l20-12 20 12-20 12L0 16Z"/>
+    <path d="M8 21v10l12 7 12-7V21"/>
+  </g>
+  <g transform="translate(246 392)" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5">
+    <rect width="46" height="32" rx="6"/>
+    <path d="M23 4v24M8 12h10M8 19h10M28 12h10M28 19h10" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Discreet local placeholder indicator inside art boundary -->
+  <text x="400" y="472" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">
+    Local vector concept placeholder · awaiting final 3D WebP/AVIF artwork
+  </text>
+</svg>

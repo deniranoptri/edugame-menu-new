@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0-r2-owner-approval",
+  "registerId": "MANDAI-10C-R2-OWNER-METADATA-APPROVAL-001",
+  "phase": "10C-R2",
+  "contentRevision": "1.0.0-r2.1",
+  "approvalTimestampLocal": "2026-12-18T15:42:39-08:00",
+  "approvedBy": "OWNER (denidemian83@gmail.com)",
+  "authorizationScope": "ISOLATED_R2_METADATA_OVERLAY_ONLY",
+  "productionMutationAuthorized": false,
+  "upstreamRegistryMutationAuthorized": false,
+  "phase10DAuthorized": false,
+  "futureRoadmapStatus": "HOLD",
+  "candidateArtifactsPreservedUnmodified": {
+    "r1IndexManifestSha256": "1c0fdcaa2f07ae52720fd3dae6e70427047a761c11760ddad083e55a07d411f4",
+    "r2IndexCombinedSha256": "e5c6a29a4692f939ebbfbdbb7932f588ce5efc403aea362a8c4f1cc36ce4cc73",
+    "r2IndexManifestFileSha256": "ca2ec0045037899e651159d4a2dc9f558b67adc08bcc4f7732cbf826cae9859a",
+    "r2SharedCoreFileSha256": "cc5dae4293180741b966226d139638e022180e337c3fea3c2a79f83186e5635a",
+    "r2LocaleIdFileSha256": "939925e627700173ffa703f6f09624dacf0ad1413637804c46e66242dc25c250",
+    "r2LocaleEnFileSha256": "4f4e5386947eea961a88df849af710b12e8090e73abfbff3c3aacb2cb33a9d1b",
+    "candidateOverlayPath": "shadow-registry/search-overlay/v1.0.0-r2/educational-evidence-overlay.json",
+    "candidateOverlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e",
+    "audit07CandidateOverlaySha256": "ccc4fcf6ca7cdbc583551b539031b8d2691f099b57159c399ccbb3d178c0fd9b",
+    "audit08UnresolvedRegisterSha256": "411282aa3bcbad0c43c6140d60085a78c36a5fbb1f9fb2938766929eace12b52",
+    "originalR2RecoveryZipPath": "backups/MANDAI-PHASE-10C-R2-RECOVERY.zip",
+    "originalR2RecoveryZipSha256": "e73e1b25464ef3535e17c72f4d37d0ae6f5605e9b20a5c68edbdedb16cb3e8f2"
+  },
+  "upstreamSourceHashesUnmodified": {
+    "shadow-registry/v1.1.0/products/bawal-junior.json": "e3da4c17b1187f5137121fb5236b84e29767b85492399fc4ffc587a99ebc2057",
+    "shadow-registry/v1.1.0/products/color-link-junior.json": "8234fa48e1f935fb9801cdbb05a0493774e401e282e85b657a81a25cbfabf8c1"
+  },
+  "approvedCorrectionsCount": 3,
+  "decisions": [
+    {
+      "correctionId": "CORR-001",
+      "entityId": "bawal-junior",
+      "field": "gradeIds",
+      "decision": "APPROVED",
+      "ownerDecisionText": "Bawal Junior: retain PAUD/TK eligibility and restrict SD grade eligibility to Grade 1.",
+      "contentRevision": "1.0.0-r2.1",
+      "originalValue": [
+        "grade_1",
+        "grade_2",
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "approvedValue": [
+        "grade_1"
+      ],
+      "retainedStageIdsVerifiedInR2Index": [
+        "stage_paud",
+        "stage_sd",
+        "stage_tk"
+      ],
+      "originalConfidence": "HIGH",
+      "originalEvidenceSource": "shadow-registry/v1.1.0/products/bawal-junior.json: gradeRangeDisplay.id=\"PAUD, TK & SD Awal (Usia 3–7 Tahun)\", fullDescription lists adaptive levels 3-4, 4-5, 5-7 tahun",
+      "originalReason": "Early-childhood ages 3-7 (PAUD, TK & SD Awal) must not claim verified Grade 2-6 eligibility. Narrowed conservatively to grade_1 (SD Awal age 6-7) pending teacher review.",
+      "originalCandidateOverlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e",
+      "upstreamSourceSha256": "e3da4c17b1187f5137121fb5236b84e29767b85492399fc4ffc587a99ebc2057",
+      "appliesTo": "ISOLATED_R2_OVERLAY_ONLY"
+    },
+    {
+      "correctionId": "CORR-002",
+      "entityId": "bawal-junior",
+      "field": "topicIds",
+      "decision": "APPROVED",
+      "ownerDecisionText": "Bawal Junior: remove unsupported multiplication topic metadata.",
+      "contentRevision": "1.0.0-r2.1",
+      "originalValue": [
+        "topic_letters_phonics",
+        "topic_multiplication",
+        "topic_vocabulary"
+      ],
+      "approvedValue": [
+        "topic_letters_phonics",
+        "topic_vocabulary"
+      ],
+      "removedTopicId": "topic_multiplication",
+      "originalConfidence": "HIGH",
+      "originalEvidenceSource": "shadow-registry/v1.1.0/products/bawal-junior.json full text search: zero occurrences of perkalian/multiply/kali (only \"localMultiplayer\"/\"onlineMultiplayer\")",
+      "originalReason": "Removed unsupported topic_multiplication mapping; Bawal Junior covers letters, syllables, words, early numbers, colors, shapes, and basic English—not multiplication.",
+      "originalCandidateOverlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e",
+      "upstreamSourceSha256": "e3da4c17b1187f5137121fb5236b84e29767b85492399fc4ffc587a99ebc2057",
+      "appliesTo": "ISOLATED_R2_OVERLAY_ONLY"
+    },
+    {
+      "correctionId": "CORR-003",
+      "entityId": "color-link-junior",
+      "field": "gradeIds",
+      "decision": "APPROVED",
+      "ownerDecisionText": "Color Link Junior: retain PAUD eligibility and restrict SD grade eligibility to Grades 1–3.",
+      "contentRevision": "1.0.0-r2.1",
+      "originalValue": [
+        "grade_1",
+        "grade_2",
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "approvedValue": [
+        "grade_1",
+        "grade_2",
+        "grade_3"
+      ],
+      "retainedStageIdsVerifiedInR2Index": [
+        "stage_paud",
+        "stage_sd",
+        "stage_tk"
+      ],
+      "originalConfidence": "MEDIUM",
+      "originalEvidenceSource": "shadow-registry/v1.1.0/products/color-link-junior.json: legacyEducationLevel=\"paud\", gradeRangeDisplay.id=\"PAUD, SD\"",
+      "originalReason": "Junior early-logic product (legacy PAUD) had stage SD naively expanded to grades 1-6 without upper-elementary evidence. Proposed conservative SD 1-3 pending owner review.",
+      "originalCandidateOverlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e",
+      "upstreamSourceSha256": "8234fa48e1f935fb9801cdbb05a0493774e401e282e85b657a81a25cbfabf8c1",
+      "appliesTo": "ISOLATED_R2_OVERLAY_ONLY"
+    }
+  ],
+  "unresolvedEvidencePolicy": {
+    "remainingUnresolvedItemsCount": 71,
+    "statusByCategory": {
+      "UNVERIFIED_PLAYER_COUNT": 31,
+      "BROAD_STAGE_DERIVED_GRADE_SPAN": 36,
+      "UNVERIFIED_INTERACTION_MODE": 3,
+      "DUAL_CATEGORY_PRIMARY_GAME_SECONDARY_TOOL": 1
+    },
+    "approvalExtendedToRemainingItems": false,
+    "remainingItemsReviewStatus": "PENDING_OWNER_REVIEW",
+    "note": "Owner approval applies strictly and exclusively to CORR-001, CORR-002, and CORR-003. All 71 remaining unresolved metadata evidence items stay PENDING_OWNER_REVIEW."
+  },
+  "pendingGatesUnchanged": {
+    "teacherReview125QueryJudgmentSheet": "PENDING_TEACHER_REVIEW",
+    "browserVisualVerification": "UNVERIFIED",
+    "physicalIfpValidation": "UNVERIFIED",
+    "finalOwnerUat": "PENDING",
+    "phase10DAndProductionCutover": "BLOCKED_NOT_AUTHORIZED"
+  }
+}
