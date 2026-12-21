@@ -1104,7 +1104,7 @@ function mandaiV3ValidateRegistry(data) {
 function mandaiV3FocusLabels(registry, entityId, locale) {
   if (
     !registry ||
-    !Object.hasOwn(registry, entityId) ||
+    !Object.prototype.hasOwnProperty.call(registry, entityId) ||
     !['id', 'en'].includes(locale)
   ) return [];
 
@@ -1220,7 +1220,7 @@ function openItemDetail(item) {
 
   desc.before(hero);
 
-  const lite = Object.hasOwn(
+  const lite = Object.prototype.hasOwnProperty.call(
     mandaiProductAssets, item.entityId
   ) ? mandaiProductAssets[item.entityId] : null;
 
@@ -1250,7 +1250,7 @@ function openItemDetail(item) {
     ) return;
 
     const hd = registry &&
-      Object.hasOwn(registry, item.entityId)
+      Object.prototype.hasOwnProperty.call(registry, item.entityId)
         ? registry[item.entityId]
         : null;
 
@@ -1489,7 +1489,7 @@ const addRow = (label, values, chips = false) => {
   "traditional": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec",
   "ai-basketball": "https://gamebasket.papaninteraktif.com/"
 };
-  const destination = Object.hasOwn(launchUrls, item.entityId) ? launchUrls[item.entityId] : null;
+  const destination = Object.prototype.hasOwnProperty.call(launchUrls, item.entityId) ? launchUrls[item.entityId] : null;
   launch.disabled = !destination;
   if (destination) launch.addEventListener("click", () => window.open(destination, "_blank", "noopener,noreferrer"));
   share.before(launch);
@@ -1614,7 +1614,7 @@ const MANDAI_PRODUCT_COPY_V1 = Object.freeze(
 function getMandaiProductCopy(item, locale, fallback) {
     const eid = item.entityId;
 
-    if (!Object.hasOwn(MANDAI_PRODUCT_COPY_V1, eid)) {
+    if (!Object.prototype.hasOwnProperty.call(MANDAI_PRODUCT_COPY_V1, eid)) {
         return fallback;
     }
 
@@ -1665,7 +1665,7 @@ function getMandaiCompactStageLabels(stageIds, dict, locale) {
     };
 
     return labels.map(
-        label => Object.hasOwn(compact, label)
+        label => Object.prototype.hasOwnProperty.call(compact, label)
             ? compact[label]
             : label
     );
@@ -2874,7 +2874,7 @@ function buildProductCard(item) {
 
 
 
-  const asset = Object.hasOwn(
+  const asset = Object.prototype.hasOwnProperty.call(
 
     mandaiProductAssets,
 
