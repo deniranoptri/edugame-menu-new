@@ -73,7 +73,7 @@ if (official && allowed.has(route) && script) {
             allow_google_signals: false,
             allow_ad_personalization_signals: false,
             page_location: location.origin + route,
-            page_referrer: '',
+            page_referrer: document.referrer ? new URL(document.referrer).origin + "/" : "",
             page_title: document.title
         });
 
