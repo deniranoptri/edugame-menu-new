@@ -9,7 +9,15 @@ function loadOnce(){
  loader=new Promise((resolve,reject)=>{
   if(document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')){reject(new Error('Existing loader'));return;}
   const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';
-  s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+CLIENT;
+  const trustedScript = document.querySelector(
+    'script[src="/mandai-ad-production.mjs"]'
+   );
+   if (!trustedScript?.nonce) {
+    reject(new Error('Missing CSP nonce'));
+    return;
+   }
+   s.nonce = trustedScript.nonce;
+   s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+CLIENT;
   s.onload=resolve;s.onerror=reject;document.head.append(s);
  });return loader;
 }
@@ -33,6 +41,7 @@ async function activate(){
    if(!authorized()||!policyAllowsRequest())return;
    const ins=document.createElement('ins');ins.className='adsbygoogle mandai-production-slot';
    ins.dataset.adClient=CLIENT;ins.dataset.adSlot=c.slot;ins.dataset.adFormat='auto';ins.dataset.fullWidthResponsive='true';
+   ins.setAttribute('data-tag-for-age-treatment','1');
    mount.replaceChildren(ins);(window.adsbygoogle=window.adsbygoogle||[]).push({});
   }catch(e){mount.hidden=true;mount.dataset.adState='failed';}
  });observer.observe(mount);
