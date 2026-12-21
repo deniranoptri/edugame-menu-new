@@ -1,0 +1,3 @@
+.pillar-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;list-style:none;padding:0}.pillar-cards li{min-width:0;border:1px solid #d8e2ec;border-radius:14px;padding:14px}.pillar-cards img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}.pillar-cards a{display:inline-flex;align-items:center;min-height:44px}.r7-reading{overflow-wrap:anywhere}
+/* UX05D TABLE */
+.mpi-table-scroll{max-width:100%;overflow-x:auto;}

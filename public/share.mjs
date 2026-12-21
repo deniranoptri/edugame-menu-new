@@ -10,6 +10,10 @@
  */
 const CANONICAL_ORIGIN = 'https://papaninteraktif.com';
 
+const APPROVED_PLATFORM_URLS = new Set([
+  'https://cinema.papaninteraktif.com/'
+]);
+
 // MANDAI_SHARE_SECURITY_V2
 
 const PUBLISHED_ROUTES = new Set(
@@ -208,6 +212,7 @@ function validatePublishedPath(path) {
 }
 
 function validateAbsoluteShareUrl(url) {
+  if (APPROVED_PLATFORM_URLS.has(url)) return url;
   if (
     typeof url !== 'string' ||
     !url.startsWith(CANONICAL_ORIGIN + '/')
@@ -223,6 +228,7 @@ function validateAbsoluteShareUrl(url) {
 
 
 export function buildSafeCanonicalShareUrl(routePath) {
+  if (APPROVED_PLATFORM_URLS.has(routePath)) return routePath;
   if (typeof routePath !== 'string') return null;
 
   const cleanPath = routePath.split(/[?#]/, 1)[0];
@@ -291,3 +297,14 @@ export async function copyLinkText(url, nav = typeof navigator !== 'undefined' ?
   }
   return { status: 'unsupported', reason: 'CLIPBOARD_API_UNAVAILABLE' };
 }
+
+// R4E-R4 verified category routes
+PUBLISHED_ROUTES.add('/game-edukasi-ifp');
+PUBLISHED_ROUTES.add('/en/educational-games-for-interactive-flat-panels');
+PUBLISHED_ROUTES.add('/jurnal-guru');
+PUBLISHED_ROUTES.add('/en/journal');
+
+
+// GR-01G verified interactive media category routes
+PUBLISHED_ROUTES.add('/media-interaktif-ifp');
+PUBLISHED_ROUTES.add('/en/interactive-learning-media-for-ifp');

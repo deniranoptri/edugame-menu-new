@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "orderBasis": "owner-approved initial sequence; dates unknown",
+  "items": [
+    {
+      "id": "my-happy-family",
+      "title": {
+        "id": "My Happy Family",
+        "en": "My Happy Family"
+      },
+      "kind": "learning",
+      "sequence": 5,
+      "publishedAt": null,
+      "status": "published"
+    },
+    {
+      "id": "my-amazing-self",
+      "title": {
+        "id": "My Amazing Self",
+        "en": "My Amazing Self"
+      },
+      "kind": "learning",
+      "sequence": 4,
+      "publishedAt": null,
+      "status": "published"
+    },
+    {
+      "id": "dream-job-city",
+      "title": {
+        "id": "Dream Job City",
+        "en": "Dream Job City"
+      },
+      "kind": "learning",
+      "sequence": 3,
+      "publishedAt": null,
+      "status": "published"
+    },
+    {
+      "id": "bawal-junior",
+      "title": {
+        "id": "Bawal Junior",
+        "en": "Bawal Junior"
+      },
+      "kind": "game",
+      "sequence": 2,
+      "publishedAt": null,
+      "status": "published"
+    },
+    {
+      "id": "water-hero-junior",
+      "title": {
+        "id": "Water Hero Junior",
+        "en": "Water Hero Junior"
+      },
+      "kind": "game",
+      "sequence": 1,
+      "publishedAt": null,
+      "status": "published"
+    }
+  ]
+}

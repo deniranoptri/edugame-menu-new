@@ -387,6 +387,7 @@ function updateStaticChrome() {
   document.getElementById('popularHeading').textContent = dict.discoveryPopularHeading;
 
   document.getElementById('popularSubtitle').textContent = dict.discoveryPopularSubtitle;
+  renderR10Popularity();
 
   document.getElementById('popularUnavailableTitle').textContent = dict.discoveryPopularUnavailableTitle;
 
@@ -1500,13 +1501,61 @@ const addRow = (label, values, chips = false) => {
   );
 
   launch.type = 'button';
-  launch.disabled = true;
-
+  const launchUrls = {
+  "numeriq-math": "https://numeriqmath.papaninteraktif.com/",
+  "kata-gol": "https://game-bahasa-indonesia.papaninteraktif.com/",
+  "ketapel-sakti": "https://slingshot.papaninteraktif.com/",
+  "wonder-math-arena": "https://wondermath.papaninteraktif.com/",
+  "bee-english-arena": "https://bee-english.papaninteraktif.com/",
+  "sciencelink": "https://sciencelink-game.papaninteraktif.com/",
+  "banua-fruit-blast": "https://borneo-fruit-math.papaninteraktif.com/",
+  "si-pemanah": "https://matharcher.papaninteraktif.com/",
+  "rimba-pedia": "https://zoology-game.papaninteraktif.com/",
+  "celestial-weaver": "https://susunayat.papaninteraktif.com/",
+  "tanzib": "https://tanzib.papaninteraktif.com/",
+  "puzzle": "https://gamepuzzle.papaninteraktif.com/",
+  "martabak-pecahan": "https://fraction.papaninteraktif.com/",
+  "doodle": "https://doodleai.papaninteraktif.com/",
+  "si-taktik": "https://line.papaninteraktif.com/",
+  "space-war": "https://spacewar.papaninteraktif.com/",
+  "mancing-kata": "https://fishing.papaninteraktif.com/",
+  "kancil": "https://kancil-logic-puzzle-game.papaninteraktif.com/",
+  "nusaboard": "https://nusa.papaninteraktif.com/",
+  "jagoan-kata": "https://literasi.papaninteraktif.com/",
+  "geo-squad": "https://geo.papaninteraktif.com/",
+  "ruang-io": "https://gabung.papaninteraktif.com/",
+  "adu-tarik-dino": "https://dino-tug-of-war.papaninteraktif.com/",
+  "tatap-hap": "https://paudgame.papaninteraktif.com/",
+  "cocok-logi": "https://logic.papaninteraktif.com/",
+  "mesin-koleksi": "https://lucky.papaninteraktif.com/",
+  "pendekar-balon": "https://pop.papaninteraktif.com/",
+  "detektif-cilik": "https://gamedetektif.papaninteraktif.com/",
+  "mewarnai": "https://veggie.papaninteraktif.com//",
+  "belajar-angka": "https://color.papaninteraktif.com/",
+  "Aksi Ambulans": "https://gamelogika.papaninteraktif.com//",
+  "Gass Damkar": "https://braingame.papaninteraktif.com//",
+  "Jalur Huruf": "https://gamehuruf.papaninteraktif.com//",
+  "Petualangan Satu Garis": "https://gamegaris.papaninteraktif.com/",
+  "gabung-ceria": "https://suika.papaninteraktif.com/",
+  "dunia-hewan": "https://animal-match-kids.papaninteraktif.com/",
+  "basket-angka-junior": "https://math-basketball.papaninteraktif.com/",
+  "junior-race-academy": "https://juniorrace.papaninteraktif.com/",
+  "gebuk-guling-matematika": "https://game-17agustus.papaninteraktif.com/",
+  "tarik-tambang": "https://tariktambang.papaninteraktif.com/",
+  "porogapit-arena": "https://game-porogapit.papaninteraktif.com/",
+  "math-domino-arena": "https://math-games.papaninteraktif.com/",
+  "jejak-angka": "https://gamejejakangka.papaninteraktif.com/",
+  "helirescue": "https://helirescue.papaninteraktif.com/",
+  "color-link-junior": "https://colorlinkjunior.papaninteraktif.com/",
+  "water-hero-junior": "https://waterhero.papaninteraktif.com/",
+  "chicken-race-junior": "https://chickenrace.papaninteraktif.com/",
+  "bawal-junior": "https://bawaljunior.papaninteraktif.com/"
+};
+  const destination = Object.hasOwn(launchUrls, item.entityId) ? launchUrls[item.entityId] : null;
+  launch.disabled = !destination;
+  if (destination) launch.addEventListener("click", () => window.open(destination, "_blank", "noopener,noreferrer"));
   share.before(launch);
-
-  note.textContent = id
-    ? 'Pratinjau lokal. Akses permainan belum diaktifkan.'
-    : 'Local preview. Game launch is not enabled yet.';
+  note.textContent = destination ? (id ? "Buka permainan di situs resminya." : "Open the game on its official website.") : (id ? "Akses sedang diverifikasi." : "Access is being verified.");
 
   if (typeof dialog.showModal === 'function') {
     if (!dialog.open) dialog.showModal();
@@ -1800,6 +1849,14 @@ function getCategoryAvifMeta(catId) {
 
 
 
+const MANDAI_CINEMA_PREVIEW = Object.freeze({
+  url: 'https://cinema.papaninteraktif.com/',
+  videoCount: 44,
+  interactiveCount: 38,
+  learningCount: 6,
+  status: 'development_preview'
+});
+
 function renderCategories() {
 
   const dict = t();
@@ -1816,6 +1873,7 @@ function renderCategories() {
 
     const info = dict.categories[catId];
 
+    const isCinema = catId === 'interactive_cinema';
     const count = counts[catId] ?? 0;
 
     const card = el('article', 'category-card');
@@ -1875,7 +1933,15 @@ function renderCategories() {
 
     top.appendChild(iconSlot);
 
-    top.appendChild(el('span', 'category-count tabular-nums', formatCount(count)));
+    top.appendChild(el(
+      'span',
+      'category-count tabular-nums',
+      isCinema
+        ? (state.locale === 'en'
+            ? `${MANDAI_CINEMA_PREVIEW.videoCount} videos`
+            : `${MANDAI_CINEMA_PREVIEW.videoCount} video tersedia`)
+        : formatCount(count)
+    ));
 
 
 
@@ -1883,7 +1949,7 @@ function renderCategories() {
 
     copy.appendChild(el('h3', 'category-title', info.title));
 
-    copy.appendChild(el('p', 'category-desc', count === 0 ? dict.emptyCategoryNotice : info.desc));
+    copy.appendChild(el('p', 'category-desc', !isCinema && count === 0 ? dict.emptyCategoryNotice : info.desc));
 
 
 
@@ -1896,6 +1962,11 @@ function renderCategories() {
     browseBtn.setAttribute('aria-label', `${dict.viewCategoryAction}: ${info.title}`);
 
     browseBtn.addEventListener('click', () => {
+
+      if (isCinema) {
+        window.open(MANDAI_CINEMA_PREVIEW.url, "_blank", "noopener,noreferrer");
+        return;
+      }
 
       if (catId === 'teacher_journal') {
 
@@ -1939,7 +2010,17 @@ function renderCategories() {
 
         title: info.title,
 
-        routePath: CATEGORY_CANONICAL_PATHS[catId] || '/',
+        routePath: isCinema ? MANDAI_CINEMA_PREVIEW.url : ({
+  interactive_learning_media: state.locale === 'en'
+    ? '/en/interactive-learning-media-for-ifp'
+    : '/media-interaktif-ifp',
+  educational_games: state.locale === 'en'
+    ? '/en/educational-games-for-interactive-flat-panels'
+    : '/game-edukasi-ifp',
+  teacher_journal: state.locale === 'en'
+    ? '/en/journal'
+    : '/jurnal-guru'
+})[catId] || (state.locale === 'en' ? '/en/' : '/'),
 
       });
 
@@ -2055,6 +2136,9 @@ function renderFilters() {
 
 
 
+// R10-UX01B
+let mandaiCatalogExpanded = false;
+
 function renderProducts() {
 
   const dict = t();
@@ -2062,6 +2146,17 @@ function renderProducts() {
   const stateBox = document.getElementById('catalogStateContainer');
 
   const grid = document.getElementById('productsGrid');
+
+  let catalogToggleRow = document.getElementById('mandaiCatalogToggleRow');
+
+  if (!catalogToggleRow) {
+    catalogToggleRow = el('div', 'mandai-catalog-toggle-row');
+    catalogToggleRow.id = 'mandaiCatalogToggleRow';
+    grid.after(catalogToggleRow);
+  }
+
+  catalogToggleRow.hidden = true;
+  clearNode(catalogToggleRow);
 
   const summary = document.getElementById('productSummaryText');
 
@@ -2137,9 +2232,22 @@ function renderProducts() {
 
 
 
+  const catalogHasFilter = Boolean(
+    state.selectedCategory ||
+    state.selectedStage ||
+    state.selectedSubject
+  );
+
+  if (catalogHasFilter) mandaiCatalogExpanded = false;
+
+  const visibleProducts =
+    catalogHasFilter || mandaiCatalogExpanded
+      ? filtered
+      : filtered.slice(0, 12);
+
   summary.textContent = dict.showingProductsTemplate
 
-    .replace('{shown}', String(filtered.length))
+    .replace('{shown}', String(visibleProducts.length))
 
     .replace('{total}', String(allProducts.length));
 
@@ -2175,7 +2283,41 @@ function renderProducts() {
 
 
 
-  for (const [i,item] of filtered.entries()) {
+  if (!catalogHasFilter && filtered.length > 12) {
+    const en = state.locale === 'en';
+
+    const label = mandaiCatalogExpanded
+      ? (en ? 'Show fewer resources' : 'Tampilkan Lebih Sedikit')
+      : (en
+          ? `View all ${filtered.length} resources`
+          : `Lihat Semua ${filtered.length} Media`);
+
+    const toggle = el('button', 'mandai-catalog-toggle', label);
+
+    toggle.type = 'button';
+    toggle.id = 'mandaiCatalogToggle';
+    toggle.setAttribute('aria-controls', 'productsGrid');
+    toggle.setAttribute('aria-expanded', String(mandaiCatalogExpanded));
+
+    toggle.addEventListener('click', () => {
+      mandaiCatalogExpanded = !mandaiCatalogExpanded;
+      renderProducts();
+
+      const next = document.getElementById('mandaiCatalogToggle');
+
+      if (next) next.focus({ preventScroll: true });
+
+      if (!mandaiCatalogExpanded) {
+        document.getElementById('exploreSection')
+          .scrollIntoView({ behavior: 'instant', block: 'start' });
+      }
+    });
+
+    catalogToggleRow.appendChild(toggle);
+    catalogToggleRow.hidden = false;
+  }
+
+  for (const [i,item] of visibleProducts.entries()) {
     if(i===6){const slot=el('aside','r8-ad-preview');slot.hidden=true;slot.dataset.r8Slot='catalog';slot.textContent=state.locale==='en'?'Advertisement space · Local preview':'Ruang iklan · Pratinjau lokal';grid.appendChild(slot);}
     grid.appendChild(buildProductCard(item));
   }
@@ -2292,6 +2434,10 @@ function mandaiFriendlyConflict(c, hc, dict, en) {
 const mlPreviewCatalog = [{"entityId":"dream-job-city","sequence":1,"name":"Dream Job City","theme":{"id":"Profesi dan Cita-cita","en":"Careers and Aspirations"},"description":{"id":"Multimedia pembelajaran tematik PAUD dan TK untuk mengenalkan berbagai profesi, alat kerja, tanggung jawab, dan cita-cita melalui eksplorasi bersama guru dan aktivitas bermain.","en":"Theme-based preschool and kindergarten learning multimedia designed to introduce careers, work tools, responsibilities and aspirations through teacher-guided exploration and play."},"keywords":{"id":["media pembelajaran PAUD tema profesi","media ajar TK tema pekerjaan","pengenalan profesi anak usia dini","pembelajaran tema cita cita PAUD","aktivitas mengenal pekerjaan TK","pengenalan alat kerja anak PAUD","multimedia interaktif tema profesi"],"en":["preschool community helpers activities","kindergarten careers learning","occupations theme preschool","interactive community helpers learning","career exploration for young children","preschool jobs and work tools"]},"runtimeUrl":"https://dreamjobcity.papaninteraktif.com/","runtimeReleaseVerified":false,"brand":"MANDAI LEARNING","entityKind":"interactive_learning_media","stageIds":["stage_paud","stage_tk"],"curriculumPhase":"FONDASI","curriculumMappingStatus":"REVIEW_REQUIRED","locales":{"id":{"canonical":"https://papaninteraktif.com/learning/dream-job-city","route":"/learning/dream-job-city"},"en":{"canonical":"https://papaninteraktif.com/en/learning/dream-job-city","route":"/en/learning/dream-job-city"}},"thumbnail":"/assets/mandai-learning/dream-job-city.avif","publication":{"status":"HOLD","indexable":false,"sitemapEligible":false},"pedagogy":{"id":{"objectives":["Mengenali berbagai profesi di lingkungan sekitar.","Menghubungkan profesi dengan alat dan tempat kerja.","Menghargai peran setiap pekerjaan.","Mengungkapkan cita-cita dengan bahasa sederhana."],"subthemes":["Macam-macam profesi","Alat dan tempat kerja","Tanggung jawab","Cita-citaku"],"teacherGuide":["Awali dengan percakapan tentang pekerjaan yang dikenal anak.","Ajak anak mengamati gambar dan mendiskusikan fungsi alat kerja.","Dampingi aktivitas interaktif dan berikan kesempatan bergiliran.","Akhiri dengan kegiatan bercerita tentang cita-cita."],"reflection":["Pekerjaan apa yang kamu kenal?","Bagaimana pekerjaan itu membantu orang lain?","Apa cita-citamu?"]},"en":{"objectives":["Recognize familiar occupations.","Connect occupations with tools and workplaces.","Appreciate the contribution of different jobs.","Express aspirations using simple language."],"subthemes":["Different occupations","Work tools and workplaces","Responsibilities","My aspirations"],"teacherGuide":["Begin by discussing familiar occupations.","Explore pictures and discuss the purpose of work tools.","Guide interactive activities and encourage turn-taking.","Finish with a conversation about future aspirations."],"reflection":["Which jobs do you know?","How does this job help others?","What would you like to become?"]}},"pedagogyEvidence":"EDITORIAL_TEACHING_GUIDE","aliases":["profesi","cita cita","pekerjaan","careers","community helpers"],"shared":["multimedia pembelajaran interaktif PAUD","media pembelajaran interaktif TK","media ajar PAUD","media pembelajaran tematik PAUD","multimedia pembelajaran Fase Fondasi","media pembelajaran Kurikulum Merdeka PAUD","aktivitas belajar interaktif anak usia dini","media pembelajaran papan interaktif digital","media pembelajaran IFP PAUD","media pembelajaran PAUD untuk laptop","media pembelajaran PAUD untuk HP","pembelajaran melalui bermain","media ajar digital guru PAUD","interactive preschool learning multimedia","interactive kindergarten learning resources","early childhood educational activities","theme based preschool learning","play based learning activities","interactive preschool teaching resources","interactive flat panel preschool activities","digital whiteboard kindergarten activities","preschool learning on tablets","early childhood digital learning resources","interactive classroom activities for preschool","teacher guided preschool learning","mandai learning","media pembelajaran interaktif","multimedia pembelajaran","interactive learning media","paud tk preschool kindergarten"]},{"entityId":"my-amazing-self","sequence":2,"name":"My Amazing Self","theme":{"id":"Diri Sendiri","en":"All About Me"},"description":{"id":"Multimedia pembelajaran tematik PAUD dan TK untuk membantu anak mengenal dirinya, anggota tubuh, emosi, kebiasaan sehat, dan pentingnya menghargai diri sendiri.","en":"Theme-based preschool and kindergarten learning multimedia designed to support self-awareness, body recognition, emotional awareness, healthy habits and positive self-identity."},"keywords":{"id":["media pembelajaran PAUD tema diri sendiri","media ajar TK tema diriku","mengenal anggota tubuh anak PAUD","pengenalan emosi anak usia dini","pembelajaran kebiasaan sehat PAUD","aktivitas mengenal diri sendiri TK","multimedia interaktif tema diriku"],"en":["all about me preschool activities","all about me kindergarten theme","body parts learning for preschool","emotional awareness preschool activities","healthy habits kindergarten learning","self awareness early childhood activities"]},"runtimeUrl":null,"runtimeReleaseVerified":false,"brand":"MANDAI LEARNING","entityKind":"interactive_learning_media","stageIds":["stage_paud","stage_tk"],"curriculumPhase":"FONDASI","curriculumMappingStatus":"REVIEW_REQUIRED","locales":{"id":{"canonical":"https://papaninteraktif.com/learning/my-amazing-self","route":"/learning/my-amazing-self"},"en":{"canonical":"https://papaninteraktif.com/en/learning/my-amazing-self","route":"/en/learning/my-amazing-self"}},"thumbnail":"/assets/mandai-learning/my-amazing-self.avif","publication":{"status":"HOLD","indexable":false,"sitemapEligible":false},"pedagogy":{"id":{"objectives":["Mengenali identitas dan keunikan diri.","Mengenali anggota tubuh dan fungsi sederhananya.","Mengungkapkan perasaan dengan cara yang sesuai.","Mengenali kebiasaan menjaga kebersihan dan kesehatan."],"subthemes":["Identitas diriku","Anggota tubuh","Perasaan dan emosi","Kebiasaan sehat"],"teacherGuide":["Ajak anak memperkenalkan diri dengan nyaman.","Gunakan gambar untuk mengenalkan anggota tubuh.","Diskusikan berbagai perasaan tanpa menghakimi.","Hubungkan aktivitas dengan kebiasaan sehat sehari-hari."],"reflection":["Apa yang kamu sukai dari dirimu?","Bagaimana perasaanmu hari ini?","Bagaimana cara menjaga tubuh tetap sehat?"]},"en":{"objectives":["Recognize personal identity and uniqueness.","Identify body parts and their basic functions.","Express feelings in appropriate ways.","Recognize everyday hygiene and healthy habits."],"subthemes":["My identity","My body","Feelings and emotions","Healthy habits"],"teacherGuide":["Invite children to introduce themselves comfortably.","Use pictures to introduce body parts.","Discuss different feelings without judgment.","Connect activities with everyday healthy habits."],"reflection":["What do you like about yourself?","How do you feel today?","How can you keep your body healthy?"]}},"pedagogyEvidence":"EDITORIAL_TEACHING_GUIDE","aliases":["diriku","diri sendiri","anggota tubuh","all about me","body parts"],"shared":["multimedia pembelajaran interaktif PAUD","media pembelajaran interaktif TK","media ajar PAUD","media pembelajaran tematik PAUD","multimedia pembelajaran Fase Fondasi","media pembelajaran Kurikulum Merdeka PAUD","aktivitas belajar interaktif anak usia dini","media pembelajaran papan interaktif digital","media pembelajaran IFP PAUD","media pembelajaran PAUD untuk laptop","media pembelajaran PAUD untuk HP","pembelajaran melalui bermain","media ajar digital guru PAUD","interactive preschool learning multimedia","interactive kindergarten learning resources","early childhood educational activities","theme based preschool learning","play based learning activities","interactive preschool teaching resources","interactive flat panel preschool activities","digital whiteboard kindergarten activities","preschool learning on tablets","early childhood digital learning resources","interactive classroom activities for preschool","teacher guided preschool learning","mandai learning","media pembelajaran interaktif","multimedia pembelajaran","interactive learning media","paud tk preschool kindergarten"]},{"entityId":"my-happy-family","sequence":3,"name":"My Happy Family","theme":{"id":"Keluargaku","en":"My Family"},"description":{"id":"Multimedia pembelajaran tematik PAUD dan TK untuk mengenalkan anggota keluarga, kasih sayang, tanggung jawab sederhana, kebiasaan baik, dan keamanan di rumah.","en":"Theme-based preschool and kindergarten learning multimedia designed to introduce family members, kindness, simple responsibilities, positive habits and home safety."},"keywords":{"id":["media pembelajaran PAUD tema keluarga","media ajar TK tema keluargaku","mengenal anggota keluarga PAUD","pembelajaran kasih sayang anak usia dini","aktivitas tema keluarga TK","pengenalan keamanan di rumah PAUD","multimedia interaktif tema keluarga"],"en":["my family preschool activities","family theme kindergarten learning","family members preschool learning","kindness activities for young children","home safety preschool activities","interactive family theme learning"]},"runtimeUrl":null,"runtimeReleaseVerified":false,"brand":"MANDAI LEARNING","entityKind":"interactive_learning_media","stageIds":["stage_paud","stage_tk"],"curriculumPhase":"FONDASI","curriculumMappingStatus":"REVIEW_REQUIRED","locales":{"id":{"canonical":"https://papaninteraktif.com/learning/my-happy-family","route":"/learning/my-happy-family"},"en":{"canonical":"https://papaninteraktif.com/en/learning/my-happy-family","route":"/en/learning/my-happy-family"}},"thumbnail":"/assets/mandai-learning/my-happy-family.avif","publication":{"status":"HOLD","indexable":false,"sitemapEligible":false},"pedagogy":{"id":{"objectives":["Mengenali anggota keluarga dan orang yang merawat anak.","Mengenali tindakan kasih sayang dan saling membantu.","Memahami tanggung jawab sederhana di rumah.","Mengenali kebiasaan aman dan meminta bantuan orang dewasa tepercaya."],"subthemes":["Anggota keluarga","Kasih sayang","Tanggung jawab sederhana","Keamanan di rumah"],"teacherGuide":["Ajak anak bercerita tentang keluarga secara sukarela.","Hargai keberagaman bentuk keluarga.","Diskusikan contoh tindakan baik dan saling membantu.","Gunakan situasi sederhana untuk mengenalkan keamanan di rumah."],"reflection":["Bagaimana kamu menunjukkan kasih sayang?","Apa yang bisa kamu bantu di rumah?","Siapa orang dewasa tepercaya yang dapat membantumu?"]},"en":{"objectives":["Recognize family members and caregivers.","Identify acts of kindness and mutual support.","Understand simple responsibilities at home.","Recognize safe habits and seek help from trusted adults."],"subthemes":["Family members","Love and kindness","Simple responsibilities","Home safety"],"teacherGuide":["Invite children to share family stories voluntarily.","Respect different family structures.","Discuss examples of kindness and helping others.","Use simple situations to introduce home safety."],"reflection":["How do you show kindness?","How can you help at home?","Which trusted adult can help you?"]}},"pedagogyEvidence":"EDITORIAL_TEACHING_GUIDE","aliases":["keluarga","keluargaku","kasih sayang","my family","home safety"],"shared":["multimedia pembelajaran interaktif PAUD","media pembelajaran interaktif TK","media ajar PAUD","media pembelajaran tematik PAUD","multimedia pembelajaran Fase Fondasi","media pembelajaran Kurikulum Merdeka PAUD","aktivitas belajar interaktif anak usia dini","media pembelajaran papan interaktif digital","media pembelajaran IFP PAUD","media pembelajaran PAUD untuk laptop","media pembelajaran PAUD untuk HP","pembelajaran melalui bermain","media ajar digital guru PAUD","interactive preschool learning multimedia","interactive kindergarten learning resources","early childhood educational activities","theme based preschool learning","play based learning activities","interactive preschool teaching resources","interactive flat panel preschool activities","digital whiteboard kindergarten activities","preschool learning on tablets","early childhood digital learning resources","interactive classroom activities for preschool","teacher guided preschool learning","mandai learning","media pembelajaran interaktif","multimedia pembelajaran","interactive learning media","paud tk preschool kindergarten"]}];
 const mlNormalize = s => String(s || '').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function mlPreviewMatches(q, intent) {
+  const exact = mlPreviewCatalog.filter(
+    p => mlNormalize(p.name) === mlNormalize(q)
+  );
+  if (exact.length) return exact;
   const hc = intent?.hardConstraints || {};
   if (intent?.isFutureProductQuery || intent?.conflictingConstraints?.length || hc.explicitUnsupportedGrade || hc.fourPlayerRequired || hc.excludeJournals) return [];
   if (['gradeIds','subjectIds','topicIds','modes','devices'].some(k => hc[k]?.length)) return [];
@@ -2306,23 +2452,78 @@ function mlPreviewMatches(q, intent) {
 }
 function mlRenderPreview(grid,q,intent,category,en) {
   if (category !== 'all' && category !== 'interactive_learning_media') return 0;
+
   const matches = mlPreviewMatches(q,intent);
   if (!matches.length) return 0;
-  const panel=el('section','mandai-search-extra');
-  panel.dataset.mlPreview='true';
-  panel.append(el('h3','',en?'MANDAI LEARNING - Preview resources':'MANDAI LEARNING - Pratinjau multimedia'));
-  panel.append(el('p','card-desc',en?'Explore the teaching guide and open the learning media.':'Jelajahi panduan guru dan buka media pembelajaran.'));
-  const cards=el('div','ml-preview-search-grid');
-  for(const p of matches){
-    const lang=en?'en':'id';
-    const card=el('article','entity-card');
-    const a=el('a','card-title',p.name); a.href=p.locales[lang].route;
-    const img=el('img','ml-preview-search-image'); img.src=p.thumbnail; img.alt=''; img.width=960; img.height=540; img.loading='lazy';
-    const imageLink=el('a',''); imageLink.href=a.href; imageLink.setAttribute('aria-label',p.name); imageLink.append(img);
-    card.append(imageLink,a,el('p','card-meta-line',p.theme[lang]+' | '+(en?'Preschool / Kindergarten':'PAUD / TK')),el('p','card-desc',p.description[lang]));
+
+  const destinations = {
+    'dream-job-city':'https://dreamjobcity.papaninteraktif.com/',
+    'my-amazing-self':'https://myamazingself.papaninteraktif.com/',
+    'my-happy-family':'https://myhappyfamily.papaninteraktif.com/play'
+  };
+
+  const panel = el('section','mandai-search-extra');
+  panel.dataset.mlPreview = 'true';
+
+  panel.append(
+    el('h3','',en
+      ? 'MANDAI LEARNING - Interactive Learning Media'
+      : 'MANDAI LEARNING - Media Pembelajaran Interaktif'),
+    el('p','card-desc',en
+      ? 'Explore teaching guides and interactive learning activities.'
+      : 'Jelajahi panduan guru dan aktivitas pembelajaran interaktif.')
+  );
+
+  const cards = el('div','ml-preview-search-grid');
+
+  for (const p of matches) {
+    const lang = en ? 'en' : 'id';
+    const card = el('article','entity-card ml-public-search-card');
+
+    const title = el('a','card-title',p.name);
+    title.href = p.locales[lang].route;
+
+    const img = el('img','ml-preview-search-image');
+    img.src = p.thumbnail;
+    img.alt = p.name;
+    img.width = 960;
+    img.height = 540;
+    img.loading = 'lazy';
+
+    const imageLink = el('a','ml-search-image-link');
+    imageLink.href = title.href;
+    imageLink.append(img);
+
+    const actions = el('div','ml-search-actions');
+
+    const guide = el('a','ml-search-guide',
+      en ? 'Teacher Guide' : 'Panduan Guru');
+    guide.href = title.href;
+
+    const launch = el('a','ml-search-launch',
+      en ? 'Open Media' : 'Buka Media');
+    launch.href = destinations[p.entityId];
+    launch.target = '_blank';
+    launch.rel = 'noopener noreferrer';
+
+    actions.append(guide,launch);
+
+    card.append(
+      imageLink,
+      title,
+      el('p','card-meta-line',
+        p.theme[lang]+' | '+(en?'Preschool / Kindergarten':'PAUD / TK')),
+      el('p','card-desc',p.description[lang]),
+      actions
+    );
+
     cards.append(card);
   }
-  panel.append(cards); grid.before(panel); return matches.length;
+
+  panel.append(cards);
+  grid.before(panel);
+
+  return matches.length;
 }
 // END R10-ML-06A
 
@@ -2377,15 +2578,18 @@ function runSearchPreview(rawQuery, expanded = false, category = 'all') {
   const ranked = (res.results || []).map(hit => state.itemById.get(hit.entityId)).filter(Boolean);
   const counts = new Map(PRIMARY_CATEGORY_ORDER.map(id => [id, 0]));
   for (const item of ranked) if (counts.has(item.primaryCategory)) counts.set(item.primaryCategory, counts.get(item.primaryCategory) + 1);
-  if (category !== 'all' && !counts.get(category)) category = 'all';
+  const learningCount = mlPreviewMatches(q,res.intent).length;
+counts.set('interactive_learning_media',
+  (counts.get('interactive_learning_media') || 0) + learningCount);
+if (category !== 'all' && !counts.get(category)) category = 'all';
   const filtered = category === 'all' ? ranked : ranked.filter(item => item.primaryCategory === category);
   const complete = ranked.length === res.totalResults;
-  if (ranked.length) {
+  if (ranked.length || learningCount) {
     const filters = el('div','mandai-search-extra mandai-search-filters');
     filters.setAttribute('role','group');
     filters.setAttribute('aria-label',en?'Filter search results':'Saring hasil pencarian');
     for (const id of ['all', ...PRIMARY_CATEGORY_ORDER]) {
-      const count = id === 'all' ? ranked.length : counts.get(id);
+      const count = id === 'all' ? ranked.length + learningCount : counts.get(id);
       const label = id === 'all' ? (en?'All':'Semua') : dict.categories[id]?.title || id;
       const btn = el('button','mandai-search-filter',`${label} (${count})`);
       btn.type = 'button'; btn.dataset.searchCategory = id;
@@ -2399,13 +2603,13 @@ function runSearchPreview(rawQuery, expanded = false, category = 'all') {
   const mlCount = mlRenderPreview(grid,q,res.intent,category,en);
   const visible = expanded ? filtered : filtered.slice(0,6);
   for (const item of visible) grid.appendChild(buildProductCard(item));
-  const shown = visible.length;
-  const total = filtered.length;
+  const shown = visible.length + mlCount;
+  const total = filtered.length + mlCount;
   const meta = document.getElementById('searchPreviewMeta');
   meta.setAttribute('aria-live','polite');
   meta.textContent = complete ? (en ? `Showing ${shown} of ${total} results` : `Menampilkan ${shown} dari ${total} hasil pencarian`) : (en ? `Showing ${shown} of ${res.totalResults} results. Category filters unavailable.` : `Menampilkan ${shown} dari ${res.totalResults} hasil. Filter kategori belum tersedia.`);
   // MANDAI_10D02C_END
-  if (!shown) {
+  if (!shown && !mlCount) {
     const empty = el('div','state-panel mandai-search-empty');
     empty.append(el('p','state-title',mlCount ? (en?'No additional published results':'Tidak ada hasil terbit tambahan') : dict.searchNoResults));
     empty.append(el('p','',en?'Try another keyword or change your criteria.':'Coba kata kunci lain atau ubah kriteria pencarian.'));
@@ -2457,6 +2661,7 @@ function runSearchPreview(rawQuery, expanded = false, category = 'all') {
 // MANDAI_10D02B_END
 
 function resetAllFilters() {
+  mandaiCatalogExpanded = false;
 
   state.selectedCategory = null;
 
@@ -2916,7 +3121,7 @@ function wireMandaiAutocomplete() {
       if (!loc?.title || !loc.routePath) continue;
       pool.push({value:loc.title,label:dict.categories[item.primaryCategory]?.title || ''});
     }
-    for (const p of mlPreviewCatalog) pool.push({value:p.name,label:locale==='en'?'MANDAI LEARNING (Preview)':'MANDAI LEARNING (Pratinjau)'});
+    for (const p of mlPreviewCatalog) pool.push({value:p.name,label:locale==='en'?'MANDAI LEARNING - Preschool':'MANDAI LEARNING - PAUD/TK'});
     const seen = new Set();
     options = pool.map(o=>({...o,key:normalize(o.value)})).filter(o=>o.key.includes(q)).sort((a,b)=>Number(!a.key.startsWith(q))-Number(!b.key.startsWith(q))||a.key.length-b.key.length).filter(o=>{if(seen.has(o.key))return false;seen.add(o.key);return true;}).slice(0,7);
     if (!options.length) return;
@@ -3135,3 +3340,18 @@ document.getElementById('mandaiSeoShare')?.addEventListener('click',()=>{
 
 // R8: local-only visual preview; never requests advertisements.
 if (['127.0.0.1','localhost','[::1]'].includes(location.hostname) && new URLSearchParams(location.search).get('adsPreview')==='1') document.documentElement.classList.add('r8-local-preview');
+
+/* R10-DISCOVERY-R4A */
+/* R10-DISCOVERY-R4B */
+function renderR10Popularity(){
+ const host=document.getElementById('r10PopularityList');if(!host)return;
+ const en=document.documentElement.lang.toLowerCase().startsWith('en'),lang=en?'en':'id';
+ const make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
+ const rows=[{"id":"gebuk-guling-matematika","routes":{"id":"/game/gebuk-guling-matematika","en":"/en/game/gebuk-guling-matematika"},"titles":{"id":"GEBUK GULING MATEMATIKA","en":"GEBUK GULING MATEMATIKA"},"activeUsers":5261,"views":8263,"image":"/assets/mandai-global/products/gebuk-guling-matematika.avif"},{"id":"kata-gol","routes":{"id":"/game/kata-gol","en":"/en/game/kata-gol"},"titles":{"id":"KATA GOL!","en":"KATA GOL!"},"activeUsers":3360,"views":4963,"image":"/assets/mandai-global/products/kata-gol.avif"},{"id":"puzzle","routes":{"id":"/game/puzzle","en":"/en/game/puzzle"},"titles":{"id":"Puzzle Gambar","en":"Photo Puzzle"},"activeUsers":3024,"views":4864,"image":"/assets/mandai-global/products/puzzle.avif"},{"id":"banua-fruit-blast","routes":{"id":"/game/banua-fruit-blast","en":"/en/game/banua-fruit-blast"},"titles":{"id":"Banua Fruit Blast","en":"Banua Fruit Blast"},"activeUsers":2589,"views":3496,"image":"/assets/mandai-global/products/banua-fruit-blast.avif"},{"id":"doodle","routes":{"id":"/game/doodle","en":"/en/game/doodle"},"titles":{"id":"Doodle AI","en":"Doodle AI"},"activeUsers":2346,"views":4540,"image":"/assets/mandai-global/products/doodle.avif"}];
+ document.getElementById('popularHeading').textContent=en?'Popular This Month':'Populer Bulan Ini';
+ document.getElementById('popularSubtitle').textContent=en?'Ranked by active users on product pages':'Peringkat berdasarkan pengguna aktif halaman media';
+ host.replaceChildren(...rows.map((x,i)=>{const li=make('li'),a=make('a'),rank=make('span','r10-pop-rank',i+1),body=make('span','r10-pop-body'),title=make('span','r10-pop-name',x.titles[lang]),bar=make('progress','r10-pop-bar');bar.max=rows[0].activeUsers;bar.value=x.activeUsers;bar.setAttribute('aria-hidden','true');body.append(title,bar);const count=make('span','r10-pop-count',new Intl.NumberFormat(en?'en-US':'id-ID').format(x.activeUsers));count.append(make('small','r10-pop-unit',en?'Active users':'Pengguna aktif'));a.href=x.routes[lang];a.append(rank);if(x.image){const img=make('img','r10-pop-thumb');img.src=x.image;img.alt='';img.width=64;img.height=36;img.loading='lazy';a.append(img);}a.append(body,count);li.append(a);return li;}));
+ document.getElementById('r10PopularityPeriod').textContent=(en?'Google Analytics · ':'Google Analytics · ')+{"id":"1–19 Desember 2026","en":"1–19 December 2026"}[lang];
+ const explore=document.getElementById('r10DiscoveryExplore');if(explore){document.getElementById('latestHeading').textContent=en?'Latest on MANDAI':'Terbaru di MANDAI';document.getElementById('latestSubtitle').textContent=en?'Recently published learning resources':'Media pembelajaran yang baru diterbitkan';explore.replaceChildren(...[{"id":"my-happy-family","title":{"id":"My Happy Family","en":"My Happy Family"},"kind":"learning","sequence":5,"publishedAt":null,"status":"published","route":"/learning/my-happy-family","img":"/assets/mandai-learning/my-happy-family.avif"},{"id":"my-amazing-self","title":{"id":"My Amazing Self","en":"My Amazing Self"},"kind":"learning","sequence":4,"publishedAt":null,"status":"published","route":"/learning/my-amazing-self","img":"/assets/mandai-learning/my-amazing-self.avif"},{"id":"dream-job-city","title":{"id":"Dream Job City","en":"Dream Job City"},"kind":"learning","sequence":3,"publishedAt":null,"status":"published","route":"/learning/dream-job-city","img":"/assets/mandai-learning/dream-job-city.avif"},{"id":"bawal-junior","title":{"id":"Bawal Junior","en":"Bawal Junior"},"kind":"game","sequence":2,"publishedAt":null,"status":"published","route":"/game/bawal-junior","img":"/assets/mandai-global/products/bawal-junior.avif"},{"id":"water-hero-junior","title":{"id":"Water Hero Junior","en":"Water Hero Junior"},"kind":"game","sequence":1,"publishedAt":null,"status":"published","route":"/game/water-hero-junior","img":"/assets/mandai-global/products/water-hero-junior.avif"}].map(x=>{const a=make('a','r10-explore-item');a.href=(en?'/en':'')+x.route;if(x.img){const img=make('img');img.src=x.img;img.alt='';img.width=96;img.height=54;img.loading='lazy';a.append(img);}const body=make('span');body.append(make('strong','',x.title[lang]),make('small','',x.kind==='learning'?(en?'Interactive learning media':'Multimedia interaktif'):(en?'Educational game':'Game edukasi')));a.append(body);return a;}));}
+
+}
