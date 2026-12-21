@@ -123,7 +123,7 @@ if (official && allowed.has(route) && script) {
         );
 
         const button = document.createElement('button');
-        button.type = 'button';
+        button.type = 'button'; button.style.cssText = 'background:transparent;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;padding:0';
         button.textContent = en
             ? 'Privacy Settings'
             : 'Pengaturan Privasi';
@@ -185,7 +185,7 @@ if (official && allowed.has(route) && script) {
         });
 
         button.addEventListener('click', () => {
-            panel.hidden = !panel.hidden;
+            panel.hidden = !panel.hidden; panel.style.display = panel.hidden ? 'none' : 'block';
 
             button.setAttribute(
                 'aria-expanded',
@@ -222,7 +222,7 @@ if (official && allowed.has(route) && script) {
             policy
         );
 
-        host.append(button, panel);
+        host.append(button, panel); panel.style.display = 'none';
 
         const footer = document.querySelector('footer');
 

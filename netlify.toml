@@ -7,3 +7,8 @@
 
 [context.production]
   command = "node GR03C-release.cjs"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  included_files = ["public/data/discovery-seed.json"]

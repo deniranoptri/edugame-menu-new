@@ -1,0 +1,647 @@
+{
+  "schema": 1,
+  "source": "GA4 Data API",
+  "timezone": "Asia/Jakarta",
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-20",
+  "generatedAt": "2026-12-21T11:51:19.123Z",
+  "popular": [
+    {
+      "id": "gebuk-guling-matematika",
+      "routes": {
+        "id": "/game/gebuk-guling-matematika",
+        "en": "/en/game/gebuk-guling-matematika"
+      },
+      "titles": {
+        "id": "GEBUK GULING MATEMATIKA",
+        "en": "GEBUK GULING MATEMATIKA"
+      },
+      "activeUsers": 5319,
+      "views": 8359
+    },
+    {
+      "id": "kata-gol",
+      "routes": {
+        "id": "/game/kata-gol",
+        "en": "/en/game/kata-gol"
+      },
+      "titles": {
+        "id": "KATA GOL!",
+        "en": "KATA GOL!"
+      },
+      "activeUsers": 3442,
+      "views": 5088
+    },
+    {
+      "id": "puzzle",
+      "routes": {
+        "id": "/game/puzzle",
+        "en": "/en/game/puzzle"
+      },
+      "titles": {
+        "id": "Puzzle Gambar",
+        "en": "Photo Puzzle"
+      },
+      "activeUsers": 3061,
+      "views": 4924
+    },
+    {
+      "id": "banua-fruit-blast",
+      "routes": {
+        "id": "/game/banua-fruit-blast",
+        "en": "/en/game/banua-fruit-blast"
+      },
+      "titles": {
+        "id": "Banua Fruit Blast",
+        "en": "Banua Fruit Blast"
+      },
+      "activeUsers": 2625,
+      "views": 3554
+    },
+    {
+      "id": "doodle",
+      "routes": {
+        "id": "/game/doodle",
+        "en": "/en/game/doodle"
+      },
+      "titles": {
+        "id": "Doodle AI",
+        "en": "Doodle AI"
+      },
+      "activeUsers": 2387,
+      "views": 4634
+    },
+    {
+      "id": "mancing-kata",
+      "routes": {
+        "id": "/game/mancing-kata",
+        "en": "/en/game/mancing-kata"
+      },
+      "titles": {
+        "id": "Mancing Kata",
+        "en": "Mancing Kata"
+      },
+      "activeUsers": 2270,
+      "views": 3376
+    },
+    {
+      "id": "space-war",
+      "routes": {
+        "id": "/game/space-war",
+        "en": "/en/game/space-war"
+      },
+      "titles": {
+        "id": "Perang Antariksa",
+        "en": "Perang Antariksa"
+      },
+      "activeUsers": 2265,
+      "views": 3786
+    },
+    {
+      "id": "tarik-tambang",
+      "routes": {
+        "id": "/game/tarik-tambang",
+        "en": "/en/game/tarik-tambang"
+      },
+      "titles": {
+        "id": "TARIK TAMBANG",
+        "en": "TARIK TAMBANG"
+      },
+      "activeUsers": 2217,
+      "views": 3471
+    },
+    {
+      "id": "ketapel-sakti",
+      "routes": {
+        "id": "/game/ketapel-sakti",
+        "en": "/en/game/ketapel-sakti"
+      },
+      "titles": {
+        "id": "KETAPEL SAKTI",
+        "en": "KETAPEL SAKTI"
+      },
+      "activeUsers": 2197,
+      "views": 2986
+    },
+    {
+      "id": "helirescue",
+      "routes": {
+        "id": "/game/helirescue",
+        "en": "/en/game/helirescue"
+      },
+      "titles": {
+        "id": "HELI RESCUE",
+        "en": "HELI RESCUE"
+      },
+      "activeUsers": 1998,
+      "views": 2828
+    },
+    {
+      "id": "jejak-angka",
+      "routes": {
+        "id": "/game/jejak-angka",
+        "en": "/en/game/jejak-angka"
+      },
+      "titles": {
+        "id": "Jejak Angka",
+        "en": "Jejak Angka"
+      },
+      "activeUsers": 1798,
+      "views": 2577
+    },
+    {
+      "id": "junior-race-academy",
+      "routes": {
+        "id": "/game/junior-race-academy",
+        "en": "/en/game/junior-race-academy"
+      },
+      "titles": {
+        "id": "JUNIOR RACE ACADEMY",
+        "en": "JUNIOR RACE ACADEMY"
+      },
+      "activeUsers": 1714,
+      "views": 2744
+    },
+    {
+      "id": "adu-tarik-dino",
+      "routes": {
+        "id": "/game/adu-tarik-dino",
+        "en": "/en/game/adu-tarik-dino"
+      },
+      "titles": {
+        "id": "Tarik Dino",
+        "en": "Dino Tug-of-War (Tarik Dino)"
+      },
+      "activeUsers": 1699,
+      "views": 2872
+    },
+    {
+      "id": "si-pemanah",
+      "routes": {
+        "id": "/game/si-pemanah",
+        "en": "/en/game/si-pemanah"
+      },
+      "titles": {
+        "id": "Si Pemanah",
+        "en": "Si Pemanah"
+      },
+      "activeUsers": 1696,
+      "views": 2316
+    },
+    {
+      "id": "bee-english-arena",
+      "routes": {
+        "id": "/game/bee-english-arena",
+        "en": "/en/game/bee-english-arena"
+      },
+      "titles": {
+        "id": "BEE ENGLISH ARENA",
+        "en": "BEE ENGLISH ARENA"
+      },
+      "activeUsers": 1657,
+      "views": 2128
+    },
+    {
+      "id": "jagoan-kata",
+      "routes": {
+        "id": "/game/jagoan-kata",
+        "en": "/en/game/jagoan-kata"
+      },
+      "titles": {
+        "id": "Jagoan Kata",
+        "en": "Jagoan Kata"
+      },
+      "activeUsers": 1608,
+      "views": 2504
+    },
+    {
+      "id": "traditional",
+      "routes": {
+        "id": "/game/traditional",
+        "en": "/en/game/traditional"
+      },
+      "titles": {
+        "id": "Lomba 17an",
+        "en": "Lomba 17an (Indonesian Traditional Games)"
+      },
+      "activeUsers": 1598,
+      "views": 2248
+    },
+    {
+      "id": "martabak-pecahan",
+      "routes": {
+        "id": "/game/martabak-pecahan",
+        "en": "/en/game/martabak-pecahan"
+      },
+      "titles": {
+        "id": "Martabak Pecahan",
+        "en": "Martabak Pecahan"
+      },
+      "activeUsers": 1571,
+      "views": 2191
+    },
+    {
+      "id": "basket-angka-junior",
+      "routes": {
+        "id": "/game/basket-angka-junior",
+        "en": "/en/game/basket-angka-junior"
+      },
+      "titles": {
+        "id": "Basket Angka Junior",
+        "en": "Basket Angka Junior"
+      },
+      "activeUsers": 1263,
+      "views": 1867
+    },
+    {
+      "id": "Gass Damkar",
+      "routes": {
+        "id": "/game/Gass%20Damkar",
+        "en": "/en/game/Gass%20Damkar"
+      },
+      "titles": {
+        "id": "Damkar",
+        "en": "Damkar"
+      },
+      "activeUsers": 1256,
+      "views": 1766
+    },
+    {
+      "id": "kancil",
+      "routes": {
+        "id": "/game/kancil",
+        "en": "/en/game/kancil"
+      },
+      "titles": {
+        "id": "Jalan Kancil",
+        "en": "Jalan Kancil"
+      },
+      "activeUsers": 1229,
+      "views": 1617
+    },
+    {
+      "id": "numeriq-math",
+      "routes": {
+        "id": "/game/numeriq-math",
+        "en": "/en/game/numeriq-math"
+      },
+      "titles": {
+        "id": "NUMERIQ Math",
+        "en": "NUMERIQ Math"
+      },
+      "activeUsers": 1206,
+      "views": 1551
+    },
+    {
+      "id": "detektif-cilik",
+      "routes": {
+        "id": "/game/detektif-cilik",
+        "en": "/en/game/detektif-cilik"
+      },
+      "titles": {
+        "id": "Detektif",
+        "en": "Detektif"
+      },
+      "activeUsers": 1180,
+      "views": 1680
+    },
+    {
+      "id": "color-link-junior",
+      "routes": {
+        "id": "/game/color-link-junior",
+        "en": "/en/game/color-link-junior"
+      },
+      "titles": {
+        "id": "Color Link Junior",
+        "en": "Color Link Junior"
+      },
+      "activeUsers": 1165,
+      "views": 1630
+    },
+    {
+      "id": "dunia-hewan",
+      "routes": {
+        "id": "/game/dunia-hewan",
+        "en": "/en/game/dunia-hewan"
+      },
+      "titles": {
+        "id": "Dunia Hewan",
+        "en": "Dunia Hewan"
+      },
+      "activeUsers": 1111,
+      "views": 1662
+    },
+    {
+      "id": "wonder-math-arena",
+      "routes": {
+        "id": "/game/wonder-math-arena",
+        "en": "/en/game/wonder-math-arena"
+      },
+      "titles": {
+        "id": "Wonder Math Arena",
+        "en": "Wonder Math Arena"
+      },
+      "activeUsers": 1067,
+      "views": 1501
+    },
+    {
+      "id": "pendekar-balon",
+      "routes": {
+        "id": "/game/pendekar-balon",
+        "en": "/en/game/pendekar-balon"
+      },
+      "titles": {
+        "id": "Pendekar Balon",
+        "en": "Pendekar Balon"
+      },
+      "activeUsers": 1031,
+      "views": 1664
+    },
+    {
+      "id": "math-domino-arena",
+      "routes": {
+        "id": "/game/math-domino-arena",
+        "en": "/en/game/math-domino-arena"
+      },
+      "titles": {
+        "id": "Math Domino Arena",
+        "en": "Math Domino Arena"
+      },
+      "activeUsers": 1026,
+      "views": 1255
+    },
+    {
+      "id": "rimba-pedia",
+      "routes": {
+        "id": "/game/rimba-pedia",
+        "en": "/en/game/rimba-pedia"
+      },
+      "titles": {
+        "id": "Rimba Pedia",
+        "en": "Rimba Pedia"
+      },
+      "activeUsers": 989,
+      "views": 1272
+    },
+    {
+      "id": "Jalur Huruf",
+      "routes": {
+        "id": "/game/Jalur%20Huruf",
+        "en": "/en/game/Jalur%20Huruf"
+      },
+      "titles": {
+        "id": "Jalur Huruf",
+        "en": "Jalur Huruf"
+      },
+      "activeUsers": 915,
+      "views": 1290
+    },
+    {
+      "id": "cocok-logi",
+      "routes": {
+        "id": "/game/cocok-logi",
+        "en": "/en/game/cocok-logi"
+      },
+      "titles": {
+        "id": "Cocok Logi",
+        "en": "Cocok Logi"
+      },
+      "activeUsers": 911,
+      "views": 1168
+    },
+    {
+      "id": "tanzib",
+      "routes": {
+        "id": "/game/tanzib",
+        "en": "/en/game/tanzib"
+      },
+      "titles": {
+        "id": "Tanzib",
+        "en": "Tanzib"
+      },
+      "activeUsers": 846,
+      "views": 1104
+    },
+    {
+      "id": "porogapit-arena",
+      "routes": {
+        "id": "/game/porogapit-arena",
+        "en": "/en/game/porogapit-arena"
+      },
+      "titles": {
+        "id": "Porogapit Arena",
+        "en": "Porogapit Arena"
+      },
+      "activeUsers": 838,
+      "views": 1237
+    },
+    {
+      "id": "mewarnai",
+      "routes": {
+        "id": "/game/mewarnai",
+        "en": "/en/game/mewarnai"
+      },
+      "titles": {
+        "id": "Sayuran",
+        "en": "Sayuran"
+      },
+      "activeUsers": 836,
+      "views": 1222
+    },
+    {
+      "id": "si-taktik",
+      "routes": {
+        "id": "/game/si-taktik",
+        "en": "/en/game/si-taktik"
+      },
+      "titles": {
+        "id": "Si Taktik",
+        "en": "Si Taktik"
+      },
+      "activeUsers": 824,
+      "views": 1153
+    },
+    {
+      "id": "Petualangan Satu Garis",
+      "routes": {
+        "id": "/game/Petualangan%20Satu%20Garis",
+        "en": "/en/game/Petualangan%20Satu%20Garis"
+      },
+      "titles": {
+        "id": "Satu Garis",
+        "en": "Satu Garis"
+      },
+      "activeUsers": 822,
+      "views": 1179
+    },
+    {
+      "id": "celestial-weaver",
+      "routes": {
+        "id": "/game/celestial-weaver",
+        "en": "/en/game/celestial-weaver"
+      },
+      "titles": {
+        "id": "Celestial Weaver",
+        "en": "Celestial Weaver"
+      },
+      "activeUsers": 786,
+      "views": 1127
+    },
+    {
+      "id": "sciencelink",
+      "routes": {
+        "id": "/game/sciencelink",
+        "en": "/en/game/sciencelink"
+      },
+      "titles": {
+        "id": "SCIENCELINK",
+        "en": "SCIENCELINK"
+      },
+      "activeUsers": 783,
+      "views": 1006
+    },
+    {
+      "id": "Aksi Ambulans",
+      "routes": {
+        "id": "/game/Aksi%20Ambulans",
+        "en": "/en/game/Aksi%20Ambulans"
+      },
+      "titles": {
+        "id": "Ambulans",
+        "en": "Ambulans"
+      },
+      "activeUsers": 718,
+      "views": 934
+    },
+    {
+      "id": "belajar-angka",
+      "routes": {
+        "id": "/game/belajar-angka",
+        "en": "/en/game/belajar-angka"
+      },
+      "titles": {
+        "id": "Lab Warna",
+        "en": "Lab Warna"
+      },
+      "activeUsers": 679,
+      "views": 928
+    },
+    {
+      "id": "mesin-koleksi",
+      "routes": {
+        "id": "/game/mesin-koleksi",
+        "en": "/en/game/mesin-koleksi"
+      },
+      "titles": {
+        "id": "Mesin Gacha",
+        "en": "Mesin Gacha"
+      },
+      "activeUsers": 616,
+      "views": 814
+    },
+    {
+      "id": "tatap-hap",
+      "routes": {
+        "id": "/game/tatap-hap",
+        "en": "/en/game/tatap-hap"
+      },
+      "titles": {
+        "id": "Tatap Hap",
+        "en": "Tatap Hap"
+      },
+      "activeUsers": 608,
+      "views": 833
+    },
+    {
+      "id": "gabung-ceria",
+      "routes": {
+        "id": "/game/gabung-ceria",
+        "en": "/en/game/gabung-ceria"
+      },
+      "titles": {
+        "id": "Gabung Ceria",
+        "en": "Gabung Ceria"
+      },
+      "activeUsers": 509,
+      "views": 693
+    },
+    {
+      "id": "nusaboard",
+      "routes": {
+        "id": "/game/nusaboard",
+        "en": "/en/game/nusaboard"
+      },
+      "titles": {
+        "id": "NusaBoard",
+        "en": "NusaBoard"
+      },
+      "activeUsers": 473,
+      "views": 547
+    },
+    {
+      "id": "ruang-io",
+      "routes": {
+        "id": "/game/ruang-io",
+        "en": "/en/game/ruang-io"
+      },
+      "titles": {
+        "id": "Ruang.io",
+        "en": "Ruang.io"
+      },
+      "activeUsers": 444,
+      "views": 517
+    },
+    {
+      "id": "geo-squad",
+      "routes": {
+        "id": "/game/geo-squad",
+        "en": "/en/game/geo-squad"
+      },
+      "titles": {
+        "id": "Geo Squad",
+        "en": "Geo Squad"
+      },
+      "activeUsers": 377,
+      "views": 442
+    },
+    {
+      "id": "water-hero-junior",
+      "routes": {
+        "id": "/game/water-hero-junior",
+        "en": "/en/game/water-hero-junior"
+      },
+      "titles": {
+        "id": "WATER HERO JUNIOR",
+        "en": "WATER HERO JUNIOR"
+      },
+      "activeUsers": 226,
+      "views": 289
+    },
+    {
+      "id": "chicken-race-junior",
+      "routes": {
+        "id": "/game/chicken-race-junior",
+        "en": "/en/game/chicken-race-junior"
+      },
+      "titles": {
+        "id": "CHICKEN RACE JUNIOR",
+        "en": "CHICKEN RACE JUNIOR"
+      },
+      "activeUsers": 216,
+      "views": 349
+    },
+    {
+      "id": "bawal-junior",
+      "routes": {
+        "id": "/game/bawal-junior",
+        "en": "/en/game/bawal-junior"
+      },
+      "titles": {
+        "id": "BAWAL JUNIOR",
+        "en": "BAWAL JUNIOR"
+      },
+      "activeUsers": 205,
+      "views": 314
+    }
+  ]
+}

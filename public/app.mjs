@@ -3309,7 +3309,247 @@ if (['127.0.0.1','localhost','[::1]'].includes(location.hostname) && new URLSear
 
 /* R10-DISCOVERY-R4A */
 /* R10-DISCOVERY-R4B */
+
+// MANDAI_DISCOVERY_DYNAMIC_V1
+
+let mandaiDiscoveryRequest;
+
+function mandaiLoadDiscovery() {
+    if (mandaiDiscoveryRequest) {
+        return mandaiDiscoveryRequest;
+    }
+
+    const load = async (url) => {
+        const response = await fetch(url, {
+            signal: AbortSignal.timeout(5000)
+        });
+
+        if (!response.ok) {
+            throw new Error('Discovery unavailable');
+        }
+
+        return response.json();
+    };
+
+    const valid = data =>
+        data?.schema === 1 &&
+        Array.isArray(data.popular) &&
+        data.popular.length === 49 &&
+        new Set(data.popular.map(p => p.id)).size === 49 &&
+        data.popular.every(p =>
+            p.routes?.id?.startsWith('/') &&
+            !p.routes.id.startsWith('//') &&
+            p.routes?.en?.startsWith('/en/') &&
+            p.titles?.id &&
+            p.titles?.en &&
+            Number.isSafeInteger(p.activeUsers) &&
+            p.activeUsers >= 0
+        );
+
+    mandaiDiscoveryRequest = (async () => {
+        let data;
+
+        try {
+            data = await load(
+                '/.netlify/functions/discovery-data'
+            );
+
+            if (!valid(data)) {
+                throw new Error('Invalid cache');
+            }
+        } catch {
+            data = await load('/data/discovery-seed.json');
+        }
+
+        if (!valid(data)) {
+            throw new Error('Invalid discovery seed');
+        }
+
+        return data;
+    })();
+
+    return mandaiDiscoveryRequest;
+}
+
+async function mandaiRefreshDiscovery(host, en) {
+    try {
+        const data = await mandaiLoadDiscovery();
+        const lang = en ? 'en' : 'id';
+
+        if (!host.isConnected) return;
+
+        const rows = [...data.popular]
+            .sort((a,b) => b.activeUsers - a.activeUsers)
+            .slice(0,5);
+
+        const items = [...host.children];
+
+        if (items.length !== 5) return;
+
+        const next = rows.map((product, index) => {
+            const li = items[index].cloneNode(true);
+            const a = li.querySelector('a');
+            const name = li.querySelector('.r10-pop-name');
+            const count = li.querySelector('.r10-pop-count');
+            const bar = li.querySelector('progress');
+            const img = li.querySelector('img');
+
+            if (!a || !name || !count || !bar) {
+                throw new Error('Renderer contract mismatch');
+            }
+
+            a.href = product.routes[lang];
+            name.textContent = product.titles[lang];
+
+            bar.max = Math.max(1, rows[0].activeUsers);
+            bar.value = product.activeUsers;
+
+            const unit = count.querySelector('small');
+
+            count.textContent = new Intl.NumberFormat(
+                en ? 'en-US' : 'id-ID'
+            ).format(product.activeUsers);
+
+            if (unit) count.append(unit);
+
+            if (img) {
+                const slug = encodeURIComponent(product.id);
+                img.src = mandaiDiscoveryThumb(
+                    '/assets/mandai-global/products/' +
+                    slug + '.avif'
+                );
+
+                img.addEventListener('error', () => {
+                    img.remove();
+                }, { once: true });
+            }
+
+            return li;
+        });
+
+        host.replaceChildren(...next);
+
+        const period = document.getElementById(
+            'r10PopularityPeriod'
+        );
+
+        if (period) {
+            const format = value =>
+                new Intl.DateTimeFormat(
+                    en ? 'en-GB' : 'id-ID',
+                    {
+                        day: 'numeric',
+                        month: 'long',
+                        year: 'numeric',
+                        timeZone: 'UTC'
+                    }
+                ).format(new Date(value + 'T00:00:00Z'));
+
+            period.textContent =
+                'Google Analytics · ' +
+                format(data.startDate) + ' – ' +
+                format(data.endDate);
+        }
+    } catch {
+        // Preserve existing dashboard on failure.
+    }
+}
+
+async function mandaiRefreshLatest(en) {
+    try {
+        const host = document.getElementById(
+            'r10DiscoveryExplore'
+        );
+
+        if (!host) return;
+
+        const response = await fetch(
+            '/data/publication-registry.json',
+            { signal: AbortSignal.timeout(5000) }
+        );
+
+        if (!response.ok) return;
+
+        const data = await response.json();
+        const lang = en ? 'en' : 'id';
+
+        const rows = data.items
+            .filter(p =>
+                p.status === 'published' &&
+                ['game','learning'].includes(p.kind) &&
+                /^[a-z0-9-]+$/.test(p.id) &&
+                p.title?.[lang]
+            )
+            .sort((a,b) => b.sequence - a.sequence)
+            .slice(0,5);
+
+        const templates = [...host.children];
+
+        if (!templates.length || !rows.length) return;
+
+        const next = rows.map((product, index) => {
+            const a = (
+                templates[index] || templates[0]
+            ).cloneNode(true);
+
+            a.href =
+                (en ? '/en' : '') +
+                '/' + product.kind + '/' + product.id;
+
+            const title = a.querySelector('strong');
+            const type = a.querySelector('small');
+            const img = a.querySelector('img');
+
+            if (title) {
+                title.textContent = product.title[lang];
+            }
+
+            if (type) {
+                type.textContent =
+                    product.kind === 'learning'
+                    ? (en ? 'Interactive learning media'
+                          : 'Multimedia interaktif')
+                    : (en ? 'Educational game'
+                          : 'Game edukasi');
+            }
+
+            if (img) {
+                const folder = product.kind === 'learning'
+                    ? '/assets/mandai-learning/'
+                    : '/assets/mandai-global/products/';
+
+                img.src = mandaiDiscoveryThumb(
+                    folder + product.id + '.avif'
+                );
+
+                img.addEventListener('error', () => {
+                    img.remove();
+                }, { once: true });
+            }
+
+            return a;
+        });
+
+        if (host.isConnected) {
+            host.replaceChildren(...next);
+        }
+    } catch {
+        // Preserve existing latest section on failure.
+    }
+}
+
 function renderR10Popularity(){
+ queueMicrotask(() => {
+    const host = document.getElementById('r10PopularityList');
+    const en = document.documentElement.lang
+        .toLowerCase().startsWith('en');
+
+    if (host) {
+        void mandaiRefreshDiscovery(host, en);
+    }
+
+    void mandaiRefreshLatest(en);
+ });
  const host=document.getElementById('r10PopularityList');if(!host)return;
  const en=document.documentElement.lang.toLowerCase().startsWith('en'),lang=en?'en':'id';
  const make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
