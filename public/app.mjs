@@ -1151,7 +1151,19 @@ function getMandaiPedagogyRegistry() {
 
 // MANDAI_DETAIL_V3_END
 
+// GR15: canonical detail navigation; preserve existing launch destinations.
+const mandaiGameLaunchUrls = Object.freeze({"numeriq-math": "https://numeriqmath.papaninteraktif.com/", "kata-gol": "https://game-bahasa-indonesia.papaninteraktif.com/", "ketapel-sakti": "https://slingshot.papaninteraktif.com/", "wonder-math-arena": "https://wondermath.papaninteraktif.com/", "bee-english-arena": "https://bee-english.papaninteraktif.com/", "sciencelink": "https://sciencelink-game.papaninteraktif.com/", "banua-fruit-blast": "https://borneo-fruit-math.papaninteraktif.com/", "si-pemanah": "https://matharcher.papaninteraktif.com/", "rimba-pedia": "https://zoology-game.papaninteraktif.com/", "celestial-weaver": "https://susunayat.papaninteraktif.com/", "tanzib": "https://tanzib.papaninteraktif.com/", "puzzle": "https://gamepuzzle.papaninteraktif.com/", "martabak-pecahan": "https://fraction.papaninteraktif.com/", "doodle": "https://doodleai.papaninteraktif.com/", "si-taktik": "https://line.papaninteraktif.com/", "space-war": "https://spacewar.papaninteraktif.com/", "mancing-kata": "https://fishing.papaninteraktif.com/", "kancil": "https://kancil-logic-puzzle-game.papaninteraktif.com/", "nusaboard": "https://nusa.papaninteraktif.com/", "jagoan-kata": "https://literasi.papaninteraktif.com/", "geo-squad": "https://geo.papaninteraktif.com/", "ruang-io": "https://gabung.papaninteraktif.com/", "adu-tarik-dino": "https://dino-tug-of-war.papaninteraktif.com/", "tatap-hap": "https://paudgame.papaninteraktif.com/", "cocok-logi": "https://logic.papaninteraktif.com/", "mesin-koleksi": "https://lucky.papaninteraktif.com/", "pendekar-balon": "https://pop.papaninteraktif.com/", "detektif-cilik": "https://gamedetektif.papaninteraktif.com/", "mewarnai": "https://veggie.papaninteraktif.com//", "belajar-angka": "https://color.papaninteraktif.com/", "Aksi Ambulans": "https://gamelogika.papaninteraktif.com//", "Gass Damkar": "https://braingame.papaninteraktif.com//", "Jalur Huruf": "https://gamehuruf.papaninteraktif.com//", "Petualangan Satu Garis": "https://gamegaris.papaninteraktif.com/", "gabung-ceria": "https://suika.papaninteraktif.com/", "dunia-hewan": "https://animal-match-kids.papaninteraktif.com/", "basket-angka-junior": "https://math-basketball.papaninteraktif.com/", "junior-race-academy": "https://juniorrace.papaninteraktif.com/", "gebuk-guling-matematika": "https://game-17agustus.papaninteraktif.com/", "tarik-tambang": "https://tariktambang.papaninteraktif.com/", "porogapit-arena": "https://game-porogapit.papaninteraktif.com/", "math-domino-arena": "https://math-games.papaninteraktif.com/", "jejak-angka": "https://gamejejakangka.papaninteraktif.com/", "helirescue": "https://helirescue.papaninteraktif.com/", "color-link-junior": "https://colorlinkjunior.papaninteraktif.com/", "water-hero-junior": "https://waterhero.papaninteraktif.com/", "chicken-race-junior": "https://chickenrace.papaninteraktif.com/", "bawal-junior": "https://bawaljunior.papaninteraktif.com/", "traditional": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec", "ai-basketball": "https://gamebasket.papaninteraktif.com/"});
+const mandaiGameDetailRoutes = new Set(["/en/game/Aksi%20Ambulans", "/en/game/Gass%20Damkar", "/en/game/Jalur%20Huruf", "/en/game/Petualangan%20Satu%20Garis", "/en/game/adu-tarik-dino", "/en/game/ai-basketball", "/en/game/banua-fruit-blast", "/en/game/basket-angka-junior", "/en/game/bawal-junior", "/en/game/bee-english-arena", "/en/game/belajar-angka", "/en/game/celestial-weaver", "/en/game/chicken-race-junior", "/en/game/cocok-logi", "/en/game/color-link-junior", "/en/game/detektif-cilik", "/en/game/doodle", "/en/game/dunia-hewan", "/en/game/gabung-ceria", "/en/game/gebuk-guling-matematika", "/en/game/geo-squad", "/en/game/helirescue", "/en/game/jagoan-kata", "/en/game/jejak-angka", "/en/game/junior-race-academy", "/en/game/kancil", "/en/game/kata-gol", "/en/game/ketapel-sakti", "/en/game/mancing-kata", "/en/game/martabak-pecahan", "/en/game/math-domino-arena", "/en/game/mesin-koleksi", "/en/game/mewarnai", "/en/game/numeriq-math", "/en/game/nusaboard", "/en/game/pendekar-balon", "/en/game/porogapit-arena", "/en/game/puzzle", "/en/game/rimba-pedia", "/en/game/ruang-io", "/en/game/sciencelink", "/en/game/si-pemanah", "/en/game/si-taktik", "/en/game/space-war", "/en/game/tanzib", "/en/game/tarik-tambang", "/en/game/tatap-hap", "/en/game/traditional", "/en/game/water-hero-junior", "/en/game/wonder-math-arena", "/game/Aksi%20Ambulans", "/game/Gass%20Damkar", "/game/Jalur%20Huruf", "/game/Petualangan%20Satu%20Garis", "/game/adu-tarik-dino", "/game/ai-basketball", "/game/banua-fruit-blast", "/game/basket-angka-junior", "/game/bawal-junior", "/game/bee-english-arena", "/game/belajar-angka", "/game/celestial-weaver", "/game/chicken-race-junior", "/game/cocok-logi", "/game/color-link-junior", "/game/detektif-cilik", "/game/doodle", "/game/dunia-hewan", "/game/gabung-ceria", "/game/gebuk-guling-matematika", "/game/geo-squad", "/game/helirescue", "/game/jagoan-kata", "/game/jejak-angka", "/game/junior-race-academy", "/game/kancil", "/game/kata-gol", "/game/ketapel-sakti", "/game/mancing-kata", "/game/martabak-pecahan", "/game/math-domino-arena", "/game/mesin-koleksi", "/game/mewarnai", "/game/numeriq-math", "/game/nusaboard", "/game/pendekar-balon", "/game/porogapit-arena", "/game/puzzle", "/game/rimba-pedia", "/game/ruang-io", "/game/sciencelink", "/game/si-pemanah", "/game/si-taktik", "/game/space-war", "/game/tanzib", "/game/tarik-tambang", "/game/tatap-hap", "/game/traditional", "/game/water-hero-junior", "/game/wonder-math-arena"]);
+function mandaiGameDetailRoute(item) {
+  const prefix = state.locale === 'en' ? '/en/game/' : '/game/';
+  const route = prefix + encodeURIComponent(item.entityId);
+  const localized = item.localized?.[state.locale]?.routePath;
+  return mandaiGameDetailRoutes.has(route) ? route : mandaiGameDetailRoutes.has(localized) ? localized : null;
+}
+
 function openItemDetail(item) {
+  const canonical = mandaiGameDetailRoute(item);
+  if (canonical && location.pathname !== canonical) { location.assign(canonical); return; }
   // MANDAI_JOURNAL_PRODUCTION_V1
   if (item.entityKind !== 'product_resource') {
     const route = item.localized?.[state.locale]?.routePath;
@@ -1274,7 +1286,7 @@ function openItemDetail(item) {
     hdImg.src = hd.src;
   });
 
-  
+
 const addRow = (label, values, chips = false) => {
     if (!values.length) return;
 
@@ -1437,59 +1449,8 @@ const addRow = (label, values, chips = false) => {
   );
 
   launch.type = 'button';
-  const launchUrls = {
-  "numeriq-math": "https://numeriqmath.papaninteraktif.com/",
-  "kata-gol": "https://game-bahasa-indonesia.papaninteraktif.com/",
-  "ketapel-sakti": "https://slingshot.papaninteraktif.com/",
-  "wonder-math-arena": "https://wondermath.papaninteraktif.com/",
-  "bee-english-arena": "https://bee-english.papaninteraktif.com/",
-  "sciencelink": "https://sciencelink-game.papaninteraktif.com/",
-  "banua-fruit-blast": "https://borneo-fruit-math.papaninteraktif.com/",
-  "si-pemanah": "https://matharcher.papaninteraktif.com/",
-  "rimba-pedia": "https://zoology-game.papaninteraktif.com/",
-  "celestial-weaver": "https://susunayat.papaninteraktif.com/",
-  "tanzib": "https://tanzib.papaninteraktif.com/",
-  "puzzle": "https://gamepuzzle.papaninteraktif.com/",
-  "martabak-pecahan": "https://fraction.papaninteraktif.com/",
-  "doodle": "https://doodleai.papaninteraktif.com/",
-  "si-taktik": "https://line.papaninteraktif.com/",
-  "space-war": "https://spacewar.papaninteraktif.com/",
-  "mancing-kata": "https://fishing.papaninteraktif.com/",
-  "kancil": "https://kancil-logic-puzzle-game.papaninteraktif.com/",
-  "nusaboard": "https://nusa.papaninteraktif.com/",
-  "jagoan-kata": "https://literasi.papaninteraktif.com/",
-  "geo-squad": "https://geo.papaninteraktif.com/",
-  "ruang-io": "https://gabung.papaninteraktif.com/",
-  "adu-tarik-dino": "https://dino-tug-of-war.papaninteraktif.com/",
-  "tatap-hap": "https://paudgame.papaninteraktif.com/",
-  "cocok-logi": "https://logic.papaninteraktif.com/",
-  "mesin-koleksi": "https://lucky.papaninteraktif.com/",
-  "pendekar-balon": "https://pop.papaninteraktif.com/",
-  "detektif-cilik": "https://gamedetektif.papaninteraktif.com/",
-  "mewarnai": "https://veggie.papaninteraktif.com//",
-  "belajar-angka": "https://color.papaninteraktif.com/",
-  "Aksi Ambulans": "https://gamelogika.papaninteraktif.com//",
-  "Gass Damkar": "https://braingame.papaninteraktif.com//",
-  "Jalur Huruf": "https://gamehuruf.papaninteraktif.com//",
-  "Petualangan Satu Garis": "https://gamegaris.papaninteraktif.com/",
-  "gabung-ceria": "https://suika.papaninteraktif.com/",
-  "dunia-hewan": "https://animal-match-kids.papaninteraktif.com/",
-  "basket-angka-junior": "https://math-basketball.papaninteraktif.com/",
-  "junior-race-academy": "https://juniorrace.papaninteraktif.com/",
-  "gebuk-guling-matematika": "https://game-17agustus.papaninteraktif.com/",
-  "tarik-tambang": "https://tariktambang.papaninteraktif.com/",
-  "porogapit-arena": "https://game-porogapit.papaninteraktif.com/",
-  "math-domino-arena": "https://math-games.papaninteraktif.com/",
-  "jejak-angka": "https://gamejejakangka.papaninteraktif.com/",
-  "helirescue": "https://helirescue.papaninteraktif.com/",
-  "color-link-junior": "https://colorlinkjunior.papaninteraktif.com/",
-  "water-hero-junior": "https://waterhero.papaninteraktif.com/",
-  "chicken-race-junior": "https://chickenrace.papaninteraktif.com/",
-  "bawal-junior": "https://bawaljunior.papaninteraktif.com/",
-  "traditional": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec",
-  "ai-basketball": "https://gamebasket.papaninteraktif.com/"
-};
-  const destination = Object.prototype.hasOwnProperty.call(launchUrls, item.entityId) ? launchUrls[item.entityId] : null;
+
+  const destination = Object.prototype.hasOwnProperty.call(mandaiGameLaunchUrls, item.entityId) ? mandaiGameLaunchUrls[item.entityId] : null;
   launch.disabled = !destination;
   if (destination) launch.addEventListener("click", () => window.open(destination, "_blank", "noopener,noreferrer"));
   share.before(launch);
@@ -1753,7 +1714,11 @@ function buildProductCardBase(item) {
 
   detailBtn.setAttribute('aria-label', `${dict.openDetails}: ${loc.title}`);
 
-  detailBtn.addEventListener('click', () => openItemDetail(item));
+  detailBtn.addEventListener('click', () => {
+    const route = mandaiGameDetailRoute(item);
+    if (route) location.assign(route);
+    else openItemDetail(item);
+  });
 
   btnPair.appendChild(detailBtn);
 
@@ -2440,11 +2405,6 @@ function mlRenderPreview(grid,q,intent,category,en) {
   const matches = mlPreviewMatches(q,intent);
   if (!matches.length) return 0;
 
-  const destinations = {
-    'dream-job-city':'https://dreamjobcity.papaninteraktif.com/',
-    'my-amazing-self':'https://myamazingself.papaninteraktif.com/',
-    'my-happy-family':'https://myhappyfamily.papaninteraktif.com/play'
-  };
 
   const panel = el('section','mandai-search-extra');
   panel.dataset.mlPreview = 'true';
@@ -2484,13 +2444,8 @@ function mlRenderPreview(grid,q,intent,category,en) {
       en ? 'Teacher Guide' : 'Panduan Guru');
     guide.href = title.href;
 
-    const launch = el('a','ml-search-launch',
-      en ? 'Open Media' : 'Buka Media');
-    launch.href = destinations[p.entityId];
-    launch.target = '_blank';
-    launch.rel = 'noopener noreferrer';
-
-    actions.append(guide,launch);
+    guide.textContent = en ? 'View Details' : 'Lihat Detail';
+    actions.append(guide);
 
     card.append(
       imageLink,
@@ -2962,7 +2917,7 @@ function buildProductCard(item) {
 
 
 
-  
+
   const detailButton = card.querySelector('.card-detail-btn');
 
   if (detailButton) {
@@ -3311,16 +3266,26 @@ loadCatalog();
 
 
 // MANDAI SEO route detail bridge
-document.getElementById('mandaiSeoOpenDetail')?.addEventListener('click', () => {
-  const item = state.itemById.get(document.getElementById('mandaiSeoRoute').dataset.entity);
-  if (item) openItemDetail(item);
-});
+{
+  const button = document.getElementById('mandaiSeoOpenDetail');
+  const id = document.getElementById('mandaiSeoRoute')?.dataset.entity;
+  const destination = Object.prototype.hasOwnProperty.call(mandaiGameLaunchUrls, id) ? mandaiGameLaunchUrls[id] : null;
+  if (button?.tagName === 'A') { /* static canonical launch link */ } else if (button && destination) {
+    button.textContent = document.documentElement.lang === 'en' ? 'Play Now' : 'Main Sekarang';
+    button.addEventListener('click', () => window.open(destination, '_blank', 'noopener,noreferrer'));
+  } else if (button) {
+    button.addEventListener('click', () => {
+      const item = state.itemById.get(id);
+      if (item) openItemDetail(item);
+    });
+  }
+}
 
 // R4 share bridge: reuse existing approved share flow
 document.getElementById('mandaiSeoShare')?.addEventListener('click',()=>{
  const item=state.itemById.get(document.getElementById('mandaiSeoRoute').dataset.entity);
  const loc=item?.localized[state.locale];
- if(loc) openShareModal({title:loc.title,routePath:loc.routePath});
+ openShareModal({title:loc?.title || document.querySelector('#mandaiSeoRoute h1')?.textContent || document.title,routePath:location.pathname});
 });
 
 // R8: local-only visual preview; never requests advertisements.

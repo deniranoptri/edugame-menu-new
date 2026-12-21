@@ -5,7 +5,7 @@ function activate() {
   if (location.origin !== 'https://papaninteraktif.com') return;
   const trusted = document.querySelector('script[src="/mandai-product-ad.mjs"]');
   if (!trusted?.nonce || document.getElementById('mandai-product-ad')) return;
-  const game = document.querySelector('#mandaiSeoRoute > .r5-education');
+  const game = document.querySelector('#mandaiSeoRoute > .r5-education') || document.querySelector('#mandaiSeoRoute > .r4-hero');
   const media = document.querySelector('main.container > .ml-detail-panel:last-of-type');
   const anchor = game || media;
   if (!anchor || document.querySelector('script[src*="pagead/js/adsbygoogle.js"]')) return;
