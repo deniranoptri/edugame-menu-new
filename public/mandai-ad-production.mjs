@@ -87,4 +87,14 @@ async function activate() {
  }
 }
 
-activate().catch(console.error);
+// GR11B: yield initial rendering before starting the existing ad lifecycle.
+function scheduleActivation() {
+  const run = () => activate().catch(console.error);
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(run, { timeout: 1200 });
+  } else {
+    setTimeout(run, 0);
+  }
+}
+if (document.readyState === 'complete') scheduleActivation();
+else window.addEventListener('load', scheduleActivation, { once: true });

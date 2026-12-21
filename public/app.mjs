@@ -2992,7 +2992,7 @@ function buildProductCard(item) {
 
 async function loadCatalog() {
 
-  await loadMandaiProductAssets();
+  const productAssetsReady = loadMandaiProductAssets();
 
   state.loading = true;
 
@@ -3019,6 +3019,7 @@ async function loadCatalog() {
       fetch('/shadow-registry/search-overlay/v1.0.0-r2/owner-metadata-approval-register.json').then((r) => r.json()),
 
       fetch('/data/asset-availability.json').then((r) => r.json()),
+      productAssetsReady,
 
     ]);
 
@@ -3473,6 +3474,25 @@ async function mandaiRefreshDiscovery(host, en) {
     }
 }
 
+let mandaiPublicationRequest;
+function mandaiLoadPublicationRegistry() {
+    if (!mandaiPublicationRequest) {
+        mandaiPublicationRequest = fetch('/data/publication-registry.json', {
+            signal: AbortSignal.timeout(5000)
+        }).then(response => {
+            if (!response.ok) throw new Error('Publication registry unavailable');
+            return response.json();
+        }).then(data => {
+            if (!Array.isArray(data.items)) throw new Error('Invalid publication registry');
+            return data;
+        }).catch(error => {
+            mandaiPublicationRequest = undefined;
+            throw error;
+        });
+    }
+    return mandaiPublicationRequest;
+}
+
 async function mandaiRefreshLatest(en) {
     try {
         const host = document.getElementById(
@@ -3481,14 +3501,7 @@ async function mandaiRefreshLatest(en) {
 
         if (!host) return;
 
-        const response = await fetch(
-            '/data/publication-registry.json',
-            { signal: AbortSignal.timeout(5000) }
-        );
-
-        if (!response.ok) return;
-
-        const data = await response.json();
+        const data = await mandaiLoadPublicationRegistry();
         const lang = en ? 'en' : 'id';
 
         const rows = data.items

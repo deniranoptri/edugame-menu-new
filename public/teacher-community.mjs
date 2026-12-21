@@ -273,28 +273,35 @@ if(root) {
   });
 
   render();
-  refresh();
 
-  // R10-UX07C PREMIUM: adaptive polling; submission verification unchanged.
+  // GR11B: fetch near viewport; poll only while visible.
   let pollTimer;
   let nearFeed=false;
+  let visibleFeed=false;
   function schedulePoll(){
     clearTimeout(pollTimer);
-    if(document.hidden) return;
+    if(document.hidden || !visibleFeed) return;
     pollTimer=setTimeout(async()=>{
-      if(!document.hidden) await refresh();
+      if(!document.hidden && visibleFeed) await refresh();
       schedulePoll();
-    },nearFeed?30000:120000);
+    },30000);
   }
   if('IntersectionObserver' in window){
     new IntersectionObserver(entries=>{
-      const next=entries[0].isIntersecting;
-      if(next!==nearFeed){nearFeed=next;schedulePoll();}
-    },{rootMargin:'0px'}).observe(root);
-  }else{nearFeed=true;}
+      nearFeed=entries[0].isIntersecting;
+      if(nearFeed && !document.hidden && !loaded) refresh();
+    },{rootMargin:'300px'}).observe(root);
+    new IntersectionObserver(entries=>{
+      visibleFeed=entries[0].isIntersecting;
+      if(visibleFeed && !document.hidden) refresh();
+      schedulePoll();
+    }).observe(root);
+  }else{
+    nearFeed=visibleFeed=true;
+    refresh();
+  }
   document.addEventListener('visibilitychange',()=>{
-    if(!document.hidden) refresh();
+    if(!document.hidden && (visibleFeed || (nearFeed && !loaded))) refresh();
     schedulePoll();
   });
-  schedulePoll();
 }
