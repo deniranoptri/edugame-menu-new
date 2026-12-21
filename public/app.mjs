@@ -1152,6 +1152,26 @@ function getMandaiPedagogyRegistry() {
 // MANDAI_DETAIL_V3_END
 
 function openItemDetail(item) {
+  // MANDAI_JOURNAL_PRODUCTION_V1
+  if (item.entityKind !== 'product_resource') {
+    const route = item.localized?.[state.locale]?.routePath;
+
+    if (
+      typeof route === 'string' &&
+      /^\/(?:jurnal-guru|en\/journal)\/[a-z0-9]+(?:-[a-z0-9]+)*\/?$/.test(route)
+    ) {
+      const destination = new URL(route, location.origin);
+
+      if (destination.origin === location.origin) {
+        window.open(
+          destination.href,
+          '_blank',
+          'noopener,noreferrer'
+        );
+        return;
+      }
+    }
+  }
   const generation = ++mandaiDetailGeneration;
   const dialog = document.getElementById('detailDialog');
 
