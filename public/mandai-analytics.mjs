@@ -40,7 +40,7 @@ if (official && allowed.has(route) && script) {
     }
 
     function startAnalytics() {
-        if (started || readChoice() !== 'adult-granted') return;
+        if (started || readChoice() === 'denied') return;
         if (typeof window.gtag === 'function') return;
         if (document.querySelector(
             'script[src*="googletagmanager.com/gtag/js"]'
@@ -63,7 +63,7 @@ if (official && allowed.has(route) && script) {
         });
 
         window.gtag('consent', 'update', {
-            analytics_storage: 'granted'
+            analytics_storage: readChoice() === 'adult-granted' ? 'granted' : 'denied'
         });
 
         window.gtag('js', new Date());
@@ -168,7 +168,7 @@ if (official && allowed.has(route) && script) {
 
         status.textContent = readChoice() === 'adult-granted'
             ? (en ? 'Analytics allowed' : 'Analytics diizinkan')
-            : (en ? 'Analytics disabled' : 'Analytics nonaktif');
+            : (en ? 'Analytics storage disabled' : 'Penyimpanan analytics nonaktif');
 
         const policy = document.createElement('a');
 
@@ -231,7 +231,7 @@ if (official && allowed.has(route) && script) {
 
     installControl();
 
-    if (readChoice() === 'adult-granted') {
+    if (readChoice() !== 'denied') {
         startAnalytics();
     }
 
