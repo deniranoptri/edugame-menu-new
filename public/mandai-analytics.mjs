@@ -19,234 +19,32 @@ const script = [...document.scripts].find(
     ).href
 );
 
+// Google Consent Mode: the site's CMP must supply consent defaults and updates.
+// Preserve previously recorded explicit opt-outs during migration.
 if (official && allowed.has(route) && script) {
-    const en = document.documentElement.lang
-        .toLowerCase().startsWith('en');
+    let previousChoice = null;
+    try { previousChoice = localStorage.getItem(KEY); } catch {}
 
-    let started = false;
-
-    function readChoice() {
-        try {
-            return localStorage.getItem(KEY);
-        } catch {
-            return null;
-        }
-    }
-
-    function saveChoice(value) {
-        try {
-            localStorage.setItem(KEY, value);
-        } catch {}
-    }
-
-    function startAnalytics() {
-        if (started || readChoice() === 'denied') return;
-        if (typeof window.gtag === 'function') return;
-        if (document.querySelector(
-            'script[src*="googletagmanager.com/gtag/js"]'
-        )) return;
-
-        started = true;
-
-        window['ga-disable-' + ID] = false;
+    if (previousChoice === 'denied') {
+        window['ga-disable-' + ID] = true;
+    } else if (!window.__mandaiGA4Configured) {
+        window.__mandaiGA4Configured = true;
         window.dataLayer = window.dataLayer || [];
-
-        window.gtag = function () {
+        window.gtag = window.gtag || function () {
             window.dataLayer.push(arguments);
         };
-
-        window.gtag('consent', 'default', {
-            analytics_storage: 'denied',
-            ad_storage: 'denied',
-            ad_user_data: 'denied',
-            ad_personalization: 'denied'
-        });
-
-        window.gtag('consent', 'update', {
-            analytics_storage: readChoice() === 'adult-granted' ? 'granted' : 'denied'
-        });
-
         window.gtag('js', new Date());
-
         window.gtag('config', ID, {
             send_page_view: true,
             allow_google_signals: false,
-            allow_ad_personalization_signals: false,
-            page_title: document.title
+            allow_ad_personalization_signals: false
         });
-
-
-        const loader = document.createElement('script');
-
-        loader.async = true;
-
-        if (script.nonce) {
-            loader.nonce = script.nonce;
-        }
-
-        loader.src =
-            'https://www.googletagmanager.com/gtag/js?id=' + ID;
-
-        document.head.appendChild(loader);
-    }
-
-    function denyAnalytics() {
-        saveChoice('denied');
-        window['ga-disable-' + ID] = true;
-
-        if (started && typeof window.gtag === 'function') {
-            window.gtag('consent', 'update', {
-                analytics_storage: 'denied'
-            });
-        }
-
-        location.reload();
-    }
-
-    function installControl() {
-        if (document.getElementById('mandaiPrivacyControl')) return;
-
-        const host = document.createElement('div');
-
-        host.id = 'mandaiPrivacyControl';
-        host.setAttribute('role', 'region');
-        host.setAttribute(
-            'aria-label',
-            en ? 'Analytics privacy' : 'Privasi analytics'
-        );
-
-        const button = document.createElement('button');
-        button.type = 'button'; button.style.cssText = 'background:transparent;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;padding:0';
-        button.textContent = en
-            ? 'Privacy Settings'
-            : 'Pengaturan Privasi';
-
-        const panel = document.createElement('div');
-        panel.hidden = true;
-
-        const message = document.createElement('p');
-
-        message.textContent = en
-            ? 'Optional analytics helps improve MANDAI. Learning remains available without analytics. Only adults may enable it. On shared classroom devices, keep analytics disabled.'
-            : 'Analytics opsional membantu pengembangan MANDAI. Pembelajaran tetap tersedia tanpa analytics. Hanya orang dewasa yang boleh mengaktifkannya. Pada perangkat kelas bersama, biarkan analytics nonaktif.';
-
-        const accept = document.createElement('button');
-        accept.type = 'button';
-        accept.disabled = false;
-        accept.textContent = en
-            ? 'I am an adult - allow analytics on this personal device'
-            : 'Saya dewasa - izinkan analytics pada perangkat pribadi ini';
-
-        const reject = document.createElement('button');
-        reject.type = 'button';
-        reject.textContent = en
-            ? 'Decline / Withdraw'
-            : 'Tolak / Cabut persetujuan';
-
-        const status = document.createElement('p');
-
-        status.textContent = readChoice() === 'adult-granted'
-            ? (en ? 'Analytics allowed' : 'Analytics diizinkan')
-            : (en ? 'Analytics storage disabled' : 'Penyimpanan analytics nonaktif');
-
-        const policy = document.createElement('a');
-
-        policy.href = en
-            ? '/en/privacy-policy'
-            : '/privacy-policy';
-
-        policy.textContent = en
-            ? 'Privacy Policy'
-            : 'Kebijakan Privasi';
-
-
-        button.addEventListener('click', () => {
-            panel.hidden = !panel.hidden; panel.style.display = panel.hidden ? 'none' : 'block';
-
-            button.setAttribute(
-                'aria-expanded',
-                String(!panel.hidden)
-            );
-        });
-
-        accept.addEventListener('click', () => {
-
-
-            saveChoice('adult-granted');
-
-            if (readChoice() !== 'adult-granted') {
-                status.textContent = en
-                    ? 'Preference could not be saved.'
-                    : 'Preferensi tidak dapat disimpan.';
-                return;
-            }
-
-            location.reload();
-        });
-
-        reject.addEventListener('click', denyAnalytics);
-
-        button.setAttribute('aria-expanded', 'false');
-
-        panel.append(
-            message, status,
-            document.createElement('br'),
-            accept,
-            document.createTextNode(' '),
-            reject,
-            document.createElement('br'),
-            policy
-        );
-
-        host.append(button, panel);
-
-{
-    const privacyFooterRoot =
-        document.querySelector('footer');
-
-    if (privacyFooterRoot) {
-        const privacyFooterLinks = Array.from(
-            privacyFooterRoot.querySelectorAll('a[href]')
-        ).filter(a => !host.contains(a));
-
-        const privacyFooterAnchor =
-            privacyFooterLinks.find(a =>
-                /privacy|privasi/i.test(
-                    a.getAttribute('href') || ''
-                ) ||
-                /privacy policy|kebijakan privasi/i.test(
-                    a.textContent || ''
-                )
-            ) ||
-            privacyFooterLinks[privacyFooterLinks.length - 1];
-
-        if (privacyFooterAnchor) {
-            privacyFooterAnchor.insertAdjacentElement(
-                'afterend', button
-            );
-
-            button.style.marginInlineStart = '0.75em';
-            host.style.display = 'contents';
+        if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+            const loader = document.createElement('script');
+            loader.async = true;
+            if (script.nonce) loader.nonce = script.nonce;
+            loader.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+            document.head.appendChild(loader);
         }
     }
-} panel.style.display = 'none';
-
-        const footer = document.querySelector('footer');
-
-        (footer || document.body).appendChild(host);
-    }
-
-    installControl();
-
-    if (readChoice() !== 'denied') {
-        startAnalytics();
-    }
-
-    window.addEventListener('storage', event => {
-        if (event.key === KEY &&
-            event.newValue !== 'adult-granted') {
-            window['ga-disable-' + ID] = true;
-            location.reload();
-        }
-    });
 }
