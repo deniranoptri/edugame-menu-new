@@ -69,7 +69,7 @@ if (official && allowed.has(route) && script) {
         window.gtag('js', new Date());
 
         window.gtag('config', ID, {
-            send_page_view: false,
+            send_page_view: true,
             allow_google_signals: false,
             allow_ad_personalization_signals: false,
             page_location: location.origin + route,
@@ -77,11 +77,6 @@ if (official && allowed.has(route) && script) {
             page_title: document.title
         });
 
-        window.gtag('event', 'page_view', {
-            page_location: location.origin + route,
-            page_referrer: '',
-            page_title: document.title
-        });
 
         const loader = document.createElement('script');
 
@@ -137,26 +132,12 @@ if (official && allowed.has(route) && script) {
             ? 'Optional analytics helps improve MANDAI. Learning remains available without analytics. Only adults may enable it. On shared classroom devices, keep analytics disabled.'
             : 'Analytics opsional membantu pengembangan MANDAI. Pembelajaran tetap tersedia tanpa analytics. Hanya orang dewasa yang boleh mengaktifkannya. Pada perangkat kelas bersama, biarkan analytics nonaktif.';
 
-        const adult = document.createElement('input');
-        adult.type = 'checkbox';
-
-        const label = document.createElement('label');
-
-        label.append(
-            adult,
-            document.createTextNode(
-                en
-                    ? ' I am an adult and this is my personal device.'
-                    : ' Saya orang dewasa dan ini perangkat pribadi saya.'
-            )
-        );
-
         const accept = document.createElement('button');
         accept.type = 'button';
-        accept.disabled = true;
+        accept.disabled = false;
         accept.textContent = en
-            ? 'Allow analytics'
-            : 'Izinkan analytics';
+            ? 'I am an adult - allow analytics on this personal device'
+            : 'Saya dewasa - izinkan analytics pada perangkat pribadi ini';
 
         const reject = document.createElement('button');
         reject.type = 'button';
@@ -180,9 +161,6 @@ if (official && allowed.has(route) && script) {
             ? 'Privacy Policy'
             : 'Kebijakan Privasi';
 
-        adult.addEventListener('change', () => {
-            accept.disabled = !adult.checked;
-        });
 
         button.addEventListener('click', () => {
             panel.hidden = !panel.hidden; panel.style.display = panel.hidden ? 'none' : 'block';
@@ -194,7 +172,7 @@ if (official && allowed.has(route) && script) {
         });
 
         accept.addEventListener('click', () => {
-            if (!adult.checked) return;
+
 
             saveChoice('adult-granted');
 
@@ -213,7 +191,7 @@ if (official && allowed.has(route) && script) {
         button.setAttribute('aria-expanded', 'false');
 
         panel.append(
-            message, status, label,
+            message, status,
             document.createElement('br'),
             accept,
             document.createTextNode(' '),
