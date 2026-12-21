@@ -1549,7 +1549,9 @@ const addRow = (label, values, chips = false) => {
   "color-link-junior": "https://colorlinkjunior.papaninteraktif.com/",
   "water-hero-junior": "https://waterhero.papaninteraktif.com/",
   "chicken-race-junior": "https://chickenrace.papaninteraktif.com/",
-  "bawal-junior": "https://bawaljunior.papaninteraktif.com/"
+  "bawal-junior": "https://bawaljunior.papaninteraktif.com/",
+  "traditional": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec",
+  "ai-basketball": "https://gamebasket.papaninteraktif.com/"
 };
   const destination = Object.hasOwn(launchUrls, item.entityId) ? launchUrls[item.entityId] : null;
   launch.disabled = !destination;

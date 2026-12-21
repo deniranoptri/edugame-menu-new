@@ -4,3 +4,6 @@
 
 [build.processing]
   skip_processing = true
+
+[context.production]
+  command = "node GR03C-release.cjs"
