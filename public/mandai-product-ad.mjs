@@ -1,0 +1,41 @@
+// GR14: one detail ad; no popup, no refresh.
+const CLIENT = 'ca-pub-8570354149283385';
+const SLOT = '2478875867';
+function activate() {
+  if (location.origin !== 'https://papaninteraktif.com') return;
+  const trusted = document.querySelector('script[src="/mandai-product-ad.mjs"]');
+  if (!trusted?.nonce || document.getElementById('mandai-product-ad')) return;
+  const game = document.querySelector('#mandaiSeoRoute > .r5-education');
+  const media = document.querySelector('main.container > .ml-detail-panel:last-of-type');
+  const anchor = game || media;
+  if (!anchor || document.querySelector('script[src*="pagead/js/adsbygoogle.js"]')) return;
+  const mount = document.createElement('aside');
+  mount.id = 'mandai-product-ad';
+  mount.className = 'mandai-product-ad';
+  mount.setAttribute('aria-label', document.documentElement.lang === 'en' ? 'Advertisements' : 'Iklan');
+  const ins = document.createElement('ins');
+  ins.className = 'adsbygoogle mandai-production-slot';
+  ins.dataset.adClient = CLIENT;
+  ins.dataset.adSlot = SLOT;
+  ins.dataset.adFormat = 'auto';
+  ins.dataset.fullWidthResponsive = 'true';
+  ins.setAttribute('data-tag-for-age-treatment', '1');
+  mount.append(ins);
+  anchor.after(mount);
+  if (mount.getBoundingClientRect().width <= 0) { mount.remove(); return; }
+  const script = document.createElement('script');
+  script.async = true;
+  script.crossOrigin = 'anonymous';
+  script.nonce = trusted.nonce;
+  script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT;
+  script.onerror = () => mount.remove();
+  document.head.append(script);
+  try { (window.adsbygoogle = window.adsbygoogle || []).push({}); }
+  catch { mount.remove(); }
+}
+function schedule() {
+  if ('requestIdleCallback' in window) window.requestIdleCallback(activate, {timeout:1200});
+  else setTimeout(activate,0);
+}
+if (document.readyState === 'complete') schedule();
+else window.addEventListener('load',schedule,{once:true});
