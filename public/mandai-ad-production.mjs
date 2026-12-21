@@ -47,3 +47,29 @@ async function activate(){
  });observer.observe(mount);
 }
 activate().catch(()=>{});
+
+
+// Google CMP bootstrap, dashboard only.
+// Manual ad slots remain locked.
+const CMP_BOOTSTRAP_AUTHORIZED = true;
+
+async function bootstrapGoogleCMP() {
+ if (!CMP_BOOTSTRAP_AUTHORIZED) return;
+ if (location.origin !== 'https://papaninteraktif.com') return;
+ if (!['/', '/en/'].includes(location.pathname)) return;
+
+ const script = document.querySelector(
+  'script[src="/mandai-ad-production.mjs"]'
+ );
+
+ if (!script?.nonce) return;
+
+ try {
+  await loadOnce();
+  document.documentElement.dataset.mandaiCmpLoader = 'loaded';
+ } catch {
+  document.documentElement.dataset.mandaiCmpLoader = 'failed';
+ }
+}
+
+bootstrapGoogleCMP();
