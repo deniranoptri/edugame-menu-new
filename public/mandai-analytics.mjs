@@ -222,7 +222,38 @@ if (official && allowed.has(route) && script) {
             policy
         );
 
-        host.append(button, panel); panel.style.display = 'none';
+        host.append(button, panel);
+
+{
+    const privacyFooterRoot =
+        document.querySelector('footer');
+
+    if (privacyFooterRoot) {
+        const privacyFooterLinks = Array.from(
+            privacyFooterRoot.querySelectorAll('a[href]')
+        ).filter(a => !host.contains(a));
+
+        const privacyFooterAnchor =
+            privacyFooterLinks.find(a =>
+                /privacy|privasi/i.test(
+                    a.getAttribute('href') || ''
+                ) ||
+                /privacy policy|kebijakan privasi/i.test(
+                    a.textContent || ''
+                )
+            ) ||
+            privacyFooterLinks[privacyFooterLinks.length - 1];
+
+        if (privacyFooterAnchor) {
+            privacyFooterAnchor.insertAdjacentElement(
+                'afterend', button
+            );
+
+            button.style.marginInlineStart = '0.75em';
+            host.style.display = 'contents';
+        }
+    }
+} panel.style.display = 'none';
 
         const footer = document.querySelector('footer');
 
