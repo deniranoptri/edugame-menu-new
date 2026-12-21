@@ -1,9 +1,15 @@
 const CLIENT = 'ca-pub-8570354149283385';
-const SLOT = '2621366810';
+const DASHBOARD_SLOT = '2621366810';
+const JOURNAL_SLOT = '3777546131';
 
 async function activate() {
  if (location.origin !== 'https://papaninteraktif.com') return;
- if (!['/', '/en/'].includes(location.pathname)) return;
+ const dashboard = ['/', '/en/'].includes(location.pathname);
+  const journal = /^\/(?:jurnal-guru|en\/journal)\/[a-z0-9-]+\/?$/.test(location.pathname);
+
+  if (!dashboard && !journal) return;
+
+  const SLOT = dashboard ? DASHBOARD_SLOT : JOURNAL_SLOT;
 
  const trusted = document.querySelector(
   'script[src="/mandai-ad-production.mjs"]'
@@ -45,6 +51,17 @@ async function activate() {
  mount.replaceChildren(ins);
  mount.dataset.adState = 'production';
  mount.hidden = false;
+
+ if (journal) {
+  ins.style.display = 'block';
+  ins.style.width = '100%';
+
+  if (mount.getBoundingClientRect().width <= 0) {
+   mount.hidden = true;
+   mount.dataset.adState = 'failed';
+   return;
+  }
+ }
 
  const script = document.createElement('script');
 

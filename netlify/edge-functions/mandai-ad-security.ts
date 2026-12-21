@@ -81,7 +81,12 @@ export default async function handler(request, context) {
 }
 
 export const config = {
-  path: ["/", "/en/"],
+  path: [
+    "/",
+    "/en/",
+    "/jurnal-guru/*",
+    "/en/journal/*"
+  ],
   method: "GET",
   onError: "bypass"
 };
