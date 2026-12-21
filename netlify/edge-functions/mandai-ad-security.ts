@@ -30,7 +30,8 @@ export default async function handler(request, context) {
         "/mandai-ad-preview.mjs",
         "/mandai-ad-production.mjs",
         "/teacher-community.mjs",
-        "/mandai-ux-polish.mjs"
+        "/mandai-ux-polish.mjs",
+        "/mandai-analytics.mjs"
       ]);
 
       const src = attrs.match(
