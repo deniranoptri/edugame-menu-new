@@ -1,0 +1,63 @@
+{
+  "state": "planned",
+  "candidate": {
+    "id": "game-ifp-untuk-kelas-besar",
+    "kind": "article",
+    "status": "approved",
+    "contentId": "b3882430-8258-44f0-9d7e-35f0c2182088",
+    "revisionId": "de7a3798-d391-4d1e-84c7-73c8a1982fdc",
+    "routes": {
+      "id": "/jurnal-guru/game-ifp-untuk-kelas-besar",
+      "en": "/en/journal/ifp-educational-games-for-large-classes"
+    },
+    "title": {
+      "id": "Game IFP untuk Kelas Besar: Strategi Belajar Aktif dan Kolaboratif",
+      "en": "IFP Educational Games for Large Classes: Active and Collaborative Learning"
+    },
+    "description": {
+      "id": "Panduan praktis bagi guru memanfaatkan game edukasi berbasis IFP atau game IFP untuk meningkatkan partisipasi, kolaborasi, dan keterlibatan siswa di kelas besar.",
+      "en": "A practical guide for teachers using IFP educational games to improve student participation, collaboration, and engagement in large classrooms."
+    },
+    "goals": {
+      "id": [
+        "Guru mampu menerapkan game IFP untuk mendukung pembelajaran aktif, kolaboratif, dan asesmen formatif di kelas besar."
+      ],
+      "en": []
+    },
+    "keywords": {
+      "id": [],
+      "en": []
+    },
+    "stageIds": [],
+    "thumbnail": "/assets/creator/6c230c5742e6ee40ab941ee30fca2f6441d3b39e16918c568566722c5e1e863e.avif",
+    "thumbnailStatus": "author-provided",
+    "releaseDigest": "602a9760afb5b79cbb994518b2dda35cb368ba7f072484b95bfe86af243a134e"
+  },
+  "pages": {
+    "id": {
+      "url": "https://papaninteraktif.com/jurnal-guru/game-ifp-untuk-kelas-besar",
+      "sourceSha256": "313ab9f0fd855360c268f46d51f3b361ade1439041ecc6a5975673016bef046e",
+      "productionSha256": "927319668f749e8255c9526a4f144c8f072509767cfc4a0db2d5d0c11a9a62d6"
+    },
+    "en": {
+      "url": "https://papaninteraktif.com/en/journal/ifp-educational-games-for-large-classes",
+      "sourceSha256": "ccca4e931e84381d6b353302c0b8b72726f1833563fa12f5680a84066c39fc66",
+      "productionSha256": "7d7fc7f52e09f96242ae86d12cd220d356783e1d7c42e8ae427ef9a76e7a5bcf"
+    }
+  },
+  "reviewId": "cbf6a9f4-5968-46f9-b44d-c3aeec804f40",
+  "releaseDigest": "602a9760afb5b79cbb994518b2dda35cb368ba7f072484b95bfe86af243a134e",
+  "base": {
+    "release": "785fb359656ddffb559ae5dc7ec919b397ceec515e655e235107c1f71362d097",
+    "redirects": "f5fa87962703f9bb041bb8397926e2acadee8a2bb3ef9056406fc77e4f82fea0"
+  },
+  "fileHashes": {
+    "public/assets/creator/article-747629a5790aaa14.css": "747629a5790aaa14ce951baf2f736345eda07e54d62b6c7ff75cce61c450e360",
+    "public/assets/creator/6c230c5742e6ee40ab941ee30fca2f6441d3b39e16918c568566722c5e1e863e.avif": "6c230c5742e6ee40ab941ee30fca2f6441d3b39e16918c568566722c5e1e863e",
+    "public/_mandai-pages/creator-b3882430-8258-44f0-9d7e-35f0c2182088-id.html": "313ab9f0fd855360c268f46d51f3b361ade1439041ecc6a5975673016bef046e",
+    "public/_mandai-pages/creator-b3882430-8258-44f0-9d7e-35f0c2182088-en.html": "ccca4e931e84381d6b353302c0b8b72726f1833563fa12f5680a84066c39fc66",
+    "GR03C-release.cjs": "1c7f450e88e802f7a200142b253483b82dbbfa140c5a4f608f9e522774395c9a",
+    "public/_redirects": "20bb9556d8a47dea768034ff9132cc8f9374e3edda2e563fb1e87980e2095ad4"
+  },
+  "jobId": "2d20cc1c-e3ad-4d29-9fe3-7288f3ebad53"
+}
