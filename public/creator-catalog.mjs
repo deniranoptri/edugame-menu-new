@@ -94,6 +94,41 @@ const rows = [
     "releaseDigest": "602a9760afb5b79cbb994518b2dda35cb368ba7f072484b95bfe86af243a134e",
     "publishedAt": "2026-12-24T15:05:50.390Z",
     "sequence": 7
+  },
+  {
+    "id": "hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif",
+    "kind": "interactive_media",
+    "status": "published",
+    "contentId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+    "revisionId": "eb26c7e1-6803-485a-bfdf-16e32ad1e6f2",
+    "routes": {
+      "id": "/learning/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif",
+      "en": "/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids"
+    },
+    "title": {
+      "id": "HIJAIYAH BUILDER – Belajar 28 Huruf Hijaiyah Interaktif",
+      "en": "HIJAIYAH BUILDER – Interactive Arabic Alphabet for Kids"
+    },
+    "description": {
+      "id": "HIJAIYAH BUILDER – Belajar 28 Huruf Hijaiyah Interaktif\n Salin\nTentang karya\n\nHIJAIYAH BUILDER adalah media pembelajaran interaktif untuk mengenal 28 huruf hijaiyah dari Alif sampai Ya. Melalui enam studio bertema kerajaan edukasi, anak dapat menjelajahi bentuk huruf Arab, mengenali titik pembeda huruf, memasangkan harakat, memahami huruf hijaiyah bersambung, menyusun kata bahasa Arab, dan berlatih menulis huruf hijaiyah secara interaktif.\n\nDikembangkan oleh Deni Ranoptri melalui MANDAI, media ini mendukung pembelajaran di sekolah, madrasah, TPQ, maupun pendampingan belajar di rumah. Cocok digunakan menggunakan papan interaktif digital (IFP), komputer, tablet, dan perangkat layar sentuh.\n\nCara menggunakan\n1. Buka HIJAIYAH BUILDER melalui browser.\n2. Pilih salah satu dari enam studio pembelajaran.\n3. Kenali bentuk 28 huruf hijaiyah, titik, dan tanda harakat.\n4. Eksplorasi perubahan bentuk huruf ketika disambungkan.\n5. Susun huruf menjadi kata bahasa Arab dan lakukan latihan menulis.\n6. Guru atau orang tua dapat mendampingi proses eksplorasi serta menggunakan latihan SOLO untuk memperkuat pemahaman anak.",
+      "en": "About this learning resource\n\nHIJAIYAH BUILDER is an interactive Arabic alphabet learning resource designed to help children explore all 28 Arabic letters, from Alif to Ya. Across six immersive educational studios, young learners can identify Arabic letters and dots, explore Arabic vowel marks (harakat), understand letter joining, build Arabic words, and practise Arabic handwriting.\n\nDeveloped by Deni Ranoptri through MANDAI, this visual learning resource supports beginner Arabic literacy in classrooms, Islamic schools, and home learning environments. It is designed for interactive flat panels, smartboards, computers, tablets, and touch-enabled devices.\n\nThe current learning interface is in Indonesian.\n\nHow to use\n1. Open HIJAIYAH BUILDER in your web browser.\n2. Choose one of the six interactive learning studios.\n3. Explore the 28 Arabic letters, their dots, and vowel marks.\n4. Discover how Arabic letters change shape when connected.\n5. Build simple Arabic words and practise handwriting.\n6. Reinforce understanding through independent SOLO activities with teacher or parent guidance."
+    },
+    "goals": {
+      "id": [
+        "Melalui eksplorasi media pembelajaran interaktif HIJAIYAH BUILDER, peserta didik diharapkan mampu:\n\n1. Mengenali dan mengidentifikasi 28 huruf hijaiyah dari Alif sampai Ya.\n2. Membedakan bentuk huruf hijaiyah berdasarkan jumlah dan posisi titik.\n3. Mengenal dan memasangkan harakat dasar, seperti fathah, kasrah, dan dhammah.\n4. Mengidentifikasi perubahan bentuk huruf hijaiyah pada posisi tunggal, awal, tengah, dan akhir.\n5. Menyusun huruf hijaiyah menjadi kata sederhana dalam bahasa Arab.\n6. Melatih keterampilan dasar menulis huruf hijaiyah melalui aktivitas visual dan interaktif.\n7. Mengembangkan ketelitian, koordinasi visual-motorik, kemandirian, dan keterlibatan aktif dalam pembelajaran."
+      ],
+      "en": [
+        "Through interactive exploration of HIJAIYAH BUILDER, learners will be able to:\n\n1. Recognize and identify the 28 Arabic letters from Alif to Ya.\n2. Distinguish Arabic letters by their shapes and dot positions.\n3. Identify and apply basic Arabic vowel marks: Fathah, Kasrah, and Dammah.\n4. Recognize isolated, initial, medial, and final Arabic letter forms.\n5. Combine Arabic letters to construct simple words.\n6. Develop foundational Arabic handwriting skills through interactive visual activities.\n7. Improve attention to detail, visual-motor coordination, independent learning, and active participation."
+      ]
+    },
+    "keywords": {
+      "id": [],
+      "en": []
+    },
+    "stageIds": [],
+    "releaseDigest": "d902cfc409cc4f8be633cb73817ad8c2ea285554b4cf6dba2760f758741c9d3a",
+    "publishedAt": "2026-12-24T17:55:17.855Z",
+    "sequence": 8
   }
 ];
 const categories = Object.freeze({interactive_media:'interactive_learning_media',game:'educational_games',teacher_tool:'teaching_tools',article:'teacher_journal'});
