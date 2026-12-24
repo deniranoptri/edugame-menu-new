@@ -7,11 +7,21 @@ function activate() {
   if (!trusted?.nonce || document.getElementById('mandai-product-ad')) return;
   const game = document.querySelector('#mandaiSeoRoute > .r5-education') || document.querySelector('#mandaiSeoRoute > .r4-hero');
   const media = document.querySelector('main.container > .ml-detail-panel:last-of-type');
-  const anchor = game || media;
+  const creator = document.querySelector('main.creator-detail-layout > article[data-mandai-creator-detail]');
+  // Creator detail uses the same production-only nonce and approved product unit.
+  if (creator && !matchMedia('(min-width:1100px)').matches) return;
+  const anchor = game || media || creator;
   if (!anchor || document.querySelector('script[src*="pagead/js/adsbygoogle.js"]')) return;
   const mount = document.createElement('aside');
   mount.id = 'mandai-product-ad';
   mount.className = 'mandai-product-ad';
+  if (creator && anchor === creator) {
+    mount.classList.add('creator-detail-ad');
+    const label = document.createElement('div');
+    label.className = 'creator-detail-ad-label';
+    label.textContent = document.documentElement.lang === 'en' ? 'Advertisements' : 'Iklan';
+    mount.append(label);
+  }
   mount.setAttribute('aria-label', document.documentElement.lang === 'en' ? 'Advertisements' : 'Iklan');
   const ins = document.createElement('ins');
   ins.className = 'adsbygoogle mandai-production-slot';

@@ -12,3 +12,27 @@ if(t){try{const c=JSON.parse(t.content.textContent);if(c.client===client&&slots.
  }
  }
 }}catch(e){console.warn('MANDAI ad contract rejected');}}
+
+// Creator detail visual simulation: no remote requests or real ad markup.
+(() => {
+  const previewHost = /^(?:deploy-preview-[0-9]+--denigames\.netlify\.app)$/.test(location.hostname)
+    || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+  if (!previewHost || new URLSearchParams(location.search).get('adpreview') !== '1') return;
+  if (!matchMedia('(min-width:1100px)').matches || document.getElementById('mandai-product-ad')) return;
+  const anchor = document.querySelector('main.creator-detail-layout > article[data-mandai-creator-detail]');
+  if (!anchor) return;
+  const en = document.documentElement.lang === 'en';
+  const aside = document.createElement('aside');
+  aside.id = 'mandai-product-ad';
+  aside.className = 'mandai-product-ad creator-detail-ad creator-detail-ad-simulation';
+  aside.setAttribute('aria-label', en ? 'Advertisement preview' : 'Pratinjau iklan');
+  aside.dataset.adState = 'simulation';
+  const label = document.createElement('p');
+  label.className = 'creator-detail-ad-label';
+  label.textContent = en ? 'Advertisement preview' : 'Pratinjau iklan';
+  const placeholder = document.createElement('div');
+  placeholder.className = 'creator-detail-ad-placeholder';
+  placeholder.textContent = en ? '300 × 250 · No live ads' : '300 × 250 · Tanpa iklan aktif';
+  aside.append(label, placeholder);
+  anchor.after(aside);
+})();
