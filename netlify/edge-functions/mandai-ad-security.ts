@@ -28,7 +28,16 @@ export default async function handler(request, context) {
     original = original.replace(/<\/head>/i, '<link rel="stylesheet" href="/mandai-ad-production.css">\n</head>');
     original = original.replace(/<\/body>/i, '<script type="module" src="/mandai-product-ad.mjs"></script>\n</body>');
   }
-  if (/^\/(?:en\/)?(?:game|learning)\//.test(route) && !detail) return new Response(original, response);
+  // Creator Studio details already contain their own approved ad module.
+  // Do not add legacy product scripts or other markup: the publisher checks
+  // the production HTML byte-for-byte after stripping script nonces.
+  const creatorPath = /^\/(?:en\/)?(?:game|learning|tool)\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(route);
+  const creatorDetail = creatorPath &&
+    original.includes('<article class="r7-reading" data-mandai-creator-detail>') &&
+    original.includes(`<link rel="canonical" href="https://papaninteraktif.com${route}">`);
+  if (/^\/(?:en\/)?(?:game|learning|tool)\//.test(route) && !detail && !creatorDetail) {
+    return new Response(original, response);
+  }
   const bytes = crypto.getRandomValues(new Uint8Array(24));
   const nonce = btoa(String.fromCharCode(...bytes));
 
@@ -101,7 +110,9 @@ export const config = {
     "/game/*",
     "/en/game/*",
     "/learning/*",
-    "/en/learning/*"
+    "/en/learning/*",
+    "/tool/*",
+    "/en/tool/*"
   ],
   method: "GET",
   onError: "bypass"
