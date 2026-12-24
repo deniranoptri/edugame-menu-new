@@ -23,6 +23,7 @@ import { createSearchEngine } from '/search-engine/v1.0.0-r2/engine.mjs';
 import { I18N, PRIMARY_CATEGORY_ORDER, CATEGORY_CANONICAL_PATHS, CATEGORY_ACCENTS } from '/i18n.mjs';
 
 import { buildCatalogProjection } from '/catalog-adapter.mjs';
+import { mergeCreatorCatalog, creatorEntryFor, creatorRouteFor, creatorLatestItems } from '/creator-catalog.mjs';
 
 import { buildSharePayload, invokeNativeShare, copyLinkText } from '/share.mjs';
 
@@ -1155,6 +1156,8 @@ function getMandaiPedagogyRegistry() {
 const mandaiGameLaunchUrls = Object.freeze({"numeriq-math": "https://numeriqmath.papaninteraktif.com/", "kata-gol": "https://game-bahasa-indonesia.papaninteraktif.com/", "ketapel-sakti": "https://slingshot.papaninteraktif.com/", "wonder-math-arena": "https://wondermath.papaninteraktif.com/", "bee-english-arena": "https://bee-english.papaninteraktif.com/", "sciencelink": "https://sciencelink-game.papaninteraktif.com/", "banua-fruit-blast": "https://borneo-fruit-math.papaninteraktif.com/", "si-pemanah": "https://matharcher.papaninteraktif.com/", "rimba-pedia": "https://zoology-game.papaninteraktif.com/", "celestial-weaver": "https://susunayat.papaninteraktif.com/", "tanzib": "https://tanzib.papaninteraktif.com/", "puzzle": "https://gamepuzzle.papaninteraktif.com/", "martabak-pecahan": "https://fraction.papaninteraktif.com/", "doodle": "https://doodleai.papaninteraktif.com/", "si-taktik": "https://line.papaninteraktif.com/", "space-war": "https://spacewar.papaninteraktif.com/", "mancing-kata": "https://fishing.papaninteraktif.com/", "kancil": "https://kancil-logic-puzzle-game.papaninteraktif.com/", "nusaboard": "https://nusa.papaninteraktif.com/", "jagoan-kata": "https://literasi.papaninteraktif.com/", "geo-squad": "https://geo.papaninteraktif.com/", "ruang-io": "https://gabung.papaninteraktif.com/", "adu-tarik-dino": "https://dino-tug-of-war.papaninteraktif.com/", "tatap-hap": "https://paudgame.papaninteraktif.com/", "cocok-logi": "https://logic.papaninteraktif.com/", "mesin-koleksi": "https://lucky.papaninteraktif.com/", "pendekar-balon": "https://pop.papaninteraktif.com/", "detektif-cilik": "https://gamedetektif.papaninteraktif.com/", "mewarnai": "https://veggie.papaninteraktif.com//", "belajar-angka": "https://color.papaninteraktif.com/", "Aksi Ambulans": "https://gamelogika.papaninteraktif.com//", "Gass Damkar": "https://braingame.papaninteraktif.com//", "Jalur Huruf": "https://gamehuruf.papaninteraktif.com//", "Petualangan Satu Garis": "https://gamegaris.papaninteraktif.com/", "gabung-ceria": "https://suika.papaninteraktif.com/", "dunia-hewan": "https://animal-match-kids.papaninteraktif.com/", "basket-angka-junior": "https://math-basketball.papaninteraktif.com/", "junior-race-academy": "https://juniorrace.papaninteraktif.com/", "gebuk-guling-matematika": "https://game-17agustus.papaninteraktif.com/", "tarik-tambang": "https://tariktambang.papaninteraktif.com/", "porogapit-arena": "https://game-porogapit.papaninteraktif.com/", "math-domino-arena": "https://math-games.papaninteraktif.com/", "jejak-angka": "https://gamejejakangka.papaninteraktif.com/", "helirescue": "https://helirescue.papaninteraktif.com/", "color-link-junior": "https://colorlinkjunior.papaninteraktif.com/", "water-hero-junior": "https://waterhero.papaninteraktif.com/", "chicken-race-junior": "https://chickenrace.papaninteraktif.com/", "bawal-junior": "https://bawaljunior.papaninteraktif.com/", "traditional": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec", "ai-basketball": "https://gamebasket.papaninteraktif.com/"});
 const mandaiGameDetailRoutes = new Set(["/en/game/Aksi%20Ambulans", "/en/game/Gass%20Damkar", "/en/game/Jalur%20Huruf", "/en/game/Petualangan%20Satu%20Garis", "/en/game/adu-tarik-dino", "/en/game/ai-basketball", "/en/game/banua-fruit-blast", "/en/game/basket-angka-junior", "/en/game/bawal-junior", "/en/game/bee-english-arena", "/en/game/belajar-angka", "/en/game/celestial-weaver", "/en/game/chicken-race-junior", "/en/game/cocok-logi", "/en/game/color-link-junior", "/en/game/detektif-cilik", "/en/game/doodle", "/en/game/dunia-hewan", "/en/game/gabung-ceria", "/en/game/gebuk-guling-matematika", "/en/game/geo-squad", "/en/game/helirescue", "/en/game/jagoan-kata", "/en/game/jejak-angka", "/en/game/junior-race-academy", "/en/game/kancil", "/en/game/kata-gol", "/en/game/ketapel-sakti", "/en/game/mancing-kata", "/en/game/martabak-pecahan", "/en/game/math-domino-arena", "/en/game/mesin-koleksi", "/en/game/mewarnai", "/en/game/numeriq-math", "/en/game/nusaboard", "/en/game/pendekar-balon", "/en/game/porogapit-arena", "/en/game/puzzle", "/en/game/rimba-pedia", "/en/game/ruang-io", "/en/game/sciencelink", "/en/game/si-pemanah", "/en/game/si-taktik", "/en/game/space-war", "/en/game/tanzib", "/en/game/tarik-tambang", "/en/game/tatap-hap", "/en/game/traditional", "/en/game/water-hero-junior", "/en/game/wonder-math-arena", "/game/Aksi%20Ambulans", "/game/Gass%20Damkar", "/game/Jalur%20Huruf", "/game/Petualangan%20Satu%20Garis", "/game/adu-tarik-dino", "/game/ai-basketball", "/game/banua-fruit-blast", "/game/basket-angka-junior", "/game/bawal-junior", "/game/bee-english-arena", "/game/belajar-angka", "/game/celestial-weaver", "/game/chicken-race-junior", "/game/cocok-logi", "/game/color-link-junior", "/game/detektif-cilik", "/game/doodle", "/game/dunia-hewan", "/game/gabung-ceria", "/game/gebuk-guling-matematika", "/game/geo-squad", "/game/helirescue", "/game/jagoan-kata", "/game/jejak-angka", "/game/junior-race-academy", "/game/kancil", "/game/kata-gol", "/game/ketapel-sakti", "/game/mancing-kata", "/game/martabak-pecahan", "/game/math-domino-arena", "/game/mesin-koleksi", "/game/mewarnai", "/game/numeriq-math", "/game/nusaboard", "/game/pendekar-balon", "/game/porogapit-arena", "/game/puzzle", "/game/rimba-pedia", "/game/ruang-io", "/game/sciencelink", "/game/si-pemanah", "/game/si-taktik", "/game/space-war", "/game/tanzib", "/game/tarik-tambang", "/game/tatap-hap", "/game/traditional", "/game/water-hero-junior", "/game/wonder-math-arena"]);
 function mandaiGameDetailRoute(item) {
+  const creatorRoute=creatorRouteFor(item.entityId,state.locale);
+  if (creatorRoute && creatorRoute===item.localized?.[state.locale]?.routePath) return creatorRoute;
   const prefix = state.locale === 'en' ? '/en/game/' : '/game/';
   const route = prefix + encodeURIComponent(item.entityId);
   const localized = item.localized?.[state.locale]?.routePath;
@@ -1754,8 +1757,8 @@ function getCategoryAvifMeta(catId) {
 
 const MANDAI_CINEMA_PREVIEW = Object.freeze({
   url: 'https://cinema.papaninteraktif.com/',
-  videoCount: 44,
-  interactiveCount: 38,
+  videoCount: 45,
+  interactiveCount: 39,
   learningCount: 6,
   status: 'development_preview'
 });
@@ -2857,7 +2860,15 @@ function buildProductCard(item) {
 
 
 
-  if (
+  const creator = creatorEntryFor(item.entityId);
+  if (creator?.thumbnailStatus === 'brand-placeholder' &&
+      creator.thumbnail === '/assets/mandai-learning/thumb-dashboard/mandai-learning-mascot.avif') {
+    const img = document.createElement('img');
+    img.className='mandai-product-mascot'; img.alt='';
+    img.width=640; img.height=585; img.loading='lazy'; img.decoding='async';
+    img.addEventListener('error',fallback,{once:true});
+    img.src=creator.thumbnail; frame.appendChild(img); frame.dataset.assetStatus='brand-placeholder';
+  } else if (
 
     asset &&
 
@@ -2982,19 +2993,8 @@ async function loadCatalog() {
 
     state.assetAvailability = assetAvailability;
 
-    state.projection = buildCatalogProjection({
-
-      sharedCore,
-
-      localeId,
-
-      localeEn,
-
-      destinationMetaById,
-
-      approvalRegister,
-
-    });
+    const catalog = mergeCreatorCatalog({sharedCore,localeId,localeEn,manifest,destinationMetaById,approvalRegister});
+    state.projection = buildCatalogProjection(catalog);
 
     state.itemById = new Map();
 
@@ -3004,7 +3004,7 @@ async function loadCatalog() {
 
 
 
-    state.searchEngine = createSearchEngine({ sharedCore, localeId, localeEn, manifest });
+    state.searchEngine = createSearchEngine(catalog);
 
     state.loading = false;
 
@@ -3469,7 +3469,7 @@ async function mandaiRefreshLatest(en) {
         const data = await mandaiLoadPublicationRegistry();
         const lang = en ? 'en' : 'id';
 
-        const rows = data.items
+        const rows = [...data.items.filter(p=>!creatorEntryFor(p.id)), ...creatorLatestItems()]
             .filter(p =>
                 p.status === 'published' &&
                 ['game','learning'].includes(p.kind) &&
@@ -3488,9 +3488,7 @@ async function mandaiRefreshLatest(en) {
                 templates[index] || templates[0]
             ).cloneNode(true);
 
-            a.href =
-                (en ? '/en' : '') +
-                '/' + product.kind + '/' + product.id;
+            a.href = creatorRouteFor(product.id,lang) || ((en ? '/en' : '') + '/' + product.kind + '/' + product.id);
 
             const title = a.querySelector('strong');
             const type = a.querySelector('small');
@@ -3515,7 +3513,7 @@ async function mandaiRefreshLatest(en) {
                     : '/assets/mandai-global/products/';
 
                 img.src = mandaiDiscoveryThumb(
-                    folder + product.id + '.avif'
+                    product.thumbnail || (folder + product.id + '.avif')
                 );
 
                 img.addEventListener('error', () => {
@@ -3554,6 +3552,6 @@ function renderR10Popularity(){
  document.getElementById('popularSubtitle').textContent=en?'Ranked by active users on product pages':'Peringkat berdasarkan pengguna aktif halaman media';
  host.replaceChildren(...rows.map((x,i)=>{const li=make('li'),a=make('a'),rank=make('span','r10-pop-rank',i+1),body=make('span','r10-pop-body'),title=make('span','r10-pop-name',x.titles[lang]),bar=make('progress','r10-pop-bar');bar.max=rows[0].activeUsers;bar.value=x.activeUsers;bar.setAttribute('aria-hidden','true');body.append(title,bar);const count=make('span','r10-pop-count',new Intl.NumberFormat(en?'en-US':'id-ID').format(x.activeUsers));count.append(make('small','r10-pop-unit',en?'Active users':'Pengguna aktif'));a.href=x.routes[lang];a.append(rank);if(x.image){const img=make('img','r10-pop-thumb');img.loading='lazy';img.decoding='async';img.src=mandaiDiscoveryThumb(x.image);img.alt='';img.width=64;img.height=36;img.loading='lazy';a.append(img);}a.append(body,count);li.append(a);return li;}));
  document.getElementById('r10PopularityPeriod').textContent=(en?'Google Analytics · ':'Google Analytics · ')+{"id":"1–19 Desember 2026","en":"1–19 December 2026"}[lang];
- const explore=document.getElementById('r10DiscoveryExplore');if(explore){document.getElementById('latestHeading').textContent=en?'Latest on MANDAI':'Terbaru di MANDAI';document.getElementById('latestSubtitle').textContent=en?'Recently published learning resources':'Media pembelajaran yang baru diterbitkan';explore.replaceChildren(...[{"id":"my-happy-family","title":{"id":"My Happy Family","en":"My Happy Family"},"kind":"learning","sequence":5,"publishedAt":null,"status":"published","route":"/learning/my-happy-family","img":"/assets/mandai-learning/thumb-dashboard/my-happy-family.avif"},{"id":"my-amazing-self","title":{"id":"My Amazing Self","en":"My Amazing Self"},"kind":"learning","sequence":4,"publishedAt":null,"status":"published","route":"/learning/my-amazing-self","img":"/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif"},{"id":"dream-job-city","title":{"id":"Dream Job City","en":"Dream Job City"},"kind":"learning","sequence":3,"publishedAt":null,"status":"published","route":"/learning/dream-job-city","img":"/assets/mandai-learning/thumb-dashboard/dream-job-city.avif"},{"id":"bawal-junior","title":{"id":"Bawal Junior","en":"Bawal Junior"},"kind":"game","sequence":2,"publishedAt":null,"status":"published","route":"/game/bawal-junior","img":"/assets/mandai-global/products/bawal-junior.avif"},{"id":"water-hero-junior","title":{"id":"Water Hero Junior","en":"Water Hero Junior"},"kind":"game","sequence":1,"publishedAt":null,"status":"published","route":"/game/water-hero-junior","img":"/assets/mandai-global/products/water-hero-junior.avif"}].map(x=>{const a=make('a','r10-explore-item');a.href=(en?'/en':'')+x.route;if(x.img){const img=make('img');img.loading='lazy';img.decoding='async';img.src=mandaiDiscoveryThumb(x.img);img.alt='';img.width=96;img.height=54;img.loading='lazy';a.append(img);}const body=make('span');body.append(make('strong','',x.title[lang]),make('small','',x.kind==='learning'?(en?'Interactive learning media':'Multimedia interaktif'):(en?'Educational game':'Game edukasi')));a.append(body);return a;}));}
+ const explore=document.getElementById('r10DiscoveryExplore');if(explore){document.getElementById('latestHeading').textContent=en?'Latest on MANDAI':'Terbaru di MANDAI';document.getElementById('latestSubtitle').textContent=en?'Recently published learning resources':'Media pembelajaran yang baru diterbitkan';explore.replaceChildren(...[...creatorLatestItems().map(p=>({...p,img:p.thumbnail})), ...[{"id":"my-happy-family","title":{"id":"My Happy Family","en":"My Happy Family"},"kind":"learning","sequence":5,"publishedAt":null,"status":"published","route":"/learning/my-happy-family","img":"/assets/mandai-learning/thumb-dashboard/my-happy-family.avif"},{"id":"my-amazing-self","title":{"id":"My Amazing Self","en":"My Amazing Self"},"kind":"learning","sequence":4,"publishedAt":null,"status":"published","route":"/learning/my-amazing-self","img":"/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif"},{"id":"dream-job-city","title":{"id":"Dream Job City","en":"Dream Job City"},"kind":"learning","sequence":3,"publishedAt":null,"status":"published","route":"/learning/dream-job-city","img":"/assets/mandai-learning/thumb-dashboard/dream-job-city.avif"},{"id":"bawal-junior","title":{"id":"Bawal Junior","en":"Bawal Junior"},"kind":"game","sequence":2,"publishedAt":null,"status":"published","route":"/game/bawal-junior","img":"/assets/mandai-global/products/bawal-junior.avif"},{"id":"water-hero-junior","title":{"id":"Water Hero Junior","en":"Water Hero Junior"},"kind":"game","sequence":1,"publishedAt":null,"status":"published","route":"/game/water-hero-junior","img":"/assets/mandai-global/products/water-hero-junior.avif"}]].sort((a,b)=>b.sequence-a.sequence).slice(0,5).map(x=>{const a=make('a','r10-explore-item');a.href=creatorRouteFor(x.id,lang)||((en?'/en':'')+x.route);if(x.img){const img=make('img');img.loading='lazy';img.decoding='async';img.src=mandaiDiscoveryThumb(x.img);img.alt='';img.width=96;img.height=54;img.loading='lazy';a.append(img);}const body=make('span');body.append(make('strong','',x.title[lang]),make('small','',x.kind==='learning'?(en?'Interactive learning media':'Multimedia interaktif'):(en?'Educational game':'Game edukasi')));a.append(body);return a;}));}
 
 }

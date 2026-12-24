@@ -1,0 +1,13 @@
+/* Creator details only: clear primary action and separated ad sidebar. */
+.creator-detail-layout > [data-mandai-creator-detail]{min-width:0;width:100%;box-sizing:border-box;}
+.creator-detail-layout .creator-detail-action{margin:0 0 30px;}
+.creator-detail-layout .creator-detail-cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;max-width:100%;box-sizing:border-box;padding:14px 30px;border-radius:12px;background:#142741;color:#fff;font-weight:800;font-size:1.12rem;line-height:1.4;text-decoration:none;box-shadow:0 3px 0 #0a1a2d;}
+.creator-detail-layout .creator-detail-cta:hover{background:#0c5270;color:#fff;}
+.creator-detail-layout .creator-detail-cta:focus-visible{outline:3px solid #efa821;outline-offset:4px;}
+.creator-detail-layout > .creator-detail-ad{box-sizing:border-box;width:100%;min-width:0;max-width:300px;margin:280px auto 30px;padding:0;align-self:start;}
+.creator-detail-layout .creator-detail-ad-label{text-align:center;color:#506176;font-size:.75rem;margin:0 0 12px;}
+.creator-detail-layout .creator-detail-ad .mandai-production-slot{min-height:250px;}
+.creator-detail-layout .creator-detail-ad-placeholder{display:grid;place-content:center;min-height:250px;text-align:center;padding:12px;border:1px dashed #a8bac6;border-radius:10px;background:#f4f7f9;color:#506176;font-size:.85rem;}
+@media(min-width:1100px){.creator-detail-layout:has(> .creator-detail-ad){display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start;}}
+@media(max-width:1099px){.creator-detail-layout > .creator-detail-ad{display:none!important;}}
+@media(max-width:480px){.creator-detail-layout .creator-detail-cta{width:100%;}}
