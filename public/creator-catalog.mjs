@@ -59,6 +59,41 @@ const rows = [
         "learning together"
       ]
     }
+  },
+  {
+    "id": "game-ifp-untuk-kelas-besar",
+    "kind": "article",
+    "status": "published",
+    "contentId": "b3882430-8258-44f0-9d7e-35f0c2182088",
+    "revisionId": "de7a3798-d391-4d1e-84c7-73c8a1982fdc",
+    "routes": {
+      "id": "/jurnal-guru/game-ifp-untuk-kelas-besar",
+      "en": "/en/journal/ifp-educational-games-for-large-classes"
+    },
+    "title": {
+      "id": "Game IFP untuk Kelas Besar: Strategi Belajar Aktif dan Kolaboratif",
+      "en": "IFP Educational Games for Large Classes: Active and Collaborative Learning"
+    },
+    "description": {
+      "id": "Panduan praktis bagi guru memanfaatkan game edukasi berbasis IFP atau game IFP untuk meningkatkan partisipasi, kolaborasi, dan keterlibatan siswa di kelas besar.",
+      "en": "A practical guide for teachers using IFP educational games to improve student participation, collaboration, and engagement in large classrooms."
+    },
+    "goals": {
+      "id": [
+        "Guru mampu menerapkan game IFP untuk mendukung pembelajaran aktif, kolaboratif, dan asesmen formatif di kelas besar."
+      ],
+      "en": []
+    },
+    "keywords": {
+      "id": [],
+      "en": []
+    },
+    "stageIds": [],
+    "thumbnail": "/assets/creator/6c230c5742e6ee40ab941ee30fca2f6441d3b39e16918c568566722c5e1e863e.avif",
+    "thumbnailStatus": "author-provided",
+    "releaseDigest": "602a9760afb5b79cbb994518b2dda35cb368ba7f072484b95bfe86af243a134e",
+    "publishedAt": "2026-12-24T15:05:50.390Z",
+    "sequence": 7
   }
 ];
 const categories = Object.freeze({interactive_media:'interactive_learning_media',game:'educational_games',teacher_tool:'teaching_tools',article:'teacher_journal'});
