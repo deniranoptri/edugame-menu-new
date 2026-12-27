@@ -141,7 +141,7 @@ const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const text = v => typeof v === 'string' && v.trim().length>0;
 const safeRoute = (r,p) => typeof r==='string' && r.startsWith(p) && slug.test(r.slice(p.length));
 export function eligibleCreatorEntry(r) {
-  if (!r || !Object.hasOwn(categories,r.kind) || r.status!=='published' ||
+  if (!r || !Object.prototype.hasOwnProperty.call(categories,r.kind) || r.status!=='published' ||
       !slug.test(r.id||'') || !uuid.test(r.contentId||'') || !uuid.test(r.revisionId||'') ||
       !/^[a-f0-9]{64}$/.test(r.releaseDigest||'') || !Number.isFinite(Date.parse(r.publishedAt)) ||
       !Number.isInteger(r.sequence) || r.sequence<1 || !Array.isArray(r.stageIds)) return false;
