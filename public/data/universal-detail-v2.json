@@ -255,25 +255,37 @@
       "url": "https://dreamjobcity.papaninteraktif.com/",
       "ownerApproved": true,
       "sameOriginVerified": true,
-      "scope": "local-preview",
+      "scope": "owner-static-release",
       "runtimeReady": true,
-      "source": "verified-learning-preview"
+      "source": "verified-learning-preview",
+      "entityId": "dream-job-city",
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     },
     "my-amazing-self": {
       "url": "https://myamazingself.papaninteraktif.com/",
       "ownerApproved": true,
       "sameOriginVerified": true,
-      "scope": "local-preview",
+      "scope": "owner-static-release",
       "runtimeReady": true,
-      "source": "verified-learning-preview"
+      "source": "verified-learning-preview",
+      "entityId": "my-amazing-self",
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     },
     "my-happy-family": {
-      "url": "https://myhappyfamily.papaninteraktif.com/",
+      "url": "https://myhappyfamily.papaninteraktif.com/play",
       "ownerApproved": true,
       "sameOriginVerified": true,
-      "scope": "local-preview",
+      "scope": "owner-static-release",
       "runtimeReady": true,
-      "source": "verified-learning-preview"
+      "source": "verified-learning-preview",
+      "entityId": "my-happy-family",
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     },
     "04d9597f-dfad-4aca-8746-3951ed0a5cd4": {
       "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",

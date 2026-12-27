@@ -165,8 +165,8 @@ function mandaiAcademicRows(record,lang) {
 
   return [
     [
-      id ? 'Relevansi elemen CP'
-         : 'Learning outcome relevance',
+      id ? 'Relevansi pembelajaran (pemetaan pedagogis)'
+         : 'Learning relevance (pedagogical mapping)',
       loc.elements.map(
         e=>e.label+' - '+e.rationale
       )
@@ -175,13 +175,6 @@ function mandaiAcademicRows(record,lang) {
       id ? 'Pendekatan pembelajaran'
          : 'Learning approach',
       [loc.approach]
-    ],
-    [
-      id ? 'Status pemetaan'
-         : 'Mapping status',
-      [id
-        ? 'Pemetaan pedagogis editorial; belum diverifikasi terhadap CP resmi.'
-        : 'Editorial pedagogical mapping; not yet verified against official learning outcomes.']
     ]
   ];
 }
@@ -1975,6 +1968,18 @@ function mandaiAcademicForEntity(entityId){
 }
 
 function mandaiResolveRuntime(item,hostname){
+  const ownerAliases={"my-wonderful-school":"04d9597f-dfad-4aca-8746-3951ed0a5cd4","hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif":"21d93873-8f57-45f7-a8e0-0940cd08b6e6"};
+  if(Object.hasOwn(ownerAliases,item?.entityId)){
+    const row=creatorEntryFor(item.entityId);
+    if(row?.status==="published" &&
+       row.contentId===ownerAliases[item.entityId]){
+      return mandaiResolveRuntime(
+        {...item,entityId:row.contentId},hostname
+      );
+    }
+    return null;
+  }
+
 
   const record = mandaiUniversalOwn(
     mandaiUniversalDetailData?.runtime,
@@ -1988,7 +1993,7 @@ function mandaiResolveRuntime(item,hostname){
 
   // MP20_OWNER_STATIC_RELEASE_START (4 explicitly owner-approved existing products only)
   if(record.scope==="owner-static-release"){
-    const approved={"04d9597f-dfad-4aca-8746-3951ed0a5cd4":{"url":"https://mywonderfulschool.papaninteraktif.com/","source":"creator-studio-revision"},"21d93873-8f57-45f7-a8e0-0940cd08b6e6":{"url":"https://hijaiyah.papaninteraktif.com/","source":"creator-studio-revision"},"mandai-lab-listrik-12":{"url":"https://listrik.papaninteraktif.com/","source":"owner-supplied-product"},"mandai-lab-pecahan-11":{"url":"https://pecahan.papaninteraktif.com/","source":"owner-supplied-product"}};
+    const approved={"04d9597f-dfad-4aca-8746-3951ed0a5cd4":{"url":"https://mywonderfulschool.papaninteraktif.com/","source":"creator-studio-revision"},"21d93873-8f57-45f7-a8e0-0940cd08b6e6":{"url":"https://hijaiyah.papaninteraktif.com/","source":"creator-studio-revision"},"mandai-lab-listrik-12":{"url":"https://listrik.papaninteraktif.com/","source":"owner-supplied-product"},"mandai-lab-pecahan-11":{"url":"https://pecahan.papaninteraktif.com/","source":"owner-supplied-product"},"dream-job-city":{"url":"https://dreamjobcity.papaninteraktif.com/","source":"verified-learning-preview"},"my-amazing-self":{"url":"https://myamazingself.papaninteraktif.com/","source":"verified-learning-preview"},"my-happy-family":{"url":"https://myhappyfamily.papaninteraktif.com/play","source":"verified-learning-preview"}};
     const host=hostname || location.hostname;
     const id=item?.entityId;
     if(!["papaninteraktif.com","localhost","127.0.0.1"].includes(host) ||
