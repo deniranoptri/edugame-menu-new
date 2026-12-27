@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview",
+  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
   "invertedIndex": {
     "1": [
       4,
@@ -80,7 +80,8 @@
     "10": [
       25,
       42,
-      101
+      101,
+      107
     ],
     "11": [
       7,
@@ -109,7 +110,8 @@
       35
     ],
     "28": [
-      104
+      104,
+      107
     ],
     "30": [
       8
@@ -259,7 +261,8 @@
       93,
       94,
       99,
-      106
+      106,
+      107
     ],
     "abilities.": [
       24
@@ -352,7 +355,8 @@
       66,
       100,
       101,
-      103
+      103,
+      107
     ],
     "activities.": [
       37,
@@ -604,7 +608,8 @@
       103,
       104,
       105,
-      106
+      106,
+      107
     ],
     "angka": [
       4,
@@ -754,7 +759,8 @@
       8,
       9,
       20,
-      44
+      44,
+      107
     ],
     "audio.": [
       8
@@ -819,7 +825,8 @@
       17
     ],
     "banua": [
-      3
+      3,
+      107
     ],
     "based": [
       1,
@@ -884,7 +891,8 @@
     ],
     "bilingual": [
       13,
-      40
+      40,
+      107
     ],
     "biodiversity": [
       38
@@ -1102,7 +1110,8 @@
       31,
       35,
       103,
-      104
+      104,
+      107
     ],
     "chromebooks": [
       49
@@ -1127,7 +1136,8 @@
     ],
     "classification": [
       14,
-      18
+      18,
+      107
     ],
     "classifications": [
       38
@@ -1168,7 +1178,8 @@
       87,
       88,
       89,
-      103
+      103,
+      107
     ],
     "classroom.": [
       66,
@@ -1446,7 +1457,8 @@
     ],
     "creativity": [
       13,
-      31
+      31,
+      107
     ],
     "creek": [
       5
@@ -1480,7 +1492,8 @@
     ],
     "cultural": [
       47,
-      49
+      49,
+      107
     ],
     "curiosity": [
       7,
@@ -1586,7 +1599,8 @@
       41,
       43,
       48,
-      103
+      103,
+      107
     ],
     "development": [
       51,
@@ -1671,7 +1685,8 @@
     ],
     "discover": [
       57,
-      60
+      60,
+      107
     ],
     "discovery.": [
       49
@@ -1772,7 +1787,8 @@
       43,
       44,
       45,
-      48
+      48,
+      107
     ],
     "dunia": [
       14
@@ -2128,7 +2144,8 @@
     ],
     "exploration": [
       39,
-      91
+      91,
+      107
     ],
     "exploration.": [
       39
@@ -2137,7 +2154,8 @@
       38,
       84,
       103,
-      104
+      104,
+      107
     ],
     "exponent": [
       43
@@ -2362,7 +2380,8 @@
       102,
       103,
       104,
-      105
+      105,
+      107
     ],
     "forest": [
       19
@@ -2397,7 +2416,8 @@
       25,
       44,
       45,
-      81
+      81,
+      107
     ],
     "foundational": [
       5,
@@ -2425,7 +2445,8 @@
     "free": [
       33,
       63,
-      102
+      102,
+      107
     ],
     "from": [
       8,
@@ -2488,7 +2509,8 @@
       44,
       46,
       48,
-      49
+      49,
+      107
     ],
     "gameplay": [
       43
@@ -2501,7 +2523,8 @@
       47,
       63,
       66,
-      101
+      101,
+      107
     ],
     "gamification": [
       66
@@ -2714,7 +2737,8 @@
       44
     ],
     "heritage": [
-      47
+      47,
+      107
     ],
     "hero": [
       48
@@ -2782,7 +2806,8 @@
     "identify": [
       5,
       32,
-      104
+      104,
+      107
     ],
     "ifp": [
       4,
@@ -2942,7 +2967,8 @@
       45,
       47,
       49,
-      104
+      104,
+      107
     ],
     "indonesias": [
       17,
@@ -3063,7 +3089,8 @@
       103,
       104,
       105,
-      106
+      106,
+      107
     ],
     "interactively.": [
       27,
@@ -3189,7 +3216,8 @@
       49,
       98,
       103,
-      104
+      104,
+      107
     ],
     "islamic": [
       8,
@@ -3306,7 +3334,8 @@
       48
     ],
     "kalimantan": [
-      3
+      3,
+      107
     ],
     "kancil": [
       24
@@ -3357,7 +3386,8 @@
       46,
       48,
       91,
-      103
+      103,
+      107
     ],
     "kites": [
       18
@@ -3470,7 +3500,8 @@
       101,
       102,
       103,
-      104
+      104,
+      107
     ],
     "learningresource": [
       38
@@ -3578,7 +3609,8 @@
       3,
       5,
       37,
-      63
+      63,
+      107
     ],
     "logi": [
       10
@@ -3679,7 +3711,8 @@
       103,
       104,
       105,
-      106
+      106,
+      107
     ],
     "mangosteen.": [
       3
@@ -3724,7 +3757,8 @@
       18,
       37,
       44,
-      48
+      48,
+      107
     ],
     "matching.": [
       14,
@@ -3945,7 +3979,8 @@
       44,
       45,
       48,
-      63
+      63,
+      107
     ],
     "modes.": [
       0,
@@ -4023,7 +4058,8 @@
       21
     ],
     "narration": [
-      5
+      5,
+      107
     ],
     "nas": [
       8
@@ -4108,12 +4144,14 @@
     ],
     "objects": [
       13,
-      16
+      16,
+      107
     ],
     "observation": [
       7,
       12,
-      46
+      46,
+      107
     ],
     "ocean": [
       5
@@ -4675,7 +4713,8 @@
       46,
       48,
       91,
-      103
+      103,
+      107
     ],
     "presentations": [
       33
@@ -4900,7 +4939,8 @@
       45,
       97,
       101,
-      106
+      106,
+      107
     ],
     "quizzes.": [
       30,
@@ -4987,7 +5027,8 @@
       31,
       32,
       44,
-      103
+      103,
+      107
     ],
     "rectangles": [
       18
@@ -5046,7 +5087,8 @@
       92,
       101,
       103,
-      104
+      104,
+      107
     ],
     "resources": [
       33,
@@ -5432,7 +5474,8 @@
     "skills": [
       2,
       23,
-      24
+      24,
+      107
     ],
     "skills.": [
       12,
@@ -5538,7 +5581,8 @@
       43,
       44,
       45,
-      48
+      48,
+      107
     ],
     "solutions.": [
       35
@@ -5653,7 +5697,8 @@
       43,
       44,
       45,
-      48
+      48,
+      107
     ],
     "square": [
       43
@@ -6024,7 +6069,8 @@
       0,
       9,
       45,
-      47
+      47,
+      107
     ],
     "teamwork.": [
       47
@@ -6120,7 +6166,8 @@
       99,
       103,
       104,
-      105
+      105,
+      107
     ],
     "their": [
       14,
@@ -6165,7 +6212,8 @@
       47,
       91,
       104,
-      105
+      105,
+      107
     ],
     "tickets": [
       33
@@ -6328,7 +6376,8 @@
     ],
     "traditional": [
       47,
-      51
+      51,
+      107
     ],
     "traditions": [
       47
@@ -6381,7 +6430,8 @@
       27,
       36,
       41,
-      48
+      48,
+      107
     ],
     "tts": [
       20
@@ -6578,7 +6628,8 @@
       48,
       89,
       100,
-      104
+      104,
+      107
     ],
     "visualization.": [
       39
@@ -6754,7 +6805,8 @@
     ],
     "worlds": [
       5,
-      48
+      48,
+      107
     ],
     "writing": [
       21
@@ -6977,7 +7029,8 @@
     ],
     "s": [
       94,
-      98
+      98,
+      107
     ],
     "videos": [
       94,
@@ -7300,6 +7353,66 @@
     ],
     "cafe": [
       106
+    ],
+    "nusantara": [
+      107
+    ],
+    "culture": [
+      107
+    ],
+    "explorer": [
+      107
+    ],
+    "indonesia": [
+      107
+    ],
+    "national": [
+      107
+    ],
+    "identity": [
+      107
+    ],
+    "diversity": [
+      107
+    ],
+    "south": [
+      107
+    ],
+    "seven": [
+      107
+    ],
+    "includes": [
+      107
+    ],
+    "passport": [
+      107
+    ],
+    "symbols": [
+      107
+    ],
+    "houses": [
+      107
+    ],
+    "clothing": [
+      107
+    ],
+    "foods": [
+      107
+    ],
+    "musical": [
+      107
+    ],
+    "instruments": [
+      107
+    ],
+    "dances": [
+      107
+    ],
+    "patriotism": [
+      107
+    ],
+    "tolerance": [
+      107
     ]
   },
   "locale": "en",
@@ -9201,6 +9314,21 @@
       "routePath": "/en/virtual-labs/fractions-decimals-percentages",
       "observedUrl": "https://papaninteraktif.com/en/virtual-labs/fractions-decimals-percentages",
       "isAlternateLocaleFallback": false
+    },
+    "76d890fd-7bc9-46ac-86d0-fa3d2665afb2": {
+      "locale": "en",
+      "title": "Nusantara & Banua Culture Explorer!",
+      "description": "Nusantara & Banua Culture Explorer! (MANDAI LEARNING #10) is a free bilingual interactive learning resource for preschool and kindergarten children. Children discover Indonesia's national identity, cultural diversity, and South Kalimantan's local heritage through seven learning worlds and 28 cultural objects. The resource includes visual exploration, audio narration, matching activities, interactive quizzes, a Culture Passport, and SOLO, DUEL, TRIO, and SQUAD classroom game modes.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Recognize Indonesia's national symbols and identity.\nExplore Indonesian cultural diversity and Banua local heritage.\nIdentify traditional houses, clothing, foods, musical instruments, dances, and games.\nDevelop observation, classification, and matching skills.\nFoster patriotism, tolerance, creativity, and teamwork."
+      ],
+      "routePath": "/en/learning/nusantara-banua-culture-explorer",
+      "observedUrl": "https://papaninteraktif.com/en/learning/nusantara-banua-culture-explorer",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9559,7 +9687,10 @@
       "enjoy",
       "vowel",
       "marks",
-      "pizza"
+      "pizza",
+      "south",
+      "seven",
+      "foods"
     ],
     "6": [
       "20satu",
@@ -9735,7 +9866,9 @@
       "worlds",
       "series",
       "change",
-      "energy"
+      "energy",
+      "houses",
+      "dances"
     ],
     "7": [
       "20garis",
@@ -9913,7 +10046,10 @@
       "compare",
       "voltage",
       "operate",
-      "battery"
+      "battery",
+      "culture",
+      "symbols",
+      "musical"
     ],
     "8": [
       "abstract",
@@ -10094,7 +10230,13 @@
       "ranoptri",
       "parallel",
       "circuits",
-      "switches"
+      "switches",
+      "explorer",
+      "national",
+      "identity",
+      "includes",
+      "passport",
+      "clothing"
     ],
     "9": [
       "accuracy.",
@@ -10221,7 +10363,11 @@
       "developed",
       "computers",
       "different",
-      "materials"
+      "materials",
+      "nusantara",
+      "indonesia",
+      "diversity",
+      "tolerance"
     ],
     "10": [
       "abilities.",
@@ -10325,7 +10471,8 @@
       "compatible",
       "conditions",
       "indicators",
-      "electrical"
+      "electrical",
+      "patriotism"
     ],
     "11": [
       "activities.",
@@ -10405,7 +10552,8 @@
       "electricity",
       "experiments",
       "investigate",
-      "comparisons"
+      "comparisons",
+      "instruments"
     ],
     "12": [
       "appreciation",

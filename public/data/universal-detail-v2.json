@@ -326,6 +326,16 @@
       "previewAuthorized": false,
       "deploymentAuthorized": false,
       "ownerStaticReleaseApproved": true
+    },
+    "76d890fd-7bc9-46ac-86d0-fa3d2665afb2": {
+      "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+      "url": "https://banua.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1159,6 +1169,75 @@
           },
           "canonical": "https://papaninteraktif.com/en/virtual-labs/fractions-decimals-percentages"
         }
+      }
+    },
+    "76d890fd-7bc9-46ac-86d0-fa3d2665afb2": {
+      "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/nusantara-budaya-banua-explorer.avif",
+      "phase": "FONDASI",
+      "pedagogicalProfile": "foundation",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD/TK",
+        "classroom": "",
+        "subject": "",
+        "profile": "foundation"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Nusantara & Budaya Banua Explorer! (MANDAI LEARNING #10) merupakan multimedia pembelajaran interaktif bilingual untuk anak PAUD dan TK bertema Negaraku Indonesia dan Budaya Banua Kalimantan Selatan. Anak menjelajahi tujuh dunia dengan 28 objek pembelajaran melalui aktivitas visual, narasi suara, permainan memasangkan objek, kuis interaktif, dan Paspor Budaya. Media mendukung pembelajaran menggunakan Papan Interaktif Digital dengan mode SOLO, DUEL, TRIO, dan SQUAD.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "Mengenal simbol negara dan identitas bangsa Indonesia.\nMengenal keberagaman budaya Nusantara dan kearifan lokal Banua.\nMengenal rumah adat, pakaian, kuliner, alat musik, tarian, dan permainan tradisional.\nMengembangkan kemampuan mengamati, mengelompokkan, dan memasangkan objek.\nMenumbuhkan rasa cinta tanah air, toleransi, kreativitas, dan kerja sama."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka media melalui browser pada Papan Interaktif Digital, laptop, tablet, atau smartphone.",
+            "Putar video pemantik untuk mengenalkan budaya Indonesia dan Banua.",
+            "Pilih salah satu dari tujuh dunia pembelajaran.",
+            "Ajak anak mengenal gambar, mendengarkan narasi, dan memasangkan objek.",
+            "Pilih mode SOLO, DUEL, TRIO, atau SQUAD sesuai kebutuhan kelas.",
+            "Akhiri dengan refleksi dan pengumpulan stempel Paspor Budaya."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Nusantara & Banua Culture Explorer! (MANDAI LEARNING #10) is a free bilingual interactive learning resource for preschool and kindergarten children. Children discover Indonesia's national identity, cultural diversity, and South Kalimantan's local heritage through seven learning worlds and 28 cultural objects. The resource includes visual exploration, audio narration, matching activities, interactive quizzes, a Culture Passport, and SOLO, DUEL, TRIO, and SQUAD classroom game modes.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "Recognize Indonesia's national symbols and identity.\nExplore Indonesian cultural diversity and Banua local heritage.\nIdentify traditional houses, clothing, foods, musical instruments, dances, and games.\nDevelop observation, classification, and matching skills.\nFoster patriotism, tolerance, creativity, and teamwork."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open the resource using an interactive flat panel, computer, tablet, or smartphone.",
+            "Watch the introductory video.",
+            "Choose one of the seven cultural learning worlds.",
+            "Explore illustrations, listen to narration, and complete matching activities.",
+            "Play interactive quizzes in SOLO, DUEL, TRIO, or SQUAD mode.",
+            "Reflect on the learning experience and collect Culture Passport stamps."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+        "connections": [],
+        "officialCertification": false
       }
     }
   }

@@ -6601,8 +6601,47 @@
       "provenanceSources": [],
       "overlayCorrectionsApplied": [],
       "runtimeLanguageEvidence": "UNVERIFIED"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "primaryType": "interactive_learning_media",
+      "secondaryCategories": [],
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": false,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
     }
   ],
-  "indexVersion": "2.0.0-local-preview",
+  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
   "schemaVersion": "1.0.0-r2"
 }

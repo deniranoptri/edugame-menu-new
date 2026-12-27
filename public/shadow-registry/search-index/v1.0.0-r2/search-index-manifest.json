@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0-r2",
-  "indexVersion": "2.0.0-local-preview",
+  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
   "productionCutoverAuthorized": false,
   "upstreamHashLocks": {
     "baseShadowRegistrySha256": "39764e6095aafd7cf752d373e9caee26432bc6602d09d7871e73b0f981dc516f",
@@ -10,21 +10,20 @@
     "publicationOverlaySha256": "e7d1d1c984dda6b7fb5d6c5ba0aa714dc35d876c9e589769db00aa6af696a898"
   },
   "corpusCounts": {
-    "totalIndexedEntities": 107,
-    "productsIndexed": 54,
+    "totalIndexedEntities": 108,
+    "productsIndexed": 55,
     "articlesIndexed": 53,
     "discoveryHubsIndexed": 0,
     "curatedDiscoveryHubRoutesReconciled": 12,
     "excludedUtilityAnd404Routes": 9,
-    "totalLocalizedProductArticleRoutes": 193,
+    "totalLocalizedProductArticleRoutes": 195,
     "totalManifestsReconciled": 111,
     "categoryCounts": {
       "educational_games": 45,
-      "interactive_learning_media": 5,
-      "virtual_laboratories": 2,
-      "interactive_cinema": 0,
+      "interactive_learning_media": 6,
       "teaching_tools": 2,
-      "teacher_journal": 53
+      "teacher_journal": 53,
+      "virtual_laboratories": 2
     }
   },
   "files": {
@@ -32,12 +31,11 @@
     "localeIdFile": "locale-id.json",
     "localeEnFile": "locale-en.json",
     "fileSha256": {
-      "shared-core.json": "9dddcc1bf352a28a79f73679253f5c9052cfcd397998460f13bd640ce969d9bb",
-      "locale-id.json": "0cb6d3ec0c7687ea526c79e7a8bbafca524427aef7cf2932ef5af983aa4c6ecc",
-      "locale-en.json": "2476c1ab1d44655719a54bcf54e24090b39d8c0e50fe56aa6802d26f582b52b3"
+      "shared-core.json": "188823e816a707b5353c39c05edaf9c37dc39db26b2b55fcd328327c304f0dc8",
+      "locale-id.json": "a76c2960f42f647ba37c8a9d11c7a19fd0c93a4e8ca22fda54b50112988a2cfa",
+      "locale-en.json": "f7529c946ec9487b596b8bcec7d7fa567677a2b8119c3ff29493811392585ab2"
     }
   },
-  "combinedIndexSha256": "1ec3ae092c17b94c07c85ff89f9f0b915a8a84c01639f632a0e52fb140a2638c",
   "baseR1CombinedIndexSha256": "1c0fdcaa2f07ae52720fd3dae6e70427047a761c11760ddad083e55a07d411f4",
   "overlayPath": "shadow-registry/search-overlay/v1.0.0-r2/educational-evidence-overlay.json",
   "overlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e",
@@ -49,7 +47,9 @@
     "combinedHashMethod": "SHA256 of concatenated lowercase file hashes in shared-core, locale-id, locale-en order; local convention only",
     "originalCombinedIndexSha256": "53ca7e5ebce3ab0dea4b860754624bba7de90139193602c79155a43d3ae891dc",
     "upstreamManifestReconciliation": "PENDING",
-    "publicationStatus": "LOCAL_PREVIEW_ONLY"
+    "publicationStatus": "OWNER_STATIC_RELEASE_CANDIDATE"
   },
-  "deploymentAuthorized": false
+  "deploymentAuthorized": false,
+  "baseCombinedIndexSha256": "1ec3ae092c17b94c07c85ff89f9f0b915a8a84c01639f632a0e52fb140a2638c",
+  "combinedIndexSha256": "76dfc8638239144a64b8f7a90da861ecee3a99aa9267c69cc1047de7d7549eab"
 }

@@ -918,6 +918,15 @@
         "width": 2688,
         "height": 1512
       }
+    },
+    "76d890fd-7bc9-46ac-86d0-fa3d2665afb2": {
+      "standard": {
+        "src": "/assets/creator-publications/nusantara-budaya-banua-explorer.avif",
+        "width": 2688,
+        "height": 1512,
+        "bytes": 273180,
+        "sha256": "40627f294029f119697941e71564139736b9855d923ce32a91ad7df45f4a2930"
+      }
     }
   }
 }

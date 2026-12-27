@@ -777,17 +777,17 @@ export default {
       "source": "legacy-share-permission"
     },
     "/jurnal-guru/game-ifp-untuk-kelas-besar": {
-  "canonical": "https://papaninteraktif.com/jurnal-guru/game-ifp-untuk-kelas-besar",
-  "shareEligible": true,
-  "indexEligible": true,
-  "source": "legacy-share-permission"
-},
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-ifp-untuk-kelas-besar",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
     "/en/journal/ifp-educational-games-for-large-classes": {
-  "canonical": "https://papaninteraktif.com/en/journal/ifp-educational-games-for-large-classes",
-  "shareEligible": true,
-  "indexEligible": true,
-  "source": "legacy-share-permission"
-},
+      "canonical": "https://papaninteraktif.com/en/journal/ifp-educational-games-for-large-classes",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
     "/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas": {
       "canonical": "https://papaninteraktif.com/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas",
       "shareEligible": true,
@@ -1130,6 +1130,26 @@ export default {
       "previewOnly": false,
       "deploymentAuthorized": false,
       "entityId": "mandai-lab-pecahan-11",
+      "ownerStaticReleaseApproved": true
+    },
+    "/learning/nusantara-budaya-banua-explorer": {
+      "canonical": "https://papaninteraktif.com/learning/nusantara-budaya-banua-explorer",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/nusantara-banua-culture-explorer": {
+      "canonical": "https://papaninteraktif.com/en/learning/nusantara-banua-culture-explorer",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
       "ownerStaticReleaseApproved": true
     }
   }

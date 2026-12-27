@@ -198,6 +198,53 @@
       },
       "synthetic": false,
       "runtimeReady": true
+    },
+    {
+      "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Nusantara & Budaya Banua Explorer!",
+          "description": "Nusantara & Budaya Banua Explorer! (MANDAI LEARNING #10) merupakan multimedia pembelajaran interaktif bilingual untuk anak PAUD dan TK bertema Negaraku Indonesia dan Budaya Banua Kalimantan Selatan. Anak menjelajahi tujuh dunia dengan 28 objek pembelajaran melalui aktivitas visual, narasi suara, permainan memasangkan objek, kuis interaktif, dan Paspor Budaya. Media mendukung pembelajaran menggunakan Papan Interaktif Digital dengan mode SOLO, DUEL, TRIO, dan SQUAD.",
+          "routePath": "/learning/nusantara-budaya-banua-explorer",
+          "observedUrl": "https://papaninteraktif.com/learning/nusantara-budaya-banua-explorer",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Nusantara & Banua Culture Explorer!",
+          "description": "Nusantara & Banua Culture Explorer! (MANDAI LEARNING #10) is a free bilingual interactive learning resource for preschool and kindergarten children. Children discover Indonesia's national identity, cultural diversity, and South Kalimantan's local heritage through seven learning worlds and 28 cultural objects. The resource includes visual exploration, audio narration, matching activities, interactive quizzes, a Culture Passport, and SOLO, DUEL, TRIO, and SQUAD classroom game modes.",
+          "routePath": "/en/learning/nusantara-banua-culture-explorer",
+          "observedUrl": "https://papaninteraktif.com/en/learning/nusantara-banua-culture-explorer",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/nusantara-budaya-banua-explorer.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-27T14:31:17.101Z"
+      }
     }
   ],
   "articles": [],

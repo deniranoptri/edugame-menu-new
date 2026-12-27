@@ -170,6 +170,21 @@
       "sequence": 11,
       "publishedAt": null,
       "visibility": "published"
+    },
+    {
+      "id": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "Nusantara & Budaya Banua Explorer!",
+        "en": "Nusantara & Banua Culture Explorer!"
+      },
+      "routes": {
+        "id": "/learning/nusantara-budaya-banua-explorer",
+        "en": "/en/learning/nusantara-banua-culture-explorer"
+      },
+      "thumbnail": "/assets/creator-publications/nusantara-budaya-banua-explorer.avif",
+      "publishedAt": "2026-12-27T14:31:17.101Z",
+      "visibility": "published"
     }
   ]
 }

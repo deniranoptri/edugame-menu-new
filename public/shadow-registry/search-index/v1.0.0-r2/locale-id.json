@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview",
+  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
   "invertedIndex": {
     "1": [
       4,
@@ -91,7 +91,8 @@
       42,
       62,
       74,
-      101
+      101,
+      107
     ],
     "11": [
       8,
@@ -121,7 +122,8 @@
       5
     ],
     "28": [
-      104
+      104,
+      107
     ],
     "30": [
       8,
@@ -353,7 +355,8 @@
     ],
     "air": [
       5,
-      48
+      48,
+      107
     ],
     "air.": [
       27
@@ -412,7 +415,8 @@
       74,
       77,
       78,
-      100
+      100,
+      107
     ],
     "aktivitasipsifp": [
       50
@@ -488,7 +492,8 @@
       48,
       91,
       103,
-      104
+      104,
+      107
     ],
     "anak.": [
       5,
@@ -768,7 +773,8 @@
       27
     ],
     "banua": [
-      3
+      3,
+      107
     ],
     "baru.": [
       7
@@ -1010,7 +1016,8 @@
       38,
       45,
       103,
-      104
+      104,
+      107
     ],
     "bertingkat.": [
       36
@@ -1079,7 +1086,8 @@
       37,
       47,
       49,
-      80
+      80,
+      107
     ],
     "budaya.": [
       50
@@ -1398,7 +1406,8 @@
       103,
       104,
       105,
-      106
+      106,
+      107
     ],
     "dapat": [
       29,
@@ -1499,7 +1508,8 @@
       95,
       97,
       100,
-      106
+      106,
+      107
     ],
     "desa": [
       17
@@ -1651,7 +1661,8 @@
       93,
       101,
       103,
-      104
+      104,
+      107
     ],
     "digitalliteracyifp": [
       61
@@ -1769,7 +1780,8 @@
       43,
       44,
       45,
-      48
+      48,
+      107
     ],
     "duel.": [
       13
@@ -1783,7 +1795,8 @@
     "dunia": [
       5,
       14,
-      48
+      48,
+      107
     ],
     "dwibahasa": [
       13
@@ -1912,7 +1925,8 @@
       85
     ],
     "explorer": [
-      5
+      5,
+      107
     ],
     "extreme": [
       43
@@ -2378,7 +2392,8 @@
       81
     ],
     "identitas": [
-      17
+      17,
+      107
     ],
     "ifp": [
       0,
@@ -2515,7 +2530,8 @@
       49,
       52,
       53,
-      80
+      80,
+      107
     ],
     "indonesia.": [
       20,
@@ -2688,7 +2704,8 @@
       103,
       104,
       105,
-      106
+      106,
+      107
     ],
     "interaktif.": [
       1,
@@ -2895,7 +2912,8 @@
       8
     ],
     "kalimantan": [
-      3
+      3,
+      107
     ],
     "kalimat": [
       25,
@@ -2967,7 +2985,8 @@
       16
     ],
     "keberagaman": [
-      50
+      50,
+      107
     ],
     "kebersamaan": [
       47
@@ -3134,7 +3153,8 @@
       39,
       40,
       43,
-      61
+      61,
+      107
     ],
     "kemandirian": [
       5,
@@ -3171,7 +3191,8 @@
       39,
       45,
       47,
-      51
+      51,
+      107
     ],
     "kerjasama": [
       4
@@ -3433,7 +3454,8 @@
     "kreativitas": [
       13,
       31,
-      33
+      33,
+      107
     ],
     "kritis": [
       73
@@ -3453,7 +3475,8 @@
       68,
       97,
       101,
-      106
+      106,
+      107
     ],
     "kumpulan": [
       68
@@ -3542,7 +3565,8 @@
       82,
       84,
       87,
-      103
+      103,
+      107
     ],
     "lebih": [
       0,
@@ -3680,7 +3704,8 @@
       17,
       33,
       47,
-      63
+      63,
+      107
     ],
     "lomba": [
       17,
@@ -3747,7 +3772,8 @@
       103,
       104,
       105,
-      106
+      106,
+      107
     ],
     "mandiri": [
       6
@@ -3899,7 +3925,8 @@
       101,
       102,
       103,
-      104
+      104,
+      107
     ],
     "mediapipe": [
       1
@@ -3941,7 +3968,8 @@
       91,
       103,
       104,
-      105
+      105,
+      107
     ],
     "melatih": [
       0,
@@ -4196,7 +4224,8 @@
       78,
       91,
       103,
-      104
+      104,
+      107
     ],
     "menebak": [
       13
@@ -4256,14 +4285,16 @@
       23,
       29,
       31,
-      36
+      36,
+      107
     ],
     "mengenal": [
       14,
       31,
       38,
       103,
-      104
+      104,
+      107
     ],
     "mengenali": [
       13,
@@ -4347,7 +4378,8 @@
       87,
       88,
       89,
-      104
+      104,
+      107
     ],
     "menghadirkan": [
       18,
@@ -4444,7 +4476,8 @@
     "menumbuhkan": [
       5,
       48,
-      49
+      49,
+      107
     ],
     "menuntut": [
       24
@@ -4559,7 +4592,8 @@
       44,
       45,
       48,
-      63
+      63,
+      107
     ],
     "model": [
       64,
@@ -4696,7 +4730,8 @@
     ],
     "nusantara": [
       37,
-      49
+      49,
+      107
     ],
     "object": [
       12
@@ -4706,7 +4741,8 @@
       15,
       16,
       25,
-      76
+      76,
+      107
     ],
     "objek.": [
       10,
@@ -4878,7 +4914,8 @@
       63,
       66,
       103,
-      104
+      104,
+      107
     ],
     "partisipasi": [
       9,
@@ -4922,7 +4959,8 @@
       48,
       63,
       91,
-      103
+      103,
+      107
     ],
     "paud.": [
       10
@@ -5108,7 +5146,8 @@
       101,
       102,
       103,
-      104
+      104,
+      107
     ],
     "pembelajaran.": [
       59,
@@ -5409,7 +5448,8 @@
       45,
       46,
       47,
-      77
+      77,
+      107
     ],
     "persiapan": [
       21
@@ -5683,7 +5723,8 @@
       7,
       14,
       32,
-      36
+      36,
+      107
     ],
     "rating": [
       85
@@ -5821,7 +5862,8 @@
       8,
       33,
       45,
-      47
+      47,
+      107
     ],
     "sambil": [
       4
@@ -6138,7 +6180,8 @@
       18
     ],
     "simbol": [
-      5
+      5,
+      107
     ],
     "simpati": [
       2
@@ -6318,7 +6361,8 @@
       43,
       44,
       45,
-      48
+      48,
+      107
     ],
     "solusi": [
       87
@@ -6391,7 +6435,8 @@
       43,
       44,
       45,
-      48
+      48,
+      107
     ],
     "squad.": [
       5,
@@ -6445,7 +6490,8 @@
     "suara": [
       5,
       9,
-      20
+      20,
+      107
     ],
     "suasana": [
       47
@@ -6772,7 +6818,8 @@
       46,
       48,
       91,
-      103
+      103,
+      107
     ],
     "tka": [
       26
@@ -6793,7 +6840,8 @@
     "tradisional": [
       17,
       45,
-      47
+      47,
+      107
     ],
     "traditional": [
       47
@@ -6807,7 +6855,8 @@
       6,
       9,
       41,
-      48
+      48,
+      107
     ],
     "trio.": [
       36
@@ -6917,7 +6966,8 @@
       102,
       103,
       104,
-      105
+      105,
+      107
     ],
     "upload": [
       37
@@ -6987,7 +7037,8 @@
       54,
       74,
       89,
-      100
+      100,
+      107
     ],
     "visual.": [
       11,
@@ -7152,7 +7203,8 @@
       95,
       96,
       100,
-      101
+      101,
+      107
     ],
     "kesenjangan": [
       90
@@ -7201,7 +7253,8 @@
     ],
     "mengamati": [
       93,
-      105
+      105,
+      107
     ],
     "keluaran": [
       93
@@ -7397,13 +7450,15 @@
       104
     ],
     "menjelajahi": [
-      104
+      104,
+      107
     ],
     "pembeda": [
       104
     ],
     "memasangkan": [
-      104
+      104,
+      107
     ],
     "harakat": [
       104
@@ -7433,7 +7488,8 @@
       104
     ],
     "rumah": [
-      104
+      104,
+      107
     ],
     "listrik": [
       105
@@ -7501,6 +7557,66 @@
     ],
     "kafe": [
       106
+    ],
+    "merupakan": [
+      107
+    ],
+    "bilingual": [
+      107
+    ],
+    "negaraku": [
+      107
+    ],
+    "selatan": [
+      107
+    ],
+    "tujuh": [
+      107
+    ],
+    "narasi": [
+      107
+    ],
+    "paspor": [
+      107
+    ],
+    "negara": [
+      107
+    ],
+    "bangsa": [
+      107
+    ],
+    "kearifan": [
+      107
+    ],
+    "adat": [
+      107
+    ],
+    "pakaian": [
+      107
+    ],
+    "kuliner": [
+      107
+    ],
+    "alat": [
+      107
+    ],
+    "musik": [
+      107
+    ],
+    "tarian": [
+      107
+    ],
+    "mengelompokkan": [
+      107
+    ],
+    "cinta": [
+      107
+    ],
+    "tanah": [
+      107
+    ],
+    "toleransi": [
+      107
     ]
   },
   "locale": "id",
@@ -9625,6 +9741,21 @@
       "routePath": "/laboratorium-maya/lab-pecahan-desimal-persen",
       "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-pecahan-desimal-persen",
       "isAlternateLocaleFallback": false
+    },
+    "76d890fd-7bc9-46ac-86d0-fa3d2665afb2": {
+      "locale": "id",
+      "title": "Nusantara & Budaya Banua Explorer!",
+      "description": "Nusantara & Budaya Banua Explorer! (MANDAI LEARNING #10) merupakan multimedia pembelajaran interaktif bilingual untuk anak PAUD dan TK bertema Negaraku Indonesia dan Budaya Banua Kalimantan Selatan. Anak menjelajahi tujuh dunia dengan 28 objek pembelajaran melalui aktivitas visual, narasi suara, permainan memasangkan objek, kuis interaktif, dan Paspor Budaya. Media mendukung pembelajaran menggunakan Papan Interaktif Digital dengan mode SOLO, DUEL, TRIO, dan SQUAD.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Mengenal simbol negara dan identitas bangsa Indonesia.\nMengenal keberagaman budaya Nusantara dan kearifan lokal Banua.\nMengenal rumah adat, pakaian, kuliner, alat musik, tarian, dan permainan tradisional.\nMengembangkan kemampuan mengamati, mengelompokkan, dan memasangkan objek.\nMenumbuhkan rasa cinta tanah air, toleransi, kreativitas, dan kerja sama."
+      ],
+      "routePath": "/learning/nusantara-budaya-banua-explorer",
+      "observedUrl": "https://papaninteraktif.com/learning/nusantara-budaya-banua-explorer",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9654,7 +9785,8 @@
       "ifp",
       "ini",
       "tpq",
-      "lab"
+      "lab",
+      "air"
     ],
     "4": [
       "17an",
@@ -9791,7 +9923,9 @@
       "enam",
       "deni",
       "seri",
-      "kafe"
+      "kafe",
+      "adat",
+      "alat"
     ],
     "5": [
       ".xlsx",
@@ -9988,7 +10122,11 @@
       "lampu",
       "bahan",
       "pizza",
-      "ganda"
+      "ganda",
+      "tujuh",
+      "musik",
+      "cinta",
+      "tanah"
     ],
     "6": [
       "20satu",
@@ -10186,7 +10324,12 @@
       "studio",
       "energi",
       "hantar",
-      "batang"
+      "batang",
+      "narasi",
+      "paspor",
+      "negara",
+      "bangsa",
+      "tarian"
     ],
     "7": [
       "20garis",
@@ -10364,7 +10507,10 @@
       "paralel",
       "sakelar",
       "kondisi",
-      "baterai"
+      "baterai",
+      "selatan",
+      "pakaian",
+      "kuliner"
     ],
     "8": [
       "academy.",
@@ -10508,7 +10654,9 @@
       "berlatih",
       "ranoptri",
       "madrasah",
-      "tegangan"
+      "tegangan",
+      "negaraku",
+      "kearifan"
     ],
     "9": [
       "abstraksi",
@@ -10633,7 +10781,10 @@
       "wonderful",
       "kebiasaan",
       "rangkaian",
-      "indikator"
+      "indikator",
+      "merupakan",
+      "bilingual",
+      "toleransi"
     ],
     "10": [
       "alternatif",
@@ -10894,7 +11045,8 @@
       "memperkenalkan",
       "mengoptimalkan",
       "perbendaharaan",
-      "mengoperasikan"
+      "mengoperasikan",
+      "mengelompokkan"
     ],
     "15": [
       "aktivitasipsifp",
