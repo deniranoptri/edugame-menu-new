@@ -511,7 +511,50 @@ export function createSearchEngine({ sharedCore, localeId, localeEn, manifest = 
 
     const rawQuery = typeof rawRequest.query === 'string' ? rawRequest.query : '';
     const appliedFilters = sanitizeFilterObject(rawRequest.filters);
-    const intent = parseQueryIntent(rawQuery, uiLocale);
+    
+    // Dynamic roadmap reconciliation.
+    // Only reconcile against eligible indexed documents.
+    // Never grant publication or runtime permissions.
+
+    let intent = parseQueryIntent(rawQuery, uiLocale);
+
+    if (intent.isFutureProductQuery) {
+
+      const requested = intent.normalizedQuery;
+
+      const available = requested && precomputed.some(p => {
+
+        if (p.doc.searchEligible !== true) return false;
+
+        if (p.doc.lifecycleState !== "PUBLISHED_OBSERVED")
+          return false;
+
+        const names = [
+          p.idTitleNorm,
+          p.enTitleNorm,
+          p.entityIdNorm,
+          ...p.altNormsArr
+        ].filter(Boolean);
+
+        return names.some(name =>
+          name === requested ||
+          name.startsWith(requested + " ")
+        );
+      });
+
+      if (available) {
+
+        intent = {
+          ...intent,
+          isFutureProductQuery: false,
+          recognizedTokens: [],
+          residualTopicTokens: [...intent.tokens],
+          unsupportedIntentHints: [],
+          confidence: "LEXICAL_ONLY"
+        };
+      }
+    }
+
     const qNorm = intent.normalizedQuery;
     const qTokens = intent.tokens;
     const hc = intent.hardConstraints;

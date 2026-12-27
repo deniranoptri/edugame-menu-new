@@ -1,5 +1,5 @@
 {
-  "indexVersion": "1.0.0-r2.1-local-seo06",
+  "indexVersion": "2.0.0-local-preview",
   "invertedIndex": {
     "1": [
       4,
@@ -30,7 +30,8 @@
       23,
       28,
       41,
-      48
+      48,
+      106
     ],
     "4": [
       5,
@@ -49,7 +50,9 @@
       20,
       32,
       41,
-      48
+      48,
+      105,
+      106
     ],
     "6": [
       17,
@@ -59,7 +62,8 @@
       41,
       45,
       48,
-      49
+      49,
+      105
     ],
     "7": [
       5,
@@ -80,10 +84,12 @@
     ],
     "11": [
       7,
-      8
+      8,
+      106
     ],
     "12": [
-      25
+      25,
+      105
     ],
     "13": [
       19
@@ -102,11 +108,17 @@
       5,
       35
     ],
+    "28": [
+      104
+    ],
     "30": [
       8
     ],
     "180": [
       9
+    ],
+    "8746": [
+      103
     ],
     "&": [
       0,
@@ -246,7 +258,8 @@
       90,
       93,
       94,
-      99
+      99,
+      106
     ],
     "abilities.": [
       24
@@ -317,7 +330,8 @@
       41,
       42,
       45,
-      49
+      49,
+      104
     ],
     "action": [
       39
@@ -337,7 +351,8 @@
       23,
       66,
       100,
-      101
+      101,
+      103
     ],
     "activities.": [
       37,
@@ -406,7 +421,8 @@
       49
     ],
     "all": [
-      17
+      17,
+      104
     ],
     "along": [
       21
@@ -420,7 +436,8 @@
     "alphabet": [
       9,
       21,
-      34
+      34,
+      104
     ],
     "also": [
       28,
@@ -488,7 +505,11 @@
       87,
       88,
       89,
-      99
+      99,
+      103,
+      104,
+      105,
+      106
     ],
     "anagram": [
       20
@@ -579,7 +600,11 @@
       96,
       98,
       100,
-      101
+      101,
+      103,
+      104,
+      105,
+      106
     ],
     "angka": [
       4,
@@ -639,7 +664,8 @@
     ],
     "arabic": [
       8,
-      44
+      44,
+      104
     ],
     "archer": [
       41
@@ -803,7 +829,8 @@
       72,
       81,
       82,
-      96
+      96,
+      103
     ],
     "basic": [
       0,
@@ -840,7 +867,8 @@
     ],
     "beginner": [
       23,
-      44
+      44,
+      104
     ],
     "begins.": [
       59
@@ -932,7 +960,8 @@
       35,
       38,
       43,
-      46
+      46,
+      104
     ],
     "building": [
       20,
@@ -956,7 +985,9 @@
     "by": [
       2,
       17,
-      36
+      36,
+      103,
+      104
     ],
     "c": [
       19,
@@ -975,7 +1006,8 @@
     ],
     "can": [
       37,
-      96
+      96,
+      104
     ],
     "capacity.": [
       15
@@ -1057,7 +1089,8 @@
       44,
       46,
       48,
-      91
+      91,
+      103
     ],
     "children": [
       2,
@@ -1067,7 +1100,9 @@
       15,
       21,
       31,
-      35
+      35,
+      103,
+      104
     ],
     "chromebooks": [
       49
@@ -1132,7 +1167,8 @@
       85,
       87,
       88,
-      89
+      89,
+      103
     ],
     "classroom.": [
       66,
@@ -1144,7 +1180,8 @@
     "classrooms": [
       6,
       40,
-      63
+      63,
+      104
     ],
     "classrooms.": [
       60
@@ -1491,7 +1528,8 @@
     ],
     "decimals": [
       32,
-      49
+      49,
+      106
     ],
     "decision": [
       3,
@@ -1513,7 +1551,9 @@
     ],
     "designed": [
       33,
-      37
+      37,
+      103,
+      104
     ],
     "desktop": [
       13
@@ -1545,7 +1585,8 @@
       37,
       41,
       43,
-      48
+      48,
+      103
     ],
     "development": [
       51,
@@ -1614,7 +1655,8 @@
       44,
       51,
       93,
-      101
+      101,
+      103
     ],
     "dino": [
       0
@@ -1773,7 +1815,8 @@
       46,
       48,
       63,
-      91
+      91,
+      103
     ],
     "easy": [
       41,
@@ -1873,7 +1916,8 @@
       94,
       95,
       97,
-      100
+      100,
+      104
     ],
     "edukasi": [
       43
@@ -2035,7 +2079,8 @@
       30
     ],
     "environment": [
-      56
+      56,
+      103
     ],
     "environmental": [
       19,
@@ -2090,7 +2135,9 @@
     ],
     "explore": [
       38,
-      84
+      84,
+      103,
+      104
     ],
     "exponent": [
       43
@@ -2155,7 +2202,8 @@
       26,
       41,
       43,
-      48
+      48,
+      106
     ],
     "feeding": [
       14
@@ -2230,7 +2278,9 @@
       87,
       88,
       89,
-      98
+      98,
+      103,
+      104
     ],
     "flexible": [
       6
@@ -2309,7 +2359,10 @@
       92,
       98,
       101,
-      102
+      102,
+      103,
+      104,
+      105
     ],
     "forest": [
       19
@@ -2360,12 +2413,14 @@
       43
     ],
     "fraction": [
-      28
+      28,
+      106
     ],
     "fractions": [
       28,
       29,
-      49
+      49,
+      106
     ],
     "free": [
       33,
@@ -2380,7 +2435,8 @@
       32,
       41,
       56,
-      102
+      102,
+      104
     ],
     "fruit": [
       3,
@@ -2507,7 +2563,9 @@
       41,
       45,
       48,
-      49
+      49,
+      105,
+      106
     ],
     "grammatically": [
       25
@@ -2567,7 +2625,8 @@
     ],
     "guided": [
       6,
-      7
+      7,
+      103
     ],
     "guiding": [
       21
@@ -2596,7 +2655,8 @@
     "habits": [
       21,
       22,
-      29
+      29,
+      103
     ],
     "hand": [
       3,
@@ -2642,7 +2702,8 @@
     "help": [
       31,
       33,
-      94
+      94,
+      104
     ],
     "helping": [
       4,
@@ -2720,7 +2781,8 @@
     ],
     "identify": [
       5,
-      32
+      32,
+      104
     ],
     "ifp": [
       4,
@@ -2841,7 +2903,8 @@
       48,
       66,
       88,
-      93
+      93,
+      104
     ],
     "including": [
       8,
@@ -2878,7 +2941,8 @@
       44,
       45,
       47,
-      49
+      49,
+      104
     ],
     "indonesias": [
       17,
@@ -2995,7 +3059,11 @@
       98,
       100,
       101,
-      102
+      102,
+      103,
+      104,
+      105,
+      106
     ],
     "interactively.": [
       27,
@@ -3013,7 +3081,8 @@
     "interface": [
       5,
       9,
-      48
+      48,
+      104
     ],
     "into": [
       25,
@@ -3118,17 +3187,22 @@
       46,
       48,
       49,
-      98
+      98,
+      103,
+      104
     ],
     "islamic": [
       8,
       27,
       44,
-      45
+      45,
+      104
     ],
     "it": [
       27,
-      40
+      40,
+      103,
+      104
     ],
     "its": [
       7
@@ -3255,7 +3329,8 @@
       16
     ],
     "kids": [
-      16
+      16,
+      104
     ],
     "kindergarten": [
       0,
@@ -3281,7 +3356,8 @@
       44,
       46,
       48,
-      91
+      91,
+      103
     ],
     "kites": [
       18
@@ -3302,7 +3378,9 @@
       34
     ],
     "lab": [
-      7
+      7,
+      105,
+      106
     ],
     "lagoon": [
       5
@@ -3353,7 +3431,9 @@
     "learners": [
       5,
       34,
-      93
+      93,
+      103,
+      104
     ],
     "learners.": [
       2,
@@ -3388,7 +3468,9 @@
       90,
       96,
       101,
-      102
+      102,
+      103,
+      104
     ],
     "learningresource": [
       38
@@ -3414,12 +3496,14 @@
       5,
       9,
       21,
-      34
+      34,
+      104
     ],
     "letters": [
       5,
       27,
-      34
+      34,
+      104
     ],
     "letters.": [
       21
@@ -3442,7 +3526,8 @@
     ],
     "lines": [
       11,
-      42
+      42,
+      106
     ],
     "linguistic": [
       20
@@ -3467,7 +3552,8 @@
       34,
       38,
       92,
-      101
+      101,
+      104
     ],
     "live": [
       1,
@@ -3589,7 +3675,11 @@
       27
     ],
     "mandai": [
-      45
+      45,
+      103,
+      104,
+      105,
+      106
     ],
     "mangosteen.": [
       3
@@ -3687,7 +3777,8 @@
       43,
       45,
       49,
-      88
+      88,
+      106
     ],
     "maximize": [
       87
@@ -3799,7 +3890,8 @@
       59
     ],
     "missions": [
-      19
+      19,
+      106
     ],
     "missions.": [
       19
@@ -3836,7 +3928,8 @@
       55,
       64,
       87,
-      101
+      101,
+      106
     ],
     "models.": [
       28
@@ -3963,7 +4056,8 @@
       32,
       34,
       41,
-      42
+      42,
+      106
     ],
     "numbers": [
       5,
@@ -4041,7 +4135,9 @@
       85,
       95,
       96,
-      98
+      98,
+      103,
+      105
     ],
     "offer": [
       26
@@ -4171,7 +4267,9 @@
       33,
       40,
       49,
-      98
+      98,
+      103,
+      104
     ],
     "panels.": [
       0,
@@ -4199,7 +4297,8 @@
       44,
       47,
       49,
-      55
+      55,
+      103
     ],
     "participation.": [
       8,
@@ -4264,7 +4363,8 @@
       45
     ],
     "pecahan": [
-      28
+      28,
+      106
     ],
     "pedagogy": [
       51,
@@ -4351,7 +4451,8 @@
     ],
     "physics": [
       15,
-      19
+      19,
+      105
     ],
     "physics.": [
       15
@@ -4397,7 +4498,8 @@
     "play": [
       11,
       23,
-      45
+      45,
+      103
     ],
     "play.": [
       15,
@@ -4463,7 +4565,8 @@
       42,
       45,
       49,
-      57
+      57,
+      103
     ],
     "powers": [
       43
@@ -4571,7 +4674,8 @@
       44,
       46,
       48,
-      91
+      91,
+      103
     ],
     "presentations": [
       33
@@ -4635,7 +4739,9 @@
       48,
       49,
       63,
-      92
+      92,
+      105,
+      106
     ],
     "prism": [
       39
@@ -4793,7 +4899,8 @@
       38,
       45,
       97,
-      101
+      101,
+      106
     ],
     "quizzes.": [
       30,
@@ -4879,7 +4986,8 @@
       5,
       31,
       32,
-      44
+      44,
+      103
     ],
     "rectangles": [
       18
@@ -4936,7 +5044,9 @@
       31,
       38,
       92,
-      101
+      101,
+      103,
+      104
     ],
     "resources": [
       33,
@@ -5099,7 +5209,10 @@
       47,
       48,
       49,
-      92
+      92,
+      103,
+      105,
+      106
     ],
     "science": [
       7,
@@ -5110,7 +5223,8 @@
       40,
       45,
       88,
-      92
+      92,
+      105
     ],
     "science.": [
       40
@@ -5683,7 +5797,8 @@
       40,
       42,
       44,
-      45
+      45,
+      105
     ],
     "students.": [
       26
@@ -5759,7 +5874,9 @@
       36
     ],
     "supports": [
-      27
+      27,
+      103,
+      104
     ],
     "surahs": [
       8
@@ -5863,7 +5980,9 @@
       87,
       88,
       89,
-      94
+      94,
+      103,
+      106
     ],
     "teachers": [
       33,
@@ -5998,10 +6117,14 @@
       87,
       88,
       92,
-      99
+      99,
+      103,
+      104,
+      105
     ],
     "their": [
-      14
+      14,
+      103
     ],
     "themed": [
       5,
@@ -6040,7 +6163,9 @@
       39,
       41,
       47,
-      91
+      91,
+      104,
+      105
     ],
     "tickets": [
       33
@@ -6140,7 +6265,9 @@
       85,
       87,
       88,
-      89
+      89,
+      103,
+      104
     ],
     "toggle.": [
       41
@@ -6168,7 +6295,8 @@
       28,
       37,
       49,
-      98
+      98,
+      104
     ],
     "touchscreen": [
       4,
@@ -6280,7 +6408,8 @@
       43
     ],
     "understand": [
-      42
+      42,
+      104
     ],
     "understanding": [
       18,
@@ -6362,7 +6491,8 @@
       85,
       87,
       88,
-      89
+      89,
+      103
     ],
     "value": [
       32
@@ -6412,7 +6542,9 @@
       25,
       47,
       93,
-      101
+      101,
+      105,
+      106
     ],
     "vision": [
       1
@@ -6445,7 +6577,8 @@
       47,
       48,
       89,
-      100
+      100,
+      104
     ],
     "visualization.": [
       39
@@ -6592,7 +6725,8 @@
       5,
       6,
       25,
-      27
+      27,
+      104
     ],
     "words.": [
       5
@@ -6607,7 +6741,8 @@
       39
     ],
     "workspace": [
-      33
+      33,
+      106
     ],
     "workspace.": [
       56
@@ -6632,7 +6767,8 @@
       2,
       4,
       12,
-      31
+      31,
+      104
     ],
     "your": [
       56,
@@ -6753,7 +6889,9 @@
       93
     ],
     "laboratory": [
-      93
+      93,
+      105,
+      106
     ],
     "lets": [
       93
@@ -6765,7 +6903,8 @@
       93
     ],
     "observe": [
-      93
+      93,
+      105
     ],
     "outputs": [
       93
@@ -6881,7 +7020,8 @@
       100
     ],
     "smartboards": [
-      98
+      98,
+      104
     ],
     "delivering": [
       99
@@ -6949,6 +7089,217 @@
     ],
     "use": [
       102
+    ],
+    "04d9597f": [
+      103
+    ],
+    "dfad": [
+      103
+    ],
+    "4aca": [
+      103
+    ],
+    "3951ed0a5cd4": [
+      103
+    ],
+    "my": [
+      103
+    ],
+    "wonderful": [
+      103
+    ],
+    "encourages": [
+      103
+    ],
+    "members": [
+      103
+    ],
+    "community": [
+      103
+    ],
+    "enjoy": [
+      103
+    ],
+    "together": [
+      103
+    ],
+    "compatible": [
+      103
+    ],
+    "devices": [
+      103,
+      104
+    ],
+    "21d93873": [
+      104
+    ],
+    "8f57": [
+      104
+    ],
+    "45f7": [
+      104
+    ],
+    "a8e0": [
+      104
+    ],
+    "0940cd08b6e6": [
+      104
+    ],
+    "hijaiyah": [
+      104
+    ],
+    "builder": [
+      104
+    ],
+    "alif": [
+      104
+    ],
+    "ya": [
+      104
+    ],
+    "six": [
+      104
+    ],
+    "immersive": [
+      104
+    ],
+    "studios": [
+      104
+    ],
+    "dots": [
+      104
+    ],
+    "vowel": [
+      104
+    ],
+    "marks": [
+      104
+    ],
+    "harakat": [
+      104
+    ],
+    "joining": [
+      104
+    ],
+    "practise": [
+      104
+    ],
+    "handwriting": [
+      104
+    ],
+    "developed": [
+      104
+    ],
+    "deni": [
+      104
+    ],
+    "ranoptri": [
+      104
+    ],
+    "this": [
+      104
+    ],
+    "schools": [
+      104
+    ],
+    "home": [
+      104
+    ],
+    "environments": [
+      104
+    ],
+    "computers": [
+      104
+    ],
+    "tablets": [
+      104
+    ],
+    "enabled": [
+      104
+    ],
+    "current": [
+      104
+    ],
+    "listrik": [
+      105
+    ],
+    "series": [
+      105
+    ],
+    "parallel": [
+      105
+    ],
+    "circuits": [
+      105
+    ],
+    "investigating": [
+      105
+    ],
+    "electricity": [
+      105
+    ],
+    "experiments": [
+      105
+    ],
+    "compare": [
+      105
+    ],
+    "change": [
+      105
+    ],
+    "voltage": [
+      105
+    ],
+    "operate": [
+      105
+    ],
+    "switches": [
+      105
+    ],
+    "bulb": [
+      105
+    ],
+    "conditions": [
+      105
+    ],
+    "battery": [
+      105
+    ],
+    "energy": [
+      105
+    ],
+    "indicators": [
+      105
+    ],
+    "investigate": [
+      105
+    ],
+    "electrical": [
+      105
+    ],
+    "conductivity": [
+      105
+    ],
+    "different": [
+      105
+    ],
+    "materials": [
+      105
+    ],
+    "pizza": [
+      106
+    ],
+    "bars": [
+      106
+    ],
+    "dual": [
+      106
+    ],
+    "comparisons": [
+      106
+    ],
+    "cafe": [
+      106
     ]
   },
   "locale": "en",
@@ -8798,10 +9149,101 @@
       "routePath": "/en/journal/free-interactive-learning-resources",
       "subjectDisplay": "",
       "title": "Free Interactive Learning Resources for Teachers"
+    },
+    "04d9597f-dfad-4aca-8746-3951ed0a5cd4": {
+      "locale": "en",
+      "title": "MY WONDERFUL SCHOOL! - Interactive Preschool and Kindergarten Learning",
+      "description": "MY WONDERFUL SCHOOL! is an interactive early childhood learning resource by MANDAI LEARNING. Designed for preschool and kindergarten learners, it encourages children to explore their school environment, recognize members of the school community, develop positive habits, and enjoy learning together. It supports play-based learning, classroom participation, and teacher-guided activities using interactive flat panels and compatible digital devices.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [],
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "routePath": "/en/learning/my-wonderful-school-interactive-preschool-and-kindergarten-learning",
+      "observedUrl": "https://papaninteraktif.com/en/learning/my-wonderful-school-interactive-preschool-and-kindergarten-learning",
+      "isAlternateLocaleFallback": false
+    },
+    "21d93873-8f57-45f7-a8e0-0940cd08b6e6": {
+      "locale": "en",
+      "title": "HIJAIYAH BUILDER - Interactive Arabic Alphabet for Kids",
+      "description": "HIJAIYAH BUILDER is an interactive Arabic alphabet learning resource designed to help children explore all 28 Arabic letters, from Alif to Ya. Across six immersive educational studios, young learners can identify Arabic letters and dots, explore Arabic vowel marks (harakat), understand letter joining, build Arabic words, and practise Arabic handwriting.\n\nDeveloped by Deni Ranoptri through MANDAI, this visual learning resource supports beginner Arabic literacy in classrooms, Islamic schools, and home learning environments. It is designed for interactive flat panels, smartboards, computers, tablets, and touch-enabled devices.\n\nThe current learning interface is in Indonesian.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [],
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "routePath": "/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids",
+      "observedUrl": "https://papaninteraktif.com/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids",
+      "isAlternateLocaleFallback": false
+    },
+    "mandai-lab-listrik-12": {
+      "locale": "en",
+      "title": "Series & Parallel Circuits Virtual Lab",
+      "description": "An interactive virtual laboratory for investigating electricity through virtual experiments. Students compare series and parallel circuits, change voltage, operate switches, observe bulb conditions and battery energy indicators, and investigate the electrical conductivity of different materials.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [],
+      "gradeDisplay": "Primary School Grades 5?6",
+      "subjectDisplay": "Science ? Physics",
+      "routePath": "/en/virtual-labs/series-parallel-circuits-virtual-lab",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/series-parallel-circuits-virtual-lab",
+      "isAlternateLocaleFallback": false
+    },
+    "mandai-lab-pecahan-11": {
+      "locale": "en",
+      "title": "Interactive Fractions & Decimals Virtual Lab",
+      "description": "An interactive mathematics laboratory featuring pizza models, fraction bars, number lines, dual-lab comparisons, fraction cafe missions, quizzes and a teacher workspace.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [],
+      "gradeDisplay": "Primary School Grades 3?5",
+      "subjectDisplay": "Mathematics",
+      "routePath": "/en/virtual-labs/fractions-decimals-percentages",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/fractions-decimals-percentages",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
   "vocabByLength": {
+    "1": [
+      "a",
+      "s",
+      "5",
+      "6",
+      "3"
+    ],
+    "2": [
+      "10",
+      "3d",
+      "ad",
+      "an",
+      "do",
+      "is",
+      "of",
+      "or",
+      "my",
+      "by",
+      "it",
+      "to",
+      "28",
+      "ya",
+      "in",
+      "12",
+      "11"
+    ],
+    "3": [
+      "and",
+      "but",
+      "can",
+      "for",
+      "not",
+      "one",
+      "the",
+      "use",
+      "all",
+      "six",
+      "lab"
+    ],
     "4": [
       "17an",
       "17th",
@@ -8920,7 +9362,22 @@
       "word",
       "work",
       "your",
-      "zone"
+      "zone",
+      "dfad",
+      "4aca",
+      "8746",
+      "8f57",
+      "45f7",
+      "a8e0",
+      "alif",
+      "dots",
+      "deni",
+      "this",
+      "home",
+      "bulb",
+      "bars",
+      "dual",
+      "cafe"
     ],
     "5": [
       "about",
@@ -9098,7 +9555,11 @@
       "works",
       "world",
       "years",
-      "young"
+      "young",
+      "enjoy",
+      "vowel",
+      "marks",
+      "pizza"
     ],
     "6": [
       "20satu",
@@ -9271,7 +9732,10 @@
       "within",
       "wonder",
       "words.",
-      "worlds"
+      "worlds",
+      "series",
+      "change",
+      "energy"
     ],
     "7": [
       "20garis",
@@ -9434,7 +9898,22 @@
       "without",
       "writing",
       "zoologi",
-      "zoology"
+      "zoology",
+      "members",
+      "devices",
+      "builder",
+      "studios",
+      "harakat",
+      "joining",
+      "schools",
+      "tablets",
+      "enabled",
+      "current",
+      "listrik",
+      "compare",
+      "voltage",
+      "operate",
+      "battery"
     ],
     "8": [
       "abstract",
@@ -9606,7 +10085,16 @@
       "vertices",
       "visually",
       "wellness",
-      "wildlife"
+      "wildlife",
+      "04d9597f",
+      "together",
+      "21d93873",
+      "hijaiyah",
+      "practise",
+      "ranoptri",
+      "parallel",
+      "circuits",
+      "switches"
     ],
     "9": [
       "accuracy.",
@@ -9726,7 +10214,14 @@
       "waterfall",
       "wildlife.",
       "worksheet",
-      "workspace"
+      "workspace",
+      "wonderful",
+      "community",
+      "immersive",
+      "developed",
+      "computers",
+      "different",
+      "materials"
     ],
     "10": [
       "abilities.",
@@ -9825,7 +10320,12 @@
       "validation",
       "vocabulary",
       "whiteboard",
-      "workspace."
+      "workspace.",
+      "encourages",
+      "compatible",
+      "conditions",
+      "indicators",
+      "electrical"
     ],
     "11": [
       "activities.",
@@ -9900,7 +10400,12 @@
       "transitions",
       "underwater.",
       "vegetables.",
-      "vocabulary."
+      "vocabulary.",
+      "handwriting",
+      "electricity",
+      "experiments",
+      "investigate",
+      "comparisons"
     ],
     "12": [
       "appreciation",
@@ -9936,7 +10441,11 @@
       "subtraction.",
       "touchscreens",
       "translations",
-      "verification"
+      "verification",
+      "3951ed0a5cd4",
+      "0940cd08b6e6",
+      "environments",
+      "conductivity"
     ],
     "13": [
       "brainstorming",
@@ -9961,7 +10470,8 @@
       "relationships",
       "sportsmanship",
       "touchscreens.",
-      "understanding"
+      "understanding",
+      "investigating"
     ],
     "14": [
       "classification",
@@ -10005,30 +10515,6 @@
     ],
     "37": [
       "flagshipifpinteractivewhiteboardgames"
-    ],
-    "1": [
-      "a",
-      "s"
-    ],
-    "3": [
-      "and",
-      "but",
-      "can",
-      "for",
-      "not",
-      "one",
-      "the",
-      "use"
-    ],
-    "2": [
-      "10",
-      "3d",
-      "ad",
-      "an",
-      "do",
-      "is",
-      "of",
-      "or"
     ]
   }
 }

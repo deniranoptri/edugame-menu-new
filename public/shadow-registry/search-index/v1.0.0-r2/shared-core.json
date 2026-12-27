@@ -6437,10 +6437,172 @@
       "gradeDerivationType": "ARTICLE_TEACHER_AUDIENCE_ONLY",
       "hasVerifiedStudentGrade": false,
       "overlayCorrectionsApplied": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "primaryType": "interactive_learning_media",
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": false,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "primaryType": "interactive_learning_media",
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": false,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "mandai-lab-listrik-12",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "primaryType": "virtual_laboratory",
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_ipas"
+      ],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": true,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "mandai-lab-pecahan-11",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "primaryType": "virtual_laboratory",
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_3",
+        "grade_4",
+        "grade_5"
+      ],
+      "subjectIds": [
+        "subject_matematika"
+      ],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": true,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
     }
   ],
-  "indexVersion": "1.0.0-r2.1-local-seo06",
-  "schemaVersion": "1.0.0-r2",
-  "baseIndexSha256": "1c0fdcaa2f07ae52720fd3dae6e70427047a761c11760ddad083e55a07d411f4",
-  "overlaySha256": "7ea1404257a0c28e347ef260b203f2781c3d136c406dc860c0aa07a73305457e"
+  "indexVersion": "2.0.0-local-preview",
+  "schemaVersion": "1.0.0-r2"
 }

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0.0",
+  "items": [
+    {
+      "entityId": "dream-job-city",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Dream Job City",
+          "description": "Multimedia pembelajaran tematik PAUD dan TK untuk mengenalkan berbagai profesi, alat kerja, tanggung jawab, dan cita-cita melalui eksplorasi bersama guru dan aktivitas bermain.",
+          "routePath": "/learning/dream-job-city",
+          "observedUrl": "https://papaninteraktif.com/learning/dream-job-city",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Dream Job City",
+          "description": "Theme-based preschool and kindergarten learning multimedia designed to introduce careers, work tools, responsibilities and aspirations through teacher-guided exploration and play.",
+          "routePath": "/en/learning/dream-job-city",
+          "observedUrl": "https://papaninteraktif.com/en/learning/dream-job-city",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/dream-job-city.avif",
+      "mandaiLearning": true,
+      "runtimeReady": true,
+      "destination": {
+        "url": "https://dreamjobcity.papaninteraktif.com/",
+        "ownerApproved": true,
+        "sameOriginVerified": true,
+        "scope": "local-preview"
+      }
+    },
+    {
+      "entityId": "my-amazing-self",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "My Amazing Self",
+          "description": "Multimedia pembelajaran tematik PAUD dan TK untuk membantu anak mengenal dirinya, anggota tubuh, emosi, kebiasaan sehat, dan pentingnya menghargai diri sendiri.",
+          "routePath": "/learning/my-amazing-self",
+          "observedUrl": "https://papaninteraktif.com/learning/my-amazing-self",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "My Amazing Self",
+          "description": "Theme-based preschool and kindergarten learning multimedia designed to support self-awareness, body recognition, emotional awareness, healthy habits and positive self-identity.",
+          "routePath": "/en/learning/my-amazing-self",
+          "observedUrl": "https://papaninteraktif.com/en/learning/my-amazing-self",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif",
+      "mandaiLearning": true,
+      "runtimeReady": true,
+      "destination": {
+        "url": "https://myamazingself.papaninteraktif.com/",
+        "ownerApproved": true,
+        "sameOriginVerified": true,
+        "scope": "local-preview"
+      }
+    },
+    {
+      "entityId": "my-happy-family",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "My Happy Family",
+          "description": "Multimedia pembelajaran tematik PAUD dan TK untuk mengenalkan anggota keluarga, kasih sayang, tanggung jawab sederhana, kebiasaan baik, dan keamanan di rumah.",
+          "routePath": "/learning/my-happy-family",
+          "observedUrl": "https://papaninteraktif.com/learning/my-happy-family",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "My Happy Family",
+          "description": "Theme-based preschool and kindergarten learning multimedia designed to introduce family members, kindness, simple responsibilities, positive habits and home safety.",
+          "routePath": "/en/learning/my-happy-family",
+          "observedUrl": "https://papaninteraktif.com/en/learning/my-happy-family",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-happy-family.avif",
+      "mandaiLearning": true,
+      "runtimeReady": true,
+      "destination": {
+        "url": "https://myhappyfamily.papaninteraktif.com/",
+        "ownerApproved": true,
+        "sameOriginVerified": true,
+        "scope": "local-preview"
+      }
+    }
+  ]
+}

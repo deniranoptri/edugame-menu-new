@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "2.0.0",
+  "items": [
+    {
+      "id": "my-happy-family",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "My Happy Family",
+        "en": "My Happy Family"
+      },
+      "categoryLabels": {
+        "id": "Multimedia interaktif",
+        "en": "Interactive learning media"
+      },
+      "sequence": 5,
+      "publishedAt": null,
+      "routes": {
+        "id": "/learning/my-happy-family",
+        "en": "/en/learning/my-happy-family"
+      },
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-happy-family.avif",
+      "visibility": "legacy_observed"
+    },
+    {
+      "id": "my-amazing-self",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "My Amazing Self",
+        "en": "My Amazing Self"
+      },
+      "categoryLabels": {
+        "id": "Multimedia interaktif",
+        "en": "Interactive learning media"
+      },
+      "sequence": 4,
+      "publishedAt": null,
+      "routes": {
+        "id": "/learning/my-amazing-self",
+        "en": "/en/learning/my-amazing-self"
+      },
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif",
+      "visibility": "legacy_observed"
+    },
+    {
+      "id": "dream-job-city",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "Dream Job City",
+        "en": "Dream Job City"
+      },
+      "categoryLabels": {
+        "id": "Multimedia interaktif",
+        "en": "Interactive learning media"
+      },
+      "sequence": 3,
+      "publishedAt": null,
+      "routes": {
+        "id": "/learning/dream-job-city",
+        "en": "/en/learning/dream-job-city"
+      },
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/dream-job-city.avif",
+      "visibility": "legacy_observed"
+    },
+    {
+      "id": "bawal-junior",
+      "categoryId": "educational_games",
+      "title": {
+        "id": "Bawal Junior",
+        "en": "Bawal Junior"
+      },
+      "categoryLabels": {
+        "id": "Game edukasi",
+        "en": "Educational game"
+      },
+      "sequence": 2,
+      "publishedAt": null,
+      "routes": {
+        "id": "/game/bawal-junior",
+        "en": "/en/game/bawal-junior"
+      },
+      "thumbnail": "/assets/mandai-global/products/bawal-junior.avif",
+      "visibility": "legacy_observed"
+    },
+    {
+      "id": "water-hero-junior",
+      "categoryId": "educational_games",
+      "title": {
+        "id": "Water Hero Junior",
+        "en": "Water Hero Junior"
+      },
+      "categoryLabels": {
+        "id": "Game edukasi",
+        "en": "Educational game"
+      },
+      "sequence": 1,
+      "publishedAt": null,
+      "routes": {
+        "id": "/game/water-hero-junior",
+        "en": "/en/game/water-hero-junior"
+      },
+      "thumbnail": "/assets/mandai-global/products/water-hero-junior.avif",
+      "visibility": "legacy_observed"
+    },
+    {
+      "id": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "MY WONDERFUL SCHOOL! - Petualangan Seru Mengenal Sekolah untuk PAUD",
+        "en": "MY WONDERFUL SCHOOL! - Interactive Preschool and Kindergarten Learning"
+      },
+      "routes": {
+        "id": "/learning/my-wonderful-school-petualangan-seru-mengenal-sekolah-untuk-paud",
+        "en": "/en/learning/my-wonderful-school-interactive-preschool-and-kindergarten-learning"
+      },
+      "thumbnail": "/assets/creator-publications/my-wonderful-school.avif",
+      "publishedAt": "2026-12-27T04:51:16.843Z",
+      "visibility": "published"
+    },
+    {
+      "id": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "HIJAIYAH BUILDER - Belajar 28 Huruf Hijaiyah Interaktif",
+        "en": "HIJAIYAH BUILDER - Interactive Arabic Alphabet for Kids"
+      },
+      "routes": {
+        "id": "/learning/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif",
+        "en": "/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids"
+      },
+      "thumbnail": "/assets/creator-publications/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif.avif",
+      "publishedAt": "2026-12-27T04:51:16.844Z",
+      "visibility": "published"
+    },
+    {
+      "id": "mandai-lab-listrik-12",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Lab Rangkaian Listrik Seri & Paralel",
+        "en": "Series & Parallel Circuits Virtual Lab"
+      },
+      "categoryLabels": {
+        "id": "Laboratorium Maya",
+        "en": "Virtual Laboratory"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/lab-rangkaian-listrik-seri-paralel",
+        "en": "/en/virtual-labs/series-parallel-circuits-virtual-lab"
+      },
+      "thumbnail": "/assets/virtual-labs/hero-listrik.avif",
+      "sequence": 12,
+      "publishedAt": null,
+      "visibility": "published"
+    },
+    {
+      "id": "mandai-lab-pecahan-11",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Lab Pecahan & Desimal Interaktif",
+        "en": "Interactive Fractions & Decimals Virtual Lab"
+      },
+      "categoryLabels": {
+        "id": "Laboratorium Maya",
+        "en": "Virtual Laboratory"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/lab-pecahan-desimal-persen",
+        "en": "/en/virtual-labs/fractions-decimals-percentages"
+      },
+      "thumbnail": "/assets/virtual-labs/hero-pecahan.avif",
+      "sequence": 11,
+      "publishedAt": null,
+      "visibility": "published"
+    }
+  ]
+}

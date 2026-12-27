@@ -6,7 +6,7 @@
   skip_processing = true
 
 [context.production]
-  command = "node GR03C-release.cjs"
+  command = ""
 
 [functions]
   directory = "netlify/functions"

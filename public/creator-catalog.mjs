@@ -23,7 +23,7 @@ const rows = [
       "stage_paud",
       "stage_tk"
     ],
-    "thumbnail": "/assets/mandai-learning/thumb-dashboard/mandai-learning-mascot.avif",
+    "thumbnail": "/assets/creator-publications/my-wonderful-school.avif",
     "thumbnailStatus": "brand-placeholder",
     "routes": {
       "id": "/learning/my-wonderful-school-petualangan-seru-mengenal-sekolah-untuk-paud",
@@ -128,7 +128,8 @@ const rows = [
     "stageIds": [],
     "releaseDigest": "d902cfc409cc4f8be633cb73817ad8c2ea285554b4cf6dba2760f758741c9d3a",
     "publishedAt": "2026-12-24T17:55:17.855Z",
-    "sequence": 8
+    "sequence": 8,
+    "thumbnail": "/assets/creator-publications/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif.avif"
   }
 ];
 const categories = Object.freeze({interactive_media:'interactive_learning_media',game:'educational_games',teacher_tool:'teaching_tools',article:'teacher_journal'});

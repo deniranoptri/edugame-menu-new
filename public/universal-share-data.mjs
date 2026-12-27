@@ -1,0 +1,1136 @@
+export default {
+  "schemaVersion": "2.0.0",
+  "origin": "https://papaninteraktif.com",
+  "records": {
+    "/": {
+      "canonical": "https://papaninteraktif.com/",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/": {
+      "canonical": "https://papaninteraktif.com/en/",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/educational-games-for-interactive-flat-panels": {
+      "canonical": "https://papaninteraktif.com/en/educational-games-for-interactive-flat-panels",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/Aksi%20Ambulans": {
+      "canonical": "https://papaninteraktif.com/en/game/Aksi%20Ambulans",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/Gass%20Damkar": {
+      "canonical": "https://papaninteraktif.com/en/game/Gass%20Damkar",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/Jalur%20Huruf": {
+      "canonical": "https://papaninteraktif.com/en/game/Jalur%20Huruf",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/Petualangan%20Satu%20Garis": {
+      "canonical": "https://papaninteraktif.com/en/game/Petualangan%20Satu%20Garis",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/adu-tarik-dino": {
+      "canonical": "https://papaninteraktif.com/en/game/adu-tarik-dino",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/ai-basketball": {
+      "canonical": "https://papaninteraktif.com/en/game/ai-basketball",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/banua-fruit-blast": {
+      "canonical": "https://papaninteraktif.com/en/game/banua-fruit-blast",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/basket-angka-junior": {
+      "canonical": "https://papaninteraktif.com/en/game/basket-angka-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/bawal-junior": {
+      "canonical": "https://papaninteraktif.com/en/game/bawal-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/bee-english-arena": {
+      "canonical": "https://papaninteraktif.com/en/game/bee-english-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/belajar-angka": {
+      "canonical": "https://papaninteraktif.com/en/game/belajar-angka",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/celestial-weaver": {
+      "canonical": "https://papaninteraktif.com/en/game/celestial-weaver",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/chicken-race-junior": {
+      "canonical": "https://papaninteraktif.com/en/game/chicken-race-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/cocok-logi": {
+      "canonical": "https://papaninteraktif.com/en/game/cocok-logi",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/color-link-junior": {
+      "canonical": "https://papaninteraktif.com/en/game/color-link-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/detektif-cilik": {
+      "canonical": "https://papaninteraktif.com/en/game/detektif-cilik",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/doodle": {
+      "canonical": "https://papaninteraktif.com/en/game/doodle",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/dunia-hewan": {
+      "canonical": "https://papaninteraktif.com/en/game/dunia-hewan",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/gabung-ceria": {
+      "canonical": "https://papaninteraktif.com/en/game/gabung-ceria",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/gebuk-guling-matematika": {
+      "canonical": "https://papaninteraktif.com/en/game/gebuk-guling-matematika",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/geo-squad": {
+      "canonical": "https://papaninteraktif.com/en/game/geo-squad",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/helirescue": {
+      "canonical": "https://papaninteraktif.com/en/game/helirescue",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/jagoan-kata": {
+      "canonical": "https://papaninteraktif.com/en/game/jagoan-kata",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/jejak-angka": {
+      "canonical": "https://papaninteraktif.com/en/game/jejak-angka",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/junior-race-academy": {
+      "canonical": "https://papaninteraktif.com/en/game/junior-race-academy",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/kancil": {
+      "canonical": "https://papaninteraktif.com/en/game/kancil",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/kata-gol": {
+      "canonical": "https://papaninteraktif.com/en/game/kata-gol",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/ketapel-sakti": {
+      "canonical": "https://papaninteraktif.com/en/game/ketapel-sakti",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/mancing-kata": {
+      "canonical": "https://papaninteraktif.com/en/game/mancing-kata",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/martabak-pecahan": {
+      "canonical": "https://papaninteraktif.com/en/game/martabak-pecahan",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/math-domino-arena": {
+      "canonical": "https://papaninteraktif.com/en/game/math-domino-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/mesin-koleksi": {
+      "canonical": "https://papaninteraktif.com/en/game/mesin-koleksi",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/mewarnai": {
+      "canonical": "https://papaninteraktif.com/en/game/mewarnai",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/numeriq-math": {
+      "canonical": "https://papaninteraktif.com/en/game/numeriq-math",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/nusaboard": {
+      "canonical": "https://papaninteraktif.com/en/game/nusaboard",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/pendekar-balon": {
+      "canonical": "https://papaninteraktif.com/en/game/pendekar-balon",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/porogapit-arena": {
+      "canonical": "https://papaninteraktif.com/en/game/porogapit-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/puzzle": {
+      "canonical": "https://papaninteraktif.com/en/game/puzzle",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/rimba-pedia": {
+      "canonical": "https://papaninteraktif.com/en/game/rimba-pedia",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/ruang-io": {
+      "canonical": "https://papaninteraktif.com/en/game/ruang-io",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/sciencelink": {
+      "canonical": "https://papaninteraktif.com/en/game/sciencelink",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/si-pemanah": {
+      "canonical": "https://papaninteraktif.com/en/game/si-pemanah",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/si-taktik": {
+      "canonical": "https://papaninteraktif.com/en/game/si-taktik",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/space-war": {
+      "canonical": "https://papaninteraktif.com/en/game/space-war",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/tanzib": {
+      "canonical": "https://papaninteraktif.com/en/game/tanzib",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/tarik-tambang": {
+      "canonical": "https://papaninteraktif.com/en/game/tarik-tambang",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/tatap-hap": {
+      "canonical": "https://papaninteraktif.com/en/game/tatap-hap",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/traditional": {
+      "canonical": "https://papaninteraktif.com/en/game/traditional",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/water-hero-junior": {
+      "canonical": "https://papaninteraktif.com/en/game/water-hero-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/game/wonder-math-arena": {
+      "canonical": "https://papaninteraktif.com/en/game/wonder-math-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/interactive-learning-media-for-ifp": {
+      "canonical": "https://papaninteraktif.com/en/interactive-learning-media-for-ifp",
+      "shareEligible": true,
+      "indexEligible": false,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal": {
+      "canonical": "https://papaninteraktif.com/en/journal",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/authentic-assessment-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/authentic-assessment-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/blended-learning-station-rotation-using-ifp": {
+      "canonical": "https://papaninteraktif.com/en/journal/blended-learning-station-rotation-using-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/classroom-management-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/classroom-management-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/collaborative-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/collaborative-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/cooperative-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/cooperative-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/diagnostic-assessment-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/diagnostic-assessment-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/differentiated-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/differentiated-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/flipped-classroom-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/flipped-classroom-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/formative-assessment-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/formative-assessment-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/gamification-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/gamification-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/inquiry-based-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/inquiry-based-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/interactive-whiteboard-games": {
+      "canonical": "https://papaninteraktif.com/en/journal/interactive-whiteboard-games",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/meaningful-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/meaningful-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/problem-based-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/problem-based-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/project-based-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/project-based-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/reflective-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/reflective-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/social-emotional-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/social-emotional-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/steam-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/steam-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/journal/visual-learning-using-interactive-flat-panel": {
+      "canonical": "https://papaninteraktif.com/en/journal/visual-learning-using-interactive-flat-panel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/learning/dream-job-city": {
+      "canonical": "https://papaninteraktif.com/en/learning/dream-job-city",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/learning/my-amazing-self": {
+      "canonical": "https://papaninteraktif.com/en/learning/my-amazing-self",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/en/learning/my-happy-family": {
+      "canonical": "https://papaninteraktif.com/en/learning/my-happy-family",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game-edukasi-ifp": {
+      "canonical": "https://papaninteraktif.com/game-edukasi-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/Aksi%20Ambulans": {
+      "canonical": "https://papaninteraktif.com/game/Aksi%20Ambulans",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/Gass%20Damkar": {
+      "canonical": "https://papaninteraktif.com/game/Gass%20Damkar",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/Jalur%20Huruf": {
+      "canonical": "https://papaninteraktif.com/game/Jalur%20Huruf",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/Petualangan%20Satu%20Garis": {
+      "canonical": "https://papaninteraktif.com/game/Petualangan%20Satu%20Garis",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/adu-tarik-dino": {
+      "canonical": "https://papaninteraktif.com/game/adu-tarik-dino",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/ai-basketball": {
+      "canonical": "https://papaninteraktif.com/game/ai-basketball",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/banua-fruit-blast": {
+      "canonical": "https://papaninteraktif.com/game/banua-fruit-blast",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/basket-angka-junior": {
+      "canonical": "https://papaninteraktif.com/game/basket-angka-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/bawal-junior": {
+      "canonical": "https://papaninteraktif.com/game/bawal-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/bee-english-arena": {
+      "canonical": "https://papaninteraktif.com/game/bee-english-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/belajar-angka": {
+      "canonical": "https://papaninteraktif.com/game/belajar-angka",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/celestial-weaver": {
+      "canonical": "https://papaninteraktif.com/game/celestial-weaver",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/chicken-race-junior": {
+      "canonical": "https://papaninteraktif.com/game/chicken-race-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/cocok-logi": {
+      "canonical": "https://papaninteraktif.com/game/cocok-logi",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/color-link-junior": {
+      "canonical": "https://papaninteraktif.com/game/color-link-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/detektif-cilik": {
+      "canonical": "https://papaninteraktif.com/game/detektif-cilik",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/doodle": {
+      "canonical": "https://papaninteraktif.com/game/doodle",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/dunia-hewan": {
+      "canonical": "https://papaninteraktif.com/game/dunia-hewan",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/gabung-ceria": {
+      "canonical": "https://papaninteraktif.com/game/gabung-ceria",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/gebuk-guling-matematika": {
+      "canonical": "https://papaninteraktif.com/game/gebuk-guling-matematika",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/geo-squad": {
+      "canonical": "https://papaninteraktif.com/game/geo-squad",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/helirescue": {
+      "canonical": "https://papaninteraktif.com/game/helirescue",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/jagoan-kata": {
+      "canonical": "https://papaninteraktif.com/game/jagoan-kata",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/jejak-angka": {
+      "canonical": "https://papaninteraktif.com/game/jejak-angka",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/junior-race-academy": {
+      "canonical": "https://papaninteraktif.com/game/junior-race-academy",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/kancil": {
+      "canonical": "https://papaninteraktif.com/game/kancil",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/kata-gol": {
+      "canonical": "https://papaninteraktif.com/game/kata-gol",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/ketapel-sakti": {
+      "canonical": "https://papaninteraktif.com/game/ketapel-sakti",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/mancing-kata": {
+      "canonical": "https://papaninteraktif.com/game/mancing-kata",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/martabak-pecahan": {
+      "canonical": "https://papaninteraktif.com/game/martabak-pecahan",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/math-domino-arena": {
+      "canonical": "https://papaninteraktif.com/game/math-domino-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/mesin-koleksi": {
+      "canonical": "https://papaninteraktif.com/game/mesin-koleksi",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/mewarnai": {
+      "canonical": "https://papaninteraktif.com/game/mewarnai",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/numeriq-math": {
+      "canonical": "https://papaninteraktif.com/game/numeriq-math",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/nusaboard": {
+      "canonical": "https://papaninteraktif.com/game/nusaboard",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/pendekar-balon": {
+      "canonical": "https://papaninteraktif.com/game/pendekar-balon",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/porogapit-arena": {
+      "canonical": "https://papaninteraktif.com/game/porogapit-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/puzzle": {
+      "canonical": "https://papaninteraktif.com/game/puzzle",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/rimba-pedia": {
+      "canonical": "https://papaninteraktif.com/game/rimba-pedia",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/ruang-io": {
+      "canonical": "https://papaninteraktif.com/game/ruang-io",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/sciencelink": {
+      "canonical": "https://papaninteraktif.com/game/sciencelink",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/si-pemanah": {
+      "canonical": "https://papaninteraktif.com/game/si-pemanah",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/si-taktik": {
+      "canonical": "https://papaninteraktif.com/game/si-taktik",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/space-war": {
+      "canonical": "https://papaninteraktif.com/game/space-war",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/tanzib": {
+      "canonical": "https://papaninteraktif.com/game/tanzib",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/tarik-tambang": {
+      "canonical": "https://papaninteraktif.com/game/tarik-tambang",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/tatap-hap": {
+      "canonical": "https://papaninteraktif.com/game/tatap-hap",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/traditional": {
+      "canonical": "https://papaninteraktif.com/game/traditional",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/water-hero-junior": {
+      "canonical": "https://papaninteraktif.com/game/water-hero-junior",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/game/wonder-math-arena": {
+      "canonical": "https://papaninteraktif.com/game/wonder-math-arena",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-ifp-untuk-kelas-besar": {
+  "canonical": "https://papaninteraktif.com/jurnal-guru/game-ifp-untuk-kelas-besar",
+  "shareEligible": true,
+  "indexEligible": true,
+  "source": "legacy-share-permission"
+},
+    "/en/journal/ifp-educational-games-for-large-classes": {
+  "canonical": "https://papaninteraktif.com/en/journal/ifp-educational-games-for-large-classes",
+  "shareEligible": true,
+  "indexEligible": true,
+  "source": "legacy-share-permission"
+},
+    "/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/aktivitas-bahasa-indonesia-interaktif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/aktivitas-ipa-interaktif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/aktivitas-ips-interaktif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/aktivitas-matematika-interaktif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/aktivitas-pembelajaran-interaktif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/asesmen-autentik-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/asesmen-autentik-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/asesmen-diagnostik-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/asesmen-diagnostik-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/asesmen-formatif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/blended-learning-station-rotation-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/blended-learning-station-rotation-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/cara-memilih-ifp-untuk-pembelajaran-di-sekolah": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/cara-memilih-ifp-untuk-pembelajaran-di-sekolah",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/fitur-ifp-untuk-pembelajaran-interaktif": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/fitur-ifp-untuk-pembelajaran-interaktif",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/flipped-classroom-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/flipped-classroom-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-koding-kecerdasan-artifisial-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-koding-kecerdasan-artifisial-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-pendidikan-agama-islam-interaktif-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-pendidikan-agama-islam-interaktif-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-pendidikan-pancasila-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-pendidikan-pancasila-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-pjok-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-pjok-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/game-seni-rupa-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/game-seni-rupa-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/gamifikasi-pembelajaran-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/gamifikasi-pembelajaran-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/literasi-digital-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/literasi-digital-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/memaksimalkan-ifp-sebagai-media-pembelajaran-interaktif",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/modul-ajar-menggunakan-ifp-untuk-pembelajaran-interaktif": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/modul-ajar-menggunakan-ifp-untuk-pembelajaran-interaktif",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/panduan-menggunakan-ifp-untuk-pembelajaran-interaktif-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/panduan-menggunakan-ifp-untuk-pembelajaran-interaktif-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-bahasa-indonesia-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-bahasa-indonesia-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-bahasa-inggris-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-bahasa-inggris-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-berbasis-inkuiri-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-berbasis-inkuiri-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-berbasis-masalah-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-berbasis-masalah-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-berbasis-proyek-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-berbasis-proyek-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-berbasis-visual-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-berbasis-visual-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-berdiferensiasi-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-inklusif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-inklusif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-ips-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-kolaboratif-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-kolaboratif-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-kooperatif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-kooperatif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-matematika-interaktif-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-matematika-interaktif-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-mendalam-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-mendalam-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-sosial-emosional-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-sosial-emosional-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/pembelajaran-steam-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/pembelajaran-steam-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/refleksi-pembelajaran-menggunakan-ifp-di-kelas": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/refleksi-pembelajaran-menggunakan-ifp-di-kelas",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/strategi-pengelolaan-kelas-menggunakan-ifp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/learning/dream-job-city": {
+      "canonical": "https://papaninteraktif.com/learning/dream-job-city",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/learning/my-amazing-self": {
+      "canonical": "https://papaninteraktif.com/learning/my-amazing-self",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/learning/my-happy-family": {
+      "canonical": "https://papaninteraktif.com/learning/my-happy-family",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "legacy-share-permission"
+    },
+    "/media-interaktif-ifp": {
+      "canonical": "https://papaninteraktif.com/media-interaktif-ifp",
+      "shareEligible": true,
+      "indexEligible": false,
+      "source": "legacy-share-permission"
+    },
+    "/learning/my-wonderful-school-petualangan-seru-mengenal-sekolah-untuk-paud": {
+      "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+      "canonical": "https://papaninteraktif.com/learning/my-wonderful-school-petualangan-seru-mengenal-sekolah-untuk-paud",
+      "shareEligible": true,
+      "indexEligible": true,
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "source": "owner-static-release",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/my-wonderful-school-interactive-preschool-and-kindergarten-learning": {
+      "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+      "canonical": "https://papaninteraktif.com/en/learning/my-wonderful-school-interactive-preschool-and-kindergarten-learning",
+      "shareEligible": true,
+      "indexEligible": true,
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "source": "owner-static-release",
+      "ownerStaticReleaseApproved": true
+    },
+    "/learning/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif": {
+      "entityId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+      "canonical": "https://papaninteraktif.com/learning/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif",
+      "shareEligible": true,
+      "indexEligible": true,
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "source": "owner-static-release",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids": {
+      "entityId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+      "canonical": "https://papaninteraktif.com/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids",
+      "shareEligible": true,
+      "indexEligible": true,
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "source": "owner-static-release",
+      "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/lab-rangkaian-listrik-seri-paralel": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-rangkaian-listrik-seri-paralel",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "mandai-lab-listrik-12",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/series-parallel-circuits-virtual-lab": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/series-parallel-circuits-virtual-lab",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "mandai-lab-listrik-12",
+      "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/lab-pecahan-desimal-persen": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-pecahan-desimal-persen",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "mandai-lab-pecahan-11",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/fractions-decimals-percentages": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/fractions-decimals-percentages",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "mandai-lab-pecahan-11",
+      "ownerStaticReleaseApproved": true
+    }
+  }
+};

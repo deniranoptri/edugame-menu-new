@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0.0",
+  "items": {
+    "dream-job-city": {
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/dream-job-city.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "theme": "Profesi dan Cita-cita",
+          "objectives": [
+            "Mengenali berbagai profesi di lingkungan sekitar.",
+            "Menghubungkan profesi dengan alat dan tempat kerja.",
+            "Menghargai peran setiap pekerjaan.",
+            "Mengungkapkan cita-cita dengan bahasa sederhana."
+          ],
+          "subthemes": [
+            "Macam-macam profesi",
+            "Alat dan tempat kerja",
+            "Tanggung jawab",
+            "Cita-citaku"
+          ],
+          "teacherGuide": [
+            "Awali dengan percakapan tentang pekerjaan yang dikenal anak.",
+            "Ajak anak mengamati gambar dan mendiskusikan fungsi alat kerja.",
+            "Dampingi aktivitas interaktif dan berikan kesempatan bergiliran.",
+            "Akhiri dengan kegiatan bercerita tentang cita-cita."
+          ],
+          "reflection": [
+            "Pekerjaan apa yang kamu kenal?",
+            "Bagaimana pekerjaan itu membantu orang lain?",
+            "Apa cita-citamu?"
+          ]
+        },
+        "en": {
+          "theme": "Careers and Aspirations",
+          "objectives": [
+            "Recognize familiar occupations.",
+            "Connect occupations with tools and workplaces.",
+            "Appreciate the contribution of different jobs.",
+            "Express aspirations using simple language."
+          ],
+          "subthemes": [
+            "Different occupations",
+            "Work tools and workplaces",
+            "Responsibilities",
+            "My aspirations"
+          ],
+          "teacherGuide": [
+            "Begin by discussing familiar occupations.",
+            "Explore pictures and discuss the purpose of work tools.",
+            "Guide interactive activities and encourage turn-taking.",
+            "Finish with a conversation about future aspirations."
+          ],
+          "reflection": [
+            "Which jobs do you know?",
+            "How does this job help others?",
+            "What would you like to become?"
+          ]
+        }
+      }
+    },
+    "my-amazing-self": {
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "theme": "Diri Sendiri",
+          "objectives": [
+            "Mengenali identitas dan keunikan diri.",
+            "Mengenali anggota tubuh dan fungsi sederhananya.",
+            "Mengungkapkan perasaan dengan cara yang sesuai.",
+            "Mengenali kebiasaan menjaga kebersihan dan kesehatan."
+          ],
+          "subthemes": [
+            "Identitas diriku",
+            "Anggota tubuh",
+            "Perasaan dan emosi",
+            "Kebiasaan sehat"
+          ],
+          "teacherGuide": [
+            "Ajak anak memperkenalkan diri dengan nyaman.",
+            "Gunakan gambar untuk mengenalkan anggota tubuh.",
+            "Diskusikan berbagai perasaan tanpa menghakimi.",
+            "Hubungkan aktivitas dengan kebiasaan sehat sehari-hari."
+          ],
+          "reflection": [
+            "Apa yang kamu sukai dari dirimu?",
+            "Bagaimana perasaanmu hari ini?",
+            "Bagaimana cara menjaga tubuh tetap sehat?"
+          ]
+        },
+        "en": {
+          "theme": "All About Me",
+          "objectives": [
+            "Recognize personal identity and uniqueness.",
+            "Identify body parts and their basic functions.",
+            "Express feelings in appropriate ways.",
+            "Recognize everyday hygiene and healthy habits."
+          ],
+          "subthemes": [
+            "My identity",
+            "My body",
+            "Feelings and emotions",
+            "Healthy habits"
+          ],
+          "teacherGuide": [
+            "Invite children to introduce themselves comfortably.",
+            "Use pictures to introduce body parts.",
+            "Discuss different feelings without judgment.",
+            "Connect activities with everyday healthy habits."
+          ],
+          "reflection": [
+            "What do you like about yourself?",
+            "How do you feel today?",
+            "How can you keep your body healthy?"
+          ]
+        }
+      }
+    },
+    "my-happy-family": {
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-happy-family.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "theme": "Keluargaku",
+          "objectives": [
+            "Mengenali anggota keluarga dan orang yang merawat anak.",
+            "Mengenali tindakan kasih sayang dan saling membantu.",
+            "Memahami tanggung jawab sederhana di rumah.",
+            "Mengenali kebiasaan aman dan meminta bantuan orang dewasa tepercaya."
+          ],
+          "subthemes": [
+            "Anggota keluarga",
+            "Kasih sayang",
+            "Tanggung jawab sederhana",
+            "Keamanan di rumah"
+          ],
+          "teacherGuide": [
+            "Ajak anak bercerita tentang keluarga secara sukarela.",
+            "Hargai keberagaman bentuk keluarga.",
+            "Diskusikan contoh tindakan baik dan saling membantu.",
+            "Gunakan situasi sederhana untuk mengenalkan keamanan di rumah."
+          ],
+          "reflection": [
+            "Bagaimana kamu menunjukkan kasih sayang?",
+            "Apa yang bisa kamu bantu di rumah?",
+            "Siapa orang dewasa tepercaya yang dapat membantumu?"
+          ]
+        },
+        "en": {
+          "theme": "My Family",
+          "objectives": [
+            "Recognize family members and caregivers.",
+            "Identify acts of kindness and mutual support.",
+            "Understand simple responsibilities at home.",
+            "Recognize safe habits and seek help from trusted adults."
+          ],
+          "subthemes": [
+            "Family members",
+            "Love and kindness",
+            "Simple responsibilities",
+            "Home safety"
+          ],
+          "teacherGuide": [
+            "Invite children to share family stories voluntarily.",
+            "Respect different family structures.",
+            "Discuss examples of kindness and helping others.",
+            "Use simple situations to introduce home safety."
+          ],
+          "reflection": [
+            "How do you show kindness?",
+            "How can you help at home?",
+            "Which trusted adult can help you?"
+          ]
+        }
+      }
+    }
+  }
+}

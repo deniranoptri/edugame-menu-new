@@ -1,0 +1,1153 @@
+{
+  "schemaVersion": "2.0.0",
+  "runtime": {
+    "adu-tarik-dino": {
+      "url": "https://dino-tug-of-war.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "ai-basketball": {
+      "url": "https://gamebasket.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "Aksi Ambulans": {
+      "url": "https://gamelogika.papaninteraktif.com//",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "banua-fruit-blast": {
+      "url": "https://borneo-fruit-math.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "basket-angka-junior": {
+      "url": "https://math-basketball.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "bawal-junior": {
+      "url": "https://bawaljunior.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "bee-english-arena": {
+      "url": "https://bee-english.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "belajar-angka": {
+      "url": "https://color.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "celestial-weaver": {
+      "url": "https://susunayat.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "chicken-race-junior": {
+      "url": "https://chickenrace.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "cocok-logi": {
+      "url": "https://logic.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "color-link-junior": {
+      "url": "https://colorlinkjunior.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "detektif-cilik": {
+      "url": "https://gamedetektif.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "doodle": {
+      "url": "https://doodleai.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "dunia-hewan": {
+      "url": "https://animal-match-kids.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "gabung-ceria": {
+      "url": "https://suika.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "Gass Damkar": {
+      "url": "https://braingame.papaninteraktif.com//",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "gebuk-guling-matematika": {
+      "url": "https://game-17agustus.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "geo-squad": {
+      "url": "https://geo.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "helirescue": {
+      "url": "https://helirescue.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "jagoan-kata": {
+      "url": "https://literasi.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "Jalur Huruf": {
+      "url": "https://gamehuruf.papaninteraktif.com//",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "jejak-angka": {
+      "url": "https://gamejejakangka.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "junior-race-academy": {
+      "url": "https://juniorrace.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "kancil": {
+      "url": "https://kancil-logic-puzzle-game.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "kata-gol": {
+      "url": "https://game-bahasa-indonesia.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "ketapel-sakti": {
+      "url": "https://slingshot.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "mancing-kata": {
+      "url": "https://fishing.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "martabak-pecahan": {
+      "url": "https://fraction.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "math-domino-arena": {
+      "url": "https://math-games.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "mesin-koleksi": {
+      "url": "https://lucky.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "mewarnai": {
+      "url": "https://veggie.papaninteraktif.com//",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "numeriq-math": {
+      "url": "https://numeriqmath.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "nusaboard": {
+      "url": "https://nusa.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "pendekar-balon": {
+      "url": "https://pop.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "Petualangan Satu Garis": {
+      "url": "https://gamegaris.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "porogapit-arena": {
+      "url": "https://game-porogapit.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "puzzle": {
+      "url": "https://gamepuzzle.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "rimba-pedia": {
+      "url": "https://zoology-game.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "ruang-io": {
+      "url": "https://gabung.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "sciencelink": {
+      "url": "https://sciencelink-game.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "si-pemanah": {
+      "url": "https://matharcher.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "si-taktik": {
+      "url": "https://line.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "space-war": {
+      "url": "https://spacewar.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "tanzib": {
+      "url": "https://tanzib.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "tarik-tambang": {
+      "url": "https://tariktambang.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "tatap-hap": {
+      "url": "https://paudgame.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "traditional": {
+      "url": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "water-hero-junior": {
+      "url": "https://waterhero.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "wonder-math-arena": {
+      "url": "https://wondermath.papaninteraktif.com/",
+      "source": "legacy-observed",
+      "scope": "legacy-compatibility"
+    },
+    "dream-job-city": {
+      "url": "https://dreamjobcity.papaninteraktif.com/",
+      "ownerApproved": true,
+      "sameOriginVerified": true,
+      "scope": "local-preview",
+      "runtimeReady": true,
+      "source": "verified-learning-preview"
+    },
+    "my-amazing-self": {
+      "url": "https://myamazingself.papaninteraktif.com/",
+      "ownerApproved": true,
+      "sameOriginVerified": true,
+      "scope": "local-preview",
+      "runtimeReady": true,
+      "source": "verified-learning-preview"
+    },
+    "my-happy-family": {
+      "url": "https://myhappyfamily.papaninteraktif.com/",
+      "ownerApproved": true,
+      "sameOriginVerified": true,
+      "scope": "local-preview",
+      "runtimeReady": true,
+      "source": "verified-learning-preview"
+    },
+    "04d9597f-dfad-4aca-8746-3951ed0a5cd4": {
+      "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+      "url": "https://mywonderfulschool.papaninteraktif.com/",
+      "runtimeReady": true,
+      "scope": "owner-static-release",
+      "source": "creator-studio-revision",
+      "previewAuthorized": false,
+      "deploymentAuthorized": false,
+      "ownerStaticReleaseApproved": true
+    },
+    "21d93873-8f57-45f7-a8e0-0940cd08b6e6": {
+      "entityId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+      "url": "https://hijaiyah.papaninteraktif.com/",
+      "runtimeReady": true,
+      "scope": "owner-static-release",
+      "source": "creator-studio-revision",
+      "previewAuthorized": false,
+      "deploymentAuthorized": false,
+      "ownerStaticReleaseApproved": true
+    },
+    "mandai-lab-listrik-12": {
+      "entityId": "mandai-lab-listrik-12",
+      "url": "https://listrik.papaninteraktif.com/",
+      "runtimeReady": true,
+      "scope": "owner-static-release",
+      "source": "owner-supplied-product",
+      "previewAuthorized": false,
+      "deploymentAuthorized": false,
+      "ownerStaticReleaseApproved": true
+    },
+    "mandai-lab-pecahan-11": {
+      "entityId": "mandai-lab-pecahan-11",
+      "url": "https://pecahan.papaninteraktif.com/",
+      "runtimeReady": true,
+      "scope": "owner-static-release",
+      "source": "owner-supplied-product",
+      "previewAuthorized": false,
+      "deploymentAuthorized": false,
+      "ownerStaticReleaseApproved": true
+    }
+  },
+  "details": {
+    "dream-job-city": {
+      "entityId": "dream-job-city",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/dream-job-city.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "theme": "Profesi dan Cita-cita",
+          "objectives": [
+            "Mengenali berbagai profesi di lingkungan sekitar.",
+            "Menghubungkan profesi dengan alat dan tempat kerja.",
+            "Menghargai peran setiap pekerjaan.",
+            "Mengungkapkan cita-cita dengan bahasa sederhana."
+          ],
+          "subthemes": [
+            "Macam-macam profesi",
+            "Alat dan tempat kerja",
+            "Tanggung jawab",
+            "Cita-citaku"
+          ],
+          "teacherGuide": [
+            "Awali dengan percakapan tentang pekerjaan yang dikenal anak.",
+            "Ajak anak mengamati gambar dan mendiskusikan fungsi alat kerja.",
+            "Dampingi aktivitas interaktif dan berikan kesempatan bergiliran.",
+            "Akhiri dengan kegiatan bercerita tentang cita-cita."
+          ],
+          "reflection": [
+            "Pekerjaan apa yang kamu kenal?",
+            "Bagaimana pekerjaan itu membantu orang lain?",
+            "Apa cita-citamu?"
+          ]
+        },
+        "en": {
+          "theme": "Careers and Aspirations",
+          "objectives": [
+            "Recognize familiar occupations.",
+            "Connect occupations with tools and workplaces.",
+            "Appreciate the contribution of different jobs.",
+            "Express aspirations using simple language."
+          ],
+          "subthemes": [
+            "Different occupations",
+            "Work tools and workplaces",
+            "Responsibilities",
+            "My aspirations"
+          ],
+          "teacherGuide": [
+            "Begin by discussing familiar occupations.",
+            "Explore pictures and discuss the purpose of work tools.",
+            "Guide interactive activities and encourage turn-taking.",
+            "Finish with a conversation about future aspirations."
+          ],
+          "reflection": [
+            "Which jobs do you know?",
+            "How does this job help others?",
+            "What would you like to become?"
+          ]
+        }
+      },
+      "academic": {
+        "entityId": "dream-job-city",
+        "profile": "foundation",
+        "stageIds": [
+          "stage_paud",
+          "stage_tk"
+        ],
+        "phaseIds": [
+          "phase_foundation"
+        ],
+        "elementIds": [
+          "cp_foundation_values",
+          "cp_foundation_identity",
+          "cp_foundation_steam_literacy"
+        ],
+        "themeIds": [
+          "theme_careers"
+        ],
+        "connections": [
+          {
+            "elementId": "cp_foundation_values",
+            "rationale": {
+              "id": "Menghargai peran dan pekerjaan orang lain.",
+              "en": "Respecting the roles and work of others."
+            }
+          },
+          {
+            "elementId": "cp_foundation_identity",
+            "rationale": {
+              "id": "Mengenali cita-cita dan tanggung jawab.",
+              "en": "Exploring aspirations and responsibility."
+            }
+          },
+          {
+            "elementId": "cp_foundation_steam_literacy",
+            "rationale": {
+              "id": "Mengenal profesi, alat dan tempat kerja.",
+              "en": "Exploring careers, tools and workplaces."
+            }
+          }
+        ],
+        "approachId": "thematic_integrated",
+        "mappingStatus": "EDITORIAL_PROPOSED",
+        "officialCertification": false
+      },
+      "assets": {
+        "thumbnail": "/assets/mandai-learning/thumb-dashboard/dream-job-city.avif",
+        "standard": {
+          "src": "/assets/mandai-learning/thumb-dashboard/dream-job-city.avif",
+          "width": 480,
+          "height": 270,
+          "bytes": 22069,
+          "sha256": "4ff65e0ed214112a0967247cbeb1286dff7c8ca50bd50b440d17d2b096673b84"
+        }
+      },
+      "runtime": {
+        "url": "https://dreamjobcity.papaninteraktif.com/",
+        "ownerApproved": true,
+        "sameOriginVerified": true,
+        "scope": "local-preview",
+        "runtimeReady": true,
+        "source": "verified-learning-preview"
+      },
+      "creator": {}
+    },
+    "my-amazing-self": {
+      "entityId": "my-amazing-self",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "theme": "Diri Sendiri",
+          "objectives": [
+            "Mengenali identitas dan keunikan diri.",
+            "Mengenali anggota tubuh dan fungsi sederhananya.",
+            "Mengungkapkan perasaan dengan cara yang sesuai.",
+            "Mengenali kebiasaan menjaga kebersihan dan kesehatan."
+          ],
+          "subthemes": [
+            "Identitas diriku",
+            "Anggota tubuh",
+            "Perasaan dan emosi",
+            "Kebiasaan sehat"
+          ],
+          "teacherGuide": [
+            "Ajak anak memperkenalkan diri dengan nyaman.",
+            "Gunakan gambar untuk mengenalkan anggota tubuh.",
+            "Diskusikan berbagai perasaan tanpa menghakimi.",
+            "Hubungkan aktivitas dengan kebiasaan sehat sehari-hari."
+          ],
+          "reflection": [
+            "Apa yang kamu sukai dari dirimu?",
+            "Bagaimana perasaanmu hari ini?",
+            "Bagaimana cara menjaga tubuh tetap sehat?"
+          ]
+        },
+        "en": {
+          "theme": "All About Me",
+          "objectives": [
+            "Recognize personal identity and uniqueness.",
+            "Identify body parts and their basic functions.",
+            "Express feelings in appropriate ways.",
+            "Recognize everyday hygiene and healthy habits."
+          ],
+          "subthemes": [
+            "My identity",
+            "My body",
+            "Feelings and emotions",
+            "Healthy habits"
+          ],
+          "teacherGuide": [
+            "Invite children to introduce themselves comfortably.",
+            "Use pictures to introduce body parts.",
+            "Discuss different feelings without judgment.",
+            "Connect activities with everyday healthy habits."
+          ],
+          "reflection": [
+            "What do you like about yourself?",
+            "How do you feel today?",
+            "How can you keep your body healthy?"
+          ]
+        }
+      },
+      "academic": {
+        "entityId": "my-amazing-self",
+        "profile": "foundation",
+        "stageIds": [
+          "stage_paud",
+          "stage_tk"
+        ],
+        "phaseIds": [
+          "phase_foundation"
+        ],
+        "elementIds": [
+          "cp_foundation_values",
+          "cp_foundation_identity",
+          "cp_foundation_steam_literacy"
+        ],
+        "themeIds": [
+          "theme_myself"
+        ],
+        "connections": [
+          {
+            "elementId": "cp_foundation_values",
+            "rationale": {
+              "id": "Menghargai diri sendiri dan orang lain.",
+              "en": "Respecting oneself and others."
+            }
+          },
+          {
+            "elementId": "cp_foundation_identity",
+            "rationale": {
+              "id": "Mengenali identitas, emosi dan kebiasaan sehat.",
+              "en": "Exploring identity, emotions and healthy habits."
+            }
+          },
+          {
+            "elementId": "cp_foundation_steam_literacy",
+            "rationale": {
+              "id": "Mengamati anggota tubuh dan fungsinya.",
+              "en": "Exploring body parts and their functions."
+            }
+          }
+        ],
+        "approachId": "thematic_integrated",
+        "mappingStatus": "EDITORIAL_PROPOSED",
+        "officialCertification": false
+      },
+      "assets": {
+        "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif",
+        "standard": {
+          "src": "/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif",
+          "width": 480,
+          "height": 270,
+          "bytes": 22527,
+          "sha256": "5190c780790a608b16fb52dd29615b903fdd13c2cde07f6c9a2edca8f32e2a7b"
+        }
+      },
+      "runtime": {
+        "url": "https://myamazingself.papaninteraktif.com/",
+        "ownerApproved": true,
+        "sameOriginVerified": true,
+        "scope": "local-preview",
+        "runtimeReady": true,
+        "source": "verified-learning-preview"
+      },
+      "creator": {}
+    },
+    "my-happy-family": {
+      "entityId": "my-happy-family",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-happy-family.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "theme": "Keluargaku",
+          "objectives": [
+            "Mengenali anggota keluarga dan orang yang merawat anak.",
+            "Mengenali tindakan kasih sayang dan saling membantu.",
+            "Memahami tanggung jawab sederhana di rumah.",
+            "Mengenali kebiasaan aman dan meminta bantuan orang dewasa tepercaya."
+          ],
+          "subthemes": [
+            "Anggota keluarga",
+            "Kasih sayang",
+            "Tanggung jawab sederhana",
+            "Keamanan di rumah"
+          ],
+          "teacherGuide": [
+            "Ajak anak bercerita tentang keluarga secara sukarela.",
+            "Hargai keberagaman bentuk keluarga.",
+            "Diskusikan contoh tindakan baik dan saling membantu.",
+            "Gunakan situasi sederhana untuk mengenalkan keamanan di rumah."
+          ],
+          "reflection": [
+            "Bagaimana kamu menunjukkan kasih sayang?",
+            "Apa yang bisa kamu bantu di rumah?",
+            "Siapa orang dewasa tepercaya yang dapat membantumu?"
+          ]
+        },
+        "en": {
+          "theme": "My Family",
+          "objectives": [
+            "Recognize family members and caregivers.",
+            "Identify acts of kindness and mutual support.",
+            "Understand simple responsibilities at home.",
+            "Recognize safe habits and seek help from trusted adults."
+          ],
+          "subthemes": [
+            "Family members",
+            "Love and kindness",
+            "Simple responsibilities",
+            "Home safety"
+          ],
+          "teacherGuide": [
+            "Invite children to share family stories voluntarily.",
+            "Respect different family structures.",
+            "Discuss examples of kindness and helping others.",
+            "Use simple situations to introduce home safety."
+          ],
+          "reflection": [
+            "How do you show kindness?",
+            "How can you help at home?",
+            "Which trusted adult can help you?"
+          ]
+        }
+      },
+      "academic": {
+        "entityId": "my-happy-family",
+        "profile": "foundation",
+        "stageIds": [
+          "stage_paud",
+          "stage_tk"
+        ],
+        "phaseIds": [
+          "phase_foundation"
+        ],
+        "elementIds": [
+          "cp_foundation_values",
+          "cp_foundation_identity",
+          "cp_foundation_steam_literacy"
+        ],
+        "themeIds": [
+          "theme_family"
+        ],
+        "connections": [
+          {
+            "elementId": "cp_foundation_values",
+            "rationale": {
+              "id": "Mengenal kasih sayang dan sikap saling menghargai.",
+              "en": "Exploring kindness and mutual respect."
+            }
+          },
+          {
+            "elementId": "cp_foundation_identity",
+            "rationale": {
+              "id": "Mengenali identitas dan peran dalam keluarga.",
+              "en": "Understanding identity and family roles."
+            }
+          },
+          {
+            "elementId": "cp_foundation_steam_literacy",
+            "rationale": {
+              "id": "Mengenal lingkungan dan aktivitas keluarga.",
+              "en": "Exploring family environments and activities."
+            }
+          }
+        ],
+        "approachId": "thematic_integrated",
+        "mappingStatus": "EDITORIAL_PROPOSED",
+        "officialCertification": false
+      },
+      "assets": {
+        "thumbnail": "/assets/mandai-learning/thumb-dashboard/my-happy-family.avif",
+        "standard": {
+          "src": "/assets/mandai-learning/thumb-dashboard/my-happy-family.avif",
+          "width": 480,
+          "height": 270,
+          "bytes": 23606,
+          "sha256": "84a8c8b1d06216cf34fd38379e76461b22da8b246cac66fca06712df0fc0411f"
+        }
+      },
+      "runtime": {
+        "url": "https://myhappyfamily.papaninteraktif.com/",
+        "ownerApproved": true,
+        "sameOriginVerified": true,
+        "scope": "local-preview",
+        "runtimeReady": true,
+        "source": "verified-learning-preview"
+      },
+      "creator": {}
+    },
+    "04d9597f-dfad-4aca-8746-3951ed0a5cd4": {
+      "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/my-wonderful-school.avif",
+      "phase": "FONDASI",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "academic": {
+        "entityId": "04d9597f-dfad-4aca-8746-3951ed0a5cd4",
+        "connections": [],
+        "officialCertification": false
+      },
+      "creator": {
+        "name": "Guru Tester MANDAI",
+        "originalCreator": "Deni Ranoptri - MANDAI LEARNING"
+      },
+      "displayAcademic": {
+        "level": "PAUD/TK",
+        "classroom": "PAUD/TK",
+        "subject": "Lintas mata pelajaran",
+        "profile": "foundation"
+      },
+      "locales": {
+        "id": {
+          "summary": "MY WONDERFUL SCHOOL! adalah media pembelajaran interaktif bertema sekolah dari MANDAI LEARNING yang dirancang untuk anak PAUD dan TK. Media ini membantu anak mengenal lingkungan sekolah, warga sekolah, kebiasaan positif, serta pentingnya belajar dan bermain bersama melalui pengalaman pembelajaran yang menyenangkan. Dirancang untuk mendukung pembelajaran Fase Fondasi dan pemanfaatan Papan Interaktif Digital (IFP) di kelas.",
+          "theme": "",
+          "objectives": [
+            "Anak mampu mengenal lingkungan dan warga sekolah, mengembangkan kemandirian dan kebiasaan positif, melatih kemampuan berkomunikasi dan bekerja sama, serta menumbuhkan rasa ingin tahu melalui kegiatan bermain dan pembelajaran interaktif yang menyenangkan."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Guru membuka media pembelajaran melalui browser pada Papan Interaktif Digital (IFP), komputer, atau perangkat yang kompatibel.",
+            "Ajak anak berdiskusi tentang pengalaman mereka di sekolah.",
+            "Dampingi anak mengeksplorasi materi dan aktivitas interaktif yang tersedia.",
+            "Berikan kesempatan kepada anak untuk berpartisipasi secara bergantian atau bersama teman.",
+            "Akhiri pembelajaran dengan refleksi sederhana tentang lingkungan sekolah, kebiasaan baik, dan pengalaman belajar yang menyenangkan."
+          ],
+          "reflection": [],
+          "body": "",
+          "approach": "",
+          "curriculumRelevance": [],
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Lintas mata pelajaran"
+        },
+        "en": {
+          "summary": "MY WONDERFUL SCHOOL! is an interactive early childhood learning resource by MANDAI LEARNING. Designed for preschool and kindergarten learners, it encourages children to explore their school environment, recognize members of the school community, develop positive habits, and enjoy learning together. It supports play-based learning, classroom participation, and teacher-guided activities using interactive flat panels and compatible digital devices.",
+          "theme": "",
+          "objectives": [
+            "Children will be able to explore their school environment and recognize members of the school community, develop independence and positive habits, practice communication and collaboration skills, and foster curiosity through enjoyable play-based and interactive learning activities."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open the learning resource in a web browser on an interactive flat panel, computer, or compatible device.",
+            "Introduce the school theme through a guided classroom discussion.",
+            "Encourage children to explore the available learning materials and interactive activities.",
+            "Support turn-taking, collaboration, and active participation.",
+            "Conclude with a simple reflection about school life, positive habits, and enjoyable learning experiences."
+          ],
+          "reflection": [],
+          "body": "",
+          "approach": "",
+          "curriculumRelevance": [],
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": ""
+        }
+      },
+      "pedagogicalProfile": "foundation"
+    },
+    "21d93873-8f57-45f7-a8e0-0940cd08b6e6": {
+      "entityId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif.avif",
+      "phase": "A",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "academic": {
+        "entityId": "21d93873-8f57-45f7-a8e0-0940cd08b6e6",
+        "connections": [],
+        "officialCertification": false
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD/MI",
+        "classroom": "1",
+        "subject": "Pendidikan Agama",
+        "profile": "school"
+      },
+      "locales": {
+        "id": {
+          "summary": "HIJAIYAH BUILDER adalah media pembelajaran interaktif untuk mengenal 28 huruf hijaiyah dari Alif sampai Ya. Melalui enam studio bertema kerajaan edukasi, anak dapat menjelajahi bentuk huruf Arab, mengenali titik pembeda huruf, memasangkan harakat, memahami huruf hijaiyah bersambung, menyusun kata bahasa Arab, dan berlatih menulis huruf hijaiyah secara interaktif.\n\nDikembangkan oleh Deni Ranoptri melalui MANDAI, media ini mendukung pembelajaran di sekolah, madrasah, TPQ, maupun pendampingan belajar di rumah. Cocok digunakan menggunakan papan interaktif digital (IFP), komputer, tablet, dan perangkat layar sentuh.",
+          "theme": "",
+          "objectives": [
+            "Mengenali dan mengidentifikasi 28 huruf hijaiyah dari Alif sampai Ya.",
+            "Membedakan bentuk huruf hijaiyah berdasarkan jumlah dan posisi titik.",
+            "Mengenal dan memasangkan harakat dasar, seperti fathah, kasrah, dan dhammah.",
+            "Mengidentifikasi perubahan bentuk huruf hijaiyah pada posisi tunggal, awal, tengah, dan akhir.",
+            "Menyusun huruf hijaiyah menjadi kata sederhana dalam bahasa Arab.",
+            "Melatih keterampilan dasar menulis huruf hijaiyah melalui aktivitas visual dan interaktif.",
+            "Mengembangkan ketelitian, koordinasi visual-motorik, kemandirian, dan keterlibatan aktif dalam pembelajaran."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka HIJAIYAH BUILDER menggunakan komputer, tablet, smartphone, atau papan interaktif digital (IFP).",
+            "Pilih salah satu dari enam studio: Jelajah Huruf, Laboratorium Titik, Bangun Harakat, Bentuk Huruf, Susun Kata, atau Studio Menulis.",
+            "Kenali 28 huruf hijaiyah, bedakan posisi titik, pasangkan harakat, dan eksplorasi bentuk huruf Arab bersambung.",
+            "Gunakan interaksi sentuh untuk menyusun kata bahasa Arab dan berlatih menulis huruf hijaiyah.",
+            "Perkuat pemahaman melalui latihan mandiri mode SOLO.",
+            "Guru dan orang tua dapat mendampingi kegiatan eksplorasi, memberikan arahan, serta melakukan refleksi pembelajaran sesuai kemampuan peserta didik."
+          ],
+          "reflection": [],
+          "body": "",
+          "approach": "",
+          "curriculumRelevance": [],
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Pendidikan Agama"
+        },
+        "en": {
+          "summary": "HIJAIYAH BUILDER is an interactive Arabic alphabet learning resource designed to help children explore all 28 Arabic letters, from Alif to Ya. Across six immersive educational studios, young learners can identify Arabic letters and dots, explore Arabic vowel marks (harakat), understand letter joining, build Arabic words, and practise Arabic handwriting.\n\nDeveloped by Deni Ranoptri through MANDAI, this visual learning resource supports beginner Arabic literacy in classrooms, Islamic schools, and home learning environments. It is designed for interactive flat panels, smartboards, computers, tablets, and touch-enabled devices.\n\nThe current learning interface is in Indonesian.",
+          "theme": "",
+          "objectives": [
+            "Recognize and identify the 28 Arabic letters from Alif to Ya.",
+            "Distinguish Arabic letters by their shapes and dot positions.",
+            "Identify and apply basic Arabic vowel marks: Fathah, Kasrah, and Dammah.",
+            "Recognize isolated, initial, medial, and final Arabic letter forms.",
+            "Combine Arabic letters to construct simple words.",
+            "Develop foundational Arabic handwriting skills through interactive visual activities.",
+            "Improve attention to detail, visual-motor coordination, independent learning, and active participation."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open HIJAIYAH BUILDER on a computer, tablet, smartphone, or interactive flat panel (IFP).",
+            "Choose one of six learning studios: Letter Explorer, Dot Laboratory, Harakat Builder, Letter Morphing, Word Builder, or Writing Studio.",
+            "Explore the 28 Arabic letters, identify dot positions, apply vowel marks, and discover connected Arabic letter forms.",
+            "Use interactive touch activities to build Arabic words and practise handwriting.",
+            "Reinforce understanding through independent SOLO activities.",
+            "Teachers and parents can guide exploration, provide feedback, and encourage reflection according to each learner's abilities."
+          ],
+          "reflection": [],
+          "body": "",
+          "approach": "",
+          "curriculumRelevance": [],
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": ""
+        }
+      },
+      "pedagogicalProfile": "school"
+    },
+    "mandai-lab-listrik-12": {
+      "entityId": "mandai-lab-listrik-12",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/virtual-labs/hero-listrik.avif",
+      "phase": "C",
+      "mappingStatus": "REVIEW_REQUIRED",
+      "academic": {
+        "level": "SD/MI",
+        "grades": [
+          5,
+          6
+        ],
+        "phase": "C",
+        "subject": "IPAS",
+        "discipline": "physics",
+        "domain": "energy_and_electricity",
+        "topic": "electrical_circuits",
+        "curriculumMappingStatus": "OWNER_VERIFIED",
+        "scientificValidation": "NOT_INDEPENDENTLY_VERIFIED",
+        "entityId": "mandai-lab-listrik-12"
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd."
+      },
+      "locales": {
+        "id": {
+          "title": "Lab Rangkaian Listrik Seri & Paralel",
+          "seoTitle": "Lab Rangkaian Listrik Seri dan Paralel | MANDAI",
+          "description": "Eksperimen rangkaian listrik seri dan paralel, tegangan, sakelar, konduktor dan isolator dalam laboratorium maya IPAS SD kelas 5–6.",
+          "route": "/laboratorium-maya/lab-rangkaian-listrik-seri-paralel",
+          "category": "Laboratorium Maya",
+          "categoryRoute": "/laboratorium-maya",
+          "subject": "IPAS · Fisika",
+          "level": "SD/MI Kelas 5–6 · Fase C",
+          "theme": "Energi dan Kelistrikan",
+          "summary": "Laboratorium maya interaktif untuk menyelidiki konsep kelistrikan melalui eksperimen virtual. Siswa membandingkan rangkaian seri dan paralel, mengubah tegangan, mengoperasikan sakelar, mengamati kondisi lampu dan indikator energi baterai, serta menguji daya hantar listrik berbagai bahan.",
+          "objectives": [
+            "Mengidentifikasi komponen rangkaian listrik dan fungsinya.",
+            "Membedakan karakteristik rangkaian seri dan paralel.",
+            "Menjelaskan rangkaian terbuka dan tertutup.",
+            "Memprediksi akibat terputusnya salah satu lampu.",
+            "Mengamati pengaruh perubahan tegangan dalam model.",
+            "Membandingkan indikator konsumsi energi baterai.",
+            "Mengelompokkan bahan berdasarkan daya hantar listrik.",
+            "Menarik kesimpulan berdasarkan pengamatan."
+          ],
+          "subthemes": [
+            "Rangkaian listrik seri",
+            "Rangkaian listrik paralel",
+            "Rangkaian terbuka dan tertutup",
+            "Tegangan dan kondisi komponen",
+            "Energi listrik",
+            "Konduktor dan isolator"
+          ],
+          "teacherGuide": [
+            "Ajak siswa mengenali komponen rangkaian.",
+            "Minta siswa memprediksi hasil sebelum eksperimen.",
+            "Ubah satu variabel pada setiap percobaan.",
+            "Bandingkan hasil rangkaian seri dan paralel.",
+            "Diskusikan hasil pengujian bahan.",
+            "Gunakan kuis sebagai asesmen formatif.",
+            "Ajak siswa menyampaikan kesimpulan."
+          ],
+          "reflection": [
+            "Mengapa lampu lain padam ketika rangkaian seri terputus?",
+            "Mengapa lampu pada cabang paralel lain dapat tetap menyala?",
+            "Apakah hanya logam yang dapat menghantarkan listrik?"
+          ],
+          "limitation": "Simulasi bersifat kualitatif untuk pembelajaran dasar, bukan alat ukur atau simulator teknik listrik presisi.",
+          "keywords": [
+            "laboratorium maya",
+            "rangkaian listrik seri dan paralel",
+            "simulasi listrik",
+            "IPAS kelas 5",
+            "IPAS kelas 6",
+            "konduktor dan isolator",
+            "praktikum virtual",
+            "papan interaktif"
+          ],
+          "launch": "Mulai Bereksperimen",
+          "labels": {
+            "objectives": "Tujuan Pembelajaran",
+            "topics": "Materi Eksperimen",
+            "guide": "Panduan Guru",
+            "reflection": "Refleksi",
+            "limitation": "Catatan Simulasi",
+            "home": "Beranda"
+          },
+          "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-rangkaian-listrik-seri-paralel"
+        },
+        "en": {
+          "title": "Series & Parallel Circuits Virtual Lab",
+          "seoTitle": "Series & Parallel Circuits Virtual Lab | MANDAI",
+          "description": "Explore series and parallel circuits, voltage, switches, conductors and insulators in an interactive virtual science lab for grades 5–6.",
+          "route": "/en/virtual-labs/series-parallel-circuits-virtual-lab",
+          "category": "Virtual Laboratories",
+          "categoryRoute": "/en/virtual-labs",
+          "subject": "Science · Physics",
+          "level": "Primary School Grades 5–6",
+          "theme": "Energy and Electricity",
+          "summary": "An interactive virtual laboratory for investigating electricity through virtual experiments. Students compare series and parallel circuits, change voltage, operate switches, observe bulb conditions and battery energy indicators, and investigate the electrical conductivity of different materials.",
+          "objectives": [
+            "Identify electrical circuit components and their functions.",
+            "Distinguish series and parallel circuits.",
+            "Explain open and closed circuits.",
+            "Predict the effects of disconnecting one bulb.",
+            "Observe voltage changes in the simulation model.",
+            "Compare battery energy consumption indicators.",
+            "Classify materials by electrical conductivity.",
+            "Draw conclusions from experimental observations."
+          ],
+          "subthemes": [
+            "Series circuits",
+            "Parallel circuits",
+            "Open and closed circuits",
+            "Voltage and component conditions",
+            "Electrical energy",
+            "Conductors and insulators"
+          ],
+          "teacherGuide": [
+            "Introduce electrical circuit components.",
+            "Ask students to predict experimental outcomes.",
+            "Change one variable at a time.",
+            "Compare series and parallel circuit results.",
+            "Discuss material conductivity observations.",
+            "Use quizzes for formative assessment.",
+            "Encourage students to explain their conclusions."
+          ],
+          "reflection": [
+            "Why do other bulbs turn off when a series circuit is broken?",
+            "Why can bulbs in other parallel branches remain lit?",
+            "Can materials other than metals conduct electricity?"
+          ],
+          "limitation": "This qualitative educational simulation supports introductory science learning. It is not a precision electrical engineering simulator or measuring instrument.",
+          "keywords": [
+            "virtual science laboratory",
+            "series and parallel circuits simulation",
+            "virtual electrical circuit lab",
+            "elementary science",
+            "grade 5 electricity",
+            "grade 6 electricity",
+            "conductors and insulators",
+            "interactive whiteboard"
+          ],
+          "launch": "Start Experimenting",
+          "labels": {
+            "objectives": "Learning Objectives",
+            "topics": "Experiment Topics",
+            "guide": "Teacher Guide",
+            "reflection": "Reflection",
+            "limitation": "Simulation Notes",
+            "home": "Home"
+          },
+          "canonical": "https://papaninteraktif.com/en/virtual-labs/series-parallel-circuits-virtual-lab"
+        }
+      }
+    },
+    "mandai-lab-pecahan-11": {
+      "entityId": "mandai-lab-pecahan-11",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/virtual-labs/hero-pecahan.avif",
+      "phase": [
+        "B",
+        "C"
+      ],
+      "mappingStatus": "REVIEW_REQUIRED",
+      "academic": {
+        "level": "SD/MI",
+        "grades": [
+          3,
+          4,
+          5
+        ],
+        "phase": [
+          "B",
+          "C"
+        ],
+        "subject": "Matematika",
+        "discipline": "mathematics",
+        "domain": "numbers",
+        "topic": "fractions_decimals_percentages",
+        "curriculumMappingStatus": "OWNER_VERIFIED",
+        "scientificValidation": "NOT_INDEPENDENTLY_VERIFIED",
+        "entityId": "mandai-lab-pecahan-11"
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd."
+      },
+      "locales": {
+        "id": {
+          "title": "Lab Pecahan & Desimal Interaktif",
+          "seoTitle": "Lab Pecahan, Desimal dan Persen | MANDAI",
+          "description": "Eksplorasi pecahan senilai, desimal, persen, pizza pecahan dan garis bilangan dalam laboratorium maya matematika SD kelas 3–5.",
+          "route": "/laboratorium-maya/lab-pecahan-desimal-persen",
+          "category": "Laboratorium Maya",
+          "categoryRoute": "/laboratorium-maya",
+          "subject": "Matematika",
+          "level": "SD/MI Kelas 3–5 · Fase B dan C",
+          "theme": "Bilangan, Pecahan dan Desimal",
+          "summary": "Laboratorium maya matematika dengan visualisasi pizza, batang pecahan, garis bilangan, Lab Ganda dan misi Kafe Pecahan. Dilengkapi arena kuis dan Ruang Guru.",
+          "objectives": [
+            "Memahami bagian dari keseluruhan.",
+            "Membandingkan pecahan.",
+            "Menemukan pecahan senilai.",
+            "Menentukan posisi pecahan pada garis bilangan.",
+            "Menghubungkan pecahan, desimal dan persen.",
+            "Menerapkan pecahan dalam kehidupan sehari-hari."
+          ],
+          "subthemes": [
+            "Pizza pecahan",
+            "Batang pecahan",
+            "Garis bilangan",
+            "Pecahan senilai",
+            "Desimal dan persen",
+            "Kafe Pecahan"
+          ],
+          "teacherGuide": [
+            "Mulai dengan representasi visual.",
+            "Ubah pembilang dan penyebut.",
+            "Bandingkan hasil pada Lab Ganda.",
+            "Hubungkan model visual dengan simbol matematika.",
+            "Gunakan misi kafe dan kuis untuk penguatan."
+          ],
+          "reflection": [
+            "Mengapa 1/2 lebih besar daripada 1/8?",
+            "Bagaimana menemukan pecahan senilai?",
+            "Bagaimana mengubah pecahan menjadi persen?"
+          ],
+          "limitation": "Perhatikan pembulatan pada representasi desimal.",
+          "keywords": [
+            "laboratorium maya matematika",
+            "pecahan senilai",
+            "desimal dan persen",
+            "pizza pecahan",
+            "garis bilangan",
+            "matematika SD"
+          ],
+          "launch": "Mulai Bereksperimen",
+          "labels": {
+            "objectives": "Tujuan Pembelajaran",
+            "topics": "Materi Eksperimen",
+            "guide": "Panduan Guru",
+            "reflection": "Refleksi",
+            "limitation": "Catatan Simulasi",
+            "home": "Beranda"
+          },
+          "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-pecahan-desimal-persen"
+        },
+        "en": {
+          "title": "Interactive Fractions & Decimals Virtual Lab",
+          "seoTitle": "Fractions, Decimals & Percentages Lab | MANDAI",
+          "description": "Explore equivalent fractions, decimals, percentages, pizza models and number lines in a virtual mathematics lab for grades 3–5.",
+          "route": "/en/virtual-labs/fractions-decimals-percentages",
+          "category": "Virtual Laboratories",
+          "categoryRoute": "/en/virtual-labs",
+          "subject": "Mathematics",
+          "level": "Primary School Grades 3–5",
+          "theme": "Numbers, Fractions and Decimals",
+          "summary": "An interactive mathematics laboratory featuring pizza models, fraction bars, number lines, dual-lab comparisons, fraction cafe missions, quizzes and a teacher workspace.",
+          "objectives": [
+            "Understand fractions as parts of a whole.",
+            "Compare fractions.",
+            "Explore equivalent fractions.",
+            "Locate fractions on a number line.",
+            "Connect fractions, decimals and percentages.",
+            "Apply fractions in everyday situations."
+          ],
+          "subthemes": [
+            "Fraction pizzas",
+            "Fraction bars",
+            "Number lines",
+            "Equivalent fractions",
+            "Decimals and percentages",
+            "Fraction cafe"
+          ],
+          "teacherGuide": [
+            "Introduce visual representations.",
+            "Change numerators and denominators.",
+            "Compare results in the dual lab.",
+            "Connect visual models with mathematical symbols.",
+            "Use cafe missions and quizzes for reinforcement."
+          ],
+          "reflection": [
+            "Why is 1/2 greater than 1/8?",
+            "How can equivalent fractions be found?",
+            "How can fractions be converted to percentages?"
+          ],
+          "limitation": "Consider rounding when interpreting decimal representations.",
+          "keywords": [
+            "virtual mathematics laboratory",
+            "equivalent fractions",
+            "fraction manipulatives",
+            "decimals and percentages",
+            "fraction number line",
+            "primary mathematics"
+          ],
+          "launch": "Start Experimenting",
+          "labels": {
+            "objectives": "Learning Objectives",
+            "topics": "Experiment Topics",
+            "guide": "Teacher Guide",
+            "reflection": "Reflection",
+            "limitation": "Simulation Notes",
+            "home": "Home"
+          },
+          "canonical": "https://papaninteraktif.com/en/virtual-labs/fractions-decimals-percentages"
+        }
+      }
+    }
+  }
+}

@@ -9,7 +9,7 @@
   overflow:hidden;
   background:#fff;
   color:#142544;
-  box-shadow:0 12px 40px #1425440d;
+  box-shadow:0 12px 40px #1425440d;scroll-margin-top:100px;
 }
 #teacherCommunity *{box-sizing:border-box}
 .tc-hero{
@@ -147,5 +147,3 @@ textarea.tc-input{resize:vertical}
   #teacherCommunity{margin-top:28px;border-radius:18px}
   .tc-list{max-height:380px}
 }
-
-#teacherCommunity{scroll-margin-top:100px}

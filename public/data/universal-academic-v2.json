@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "2.0.0",
+  "stages": [
+    "stage_paud",
+    "stage_tk"
+  ],
+  "elements": [
+    {
+      "id": "cp_foundation_values",
+      "phaseId": "phase_foundation",
+      "labels": {
+        "id": "Nilai Agama dan Budi Pekerti",
+        "en": "Religious Values and Character"
+      }
+    },
+    {
+      "id": "cp_foundation_identity",
+      "phaseId": "phase_foundation",
+      "labels": {
+        "id": "Jati Diri",
+        "en": "Identity and Self-Development"
+      }
+    },
+    {
+      "id": "cp_foundation_steam_literacy",
+      "phaseId": "phase_foundation",
+      "labels": {
+        "id": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+        "en": "Foundations of Literacy, Mathematics, Science, Technology, Engineering and Arts"
+      }
+    }
+  ],
+  "records": {
+    "dream-job-city": {
+      "elementIds": [
+        "cp_foundation_values",
+        "cp_foundation_identity",
+        "cp_foundation_steam_literacy"
+      ],
+      "themeId": "theme_careers",
+      "theme": {
+        "id": "Profesi dan Cita-cita",
+        "en": "Careers and Aspirations"
+      }
+    },
+    "my-amazing-self": {
+      "elementIds": [
+        "cp_foundation_values",
+        "cp_foundation_identity",
+        "cp_foundation_steam_literacy"
+      ],
+      "themeId": "theme_myself",
+      "theme": {
+        "id": "Diri Sendiri",
+        "en": "Myself"
+      }
+    },
+    "my-happy-family": {
+      "elementIds": [
+        "cp_foundation_values",
+        "cp_foundation_identity",
+        "cp_foundation_steam_literacy"
+      ],
+      "themeId": "theme_family",
+      "theme": {
+        "id": "Keluargaku",
+        "en": "My Family"
+      }
+    }
+  }
+}

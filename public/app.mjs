@@ -1,3 +1,391 @@
+
+/* MP20_ACADEMIC_BRIDGE_START */
+const mandaiAcademicMapping = Object.freeze(
+  {
+  "dream-job-city": {
+    "profile": "foundation",
+    "elementIds": [
+      "cp_foundation_values",
+      "cp_foundation_identity",
+      "cp_foundation_steam_literacy"
+    ],
+    "status": "EDITORIAL_PROPOSED",
+    "officialCertification": false,
+    "locales": {
+      "id": {
+        "approach": "Pembelajaran Tematik Terpadu",
+        "elements": [
+          {
+            "label": "Nilai Agama dan Budi Pekerti",
+            "rationale": "Menghargai peran dan pekerjaan orang lain."
+          },
+          {
+            "label": "Jati Diri",
+            "rationale": "Mengenali cita-cita dan tanggung jawab."
+          },
+          {
+            "label": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+            "rationale": "Mengenal profesi, alat dan tempat kerja."
+          }
+        ]
+      },
+      "en": {
+        "approach": "Integrated Thematic Learning",
+        "elements": [
+          {
+            "label": "Religious Values and Character",
+            "rationale": "Respecting the roles and work of others."
+          },
+          {
+            "label": "Identity and Self-Development",
+            "rationale": "Exploring aspirations and responsibility."
+          },
+          {
+            "label": "Foundations of Literacy, Mathematics, Science, Technology, Engineering and Arts",
+            "rationale": "Exploring careers, tools and workplaces."
+          }
+        ]
+      }
+    }
+  },
+  "my-amazing-self": {
+    "profile": "foundation",
+    "elementIds": [
+      "cp_foundation_values",
+      "cp_foundation_identity",
+      "cp_foundation_steam_literacy"
+    ],
+    "status": "EDITORIAL_PROPOSED",
+    "officialCertification": false,
+    "locales": {
+      "id": {
+        "approach": "Pembelajaran Tematik Terpadu",
+        "elements": [
+          {
+            "label": "Nilai Agama dan Budi Pekerti",
+            "rationale": "Menghargai diri sendiri dan orang lain."
+          },
+          {
+            "label": "Jati Diri",
+            "rationale": "Mengenali identitas, emosi dan kebiasaan sehat."
+          },
+          {
+            "label": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+            "rationale": "Mengamati anggota tubuh dan fungsinya."
+          }
+        ]
+      },
+      "en": {
+        "approach": "Integrated Thematic Learning",
+        "elements": [
+          {
+            "label": "Religious Values and Character",
+            "rationale": "Respecting oneself and others."
+          },
+          {
+            "label": "Identity and Self-Development",
+            "rationale": "Exploring identity, emotions and healthy habits."
+          },
+          {
+            "label": "Foundations of Literacy, Mathematics, Science, Technology, Engineering and Arts",
+            "rationale": "Exploring body parts and their functions."
+          }
+        ]
+      }
+    }
+  },
+  "my-happy-family": {
+    "profile": "foundation",
+    "elementIds": [
+      "cp_foundation_values",
+      "cp_foundation_identity",
+      "cp_foundation_steam_literacy"
+    ],
+    "status": "EDITORIAL_PROPOSED",
+    "officialCertification": false,
+    "locales": {
+      "id": {
+        "approach": "Pembelajaran Tematik Terpadu",
+        "elements": [
+          {
+            "label": "Nilai Agama dan Budi Pekerti",
+            "rationale": "Mengenal kasih sayang dan sikap saling menghargai."
+          },
+          {
+            "label": "Jati Diri",
+            "rationale": "Mengenali identitas dan peran dalam keluarga."
+          },
+          {
+            "label": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+            "rationale": "Mengenal lingkungan dan aktivitas keluarga."
+          }
+        ]
+      },
+      "en": {
+        "approach": "Integrated Thematic Learning",
+        "elements": [
+          {
+            "label": "Religious Values and Character",
+            "rationale": "Exploring kindness and mutual respect."
+          },
+          {
+            "label": "Identity and Self-Development",
+            "rationale": "Understanding identity and family roles."
+          },
+          {
+            "label": "Foundations of Literacy, Mathematics, Science, Technology, Engineering and Arts",
+            "rationale": "Exploring family environments and activities."
+          }
+        ]
+      }
+    }
+  }
+}
+);
+
+function mandaiAcademicForRoute(route) {
+  if (typeof route !== 'string') return null;
+
+  const match = route.match(
+    /^\/(?:en\/)?learning\/([a-z0-9-]+)\/?$/
+  );
+
+  if (!match) return null;
+
+  return Object.prototype.hasOwnProperty.call(
+    mandaiAcademicMapping,match[1]
+  ) ? mandaiAcademicMapping[match[1]] : null;
+}
+
+function mandaiAcademicRows(record,lang) {
+  if (!record || !record.locales?.[lang]) return [];
+
+  const loc = record.locales[lang];
+  const id = lang === 'id';
+
+  return [
+    [
+      id ? 'Relevansi elemen CP'
+         : 'Learning outcome relevance',
+      loc.elements.map(
+        e=>e.label+' - '+e.rationale
+      )
+    ],
+    [
+      id ? 'Pendekatan pembelajaran'
+         : 'Learning approach',
+      [loc.approach]
+    ],
+    [
+      id ? 'Status pemetaan'
+         : 'Mapping status',
+      [id
+        ? 'Pemetaan pedagogis editorial; belum diverifikasi terhadap CP resmi.'
+        : 'Editorial pedagogical mapping; not yet verified against official learning outcomes.']
+    ]
+  ];
+}
+/* MP20_ACADEMIC_BRIDGE_END */
+
+
+const mandaiAcademicThemeIndex = Object.freeze(
+  {
+  "id:Profesi dan Cita-cita": "/learning/dream-job-city",
+  "en:Careers and Aspirations": "/en/learning/dream-job-city",
+  "id:Diri Sendiri": "/learning/my-amazing-self",
+  "en:Myself": "/en/learning/my-amazing-self",
+  "id:Keluargaku": "/learning/my-happy-family",
+  "en:My Family": "/en/learning/my-happy-family",
+  "en:All About Me": "/en/learning/my-amazing-self"
+}
+);
+
+
+let mandaiLatestDataPromise;
+let mandaiLatestRenderVersion = 0;
+
+function mandaiLoadDynamicLatest() {
+  if (!mandaiLatestDataPromise) {
+    mandaiLatestDataPromise = fetch(
+      '/data/latest-content-v2.json',
+      {signal:AbortSignal.timeout(5000)}
+    ).then(response => {
+      if (!response.ok) {
+        throw new Error('Latest registry unavailable');
+      }
+      return response.json();
+    }).then(data => {
+      if (!Array.isArray(data.items)) {
+        throw new Error('Invalid Latest registry');
+      }
+      return data.items;
+    }).catch(error => {
+      mandaiLatestDataPromise = undefined;
+      throw error;
+    });
+  }
+  return mandaiLatestDataPromise;
+}
+
+async function mandaiRenderDynamicLatest(en, host) {
+  const version = ++mandaiLatestRenderVersion;
+  const lang = en ? 'en' : 'id';
+
+  try {
+    
+    const feedItems = await mandaiLoadDynamicLatest();
+    const creatorItems = creatorLatestItems().map(item => ({
+      id: item.id,
+      categoryId: item.kind === 'game'
+        ? 'educational_games'
+        : 'interactive_learning_media',
+      title: item.title,
+      routes: {
+        id: creatorRouteFor(item.id,'id'),
+        en: creatorRouteFor(item.id,'en')
+      },
+      categoryLabels: item.kind === 'game'
+        ? {id:'Game edukasi',en:'Educational game'}
+        : {id:'Multimedia interaktif',en:'Interactive learning media'},
+      thumbnail: item.thumbnail,
+      sequence: item.sequence,
+      publishedAt: item.publishedAt,
+      visibility: 'published'
+    })).filter(item => item.routes.id && item.routes.en);
+
+    
+// R10A-12S-06C: Latest publication thumbnail parity.
+    const validLatestThumb = value =>
+      typeof value === 'string' &&
+      /^\/assets\/[a-zA-Z0-9_./-]+$/.test(value) &&
+      !value.includes('..');
+
+    const allLatestItems = [...creatorItems,...feedItems];
+
+    const harmonizedLatestItems = allLatestItems.map(item => {
+      // R10A-12S-06D-R2: Authoritative latest artwork.
+      const authoritative = feedItems.find(other =>
+        other.visibility === 'published' &&
+        validLatestThumb(other.thumbnail) &&
+        item.routes?.id &&
+        item.routes?.en &&
+        other.routes?.id === item.routes.id &&
+        other.routes?.en === item.routes.en
+      );
+
+      if (authoritative) {
+        return {...item, thumbnail: authoritative.thumbnail};
+      }
+
+      if (validLatestThumb(item.thumbnail)) return item;
+
+      const routes = Object.values(item.routes || {})
+        .filter(Boolean);
+
+      const matching = allLatestItems.find(other =>
+        other !== item &&
+        ['published','legacy_observed'].includes(other.visibility) &&
+        validLatestThumb(other.thumbnail) &&
+        (
+          other.id === item.id ||
+          Object.values(other.routes || {}).some(
+            route => route && routes.includes(route)
+          )
+        )
+      );
+
+      return matching
+        ? {...item, thumbnail: matching.thumbnail}
+        : item;
+    });
+
+    const seenIds = new Set();
+    const seenRoutes = new Set();
+
+    const items = harmonizedLatestItems.filter(item => {
+      const routes = Object.values(item.routes || {});
+      if (seenIds.has(item.id) ||
+          routes.some(route => seenRoutes.has(route))) return false;
+      seenIds.add(item.id);
+      routes.forEach(route => seenRoutes.add(route));
+      return true;
+    });
+
+    if (version !== mandaiLatestRenderVersion) return;
+
+    const rows = items.filter(item => {
+      const route = item.routes?.[lang];
+
+      return typeof route === 'string' &&
+        /^\/(?!\/)/.test(route) &&
+        !/[\\<>"'?#]/.test(route) &&
+        !route.includes('..') &&
+        typeof item.title?.[lang] === 'string' &&
+        ['legacy_observed','published'].includes(
+          item.visibility
+        );
+    }).sort((a,b) => {
+      const at = Date.parse(a.publishedAt);
+      const bt = Date.parse(b.publishedAt);
+
+      const ad = Number.isFinite(at);
+      const bd = Number.isFinite(bt);
+
+      if (ad && bd && at !== bt) return bt-at;
+      if (ad !== bd) return ad ? -1 : 1;
+
+      return (b.sequence ?? -1) -
+        (a.sequence ?? -1);
+    }).slice(0,5);
+
+    const nodes = rows.map(item => {
+      const a = document.createElement('a');
+      a.className = 'r10-explore-item';
+      a.href = item.routes[lang];
+
+      if (
+        typeof item.thumbnail === 'string' &&
+        item.thumbnail.startsWith('/assets/') &&
+        !item.thumbnail.includes('..')
+      ) {
+        const img = document.createElement('img');
+
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.src = mandaiDiscoveryThumb(item.thumbnail);
+        img.alt = '';
+        img.width = 96;
+        img.height = 54;
+
+        a.append(img);
+      }
+
+      const body = document.createElement('span');
+      const title = document.createElement('strong');
+      const type = document.createElement('small');
+
+      title.textContent = item.title[lang];
+
+      type.textContent =
+        item.categoryLabels?.[lang] ||
+        item.categoryId;
+
+      body.append(title,type);
+      a.append(body);
+
+      return a;
+    });
+
+    host.replaceChildren(...nodes);
+
+  } catch (error) {
+    console.warn(
+      'MANDAI Latest registry:',
+      error.message
+    );
+  }
+}
+
 /**
 
  * MANDAI GLOBAL — PHASE 10D-01V
@@ -445,6 +833,59 @@ function mandaiGrandShareIcons() {
 }
 
 function mandaiGrandSharePreview(title, routePath) {
+  // MP20_R5C_SHARE_THUMBNAIL
+  const shareEmblem = document
+    .getElementById('shareDialog')
+    ?.querySelector('.mandai-share-emblem');
+
+  // MANDAI_SHARE_THUMBNAIL_07D
+  const matchesShareRoute = item =>
+    ['id','en'].some(lang =>
+      item?.localized?.[lang]?.routePath === routePath
+    );
+
+  const activeItem = state.activeDetailItem;
+
+  const shareItem =
+    matchesShareRoute(activeItem)
+      ? activeItem
+      : Array.from(
+          state.itemById?.values() || []
+        ).find(matchesShareRoute);
+
+  if (shareEmblem && shareItem) {
+    const asset = mandaiResolveContentThumbnail(shareItem);
+    const src = typeof asset === 'string'
+      ? asset
+      : asset?.src;
+
+    if (
+      typeof src === 'string' &&
+      /^\/assets\/[a-zA-Z0-9/_-]+\.(avif|webp|png|jpe?g)$/i.test(src)
+    ) {
+      const img = document.createElement('img');
+
+      
+      img.className = 'mandai-share-mascot';
+      img.width = 88;
+      img.height = 88;
+      img.alt = '';
+      img.decoding = 'async';
+
+      img.addEventListener('error', () => {
+        if (shareEmblem.contains(img)) {
+          shareEmblem.replaceChildren(
+            document.createTextNode('M')
+          );
+        }
+      }, {once:true});
+
+      shareEmblem.replaceChildren(img);
+      img.src = src;
+      return;
+    }
+  }
+
   const dialog = document.getElementById('shareDialog');
   const emblem = dialog?.querySelector('.mandai-share-emblem');
 
@@ -480,7 +921,7 @@ function mandaiGrandSharePreview(title, routePath) {
 
   if (
     url.origin !== location.origin ||
-    !/^\/assets\/mandai-global\/products(?:-hd)?\/[^/]+\.avif$/.test(
+    !/^\/assets\/(?:mandai-global\/products(?:-hd)?|virtual-labs)\/[a-zA-Z0-9_-]+\.avif$/.test(
       url.pathname
     ) ||
     url.search ||
@@ -968,7 +1409,11 @@ function getMandaiHdRegistry() {
         return r.json();
       })
       .then(data => {
-        if (data.assetCount !== 50 || !data.assets) {
+        if (!data.assets ||
+   typeof data.assets !== 'object' ||
+   Array.isArray(data.assets) ||
+   !Number.isInteger(data.assetCount) ||
+   data.assetCount !== Object.keys(data.assets).length) {
           throw new Error('Invalid HD registry');
         }
         return data.assets;
@@ -1164,6 +1609,539 @@ function mandaiGameDetailRoute(item) {
   return mandaiGameDetailRoutes.has(route) ? route : mandaiGameDetailRoutes.has(localized) ? localized : null;
 }
 
+
+let mandaiContentDetailRequest;
+
+function mandaiLoadLegacyContentDetails() {
+  if (!mandaiContentDetailRequest) {
+    mandaiContentDetailRequest =
+      fetch('/data/content-details-v2.json')
+        .then(r => {
+          if (!r.ok) throw new Error('Detail unavailable');
+          return r.json();
+        })
+        .then(data => data.items || {})
+        .catch(() => {
+          mandaiContentDetailRequest = undefined;
+          return {};
+        });
+  }
+  return mandaiContentDetailRequest;
+}
+
+function mandaiAppendContentDetail(
+  dl, detail, locale, addRow
+,entityId) {
+  const id = locale === 'id';
+  const data = detail.locales?.[locale];
+  if (!data) return;
+
+  if (detail.phase === 'FONDASI') {
+    addRow(
+      id ? 'Fase kurikulum' : 'Curriculum phase',
+      [id ? 'Fase Fondasi' : 'Foundation Phase'],
+      true
+    );
+  }
+
+  
+
+  
+  // MP20_R10A11A_ACADEMIC_START
+
+  
+  const meta=detail.displayAcademic || {};
+
+  // MANDAI_LAB_ACADEMIC_07C
+  const isVirtualLab =
+    detail.categoryId === "virtual_laboratories";
+
+  const hasAcademicRow = labels =>
+    [...dl.children].some(row =>
+      labels.includes(
+        row.querySelector("dt")?.textContent?.trim()
+      )
+    );
+
+  const phaseLabel = value => {
+    const phases = Array.isArray(value)
+      ? [...new Set(value)]
+      : [value];
+
+    return (id ? "Fase " : "Phase ") +
+      phases.join(id ? " dan " : " and ");
+  };
+
+
+  if(detail.phase && detail.phase!=="FONDASI"){
+    addRow(
+      id ? "Fase kurikulum" : "Curriculum phase",
+      [isVirtualLab
+        ? phaseLabel(detail.phase)
+        : (id ? "Fase "+detail.phase
+              : "Phase "+detail.phase)],
+      true
+    );
+  }
+
+  if(meta.profile!=="foundation"){
+
+    if(meta.classroom &&
+       /^\d+$/.test(meta.classroom) &&
+       (!isVirtualLab ||
+        !hasAcademicRow(["Kelas","Grade","Grades"]))){
+      addRow(
+        id ? "Kelas" : "Grade",
+        [meta.classroom],true
+      );
+    }
+
+    const subject=data.subject || meta.subject;
+
+    if(subject &&
+       (!isVirtualLab ||
+        !hasAcademicRow([
+          "Mata pelajaran","Subject","Subjects"
+        ]))){
+      addRow(
+        id ? "Mata pelajaran" : "Subject",
+        [subject]
+      );
+    }
+  }
+
+  if(data.curriculumRelevance?.length){
+    addRow(
+      id ? "Relevansi elemen CP"
+         : "Curriculum relevance",
+      data.curriculumRelevance
+    );
+  }
+
+  if(data.approach){
+    addRow(
+      id ? "Pendekatan pembelajaran"
+         : "Learning approach",
+      [data.approach]
+    );
+  }
+
+  // MP20_R10A11A_ACADEMIC_END
+
+
+  const academicLang = id ? 'id' : 'en';
+  const academicRecord = mandaiAcademicForEntity(entityId);
+
+  if (academicRecord) {
+
+    for (const [label,values] of
+      mandaiAcademicRows(academicRecord,academicLang)
+    ) {
+      addRow(label,values);
+    }
+
+  } else if (detail.categoryId !== 'virtual_laboratories' && detail.mappingStatus === 'REVIEW_REQUIRED') {
+
+    addRow(
+      id ? 'Pemetaan kurikulum' : 'Curriculum mapping',
+      [data.mappingNote || (id ? 'Dalam peninjauan' : 'Under review')]
+    );
+  }
+
+
+  if (data.theme) {
+    addRow(
+      id ? 'Tema pembelajaran' : 'Learning theme',
+      [data.theme]
+    );
+  }
+
+  const sections = [
+    ['objectives','Tujuan pembelajaran','Learning objectives'],
+    ['subthemes','Subtema pembelajaran','Learning subthemes'],
+    ['teacherGuide','Panduan guru','Teacher guide'],
+    ['reflection','Refleksi','Reflection']
+  ];
+
+  for (const [key,labelId,labelEn] of sections) {
+    const values = data[key];
+
+    if (!Array.isArray(values) || !values.length) continue;
+
+    const wrap = el('div','mandai-detail-info');
+    const dt = el('dt','dialog-dt',id ? labelId : labelEn);
+    const dd = el('dd','dialog-dd');
+    const ul = document.createElement(
+      key === 'teacherGuide' ? 'ol' : 'ul'
+    );
+
+    ul.style.paddingInlineStart = '1.3em';
+    ul.style.margin = '6px 0';
+
+    for (const value of values) {
+      if (typeof value !== 'string') continue;
+      const li = el('li','',value);
+      li.style.marginBottom = '4px';
+      ul.appendChild(li);
+    }
+
+    dd.appendChild(ul);
+    wrap.append(dt,dd);
+    dl.appendChild(wrap);
+  }
+
+  // MP20_R10A11A_ATTRIBUTION_START
+
+  if(detail.creator?.originalCreator){
+    addRow(
+      id ? "Kreator karya" : "Original creator",
+      [detail.creator.originalCreator]
+    );
+  }
+
+  if(
+    detail.creator?.name &&
+    detail.creator.name!==detail.creator.originalCreator
+  ){
+    addRow(
+      id ? "Kontributor" : "Contributor",
+      [detail.creator.name]
+    );
+  }
+
+  // MP20_R10A11A_ATTRIBUTION_END
+
+}
+
+
+
+// MP20_UNIVERSAL_DETAIL_START
+
+let mandaiUniversalDetailData = null;
+
+function mandaiUniversalOwn(records,id){
+
+  return records &&
+    typeof id === "string" &&
+    Object.prototype.hasOwnProperty.call(records,id)
+      ? records[id] : null;
+}
+
+function mandaiValidateDetailFeed(data){
+
+  if(
+    data?.schemaVersion !== "2.0.0" ||
+    !data.runtime ||
+    !data.details ||
+    typeof data.runtime !== "object" ||
+    typeof data.details !== "object" ||
+    Array.isArray(data.runtime) ||
+    Array.isArray(data.details)
+  ){
+    throw new Error("Invalid universal detail feed");
+  }
+
+  for(const [id,detail] of Object.entries(data.details)){
+
+    if(
+      detail.entityId !== id ||
+      detail.academic?.entityId !== id ||
+      !detail.locales?.id ||
+      !detail.locales?.en
+    ){
+      throw new Error("Invalid detail identity");
+    }
+
+    for(const lang of ["id","en"]){
+
+      const locale = detail.locales[lang];
+
+      for(const field of [
+        "objectives","subthemes",
+        "teacherGuide","reflection"
+      ]){
+
+        if(
+          !Array.isArray(locale[field]) ||
+          !locale[field].every(
+            x=>typeof x==="string" && x.trim()
+          )
+        ){
+          throw new Error("Invalid pedagogy");
+        }
+      }
+    }
+  }
+
+  return data;
+}
+
+async function mandaiLoadUniversalDetail(){
+
+  try{
+
+    const response = await fetch(
+      "/data/universal-detail-v2.json",
+      {signal:AbortSignal.timeout(5000)}
+    );
+
+    if(!response.ok){
+      throw new Error("Detail feed unavailable");
+    }
+
+    mandaiUniversalDetailData =
+      mandaiValidateDetailFeed(
+        await response.json()
+      );
+
+  }catch(error){
+
+    console.warn(
+      "Universal detail unavailable; legacy retained",
+      error
+    );
+  }
+}
+
+async function mandaiLoadContentDetails(){
+
+  const legacy = await mandaiLoadLegacyContentDetails();
+
+  return Object.assign(
+    Object.create(null),
+    legacy || {},
+    mandaiUniversalDetailData?.details || {}
+  );
+}
+
+function mandaiAcademicForEntity(entityId){
+
+  const detail = mandaiUniversalOwn(
+    mandaiUniversalDetailData?.details,
+    entityId
+  );
+
+  const academic = detail?.academic;
+
+  if(academic?.entityId === entityId){
+
+    const locales = {};
+
+    for(const lang of ["id","en"]){
+
+      const elements = [];
+
+      for(const connection of academic.connections || []){
+
+        const element =
+          mandaiAcademicFilterConfig.elements.find(
+            x=>x.id===connection.elementId
+          );
+
+        const label = element?.labels?.[lang];
+
+        const rationale =
+          connection.rationale?.[lang];
+
+        if(
+          typeof label === "string" &&
+          typeof rationale === "string"
+        ){
+          elements.push({label,rationale});
+        }
+      }
+
+      if(!elements.length) break;
+
+      locales[lang] = {
+        elements,
+        approach:lang==="id"
+          ? "Pembelajaran Tematik Terpadu"
+          : "Integrated Thematic Learning"
+      };
+    }
+
+    if(locales.id && locales.en){
+      return {locales};
+    }
+  }
+
+  // Entity-based compatibility fallback.
+  // Never match academic records by theme text.
+
+  return mandaiUniversalOwn(
+    mandaiAcademicMapping,entityId
+  );
+}
+
+function mandaiResolveRuntime(item,hostname){
+
+  const record = mandaiUniversalOwn(
+    mandaiUniversalDetailData?.runtime,
+    item?.entityId
+  );
+
+  if(!record){
+    return mandaiResolveLegacyRuntime(item,hostname);
+  }
+
+
+  // MP20_OWNER_STATIC_RELEASE_START (4 explicitly owner-approved existing products only)
+  if(record.scope==="owner-static-release"){
+    const approved={"04d9597f-dfad-4aca-8746-3951ed0a5cd4":{"url":"https://mywonderfulschool.papaninteraktif.com/","source":"creator-studio-revision"},"21d93873-8f57-45f7-a8e0-0940cd08b6e6":{"url":"https://hijaiyah.papaninteraktif.com/","source":"creator-studio-revision"},"mandai-lab-listrik-12":{"url":"https://listrik.papaninteraktif.com/","source":"owner-supplied-product"},"mandai-lab-pecahan-11":{"url":"https://pecahan.papaninteraktif.com/","source":"owner-supplied-product"}};
+    const host=hostname || location.hostname;
+    const id=item?.entityId;
+    if(!["papaninteraktif.com","localhost","127.0.0.1"].includes(host) ||
+       !Object.prototype.hasOwnProperty.call(approved,id)) return null;
+    const expected=approved[id];
+    if(record.entityId!==id || record.url!==expected.url ||
+       record.source!==expected.source || record.runtimeReady!==true ||
+       record.ownerStaticReleaseApproved!==true || record.previewAuthorized!==false ||
+       record.deploymentAuthorized!==false) return null;
+    return expected.url;
+  }
+  // MP20_OWNER_STATIC_RELEASE_END
+
+  // MP20_UNIVERSAL_PRIVATE_RUNTIME_START
+
+  if(record.scope==="universal-private-preview"){
+
+    const host=hostname || location.hostname;
+
+    if(!["localhost","127.0.0.1"].includes(host)){
+      return null;
+    }
+
+    if(
+      record.entityId!==item?.entityId ||
+      record.runtimeReady!==true ||
+      record.previewAuthorized!==true ||
+      record.deploymentAuthorized!==false ||
+      !['creator-studio-revision','owner-supplied-product'].includes(record.source)
+    ){
+      return null;
+    }
+
+    try{
+
+      const url=new URL(record.url);
+
+      if(
+        url.protocol!=="https:" ||
+        url.username ||
+        url.password ||
+        url.port ||
+        url.search ||
+        url.hash ||
+        !url.hostname.endsWith(".papaninteraktif.com")
+      ){
+        return null;
+      }
+
+      return url.href;
+
+    }catch{
+      return null;
+    }
+  }
+
+  // MP20_UNIVERSAL_PRIVATE_RUNTIME_END
+
+  if(record.scope==="local-preview"){
+
+    const previous =
+      mandaiResolveLegacyRuntime(item,hostname);
+
+    if(!previous) return null;
+
+    const next = mandaiResolveLegacyRuntime({
+      ...item,
+      runtimeReady:record.runtimeReady,
+      destination:record
+    },hostname);
+
+    return next===previous ? next : null;
+  }
+
+  if(record.scope==="legacy-compatibility"){
+
+    const previous =
+      mandaiResolveLegacyRuntime(item,hostname);
+
+    if(!previous) return null;
+
+    try{
+
+      const url = new URL(record.url);
+
+      if(
+        url.protocol!=="https:" ||
+        url.username ||
+        url.password
+      ) return null;
+
+      return url.href===new URL(previous).href
+        ? previous : null;
+
+    }catch{
+      return null;
+    }
+  }
+
+  return null;
+}
+
+// MP20_UNIVERSAL_DETAIL_END
+
+function mandaiResolveLegacyRuntime(item, hostname) {
+  if (!item || typeof item.entityId !== 'string') {
+    return null;
+  }
+
+  const localPreview = [
+    'localhost',
+    '127.0.0.1',
+    '[::1]'
+  ].includes(hostname);
+
+  const destination = item.destination;
+
+  if (destination) {
+    if (
+      item.runtimeReady !== true ||
+      destination.ownerApproved !== true ||
+      destination.sameOriginVerified !== true ||
+      destination.scope !== 'local-preview' ||
+      !localPreview
+    ) return null;
+
+    try {
+      const url = new URL(destination.url);
+
+      if (
+        url.protocol !== 'https:' ||
+        url.username ||
+        url.password ||
+        url.port ||
+        !url.hostname.endsWith(
+          '.papaninteraktif.com'
+        )
+      ) return null;
+
+      return url.href;
+
+    } catch {
+      return null;
+    }
+  }
+
+  // Preserve the existing legacy launch contract.
+
+  return Object.prototype.hasOwnProperty.call(
+    mandaiGameLaunchUrls,item.entityId
+  ) ? mandaiGameLaunchUrls[item.entityId] : null;
+}
+
 function openItemDetail(item) {
   const canonical = mandaiGameDetailRoute(item);
   if (canonical && location.pathname !== canonical) { location.assign(canonical); return; }
@@ -1249,7 +2227,16 @@ function openItemDetail(item) {
     );
   };
 
-  if (lite && isMandaiAssetPath(lite.src)) {
+  const contentThumbnail =
+    mandaiResolveContentThumbnail(item);
+
+  if (contentThumbnail) {
+    img.addEventListener('error',fallback,{once:true});
+    img.style.objectFit = 'contain';
+    img.src = contentThumbnail;
+    visual.appendChild(img);
+    visual.dataset.assetStatus = 'content-thumbnail';
+  } else if (lite && isMandaiAssetPath(lite.src)) {
     img.addEventListener('error', fallback, { once: true });
     img.src = lite.src;
     visual.appendChild(img);
@@ -1351,6 +2338,21 @@ const addRow = (label, values, chips = false) => {
     );
   }
 
+  mandaiLoadContentDetails().then(registry => {
+    if (
+      generation !== mandaiDetailGeneration ||
+      !dialog.open ||
+      state.activeDetailItem !== item ||
+      state.locale !== locale
+    ) return;
+
+    if (!Object.prototype.hasOwnProperty.call(
+      registry,item.entityId
+    )) return;
+
+    mandaiAppendContentDetail(dl,registry[item.entityId],locale,addRow,item.entityId);
+  });
+
   getMandaiPedagogyRegistry().then(registry => {
     if (
       generation !== mandaiDetailGeneration ||
@@ -1448,16 +2450,37 @@ const addRow = (label, values, chips = false) => {
   const launch = el(
     'button',
     'mandai-detail-launch',
-    id ? 'Main Sekarang' : 'Play Now'
+    item.primaryCategory === 'interactive_learning_media'
+    ? (id ? 'Mulai Belajar' : 'Start Learning')
+    : item.primaryCategory === 'virtual_laboratories'
+      ? (id ? 'Mulai Eksperimen' : 'Start Experiment')
+      : item.primaryCategory === 'teaching_tools'
+        ? (id ? 'Buka Alat' : 'Open Tool')
+        : (id ? 'Main Sekarang' : 'Play Now')
   );
 
   launch.type = 'button';
 
-  const destination = Object.prototype.hasOwnProperty.call(mandaiGameLaunchUrls, item.entityId) ? mandaiGameLaunchUrls[item.entityId] : null;
+  const destination = mandaiResolveRuntime(item, location.hostname);
   launch.disabled = !destination;
   if (destination) launch.addEventListener("click", () => window.open(destination, "_blank", "noopener,noreferrer"));
   share.before(launch);
-  note.textContent = destination ? (id ? "Buka permainan di situs resminya." : "Open the game on its official website.") : (id ? "Akses sedang diverifikasi." : "Access is being verified.");
+  
+  note.textContent = destination
+    ? (
+        item.primaryCategory ===
+          'interactive_learning_media'
+        ? (id
+          ? 'Buka media pembelajaran di situs resminya.'
+          : 'Open the learning media on its official website.')
+        : (id
+          ? 'Buka produk di situs resminya.'
+          : 'Open the resource on its official website.')
+      )
+    : (id
+      ? 'Akses sedang diverifikasi.'
+      : 'Access is being verified.');
+
 
   if (typeof dialog.showModal === 'function') {
     if (!dialog.open) dialog.showModal();
@@ -1882,15 +2905,20 @@ function renderCategories() {
 
       }
 
-      if (catId === 'teaching_tools') {
+      
 
-        document.getElementById('toolsSection').scrollIntoView({ behavior: 'smooth' });
+      state.selectedCategory =
+    state.selectedCategory === catId ? null : catId;
 
-        return;
+  state.selectedStage = null;
+  state.selectedSubject = null;
+  mandaiExplorerQuery = "";
+  mandaiCatalogExpanded = false;
 
-      }
+  const explorerSearch =
+    document.getElementById("mandaiExplorerSearch");
 
-      state.selectedCategory = state.selectedCategory === catId ? null : catId;
+  if (explorerSearch) explorerSearch.value = "";
 
       renderFilters();
 
@@ -1954,7 +2982,480 @@ function renderCategories() {
 
 
 
+
+let mandaiExplorerQuery = "";
+
+function mandaiExplorerProducts() {
+  return (state.projection?.products || []).filter(
+    p => !state.selectedCategory ||
+      p.primaryCategory === state.selectedCategory
+  );
+}
+
+function mandaiExplorerNormalize(value) {
+  return String(value ?? "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g,"")
+    .toLowerCase()
+    .trim();
+}
+
+function mandaiExplorerMatches(item) {
+  const query =
+    mandaiExplorerNormalize(mandaiExplorerQuery);
+
+  if (!query) return true;
+
+  const locale =
+    item.localized?.[state.locale] ||
+    item.localized?.id || {};
+
+  const haystack = mandaiExplorerNormalize([
+    item.entityId,
+    locale.title,
+    locale.description,
+    locale.subjectDisplay,
+    locale.gradeDisplay
+  ].join(" "));
+
+  return query.split(/\s+/).every(
+    token => haystack.includes(token)
+  );
+}
+
+function mandaiEnsureExplorerSearch() {
+  const host =
+    document.getElementById("filterControls");
+
+  if (!host) return;
+
+  let input =
+    document.getElementById("mandaiExplorerSearch");
+
+  if (!input) {
+    const form = el("form","search-form");
+    form.id = "mandaiExplorerSearchForm";
+
+    input = el("input","search-input");
+    input.id = "mandaiExplorerSearch";
+    input.type = "search";
+    input.autocomplete = "off";
+
+    form.append(input);
+
+    form.addEventListener("submit",event => {
+      event.preventDefault();
+      renderProducts();
+    });
+
+    input.addEventListener("input",() => {
+      mandaiExplorerQuery = input.value;
+      mandaiCatalogExpanded = false;
+      renderProducts();
+    });
+
+    host.before(form);
+  }
+
+  const label = state.locale === "en"
+    ? "Search resources in this category..."
+    : "Cari konten dalam kategori ini...";
+
+  input.placeholder = label;
+  input.setAttribute("aria-label",label);
+}
+
+
+/* MP20_ADAPTIVE_FILTER_START */
+
+const mandaiAcademicFilterConfig =
+  Object.freeze({
+  "stages": [
+    "stage_paud",
+    "stage_tk"
+  ],
+  "elements": [
+    {
+      "id": "cp_foundation_values",
+      "phaseId": "phase_foundation",
+      "labels": {
+        "id": "Nilai Agama dan Budi Pekerti",
+        "en": "Religious Values and Character"
+      }
+    },
+    {
+      "id": "cp_foundation_identity",
+      "phaseId": "phase_foundation",
+      "labels": {
+        "id": "Jati Diri",
+        "en": "Identity and Self-Development"
+      }
+    },
+    {
+      "id": "cp_foundation_steam_literacy",
+      "phaseId": "phase_foundation",
+      "labels": {
+        "id": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+        "en": "Foundations of Literacy, Mathematics, Science, Technology, Engineering and Arts"
+      }
+    }
+  ],
+  "records": {
+    "dream-job-city": {
+      "elementIds": [
+        "cp_foundation_values",
+        "cp_foundation_identity",
+        "cp_foundation_steam_literacy"
+      ],
+      "themeId": "dream-job-city",
+      "theme": {
+        "id": "Profesi dan Cita-cita",
+        "en": "Careers and Aspirations"
+      }
+    },
+    "my-amazing-self": {
+      "elementIds": [
+        "cp_foundation_values",
+        "cp_foundation_identity",
+        "cp_foundation_steam_literacy"
+      ],
+      "themeId": "my-amazing-self",
+      "theme": {
+        "id": "Diri Sendiri",
+        "en": "Myself"
+      }
+    },
+    "my-happy-family": {
+      "elementIds": [
+        "cp_foundation_values",
+        "cp_foundation_identity",
+        "cp_foundation_steam_literacy"
+      ],
+      "themeId": "my-happy-family",
+      "theme": {
+        "id": "Keluargaku",
+        "en": "My Family"
+      }
+    }
+  }
+});
+
+let mandaiSelectedCP = null;
+let mandaiSelectedTheme = null;
+let mandaiAcademicContext = null;
+
+function mandaiIsFoundationStage(stage) {
+  return mandaiAcademicFilterConfig
+    .stages.includes(stage);
+}
+
+
+// MP20_DYNAMIC_ACADEMIC_START
+
+function mandaiValidateAcademicFeed(data) {
+
+  if (
+    data?.schemaVersion !== "2.0.0" ||
+    !Array.isArray(data.stages) ||
+    !Array.isArray(data.elements) ||
+    !data.records ||
+    typeof data.records !== "object" ||
+    Array.isArray(data.records)
+  ) {
+    throw new Error("Invalid academic feed");
+  }
+
+  const ids = new Set(
+    data.elements.map(x=>x.id)
+  );
+
+  const records = Object.create(null);
+
+  for(const [id,record] of
+    Object.entries(data.records)){
+
+    if(!/^[a-zA-Z0-9_-]+$/.test(id) ||
+       ["__proto__","constructor","prototype"].includes(id)){
+      throw new Error("Invalid academic identity");
+    }
+
+    if(
+      !Array.isArray(record?.elementIds) ||
+      !record.elementIds.length ||
+      !record.elementIds.every(x=>ids.has(x)) ||
+      typeof record.themeId !== "string" ||
+      !/^theme_[a-z0-9_]+$/.test(record.themeId) ||
+      typeof record.theme?.id !== "string" ||
+      typeof record.theme?.en !== "string"
+    ){
+      throw new Error("Invalid academic record");
+    }
+
+    records[id] = record;
+  }
+
+  return {
+    stages:data.stages,
+    elements:data.elements,
+    records
+  };
+}
+
+async function mandaiLoadDynamicAcademic(){
+
+  try{
+
+    const response = await fetch(
+      "/data/universal-academic-v2.json",
+      {signal:AbortSignal.timeout(5000)}
+    );
+
+    if(!response.ok){
+      throw new Error("Academic feed unavailable");
+    }
+
+    const next = mandaiValidateAcademicFeed(
+      await response.json()
+    );
+
+    mandaiAcademicFilterConfig.stages = next.stages;
+    mandaiAcademicFilterConfig.elements = next.elements;
+    mandaiAcademicFilterConfig.records = next.records;
+
+  }catch(error){
+
+    console.warn(
+      "Academic feed unavailable; existing configuration retained",
+      error
+    );
+  }
+}
+
+// MP20_DYNAMIC_ACADEMIC_END
+
+function mandaiFilterAcademicRecord(item) {
+  const records = mandaiAcademicFilterConfig.records;
+
+  return Object.prototype.hasOwnProperty.call(
+    records,item?.entityId
+  ) ? records[item.entityId] : null;
+}
+
+function mandaiAcademicMatches(
+  item,stage,element,theme
+) {
+  if (!mandaiIsFoundationStage(stage)) return true;
+
+  if (!element && !theme) return true;
+
+  const record = mandaiFilterAcademicRecord(item);
+
+  if (!record) return false;
+
+  if (element &&
+      !record.elementIds.includes(element)) {
+    return false;
+  }
+
+  if (theme && record.themeId !== theme) {
+    return false;
+  }
+
+  return true;
+}
+
+function mandaiResetAcademicFilters() {
+  mandaiSelectedCP = null;
+  mandaiSelectedTheme = null;
+}
+
+function mandaiAcademicFilterOptions(products,lang) {
+
+  const records = products
+    .map(mandaiFilterAcademicRecord)
+    .filter(Boolean);
+
+  const elementIds = new Set(
+    records.flatMap(x=>x.elementIds)
+  );
+
+  const elements =
+    mandaiAcademicFilterConfig.elements
+      .filter(x=>elementIds.has(x.id))
+      .map(x=>({
+        id:x.id,
+        label:x.labels[lang]
+      }));
+
+  const themes = [...new Map(
+    records.map(x=>[
+      x.themeId,
+      {
+        id:x.themeId,
+        label:x.theme[lang]
+      }
+    ])
+  ).values()];
+
+  return {elements,themes};
+}
+
+function mandaiRenderAdaptiveAcademic(
+  subjectWrap,mkBtn,dict
+) {
+
+  const stage = state.selectedStage;
+  const category = state.selectedCategory;
+  const lang = state.locale === 'en' ? 'en' : 'id';
+  const en = lang === 'en';
+
+  const context = JSON.stringify([stage,category]);
+
+  if (mandaiAcademicContext !== context) {
+    mandaiResetAcademicFilters();
+    mandaiAcademicContext = context;
+    state.selectedSubject = null;
+  }
+
+  const foundation = mandaiIsFoundationStage(stage);
+
+  const label = document.getElementById(
+    'subjectGroupLabel'
+  );
+
+  let themeGroup = document.getElementById(
+    'mandaiAcademicThemeGroup'
+  );
+
+  if (!foundation) {
+
+    if (themeGroup) themeGroup.remove();
+
+    if (label) label.textContent =
+      en ? 'Subject' : 'Mata Pelajaran';
+
+    return false;
+  }
+
+  state.selectedSubject = null;
+
+  if (label) label.textContent =
+    en ? 'Foundation learning outcomes'
+       : 'Elemen CP Fase Fondasi';
+
+  const products = mandaiExplorerProducts()
+    .filter(p=>p.stageIds?.includes(stage))
+    .filter(p=>!category ||
+      p.primaryCategory===category);
+
+  const options = mandaiAcademicFilterOptions(
+    products,lang
+  );
+
+  if (mandaiSelectedCP &&
+      !options.elements.some(
+        x=>x.id===mandaiSelectedCP
+      )) {
+    mandaiSelectedCP = null;
+  }
+
+  if (mandaiSelectedTheme &&
+      !options.themes.some(
+        x=>x.id===mandaiSelectedTheme
+      )) {
+    mandaiSelectedTheme = null;
+  }
+
+  subjectWrap.appendChild(mkBtn(
+    en ? 'All elements' : 'Semua elemen CP',
+    mandaiSelectedCP === null,
+    ()=>{
+      mandaiSelectedCP = null;
+      renderFilters();
+      renderProducts();
+    }
+  ));
+
+  for (const item of options.elements) {
+
+    subjectWrap.appendChild(mkBtn(
+      item.label,
+      mandaiSelectedCP === item.id,
+      ()=>{
+        mandaiSelectedCP =
+          mandaiSelectedCP === item.id
+            ? null : item.id;
+
+        renderFilters();
+        renderProducts();
+      }
+    ));
+  }
+
+  if (!themeGroup) {
+
+    themeGroup = el('div','filter-group');
+    themeGroup.id = 'mandaiAcademicThemeGroup';
+
+    subjectWrap.parentElement.after(themeGroup);
+  }
+
+  clearNode(themeGroup);
+
+  const themeLabel = el(
+    'span',
+    'filter-group-label',
+    en ? 'Learning theme' : 'Tema Pembelajaran'
+  );
+
+  themeLabel.id = 'mandaiAcademicThemeLabel';
+
+  const themeRow = el('div','segmented-row');
+
+  themeRow.setAttribute('role','group');
+
+  themeRow.setAttribute(
+    'aria-labelledby',
+    themeLabel.id
+  );
+
+  themeRow.appendChild(mkBtn(
+    en ? 'All themes' : 'Semua tema',
+    mandaiSelectedTheme === null,
+    ()=>{
+      mandaiSelectedTheme = null;
+      renderFilters();
+      renderProducts();
+    }
+  ));
+
+  for (const item of options.themes) {
+
+    themeRow.appendChild(mkBtn(
+      item.label,
+      mandaiSelectedTheme === item.id,
+      ()=>{
+        mandaiSelectedTheme =
+          mandaiSelectedTheme === item.id
+            ? null : item.id;
+
+        renderFilters();
+        renderProducts();
+      }
+    ));
+  }
+
+  themeGroup.appendChild(themeLabel);
+  themeGroup.appendChild(themeRow);
+
+  return true;
+}
+
+/* MP20_ADAPTIVE_FILTER_END */
+
 function renderFilters() {
+  mandaiEnsureExplorerSearch();
+
 
   const dict = t();
 
@@ -1996,7 +3497,9 @@ function renderFilters() {
 
   for (const sid of STAGE_ORDER) {
 
-    if (!state.projection?.stageCounts?.[sid]) continue;
+    if (!mandaiExplorerProducts().some(
+    p => p.stageIds?.includes(sid)
+  )) continue;
 
     stageWrap.appendChild(mkBtn(dict.stages[sid] || sid, state.selectedStage === sid, () => {
 
@@ -2012,6 +3515,8 @@ function renderFilters() {
 
 
 
+  if (mandaiRenderAdaptiveAcademic(subjectWrap,mkBtn,dict)) return;
+
   subjectWrap.appendChild(mkBtn(dict.subjectAll, state.selectedSubject === null, () => {
 
     state.selectedSubject = null;
@@ -2024,7 +3529,9 @@ function renderFilters() {
 
   for (const subId of SUBJECT_ORDER) {
 
-    if (!state.projection?.subjectCounts?.[subId]) continue;
+    if (!mandaiExplorerProducts().some(
+    p => p.subjectIds?.includes(subId)
+  )) continue;
 
     subjectWrap.appendChild(mkBtn(dict.subjects[subId] || subId, state.selectedSubject === subId, () => {
 
@@ -2122,15 +3629,21 @@ function renderProducts() {
 
 
 
-  const allProducts = state.projection.products;
+  const allProducts = mandaiExplorerProducts();
 
   const filtered = allProducts.filter((p) => {
+    if (!mandaiExplorerMatches(p)) return false;
 
     if (state.selectedCategory && p.primaryCategory !== state.selectedCategory) return false;
 
     if (state.selectedStage && !p.stageIds.includes(state.selectedStage)) return false;
 
     if (state.selectedSubject && !p.subjectIds.includes(state.selectedSubject)) return false;
+
+    if (!mandaiAcademicMatches(
+      p,state.selectedStage,
+      mandaiSelectedCP,mandaiSelectedTheme
+    )) return false;
 
     return true;
 
@@ -2141,7 +3654,7 @@ function renderProducts() {
   const catalogHasFilter = Boolean(
     state.selectedCategory ||
     state.selectedStage ||
-    state.selectedSubject
+    state.selectedSubject || mandaiExplorerQuery
   );
 
   if (catalogHasFilter) mandaiCatalogExpanded = false;
@@ -2155,11 +3668,16 @@ function renderProducts() {
 
     .replace('{shown}', String(visibleProducts.length))
 
-    .replace('{total}', String(allProducts.length));
+    .replace('{total}', String(filtered.length));
 
 
 
-  const hasFilter = Boolean(state.selectedCategory || state.selectedStage || state.selectedSubject);
+  const hasFilter = Boolean(
+    state.selectedCategory ||
+    state.selectedStage ||
+    state.selectedSubject ||
+    mandaiExplorerQuery
+  );
 
   resetBtn.classList.toggle('hidden', !hasFilter);
 
@@ -2358,6 +3876,8 @@ function mandaiLearningResponsive(img, url) {
   const name = url.split('/').pop();
 
   if (!names.has(name)) {
+    img.removeAttribute('srcset');
+    img.removeAttribute('sizes');
     img.src = url;
     return;
   }
@@ -2386,20 +3906,112 @@ function mandaiLearningResponsive(img, url) {
 const mlPreviewCatalog = [{"entityId":"dream-job-city","sequence":1,"name":"Dream Job City","theme":{"id":"Profesi dan Cita-cita","en":"Careers and Aspirations"},"description":{"id":"Multimedia pembelajaran tematik PAUD dan TK untuk mengenalkan berbagai profesi, alat kerja, tanggung jawab, dan cita-cita melalui eksplorasi bersama guru dan aktivitas bermain.","en":"Theme-based preschool and kindergarten learning multimedia designed to introduce careers, work tools, responsibilities and aspirations through teacher-guided exploration and play."},"keywords":{"id":["media pembelajaran PAUD tema profesi","media ajar TK tema pekerjaan","pengenalan profesi anak usia dini","pembelajaran tema cita cita PAUD","aktivitas mengenal pekerjaan TK","pengenalan alat kerja anak PAUD","multimedia interaktif tema profesi"],"en":["preschool community helpers activities","kindergarten careers learning","occupations theme preschool","interactive community helpers learning","career exploration for young children","preschool jobs and work tools"]},"runtimeUrl":"https://dreamjobcity.papaninteraktif.com/","runtimeReleaseVerified":false,"brand":"MANDAI LEARNING","entityKind":"interactive_learning_media","stageIds":["stage_paud","stage_tk"],"curriculumPhase":"FONDASI","curriculumMappingStatus":"REVIEW_REQUIRED","locales":{"id":{"canonical":"https://papaninteraktif.com/learning/dream-job-city","route":"/learning/dream-job-city"},"en":{"canonical":"https://papaninteraktif.com/en/learning/dream-job-city","route":"/en/learning/dream-job-city"}},"thumbnail":"/assets/mandai-learning/thumb-dashboard/dream-job-city.avif","publication":{"status":"HOLD","indexable":false,"sitemapEligible":false},"pedagogy":{"id":{"objectives":["Mengenali berbagai profesi di lingkungan sekitar.","Menghubungkan profesi dengan alat dan tempat kerja.","Menghargai peran setiap pekerjaan.","Mengungkapkan cita-cita dengan bahasa sederhana."],"subthemes":["Macam-macam profesi","Alat dan tempat kerja","Tanggung jawab","Cita-citaku"],"teacherGuide":["Awali dengan percakapan tentang pekerjaan yang dikenal anak.","Ajak anak mengamati gambar dan mendiskusikan fungsi alat kerja.","Dampingi aktivitas interaktif dan berikan kesempatan bergiliran.","Akhiri dengan kegiatan bercerita tentang cita-cita."],"reflection":["Pekerjaan apa yang kamu kenal?","Bagaimana pekerjaan itu membantu orang lain?","Apa cita-citamu?"]},"en":{"objectives":["Recognize familiar occupations.","Connect occupations with tools and workplaces.","Appreciate the contribution of different jobs.","Express aspirations using simple language."],"subthemes":["Different occupations","Work tools and workplaces","Responsibilities","My aspirations"],"teacherGuide":["Begin by discussing familiar occupations.","Explore pictures and discuss the purpose of work tools.","Guide interactive activities and encourage turn-taking.","Finish with a conversation about future aspirations."],"reflection":["Which jobs do you know?","How does this job help others?","What would you like to become?"]}},"pedagogyEvidence":"EDITORIAL_TEACHING_GUIDE","aliases":["profesi","cita cita","pekerjaan","careers","community helpers"],"shared":["multimedia pembelajaran interaktif PAUD","media pembelajaran interaktif TK","media ajar PAUD","media pembelajaran tematik PAUD","multimedia pembelajaran Fase Fondasi","media pembelajaran Kurikulum Merdeka PAUD","aktivitas belajar interaktif anak usia dini","media pembelajaran papan interaktif digital","media pembelajaran IFP PAUD","media pembelajaran PAUD untuk laptop","media pembelajaran PAUD untuk HP","pembelajaran melalui bermain","media ajar digital guru PAUD","interactive preschool learning multimedia","interactive kindergarten learning resources","early childhood educational activities","theme based preschool learning","play based learning activities","interactive preschool teaching resources","interactive flat panel preschool activities","digital whiteboard kindergarten activities","preschool learning on tablets","early childhood digital learning resources","interactive classroom activities for preschool","teacher guided preschool learning","mandai learning","media pembelajaran interaktif","multimedia pembelajaran","interactive learning media","paud tk preschool kindergarten"]},{"entityId":"my-amazing-self","sequence":2,"name":"My Amazing Self","theme":{"id":"Diri Sendiri","en":"All About Me"},"description":{"id":"Multimedia pembelajaran tematik PAUD dan TK untuk membantu anak mengenal dirinya, anggota tubuh, emosi, kebiasaan sehat, dan pentingnya menghargai diri sendiri.","en":"Theme-based preschool and kindergarten learning multimedia designed to support self-awareness, body recognition, emotional awareness, healthy habits and positive self-identity."},"keywords":{"id":["media pembelajaran PAUD tema diri sendiri","media ajar TK tema diriku","mengenal anggota tubuh anak PAUD","pengenalan emosi anak usia dini","pembelajaran kebiasaan sehat PAUD","aktivitas mengenal diri sendiri TK","multimedia interaktif tema diriku"],"en":["all about me preschool activities","all about me kindergarten theme","body parts learning for preschool","emotional awareness preschool activities","healthy habits kindergarten learning","self awareness early childhood activities"]},"runtimeUrl":null,"runtimeReleaseVerified":false,"brand":"MANDAI LEARNING","entityKind":"interactive_learning_media","stageIds":["stage_paud","stage_tk"],"curriculumPhase":"FONDASI","curriculumMappingStatus":"REVIEW_REQUIRED","locales":{"id":{"canonical":"https://papaninteraktif.com/learning/my-amazing-self","route":"/learning/my-amazing-self"},"en":{"canonical":"https://papaninteraktif.com/en/learning/my-amazing-self","route":"/en/learning/my-amazing-self"}},"thumbnail":"/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif","publication":{"status":"HOLD","indexable":false,"sitemapEligible":false},"pedagogy":{"id":{"objectives":["Mengenali identitas dan keunikan diri.","Mengenali anggota tubuh dan fungsi sederhananya.","Mengungkapkan perasaan dengan cara yang sesuai.","Mengenali kebiasaan menjaga kebersihan dan kesehatan."],"subthemes":["Identitas diriku","Anggota tubuh","Perasaan dan emosi","Kebiasaan sehat"],"teacherGuide":["Ajak anak memperkenalkan diri dengan nyaman.","Gunakan gambar untuk mengenalkan anggota tubuh.","Diskusikan berbagai perasaan tanpa menghakimi.","Hubungkan aktivitas dengan kebiasaan sehat sehari-hari."],"reflection":["Apa yang kamu sukai dari dirimu?","Bagaimana perasaanmu hari ini?","Bagaimana cara menjaga tubuh tetap sehat?"]},"en":{"objectives":["Recognize personal identity and uniqueness.","Identify body parts and their basic functions.","Express feelings in appropriate ways.","Recognize everyday hygiene and healthy habits."],"subthemes":["My identity","My body","Feelings and emotions","Healthy habits"],"teacherGuide":["Invite children to introduce themselves comfortably.","Use pictures to introduce body parts.","Discuss different feelings without judgment.","Connect activities with everyday healthy habits."],"reflection":["What do you like about yourself?","How do you feel today?","How can you keep your body healthy?"]}},"pedagogyEvidence":"EDITORIAL_TEACHING_GUIDE","aliases":["diriku","diri sendiri","anggota tubuh","all about me","body parts"],"shared":["multimedia pembelajaran interaktif PAUD","media pembelajaran interaktif TK","media ajar PAUD","media pembelajaran tematik PAUD","multimedia pembelajaran Fase Fondasi","media pembelajaran Kurikulum Merdeka PAUD","aktivitas belajar interaktif anak usia dini","media pembelajaran papan interaktif digital","media pembelajaran IFP PAUD","media pembelajaran PAUD untuk laptop","media pembelajaran PAUD untuk HP","pembelajaran melalui bermain","media ajar digital guru PAUD","interactive preschool learning multimedia","interactive kindergarten learning resources","early childhood educational activities","theme based preschool learning","play based learning activities","interactive preschool teaching resources","interactive flat panel preschool activities","digital whiteboard kindergarten activities","preschool learning on tablets","early childhood digital learning resources","interactive classroom activities for preschool","teacher guided preschool learning","mandai learning","media pembelajaran interaktif","multimedia pembelajaran","interactive learning media","paud tk preschool kindergarten"]},{"entityId":"my-happy-family","sequence":3,"name":"My Happy Family","theme":{"id":"Keluargaku","en":"My Family"},"description":{"id":"Multimedia pembelajaran tematik PAUD dan TK untuk mengenalkan anggota keluarga, kasih sayang, tanggung jawab sederhana, kebiasaan baik, dan keamanan di rumah.","en":"Theme-based preschool and kindergarten learning multimedia designed to introduce family members, kindness, simple responsibilities, positive habits and home safety."},"keywords":{"id":["media pembelajaran PAUD tema keluarga","media ajar TK tema keluargaku","mengenal anggota keluarga PAUD","pembelajaran kasih sayang anak usia dini","aktivitas tema keluarga TK","pengenalan keamanan di rumah PAUD","multimedia interaktif tema keluarga"],"en":["my family preschool activities","family theme kindergarten learning","family members preschool learning","kindness activities for young children","home safety preschool activities","interactive family theme learning"]},"runtimeUrl":null,"runtimeReleaseVerified":false,"brand":"MANDAI LEARNING","entityKind":"interactive_learning_media","stageIds":["stage_paud","stage_tk"],"curriculumPhase":"FONDASI","curriculumMappingStatus":"REVIEW_REQUIRED","locales":{"id":{"canonical":"https://papaninteraktif.com/learning/my-happy-family","route":"/learning/my-happy-family"},"en":{"canonical":"https://papaninteraktif.com/en/learning/my-happy-family","route":"/en/learning/my-happy-family"}},"thumbnail":"/assets/mandai-learning/thumb-dashboard/my-happy-family.avif","publication":{"status":"HOLD","indexable":false,"sitemapEligible":false},"pedagogy":{"id":{"objectives":["Mengenali anggota keluarga dan orang yang merawat anak.","Mengenali tindakan kasih sayang dan saling membantu.","Memahami tanggung jawab sederhana di rumah.","Mengenali kebiasaan aman dan meminta bantuan orang dewasa tepercaya."],"subthemes":["Anggota keluarga","Kasih sayang","Tanggung jawab sederhana","Keamanan di rumah"],"teacherGuide":["Ajak anak bercerita tentang keluarga secara sukarela.","Hargai keberagaman bentuk keluarga.","Diskusikan contoh tindakan baik dan saling membantu.","Gunakan situasi sederhana untuk mengenalkan keamanan di rumah."],"reflection":["Bagaimana kamu menunjukkan kasih sayang?","Apa yang bisa kamu bantu di rumah?","Siapa orang dewasa tepercaya yang dapat membantumu?"]},"en":{"objectives":["Recognize family members and caregivers.","Identify acts of kindness and mutual support.","Understand simple responsibilities at home.","Recognize safe habits and seek help from trusted adults."],"subthemes":["Family members","Love and kindness","Simple responsibilities","Home safety"],"teacherGuide":["Invite children to share family stories voluntarily.","Respect different family structures.","Discuss examples of kindness and helping others.","Use simple situations to introduce home safety."],"reflection":["How do you show kindness?","How can you help at home?","Which trusted adult can help you?"]}},"pedagogyEvidence":"EDITORIAL_TEACHING_GUIDE","aliases":["keluarga","keluargaku","kasih sayang","my family","home safety"],"shared":["multimedia pembelajaran interaktif PAUD","media pembelajaran interaktif TK","media ajar PAUD","media pembelajaran tematik PAUD","multimedia pembelajaran Fase Fondasi","media pembelajaran Kurikulum Merdeka PAUD","aktivitas belajar interaktif anak usia dini","media pembelajaran papan interaktif digital","media pembelajaran IFP PAUD","media pembelajaran PAUD untuk laptop","media pembelajaran PAUD untuk HP","pembelajaran melalui bermain","media ajar digital guru PAUD","interactive preschool learning multimedia","interactive kindergarten learning resources","early childhood educational activities","theme based preschool learning","play based learning activities","interactive preschool teaching resources","interactive flat panel preschool activities","digital whiteboard kindergarten activities","preschool learning on tablets","early childhood digital learning resources","interactive classroom activities for preschool","teacher guided preschool learning","mandai learning","media pembelajaran interaktif","multimedia pembelajaran","interactive learning media","paud tk preschool kindergarten"]}];
 const mlNormalize = s => String(s || '').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function mlPreviewMatches(q, intent) {
-  const exact = mlPreviewCatalog.filter(
-    p => mlNormalize(p.name) === mlNormalize(q)
-  );
-  if (exact.length) return exact;
   const hc = intent?.hardConstraints || {};
-  if (intent?.isFutureProductQuery || intent?.conflictingConstraints?.length || hc.explicitUnsupportedGrade || hc.fourPlayerRequired || hc.excludeJournals) return [];
-  if (['gradeIds','subjectIds','topicIds','modes','devices'].some(k => hc[k]?.length)) return [];
-  if (hc.categoryIds?.some(x=>x!=='interactive_learning_media')) return [];
-  if (hc.stageIds?.some(x=>!['stage_paud','stage_tk'].includes(x))) return [];
-  const tokens = mlNormalize(q).split(' ').filter(Boolean);
-  if (!tokens.length) return [];
+
+  if (
+    intent?.isFutureProductQuery ||
+    intent?.conflictingConstraints?.length ||
+    hc.explicitUnsupportedGrade ||
+    hc.fourPlayerRequired ||
+    hc.excludeJournals
+  ) return [];
+
+  if (
+    hc.categoryIds?.length &&
+    !hc.categoryIds.includes(
+      'interactive_learning_media'
+    )
+  ) return [];
+
+  // Do not claim unverified academic capabilities.
+
+  if (
+    ['gradeIds','subjectIds','topicIds','modes','devices']
+      .some(k => hc[k]?.length)
+  ) return [];
+
+  const normalized = mlNormalize(q);
+
+  const tokens = normalized.split(/\s+/)
+    .filter(Boolean);
+
+  const academicWords = new Set([
+    'paud','tk','preschool','kindergarten',
+    'fondasi','foundation'
+  ]);
+
+  const genericWords = new Set([
+    'media','interaktif','interactive',
+    'learning','pembelajaran','untuk','for',
+    'anak','children','materi','tematik','thematic',
+    'fase','phase','dan','and'
+  ]);
+
+  const academicQuery =
+    tokens.some(t => academicWords.has(t)) ||
+    Boolean(hc.stageIds?.length);
+
+  const meaningfulTokens = tokens.filter(t =>
+    !academicWords.has(t) &&
+    !genericWords.has(t)
+  );
+
   return mlPreviewCatalog.filter(p => {
-    const words = new Set(mlNormalize([p.name,p.theme.id,p.theme.en,...p.aliases,...p.keywords.id,...p.keywords.en,...p.shared].join(' ')).split(' '));
-    return tokens.every(x=>words.has(x));
+    const stages = p.stageIds || [];
+
+    if (
+      hc.stageIds?.length &&
+      !hc.stageIds.some(id => stages.includes(id))
+    ) return false;
+
+    if (
+      tokens.some(t =>
+        ['paud','preschool'].includes(t)
+      ) &&
+      !stages.includes('stage_paud')
+    ) return false;
+
+    if (
+      tokens.some(t =>
+        ['tk','kindergarten'].includes(t)
+      ) &&
+      !stages.includes('stage_tk')
+    ) return false;
+
+    if (
+      tokens.some(t =>
+        ['fondasi','foundation'].includes(t)
+      ) &&
+      !stages.some(id =>
+        ['stage_paud','stage_tk'].includes(id)
+      )
+    ) return false;
+
+    if (mlNormalize(p.name) === normalized) {
+      return true;
+    }
+
+    if (!meaningfulTokens.length) {
+      return academicQuery;
+    }
+
+    const words = new Set(
+      mlNormalize([
+        p.name,
+        p.theme?.id,
+        p.theme?.en,
+        p.description?.id,
+        p.description?.en,
+        ...(p.aliases || []),
+        ...(p.keywords?.id || []),
+        ...(p.keywords?.en || []),
+        ...(p.shared || [])
+      ].join(' ')).split(/\s+/)
+    );
+
+    return meaningfulTokens.every(
+      token => words.has(token)
+    );
   });
 }
 function mlRenderPreview(grid,q,intent,category,en) {
@@ -2603,6 +4215,13 @@ if (category !== 'all' && !counts.get(category)) category = 'all';
 // MANDAI_10D02B_END
 
 function resetAllFilters() {
+  mandaiResetAcademicFilters();
+    mandaiExplorerQuery = "";
+
+    const input =
+      document.getElementById("mandaiExplorerSearch");
+
+    if (input) input.value = "";
   mandaiCatalogExpanded = false;
 
   state.selectedCategory = null;
@@ -2800,6 +4419,122 @@ function mandaiScheduleAsset(img, src) {
   mandaiAssetObserver.observe(img);
 }
 // MANDAI_10D02H02B_END
+
+
+// MP20_UNIVERSAL_ASSET_START
+
+let mandaiUniversalAssets = Object.create(null);
+
+function mandaiSafeThumbnailPath(src) {
+  return typeof src === "string" &&
+    /^\/assets\/[a-zA-Z0-9_/-]+\.(avif|webp|png|jpg|jpeg)$/i.test(src) &&
+    !src.includes("..") &&
+    !src.includes("//");
+}
+
+function mandaiUniversalThumbnail(item,preferHD=false) {
+
+  const id = item?.entityId;
+
+  if (!Object.prototype.hasOwnProperty.call(
+    mandaiUniversalAssets,id
+  )) return null;
+
+  const asset = mandaiUniversalAssets[id];
+
+  const standard = asset?.standard?.src;
+
+  if (!mandaiSafeThumbnailPath(standard)) {
+    return null;
+  }
+
+  const hd = asset?.hd;
+
+  if (
+    preferHD &&
+    mandaiSafeThumbnailPath(hd?.src) &&
+    hd.fallbackSrc === standard
+  ) {
+    return {
+      src:hd.src,
+      fallbackSrc:standard
+    };
+  }
+
+  return {
+    src:standard,
+    fallbackSrc:standard
+  };
+}
+
+async function mandaiLoadUniversalAssets() {
+
+  try {
+
+    const response = await fetch(
+      "/data/universal-assets-v2.json",
+      {signal:AbortSignal.timeout(5000)}
+    );
+
+    if (!response.ok) {
+      throw new Error("Asset feed unavailable");
+    }
+
+    const data = await response.json();
+
+    if (
+      data.schemaVersion !== "2.0.0" ||
+      !data.records ||
+      typeof data.records !== "object" ||
+      Array.isArray(data.records)
+    ) {
+      throw new Error("Invalid asset feed");
+    }
+
+    const next = Object.create(null);
+
+    for (const [id,asset] of
+      Object.entries(data.records)) {
+
+      if (
+        mandaiSafeThumbnailPath(
+          asset?.standard?.src
+        )
+      ) {
+        next[id] = asset;
+      }
+    }
+
+    mandaiUniversalAssets = next;
+
+  } catch (error) {
+
+    console.warn(
+      "Universal assets unavailable; legacy fallback retained",
+      error
+    );
+  }
+}
+
+// MP20_UNIVERSAL_ASSET_END
+
+function mandaiResolveContentThumbnail(item) {
+  const universal = mandaiUniversalThumbnail(item);
+
+  if (universal) return universal.src;
+
+  const src = item?.thumbnail;
+
+  if (
+    typeof src !== 'string' ||
+    !/^\/assets\/[a-zA-Z0-9_/-]+\.(avif|webp|png|jpg|jpeg)$/i.test(src) ||
+    src.includes('..') ||
+    src.includes('//')
+  ) return null;
+
+  return src;
+}
+
 function buildProductCard(item) {
 
   const card = buildProductCardBase(item);
@@ -2860,6 +4595,9 @@ function buildProductCard(item) {
 
 
 
+  
+  const contentThumbnail =
+    mandaiResolveContentThumbnail(item);
   const creator = creatorEntryFor(item.entityId);
   if (creator?.thumbnailStatus === 'brand-placeholder' &&
       creator.thumbnail === '/assets/mandai-learning/thumb-dashboard/mandai-learning-mascot.avif') {
@@ -2868,11 +4606,31 @@ function buildProductCard(item) {
     img.width=640; img.height=585; img.loading='lazy'; img.decoding='async';
     img.addEventListener('error',fallback,{once:true});
     img.src=creator.thumbnail; frame.appendChild(img); frame.dataset.assetStatus='brand-placeholder';
+  } else if (contentThumbnail) {
+    const img = document.createElement('img');
+
+    img.className = 'mandai-product-mascot';
+    img.alt = '';
+    img.width = 960;
+    img.height = 540;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+
+    img.style.objectFit = 'contain';
+
+    img.addEventListener('error', fallback, {
+      once: true
+    });
+
+    img.src = contentThumbnail;
+
+    frame.appendChild(img);
+    frame.dataset.assetStatus = 'content-thumbnail';
+
   } else if (
-
     asset &&
-
-    isMandaiAssetPath(asset.src) &&
+    isMandaiAssetPath(asset.src)
+ &&
 
     Number.isInteger(asset.width) &&
 
@@ -2956,9 +4714,247 @@ function buildProductCard(item) {
 
 
 
+
+// MP20_DYNAMIC_PUBLICATION_START
+
+let mandaiPublicationProjection = null;
+
+const mandaiPublicationCategories = new Set([
+  "educational_games",
+  "interactive_learning_media",
+  "virtual_laboratories",
+  "interactive_cinema",
+  "teaching_tools",
+  "teacher_journal"
+]);
+
+function mandaiPublicationRouteKey(route){
+
+  if(
+    typeof route!=="string" ||
+    !/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\/?$/.test(route)
+  ) return null;
+
+  return route.replace(/\/+$/,"");
+}
+
+function mandaiValidatePublicationProjection(data){
+
+  if(
+    data?.schemaVersion!=="2.0.0" ||
+    data.environment!=="development" ||
+    data.deploymentAuthorized!==false ||
+    !Array.isArray(data.products) ||
+    !Array.isArray(data.articles)
+  ){
+    throw new Error("Invalid publication projection");
+  }
+
+  const ids=new Set();
+  const routes=new Set();
+
+  for(const item of [
+    ...data.products,...data.articles
+  ]){
+
+    if(
+      typeof item.entityId!=="string" ||
+      !/^[a-z0-9][a-z0-9_-]{0,127}$/.test(item.entityId) ||
+      ["__proto__","constructor","prototype"].includes(item.entityId) ||
+      ids.has(item.entityId) ||
+      !mandaiPublicationCategories.has(item.primaryCategory) ||
+      item.publication?.state!=="published" ||
+      item.synthetic===true ||
+      item.runtimeReady!==false ||
+      item.destination!==undefined ||
+      !mandaiSafeThumbnailPath(item.thumbnail)
+    ){
+      throw new Error("Invalid publication item");
+    }
+
+    const expectedKind =
+      item.primaryCategory==="teacher_journal"
+        ? "article_resource"
+        : "product_resource";
+
+    if(item.entityKind!==expectedKind){
+      throw new Error("Invalid entity kind");
+    }
+
+    for(const field of [
+      "stageIds","gradeIds","subjectIds",
+      "topicIds","verifiedModes"
+    ]){
+
+      if(
+        !Array.isArray(item[field]) ||
+        !item[field].every(x=>typeof x==="string")
+      ){
+        throw new Error("Invalid academic metadata");
+      }
+    }
+
+    for(const lang of ["id","en"]){
+
+      const loc=item.localized?.[lang];
+
+      const route=mandaiPublicationRouteKey(
+        loc?.routePath
+      );
+
+      if(
+        !route ||
+        routes.has(route) ||
+        typeof loc.title!=="string" ||
+        !loc.title.trim() ||
+        typeof loc.description!=="string" ||
+        !loc.description.trim()
+      ){
+        throw new Error("Invalid locale or route");
+      }
+
+      routes.add(route);
+    }
+
+    ids.add(item.entityId);
+  }
+
+  if(
+    data.products.some(
+      x=>x.entityKind!=="product_resource"
+    ) ||
+    data.articles.some(
+      x=>x.entityKind!=="article_resource"
+    )
+  ){
+    throw new Error("Invalid collection");
+  }
+
+  return data;
+}
+
+async function mandaiLoadPublicationProjection(){
+
+  mandaiPublicationProjection=null;
+
+  // Development only.
+  if(![
+    "localhost","127.0.0.1","[::1]"
+  ].includes(location.hostname)) return;
+
+  try{
+
+    const response=await fetch(
+      "/data/universal-publication-projection-v2.json",
+      {signal:AbortSignal.timeout(5000)}
+    );
+
+    if(!response.ok){
+      throw new Error("Projection unavailable");
+    }
+
+    mandaiPublicationProjection =
+      mandaiValidatePublicationProjection(
+        await response.json()
+      );
+
+  }catch(error){
+
+    console.warn(
+      "Publication projection unavailable; legacy retained",
+      error
+    );
+  }
+}
+
+function mandaiMergePublicationProjection(
+  projection,publication
+){
+
+  if(!publication) return projection;
+
+  const products=[...projection.products];
+  const articles=[...projection.articles];
+
+  const existing=[...products,...articles];
+
+  const ids=new Set(
+    existing.map(x=>x.entityId)
+  );
+
+  const routes=new Set();
+
+  for(const item of existing){
+
+    for(const loc of Object.values(
+      item.localized || {}
+    )){
+
+      const route=mandaiPublicationRouteKey(
+        loc.routePath
+      );
+
+      if(route) routes.add(route);
+    }
+  }
+
+  let accepted=0;
+
+  for(const item of [
+    ...publication.products,
+    ...publication.articles
+  ]){
+
+    const paths=Object.values(
+      item.localized
+    ).map(x=>mandaiPublicationRouteKey(x.routePath));
+
+    if(
+      ids.has(item.entityId) ||
+      paths.some(x=>!x || routes.has(x))
+    ) continue;
+
+    ids.add(item.entityId);
+    paths.forEach(x=>routes.add(x));
+
+    if(item.entityKind==="article_resource"){
+      articles.push(item);
+    }else{
+      products.push(item);
+    }
+
+    accepted++;
+  }
+
+  if(!accepted) return projection;
+
+  const counts={};
+
+  for(const item of [...products,...articles]){
+
+    const category=item.primaryCategory;
+
+    counts[category]=(counts[category] || 0)+1;
+  }
+
+  return {
+    ...projection,
+    products,
+    articles,
+    categoryCounts:counts
+  };
+}
+
+// MP20_DYNAMIC_PUBLICATION_END
+
 async function loadCatalog() {
 
   const productAssetsReady = loadMandaiProductAssets();
+  const universalAssetsReady = mandaiLoadUniversalAssets();
+  const dynamicAcademicReady = mandaiLoadDynamicAcademic();
+  const universalDetailReady = mandaiLoadUniversalDetail();
+  const publicationProjectionReady = mandaiLoadPublicationProjection();
+
 
   state.loading = true;
 
@@ -2986,6 +4982,10 @@ async function loadCatalog() {
 
       fetch('/data/asset-availability.json').then((r) => r.json()),
       productAssetsReady,
+      universalAssetsReady,
+      dynamicAcademicReady,
+      universalDetailReady,
+      publicationProjectionReady,
 
     ]);
 
@@ -2996,7 +4996,67 @@ async function loadCatalog() {
     const catalog = mergeCreatorCatalog({sharedCore,localeId,localeEn,manifest,destinationMetaById,approvalRegister});
     state.projection = buildCatalogProjection(catalog);
 
-    state.itemById = new Map();
+    
+    try {
+      const response = await fetch(
+        '/data/learning-explorer-v2.json',
+        {signal:AbortSignal.timeout(5000)}
+      );
+
+      if (!response.ok) {
+        throw new Error('Learning feed unavailable');
+      }
+
+      const feed = await response.json();
+
+      if (!Array.isArray(feed.items)) {
+        throw new Error('Invalid Learning feed');
+      }
+
+      const existing = new Set(
+        state.projection.products.map(p => p.entityId)
+      );
+
+      for (const item of feed.items) {
+        if (existing.has(item.entityId)) continue;
+
+        if (
+          item.primaryCategory !==
+            'interactive_learning_media' ||
+          item.mandaiLearning !== true
+        ) continue;
+
+        state.projection.products.push(item);
+        existing.add(item.entityId);
+      }
+
+      // Recalculate counts from actual products
+      // and articles rather than fixed totals.
+
+      const counts = {};
+
+      for (const item of [
+        ...state.projection.products,
+        ...state.projection.articles
+      ]) {
+        counts[item.primaryCategory] =
+          (counts[item.primaryCategory] || 0) + 1;
+      }
+
+      state.projection.categoryCounts = counts;
+
+    } catch (error) {
+      console.warn(
+        'MANDAI Learning Explorer:',
+        error.message
+      );
+    }
+
+    state.projection = mandaiMergePublicationProjection(
+      state.projection,mandaiPublicationProjection
+    );
+
+state.itemById = new Map();
 
     for (const p of state.projection.products) state.itemById.set(p.entityId, p);
 
@@ -3459,78 +5519,13 @@ function mandaiLoadPublicationRegistry() {
 }
 
 async function mandaiRefreshLatest(en) {
-    try {
-        const host = document.getElementById(
-            'r10DiscoveryExplore'
-        );
-
-        if (!host) return;
-
-        const data = await mandaiLoadPublicationRegistry();
-        const lang = en ? 'en' : 'id';
-
-        const rows = [...data.items.filter(p=>!creatorEntryFor(p.id)), ...creatorLatestItems()]
-            .filter(p =>
-                p.status === 'published' &&
-                ['game','learning'].includes(p.kind) &&
-                /^[a-z0-9-]+$/.test(p.id) &&
-                p.title?.[lang]
-            )
-            .sort((a,b) => b.sequence - a.sequence)
-            .slice(0,5);
-
-        const templates = [...host.children];
-
-        if (!templates.length || !rows.length) return;
-
-        const next = rows.map((product, index) => {
-            const a = (
-                templates[index] || templates[0]
-            ).cloneNode(true);
-
-            a.href = creatorRouteFor(product.id,lang) || ((en ? '/en' : '') + '/' + product.kind + '/' + product.id);
-
-            const title = a.querySelector('strong');
-            const type = a.querySelector('small');
-            const img = a.querySelector('img');
-
-            if (title) {
-                title.textContent = product.title[lang];
-            }
-
-            if (type) {
-                type.textContent =
-                    product.kind === 'learning'
-                    ? (en ? 'Interactive learning media'
-                          : 'Multimedia interaktif')
-                    : (en ? 'Educational game'
-                          : 'Game edukasi');
-            }
-
-            if (img) {
-                const folder = product.kind === 'learning'
-                    ? '/assets/mandai-learning/'
-                    : '/assets/mandai-global/products/';
-
-                img.src = mandaiDiscoveryThumb(
-                    product.thumbnail || (folder + product.id + '.avif')
-                );
-
-                img.addEventListener('error', () => {
-                    img.remove();
-                }, { once: true });
-            }
-
-            return a;
-        });
-
-        if (host.isConnected) {
-            host.replaceChildren(...next);
-        }
-    } catch {
-        // Preserve existing latest section on failure.
+    const host = document.getElementById(
+      'r10DiscoveryExplore'
+    );
+    if (host) {
+      return mandaiRenderDynamicLatest(en, host);
     }
-}
+  }
 
 function renderR10Popularity(){
  queueMicrotask(() => {
@@ -3552,6 +5547,20 @@ function renderR10Popularity(){
  document.getElementById('popularSubtitle').textContent=en?'Ranked by active users on product pages':'Peringkat berdasarkan pengguna aktif halaman media';
  host.replaceChildren(...rows.map((x,i)=>{const li=make('li'),a=make('a'),rank=make('span','r10-pop-rank',i+1),body=make('span','r10-pop-body'),title=make('span','r10-pop-name',x.titles[lang]),bar=make('progress','r10-pop-bar');bar.max=rows[0].activeUsers;bar.value=x.activeUsers;bar.setAttribute('aria-hidden','true');body.append(title,bar);const count=make('span','r10-pop-count',new Intl.NumberFormat(en?'en-US':'id-ID').format(x.activeUsers));count.append(make('small','r10-pop-unit',en?'Active users':'Pengguna aktif'));a.href=x.routes[lang];a.append(rank);if(x.image){const img=make('img','r10-pop-thumb');img.loading='lazy';img.decoding='async';img.src=mandaiDiscoveryThumb(x.image);img.alt='';img.width=64;img.height=36;img.loading='lazy';a.append(img);}a.append(body,count);li.append(a);return li;}));
  document.getElementById('r10PopularityPeriod').textContent=(en?'Google Analytics · ':'Google Analytics · ')+{"id":"1–19 Desember 2026","en":"1–19 December 2026"}[lang];
- const explore=document.getElementById('r10DiscoveryExplore');if(explore){document.getElementById('latestHeading').textContent=en?'Latest on MANDAI':'Terbaru di MANDAI';document.getElementById('latestSubtitle').textContent=en?'Recently published learning resources':'Media pembelajaran yang baru diterbitkan';explore.replaceChildren(...[...creatorLatestItems().map(p=>({...p,img:p.thumbnail})), ...[{"id":"my-happy-family","title":{"id":"My Happy Family","en":"My Happy Family"},"kind":"learning","sequence":5,"publishedAt":null,"status":"published","route":"/learning/my-happy-family","img":"/assets/mandai-learning/thumb-dashboard/my-happy-family.avif"},{"id":"my-amazing-self","title":{"id":"My Amazing Self","en":"My Amazing Self"},"kind":"learning","sequence":4,"publishedAt":null,"status":"published","route":"/learning/my-amazing-self","img":"/assets/mandai-learning/thumb-dashboard/my-amazing-self.avif"},{"id":"dream-job-city","title":{"id":"Dream Job City","en":"Dream Job City"},"kind":"learning","sequence":3,"publishedAt":null,"status":"published","route":"/learning/dream-job-city","img":"/assets/mandai-learning/thumb-dashboard/dream-job-city.avif"},{"id":"bawal-junior","title":{"id":"Bawal Junior","en":"Bawal Junior"},"kind":"game","sequence":2,"publishedAt":null,"status":"published","route":"/game/bawal-junior","img":"/assets/mandai-global/products/bawal-junior.avif"},{"id":"water-hero-junior","title":{"id":"Water Hero Junior","en":"Water Hero Junior"},"kind":"game","sequence":1,"publishedAt":null,"status":"published","route":"/game/water-hero-junior","img":"/assets/mandai-global/products/water-hero-junior.avif"}]].sort((a,b)=>b.sequence-a.sequence).slice(0,5).map(x=>{const a=make('a','r10-explore-item');a.href=creatorRouteFor(x.id,lang)||((en?'/en':'')+x.route);if(x.img){const img=make('img');img.loading='lazy';img.decoding='async';img.src=mandaiDiscoveryThumb(x.img);img.alt='';img.width=96;img.height=54;img.loading='lazy';a.append(img);}const body=make('span');body.append(make('strong','',x.title[lang]),make('small','',x.kind==='learning'?(en?'Interactive learning media':'Multimedia interaktif'):(en?'Educational game':'Game edukasi')));a.append(body);return a;}));}
+
+ const explore = document.getElementById(
+   'r10DiscoveryExplore'
+ );
+ if (explore) {
+   document.getElementById('latestHeading').textContent =
+     en ? 'Latest on MANDAI' : 'Terbaru di MANDAI';
+
+   document.getElementById('latestSubtitle').textContent =
+     en ? 'Recently published learning resources'
+        : 'Media pembelajaran yang baru diterbitkan';
+
+   void mandaiRenderDynamicLatest(en, explore);
+ }
+
 
 }

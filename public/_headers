@@ -1,5 +1,4 @@
 /*
-  X-Robots-Tag: noindex, nofollow
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer
@@ -8,3 +7,18 @@
 
 /assets/*
   Cache-Control: public, max-age=86400, must-revalidate
+
+/404.html
+  X-Robots-Tag: noindex, nofollow
+
+/404
+  X-Robots-Tag: noindex, nofollow
+
+
+
+
+
+
+
+
+
