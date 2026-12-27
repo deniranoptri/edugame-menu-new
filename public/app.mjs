@@ -1594,6 +1594,10 @@ function getMandaiPedagogyRegistry() {
 const mandaiGameLaunchUrls = Object.freeze({"numeriq-math": "https://numeriqmath.papaninteraktif.com/", "kata-gol": "https://game-bahasa-indonesia.papaninteraktif.com/", "ketapel-sakti": "https://slingshot.papaninteraktif.com/", "wonder-math-arena": "https://wondermath.papaninteraktif.com/", "bee-english-arena": "https://bee-english.papaninteraktif.com/", "sciencelink": "https://sciencelink-game.papaninteraktif.com/", "banua-fruit-blast": "https://borneo-fruit-math.papaninteraktif.com/", "si-pemanah": "https://matharcher.papaninteraktif.com/", "rimba-pedia": "https://zoology-game.papaninteraktif.com/", "celestial-weaver": "https://susunayat.papaninteraktif.com/", "tanzib": "https://tanzib.papaninteraktif.com/", "puzzle": "https://gamepuzzle.papaninteraktif.com/", "martabak-pecahan": "https://fraction.papaninteraktif.com/", "doodle": "https://doodleai.papaninteraktif.com/", "si-taktik": "https://line.papaninteraktif.com/", "space-war": "https://spacewar.papaninteraktif.com/", "mancing-kata": "https://fishing.papaninteraktif.com/", "kancil": "https://kancil-logic-puzzle-game.papaninteraktif.com/", "nusaboard": "https://nusa.papaninteraktif.com/", "jagoan-kata": "https://literasi.papaninteraktif.com/", "geo-squad": "https://geo.papaninteraktif.com/", "ruang-io": "https://gabung.papaninteraktif.com/", "adu-tarik-dino": "https://dino-tug-of-war.papaninteraktif.com/", "tatap-hap": "https://paudgame.papaninteraktif.com/", "cocok-logi": "https://logic.papaninteraktif.com/", "mesin-koleksi": "https://lucky.papaninteraktif.com/", "pendekar-balon": "https://pop.papaninteraktif.com/", "detektif-cilik": "https://gamedetektif.papaninteraktif.com/", "mewarnai": "https://veggie.papaninteraktif.com//", "belajar-angka": "https://color.papaninteraktif.com/", "Aksi Ambulans": "https://gamelogika.papaninteraktif.com//", "Gass Damkar": "https://braingame.papaninteraktif.com//", "Jalur Huruf": "https://gamehuruf.papaninteraktif.com//", "Petualangan Satu Garis": "https://gamegaris.papaninteraktif.com/", "gabung-ceria": "https://suika.papaninteraktif.com/", "dunia-hewan": "https://animal-match-kids.papaninteraktif.com/", "basket-angka-junior": "https://math-basketball.papaninteraktif.com/", "junior-race-academy": "https://juniorrace.papaninteraktif.com/", "gebuk-guling-matematika": "https://game-17agustus.papaninteraktif.com/", "tarik-tambang": "https://tariktambang.papaninteraktif.com/", "porogapit-arena": "https://game-porogapit.papaninteraktif.com/", "math-domino-arena": "https://math-games.papaninteraktif.com/", "jejak-angka": "https://gamejejakangka.papaninteraktif.com/", "helirescue": "https://helirescue.papaninteraktif.com/", "color-link-junior": "https://colorlinkjunior.papaninteraktif.com/", "water-hero-junior": "https://waterhero.papaninteraktif.com/", "chicken-race-junior": "https://chickenrace.papaninteraktif.com/", "bawal-junior": "https://bawaljunior.papaninteraktif.com/", "traditional": "https://script.google.com/a/macros/guru.sd.belajar.id/s/AKfycbx7noID9ShAAhj5-Us7pS2SZSGQthsb88u74G78i0o9pTGJxg2RUIeXznQi8EsnYvGYFg/exec", "ai-basketball": "https://gamebasket.papaninteraktif.com/"});
 const mandaiGameDetailRoutes = new Set(["/en/game/Aksi%20Ambulans", "/en/game/Gass%20Damkar", "/en/game/Jalur%20Huruf", "/en/game/Petualangan%20Satu%20Garis", "/en/game/adu-tarik-dino", "/en/game/ai-basketball", "/en/game/banua-fruit-blast", "/en/game/basket-angka-junior", "/en/game/bawal-junior", "/en/game/bee-english-arena", "/en/game/belajar-angka", "/en/game/celestial-weaver", "/en/game/chicken-race-junior", "/en/game/cocok-logi", "/en/game/color-link-junior", "/en/game/detektif-cilik", "/en/game/doodle", "/en/game/dunia-hewan", "/en/game/gabung-ceria", "/en/game/gebuk-guling-matematika", "/en/game/geo-squad", "/en/game/helirescue", "/en/game/jagoan-kata", "/en/game/jejak-angka", "/en/game/junior-race-academy", "/en/game/kancil", "/en/game/kata-gol", "/en/game/ketapel-sakti", "/en/game/mancing-kata", "/en/game/martabak-pecahan", "/en/game/math-domino-arena", "/en/game/mesin-koleksi", "/en/game/mewarnai", "/en/game/numeriq-math", "/en/game/nusaboard", "/en/game/pendekar-balon", "/en/game/porogapit-arena", "/en/game/puzzle", "/en/game/rimba-pedia", "/en/game/ruang-io", "/en/game/sciencelink", "/en/game/si-pemanah", "/en/game/si-taktik", "/en/game/space-war", "/en/game/tanzib", "/en/game/tarik-tambang", "/en/game/tatap-hap", "/en/game/traditional", "/en/game/water-hero-junior", "/en/game/wonder-math-arena", "/game/Aksi%20Ambulans", "/game/Gass%20Damkar", "/game/Jalur%20Huruf", "/game/Petualangan%20Satu%20Garis", "/game/adu-tarik-dino", "/game/ai-basketball", "/game/banua-fruit-blast", "/game/basket-angka-junior", "/game/bawal-junior", "/game/bee-english-arena", "/game/belajar-angka", "/game/celestial-weaver", "/game/chicken-race-junior", "/game/cocok-logi", "/game/color-link-junior", "/game/detektif-cilik", "/game/doodle", "/game/dunia-hewan", "/game/gabung-ceria", "/game/gebuk-guling-matematika", "/game/geo-squad", "/game/helirescue", "/game/jagoan-kata", "/game/jejak-angka", "/game/junior-race-academy", "/game/kancil", "/game/kata-gol", "/game/ketapel-sakti", "/game/mancing-kata", "/game/martabak-pecahan", "/game/math-domino-arena", "/game/mesin-koleksi", "/game/mewarnai", "/game/numeriq-math", "/game/nusaboard", "/game/pendekar-balon", "/game/porogapit-arena", "/game/puzzle", "/game/rimba-pedia", "/game/ruang-io", "/game/sciencelink", "/game/si-pemanah", "/game/si-taktik", "/game/space-war", "/game/tanzib", "/game/tarik-tambang", "/game/tatap-hap", "/game/traditional", "/game/water-hero-junior", "/game/wonder-math-arena"]);
 function mandaiGameDetailRoute(item) {
+  if(item?.primaryCategory==='interactive_learning_media') {
+    return null;
+  }
+
   const publicLearningIds=["dream-job-city","my-amazing-self","my-happy-family"];
   if(publicLearningIds.includes(item?.entityId)){
     const route=(state.locale==='en'?
@@ -1740,12 +1744,6 @@ function mandaiAppendContentDetail(
       addRow(label,values);
     }
 
-  } else if (detail.categoryId !== 'virtual_laboratories' && detail.mappingStatus === 'REVIEW_REQUIRED') {
-
-    addRow(
-      id ? 'Pemetaan kurikulum' : 'Curriculum mapping',
-      [data.mappingNote || (id ? 'Dalam peninjauan' : 'Under review')]
-    );
   }
 
 
@@ -2497,7 +2495,14 @@ const addRow = (label, values, chips = false) => {
   if (typeof dialog.showModal === 'function') {
     if (!dialog.open) dialog.showModal();
   } else {
+
     dialog.setAttribute('open', 'open');
+  }
+
+  if(destination){
+    document.dispatchEvent(
+      new CustomEvent('mandai:detail-ad-open')
+    );
   }
 }
 

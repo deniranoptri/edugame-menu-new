@@ -98,3 +98,94 @@ function scheduleActivation() {
 }
 if (document.readyState === 'complete') scheduleActivation();
 else window.addEventListener('load', scheduleActivation, { once: true });
+
+
+// MANDAI_DETAIL_AD_INLINE_V1
+function mandaiMountDetailAd() {
+  if(location.origin!=='https://papaninteraktif.com') return;
+
+  const trusted=document.querySelector(
+    'script[src="/mandai-ad-production.mjs"]'
+  );
+
+  if(!trusted?.nonce) return;
+
+  const dialog=document.getElementById('detailDialog');
+  const hero=dialog?.querySelector('.mandai-detail-hero');
+
+  if(!dialog?.open || !hero) return;
+  if(!matchMedia('(min-width:900px)').matches) return;
+
+  if(hero.querySelector('[data-mandai-detail-ad]')) return;
+  if(hero.getBoundingClientRect().width<250) return;
+
+  const mount=document.createElement('aside');
+
+  mount.className='mandai-detail-ad-rail';
+  mount.dataset.mandaiDetailAd='true';
+  mount.dataset.adState='requested';
+  mount.setAttribute('aria-label',
+    document.documentElement.lang==='en'?'Advertisements':'Iklan');
+
+  const label=document.createElement('div');
+  label.className='mandai-detail-ad-label';
+  label.textContent=document.documentElement.lang==='en'
+    ? 'Advertisements':'Iklan';
+
+  const ins=document.createElement('ins');
+
+  ins.className='adsbygoogle mandai-production-slot';
+  ins.dataset.adClient=CLIENT;
+  ins.dataset.adSlot='2478875867';
+  ins.dataset.adFormat='auto';
+  ins.dataset.fullWidthResponsive='true';
+  ins.setAttribute('data-tag-for-age-treatment','1');
+
+  mount.append(label,ins);
+  hero.appendChild(mount);
+
+  if(typeof MutationObserver==='function'){
+    const observer=new MutationObserver(()=>{
+      const status=ins.getAttribute('data-ad-status');
+
+      if(status==='filled'||status==='unfilled'){
+        mount.dataset.adState=status;
+        observer.disconnect();
+      }
+    });
+
+    observer.observe(ins,{
+      attributes:true,
+      attributeFilter:['data-ad-status']
+    });
+  }
+
+  let loader=document.querySelector(
+    'script[src*="pagead/js/adsbygoogle.js"]'
+  );
+
+  if(!loader){
+    loader=document.createElement('script');
+    loader.async=true;
+    loader.crossOrigin='anonymous';
+    loader.nonce=trusted.nonce;
+    loader.src=
+      'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+CLIENT;
+
+    loader.onerror=()=>{
+      mount.dataset.adState='failed';
+    };
+
+    document.head.appendChild(loader);
+  }
+
+  try{
+    (window.adsbygoogle=window.adsbygoogle||[]).push({});
+  }catch{
+    mount.dataset.adState='failed';
+  }
+}
+
+document.addEventListener('mandai:detail-ad-open',()=>{
+  requestAnimationFrame(mandaiMountDetailAd);
+});
