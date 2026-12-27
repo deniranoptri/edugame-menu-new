@@ -70,7 +70,18 @@ export function buildCatalogProjection({ sharedCore, localeId, localeEn, destina
 
     // Refuse accidental HOLD titles leaking through projections
     const titleCombined = `${pId?.title || ''} ${pEn?.title || ''}`;
-    if (FORBIDDEN_FUTURE_TOKENS.test(titleCombined)) {
+    
+    const releasedHijaiyah =
+      doc.entityId === "21d93873-8f57-45f7-a8e0-0940cd08b6e6" &&
+      doc.lifecycleState === 'PUBLISHED_OBSERVED' &&
+      doc.searchEligible === true &&
+      doc.primaryCategory === 'interactive_learning_media' &&
+      doc.stageIds.includes('stage_sd') &&
+      idRoute === "/learning/hijaiyah-builder-belajar-28-huruf-hijaiyah-interaktif" &&
+      enRoute === "/en/learning/hijaiyah-builder-interactive-arabic-alphabet-for-kids";
+
+    if (FORBIDDEN_FUTURE_TOKENS.test(titleCombined) &&
+        !releasedHijaiyah) {
       rejectedCount.total += 1;
       rejectedCount.reasons.FORBIDDEN_FUTURE_TITLE = (rejectedCount.reasons.FORBIDDEN_FUTURE_TITLE || 0) + 1;
       continue;

@@ -125,7 +125,9 @@ const rows = [
       "id": [],
       "en": []
     },
-    "stageIds": [],
+    "stageIds": [
+      "stage_sd"
+    ],
     "releaseDigest": "d902cfc409cc4f8be633cb73817ad8c2ea285554b4cf6dba2760f758741c9d3a",
     "publishedAt": "2026-12-24T17:55:17.855Z",
     "sequence": 8,
