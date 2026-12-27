@@ -11,6 +11,11 @@ function activate() {
   // Creator detail uses the same production-only nonce and approved product unit.
   if (creator && !matchMedia('(min-width:1100px)').matches) return;
   const anchor = game || media || creator;
+  const mediaMain = media?.closest('main.container');
+  const sideMedia = Boolean(
+    mediaMain && anchor === media &&
+    matchMedia('(min-width:1100px)').matches
+  );
   if (!anchor || document.querySelector('script[src*="pagead/js/adsbygoogle.js"]')) return;
   const mount = document.createElement('aside');
   mount.id = 'mandai-product-ad';
@@ -31,17 +36,35 @@ function activate() {
   ins.dataset.fullWidthResponsive = 'true';
   ins.setAttribute('data-tag-for-age-treatment', '1');
   mount.append(ins);
+  if (sideMedia) {
+    mount.classList.add('mandai-media-side-ad');
+
+    const label=document.createElement('div');
+    label.className='mandai-media-ad-label';
+    label.textContent=document.documentElement.lang==='en'
+      ? 'Advertisements' : 'Iklan';
+
+    mount.prepend(label);
+    mediaMain.classList.add('mandai-media-ad-layout');
+  }
+
+  const cleanup=()=>{
+    mount.remove();
+    if(sideMedia)
+      mediaMain.classList.remove('mandai-media-ad-layout');
+  };
+
   anchor.after(mount);
-  if (mount.getBoundingClientRect().width <= 0) { mount.remove(); return; }
+  if (mount.getBoundingClientRect().width <= 0) { cleanup(); return; }
   const script = document.createElement('script');
   script.async = true;
   script.crossOrigin = 'anonymous';
   script.nonce = trusted.nonce;
   script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT;
-  script.onerror = () => mount.remove();
+  script.onerror = cleanup;
   document.head.append(script);
   try { (window.adsbygoogle = window.adsbygoogle || []).push({}); }
-  catch { mount.remove(); }
+  catch { cleanup(); }
 }
 function schedule() {
   if ('requestIdleCallback' in window) window.requestIdleCallback(activate, {timeout:1200});

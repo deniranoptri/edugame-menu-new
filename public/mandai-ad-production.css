@@ -1,3 +1,39 @@
 [data-mandai-ad-mount][data-ad-state="production"]{display:block;border:0;padding:0}.mandai-production-slot{display:block;width:100%;min-height:100px}
 
 .mandai-product-ad{display:block;margin:32px auto;padding:0;width:100%;max-width:970px;min-width:0;box-sizing:border-box}.mandai-product-ad .mandai-production-slot{display:block;width:100%;min-height:100px}
+
+
+/* MANDAI_MEDIA_AD_SIDEBAR_V1 */
+@media(min-width:1100px){
+  main.container.mandai-media-ad-layout{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 300px;
+    column-gap:32px;
+    align-items:start;
+  }
+
+  .mandai-media-ad-layout > :not(#mandai-product-ad){
+    grid-column:1;
+    min-width:0;
+  }
+
+  .mandai-media-ad-layout > nav{
+    grid-column:1/-1;
+  }
+
+  .mandai-media-ad-layout > #mandai-product-ad{
+    grid-column:2;
+    grid-row:2/span 3;
+    align-self:start;
+    width:100%;
+    min-width:0;
+    margin:24px 0;
+  }
+
+  .mandai-media-ad-label{
+    font-size:12px;
+    color:#687587;
+    text-align:center;
+    margin-bottom:12px;
+  }
+}
