@@ -20,6 +20,9 @@ export default async function handler(request, context) {
 
   let original = await response.text();
   const route = url.pathname.replace(/%[0-9a-f]{2}/gi, m => m.toUpperCase());
+  // MC08C_LAB_EDGE: only published canonical creator Lab pages.
+  const labPath = /^\/(?:laboratorium-maya|en\/virtual-labs)\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(route);
+  if (labPath && !(original.includes("<article class=\"r7-reading\" data-mandai-creator-detail>") && original.includes(`<link rel="canonical" href="https://papaninteraktif.com${route}">`) && original.includes("<script type=\"module\" src=\"/mandai-product-ad.mjs\"></script>"))) return new Response(original, response);
   const productPath = /^\/(?:en\/)?(?:game|learning)\/[^/]+$/.test(route);
   const detail = productPath && original.includes(`<meta name="mandai-product-detail" content="${route}">`);
   if (detail) {
@@ -112,7 +115,9 @@ export const config = {
     "/learning/*",
     "/en/learning/*",
     "/tool/*",
-    "/en/tool/*"
+    "/en/tool/*",
+    "/laboratorium-maya/*",
+    "/en/virtual-labs/*"
   ],
   method: "GET",
   onError: "bypass"

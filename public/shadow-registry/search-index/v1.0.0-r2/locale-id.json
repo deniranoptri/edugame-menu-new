@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
+  "indexVersion": "2.0.0-local-preview+mc08-fc2bc1c9",
   "invertedIndex": {
     "1": [
       4,
@@ -119,7 +119,8 @@
       49
     ],
     "20": [
-      5
+      5,
+      109
     ],
     "28": [
       104,
@@ -128,6 +129,9 @@
     "30": [
       8,
       87
+    ],
+    "120": [
+      109
     ],
     "180": [
       9
@@ -356,7 +360,8 @@
     "air": [
       5,
       48,
-      107
+      107,
+      109
     ],
     "air.": [
       27
@@ -377,7 +382,8 @@
       43
     ],
     "akibat": [
-      30
+      30,
+      109
     ],
     "aksesibilitas": [
       5
@@ -600,7 +606,8 @@
       32,
       36,
       49,
-      106
+      106,
+      109
     ],
     "arithmetic": [
       36
@@ -795,7 +802,8 @@
       83
     ],
     "batas": [
-      75
+      75,
+      108
     ],
     "batas.": [
       15
@@ -868,7 +876,8 @@
       52,
       71,
       77,
-      105
+      105,
+      109
     ],
     "berbahasa": [
       25
@@ -1110,7 +1119,8 @@
       20,
       27,
       105,
-      106
+      106,
+      109
     ],
     "cakupan": [
       45
@@ -1305,7 +1315,8 @@
       47,
       61,
       93,
-      97
+      97,
+      108
     ],
     "damkar": [
       16
@@ -1407,12 +1418,16 @@
       104,
       105,
       106,
-      107
+      107,
+      108,
+      109
     ],
     "dapat": [
       29,
       96,
-      104
+      104,
+      108,
+      109
     ],
     "dari": [
       8,
@@ -1433,7 +1448,8 @@
       96,
       102,
       103,
-      104
+      104,
+      109
     ],
     "dasar": [
       0,
@@ -1509,7 +1525,8 @@
       97,
       100,
       106,
-      107
+      107,
+      109
     ],
     "desa": [
       17
@@ -1517,7 +1534,8 @@
     "desimal": [
       32,
       49,
-      106
+      106,
+      108
     ],
     "destinasi": [
       49
@@ -1618,7 +1636,8 @@
       86,
       88,
       103,
-      104
+      104,
+      108
     ],
     "diagnostic": [
       51,
@@ -1635,7 +1654,8 @@
       59
     ],
     "diakses": [
-      7
+      7,
+      108
     ],
     "dibantu": [
       9
@@ -1662,7 +1682,8 @@
       101,
       103,
       104,
-      107
+      107,
+      108
     ],
     "digitalliteracyifp": [
       61
@@ -1682,7 +1703,8 @@
       5,
       17,
       37,
-      106
+      106,
+      109
     ],
     "dimainkan": [
       29
@@ -1870,7 +1892,8 @@
       38,
       39,
       74,
-      91
+      91,
+      108
     ],
     "eksplorasi.": [
       30
@@ -2191,7 +2214,8 @@
     ],
     "gratis": [
       33,
-      102
+      102,
+      108
     ],
     "grid": [
       11
@@ -2251,7 +2275,9 @@
       89,
       94,
       102,
-      106
+      106,
+      108,
+      109
     ],
     "guru.": [
       27,
@@ -2288,7 +2314,8 @@
       28
     ],
     "hasil": [
-      17
+      17,
+      109
     ],
     "hayati": [
       38
@@ -2339,7 +2366,8 @@
       70,
       73,
       77,
-      81
+      81,
+      109
     ],
     "hipotesis": [
       72,
@@ -2705,7 +2733,9 @@
       104,
       105,
       106,
-      107
+      107,
+      108,
+      109
     ],
     "interaktif.": [
       1,
@@ -2737,7 +2767,8 @@
       38,
       40,
       45,
-      73
+      73,
+      108
     ],
     "ipa.": [
       38
@@ -2750,7 +2781,9 @@
       27,
       45,
       92,
-      105
+      105,
+      108,
+      109
     ],
     "ips": [
       19,
@@ -2820,7 +2853,8 @@
       14,
       31,
       100,
-      101
+      101,
+      109
     ],
     "jenjang": [
       41,
@@ -3165,7 +3199,8 @@
       47
     ],
     "kenali": [
-      69
+      69,
+      108
     ],
     "kepercayaan": [
       43
@@ -3268,7 +3303,8 @@
     ],
     "keterampilan": [
       25,
-      36
+      36,
+      109
     ],
     "keterangan": [
       25
@@ -3399,7 +3435,8 @@
       42,
       64,
       89,
-      105
+      105,
+      108
     ],
     "konseptual": [
       75
@@ -3476,7 +3513,8 @@
       97,
       101,
       106,
-      107
+      107,
+      109
     ],
     "kumpulan": [
       68
@@ -3491,7 +3529,8 @@
       7,
       86,
       105,
-      106
+      106,
+      109
     ],
     "laguna": [
       5
@@ -3773,7 +3812,8 @@
       104,
       105,
       106,
-      107
+      107,
+      108
     ],
     "mandiri": [
       6
@@ -3854,7 +3894,8 @@
       49,
       76,
       77,
-      106
+      106,
+      108
     ],
     "matematika.": [
       0,
@@ -3969,7 +4010,9 @@
       103,
       104,
       105,
-      107
+      107,
+      108,
+      109
     ],
     "melatih": [
       0,
@@ -4039,7 +4082,8 @@
       26,
       42,
       58,
-      104
+      104,
+      108
     ],
     "memaksimalkan": [
       70
@@ -4082,7 +4126,8 @@
       42,
       58,
       94,
-      103
+      103,
+      108
     ],
     "membentuk": [
       18
@@ -4225,7 +4270,8 @@
       91,
       103,
       104,
-      107
+      107,
+      108
     ],
     "menebak": [
       13
@@ -4286,7 +4332,8 @@
       29,
       31,
       36,
-      107
+      107,
+      109
     ],
     "mengenal": [
       14,
@@ -4818,7 +4865,8 @@
       45,
       46,
       49,
-      63
+      63,
+      109
     ],
     "pahlawan": [
       2
@@ -4977,7 +5025,8 @@
       49,
       76,
       77,
-      106
+      106,
+      108
     ],
     "pedagogi": [
       50,
@@ -5147,7 +5196,8 @@
       102,
       103,
       104,
-      107
+      107,
+      108
     ],
     "pembelajaran.": [
       59,
@@ -5297,7 +5347,8 @@
       38
     ],
     "penggunaan": [
-      68
+      68,
+      108
     ],
     "pengorganisasian": [
       33
@@ -5677,7 +5728,8 @@
       82
     ],
     "proses": [
-      60
+      60,
+      109
     ],
     "proyek": [
       82
@@ -5819,7 +5871,8 @@
       39,
       54,
       88,
-      106
+      106,
+      109
     ],
     "ruang.": [
       39
@@ -6016,7 +6069,8 @@
       72,
       85,
       86,
-      104
+      104,
+      108
     ],
     "sedang": [
       41,
@@ -6065,7 +6119,8 @@
       54,
       92,
       103,
-      104
+      104,
+      108
     ],
     "selektif.": [
       34
@@ -6147,7 +6202,9 @@
       63,
       95,
       103,
-      105
+      105,
+      108,
+      109
     ],
     "seru.": [
       49
@@ -6192,7 +6249,9 @@
       73,
       93,
       96,
-      101
+      101,
+      108,
+      109
     ],
     "simulator": [
       16
@@ -6240,7 +6299,8 @@
       93,
       94,
       98,
-      105
+      105,
+      109
     ],
     "siswa.": [
       6,
@@ -6579,7 +6639,8 @@
       35,
       45,
       83,
-      102
+      102,
+      108
     ],
     "tantangan": [
       2,
@@ -6663,7 +6724,8 @@
       43
     ],
     "teknologi": [
-      78
+      78,
+      108
     ],
     "teks": [
       52
@@ -6704,7 +6766,8 @@
       27
     ],
     "terhadap": [
-      14
+      14,
+      109
     ],
     "terisi": [
       11
@@ -6967,7 +7030,9 @@
       103,
       104,
       105,
-      107
+      107,
+      108,
+      109
     ],
     "upload": [
       37
@@ -7008,7 +7073,8 @@
       26,
       47,
       101,
-      105
+      105,
+      109
     ],
     "visible": [
       89
@@ -7155,7 +7221,8 @@
       79,
       91,
       94,
-      103
+      103,
+      108
     ],
     "z": [
       5
@@ -7218,7 +7285,8 @@
       91
     ],
     "hubungan": [
-      91
+      91,
+      109
     ],
     "perkembangan": [
       91
@@ -7233,12 +7301,16 @@
       93,
       101,
       105,
-      106
+      106,
+      108,
+      109
     ],
     "maya": [
       93,
       105,
-      106
+      106,
+      108,
+      109
     ],
     "memungkinkan": [
       93,
@@ -7254,7 +7326,8 @@
     "mengamati": [
       93,
       105,
-      107
+      107,
+      109
     ],
     "keluaran": [
       93
@@ -7411,7 +7484,8 @@
       103
     ],
     "pemanfaatan": [
-      103
+      103,
+      108
     ],
     "21d93873": [
       104
@@ -7492,10 +7566,12 @@
       107
     ],
     "listrik": [
-      105
+      105,
+      108
     ],
     "rangkaian": [
-      105
+      105,
+      108
     ],
     "seri": [
       105
@@ -7510,7 +7586,8 @@
       105
     ],
     "membandingkan": [
-      105
+      105,
+      109
     ],
     "tegangan": [
       105
@@ -7617,6 +7694,126 @@
     ],
     "toleransi": [
       107
+    ],
+    "praktikum": [
+      108
+    ],
+    "manfaat": [
+      108
+    ],
+    "persen": [
+      108
+    ],
+    "kegiatan": [
+      108
+    ],
+    "wujud": [
+      109
+    ],
+    "zat": [
+      109
+    ],
+    "siklus": [
+      109
+    ],
+    "mini": [
+      109
+    ],
+    "mempelajari": [
+      109
+    ],
+    "perubahan": [
+      109
+    ],
+    "kalor": [
+      109
+    ],
+    "melakukan": [
+      109
+    ],
+    "suhu": [
+      109
+    ],
+    "perilaku": [
+      109
+    ],
+    "partikel": [
+      109
+    ],
+    "cokelat": [
+      109
+    ],
+    "kapur": [
+      109
+    ],
+    "barus": [
+      109
+    ],
+    "mengeksplorasi": [
+      109
+    ],
+    "pengembunan": [
+      109
+    ],
+    "hujan": [
+      109
+    ],
+    "skema": [
+      109
+    ],
+    "mengidentifikasi": [
+      109
+    ],
+    "karakteristik": [
+      109
+    ],
+    "padat": [
+      109
+    ],
+    "cair": [
+      109
+    ],
+    "gas": [
+      109
+    ],
+    "menjelaskan": [
+      109
+    ],
+    "pengaruh": [
+      109
+    ],
+    "membedakan": [
+      109
+    ],
+    "mencair": [
+      109
+    ],
+    "membeku": [
+      109
+    ],
+    "menguap": [
+      109
+    ],
+    "mengembun": [
+      109
+    ],
+    "menyublim": [
+      109
+    ],
+    "mengkristal": [
+      109
+    ],
+    "penguapan": [
+      109
+    ],
+    "memprediksi": [
+      109
+    ],
+    "menyimpulkan": [
+      109
+    ],
+    "percobaan": [
+      109
     ]
   },
   "locale": "id",
@@ -9756,6 +9953,36 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "b757c20b-3ce2-43e7-a31e-c1589865db57": {
+      "locale": "id",
+      "title": "Laboratorium Maya: Praktikum Interaktif Tanpa Batas untuk Sekolah",
+      "description": "Kenali manfaat laboratorium maya MANDAI untuk pembelajaran IPAS dan matematika melalui simulasi rangkaian listrik, pecahan, desimal, dan persen yang dapat diakses secara gratis.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Membantu guru memahami pemanfaatan laboratorium maya untuk mendukung pembelajaran interaktif, eksplorasi konsep IPAS dan matematika, serta penggunaan teknologi digital dalam kegiatan praktikum di sekolah."
+      ],
+      "routePath": "/jurnal-guru/laboratorium-maya-pembelajaran-interaktif",
+      "observedUrl": "https://papaninteraktif.com/jurnal-guru/laboratorium-maya-pembelajaran-interaktif",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPA, Matematika, Teknologi Pembelajaran",
+      "isAlternateLocaleFallback": false
+    },
+    "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1": {
+      "locale": "id",
+      "title": "Lab Wujud Zat & Siklus Air Mini",
+      "description": "Laboratorium maya interaktif untuk mempelajari wujud zat, perubahan wujud akibat kalor, dan siklus air. Siswa dapat melakukan simulasi suhu dari −20°C hingga 120°C, mengamati perilaku partikel air, cokelat, dan kapur barus, serta mengeksplorasi proses pengembunan melalui simulasi hujan mini. Dilengkapi skema perubahan wujud zat, ruang guru, dan arena kuis interaktif.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Mengidentifikasi karakteristik zat padat, cair, dan gas.\n- Menjelaskan pengaruh kalor terhadap perubahan wujud zat.\n- Membedakan proses mencair, membeku, menguap, mengembun, menyublim, dan mengkristal.\n- Membandingkan perubahan wujud pada berbagai jenis zat.\n- Menjelaskan hubungan penguapan dan pengembunan dengan siklus air.\n- Mengembangkan keterampilan mengamati, memprediksi, dan menyimpulkan hasil percobaan virtual."
+      ],
+      "routePath": "/laboratorium-maya/lab-wujud-zat-siklus-air-mini",
+      "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-wujud-zat-siklus-air-mini",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPAS",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9778,7 +10005,8 @@
       "12",
       "sd",
       "mi",
-      "11"
+      "11",
+      "20"
     ],
     "3": [
       "dan",
@@ -9786,7 +10014,11 @@
       "ini",
       "tpq",
       "lab",
-      "air"
+      "air",
+      "ipa",
+      "zat",
+      "120",
+      "gas"
     ],
     "4": [
       "17an",
@@ -9925,7 +10157,10 @@
       "seri",
       "kafe",
       "adat",
-      "alat"
+      "alat",
+      "mini",
+      "suhu",
+      "cair"
     ],
     "5": [
       ".xlsx",
@@ -10126,7 +10361,14 @@
       "tujuh",
       "musik",
       "cinta",
-      "tanah"
+      "tanah",
+      "wujud",
+      "kalor",
+      "kapur",
+      "barus",
+      "hujan",
+      "skema",
+      "padat"
     ],
     "6": [
       "20satu",
@@ -10329,7 +10571,9 @@
       "paspor",
       "negara",
       "bangsa",
-      "tarian"
+      "tarian",
+      "persen",
+      "siklus"
     ],
     "7": [
       "20garis",
@@ -10510,7 +10754,12 @@
       "baterai",
       "selatan",
       "pakaian",
-      "kuliner"
+      "kuliner",
+      "manfaat",
+      "cokelat",
+      "mencair",
+      "membeku",
+      "menguap"
     ],
     "8": [
       "academy.",
@@ -10656,7 +10905,11 @@
       "madrasah",
       "tegangan",
       "negaraku",
-      "kearifan"
+      "kearifan",
+      "kegiatan",
+      "perilaku",
+      "partikel",
+      "pengaruh"
     ],
     "9": [
       "abstraksi",
@@ -10784,7 +11037,14 @@
       "indikator",
       "merupakan",
       "bilingual",
-      "toleransi"
+      "toleransi",
+      "praktikum",
+      "perubahan",
+      "melakukan",
+      "mengembun",
+      "menyublim",
+      "penguapan",
+      "percobaan"
     ],
     "10": [
       "alternatif",
@@ -10884,7 +11144,8 @@
       "technology",
       "terjemahan",
       "vocabulary",
-      "bersambung"
+      "bersambung",
+      "membedakan"
     ],
     "11": [
       "berdasarkan",
@@ -10962,7 +11223,12 @@
       "menjelajahi",
       "memasangkan",
       "menyelidiki",
-      "kelistrikan"
+      "kelistrikan",
+      "mempelajari",
+      "pengembunan",
+      "menjelaskan",
+      "mengkristal",
+      "memprediksi"
     ],
     "12": [
       "berinteraksi",
@@ -11015,7 +11281,8 @@
       "3951ed0a5cd4",
       "0940cd08b6e6",
       "dikembangkan",
-      "pendampingan"
+      "pendampingan",
+      "menyimpulkan"
     ],
     "13": [
       "aksesibilitas",
@@ -11037,7 +11304,8 @@
       "merefleksikan",
       "pembelajaran.",
       "pengelompokan",
-      "membandingkan"
+      "membandingkan",
+      "karakteristik"
     ],
     "14": [
       "differentiated",
@@ -11046,7 +11314,8 @@
       "mengoptimalkan",
       "perbendaharaan",
       "mengoperasikan",
-      "mengelompokkan"
+      "mengelompokkan",
+      "mengeksplorasi"
     ],
     "15": [
       "aktivitasipsifp",
@@ -11059,7 +11328,8 @@
     ],
     "16": [
       "differentiation.",
-      "pengorganisasian"
+      "pengorganisasian",
+      "mengidentifikasi"
     ],
     "17": [
       "merepresentasikan"

@@ -185,6 +185,36 @@
       "thumbnail": "/assets/creator-publications/nusantara-budaya-banua-explorer.avif",
       "publishedAt": "2026-12-27T14:31:17.101Z",
       "visibility": "published"
+    },
+    {
+      "id": "b757c20b-3ce2-43e7-a31e-c1589865db57",
+      "categoryId": "teacher_journal",
+      "title": {
+        "id": "Laboratorium Maya: Praktikum Interaktif Tanpa Batas untuk Sekolah",
+        "en": "Virtual Laboratories: Interactive Experiments for Schools"
+      },
+      "routes": {
+        "id": "/jurnal-guru/laboratorium-maya-pembelajaran-interaktif",
+        "en": "/en/journal/virtual-laboratories-interactive-experiments-for-schools"
+      },
+      "thumbnail": "/assets/creator-publications/b757c20b-3ce2-43e7-a31e-c1589865db57.avif",
+      "publishedAt": "2026-12-28T00:45:28.354Z",
+      "visibility": "published"
+    },
+    {
+      "id": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Lab Wujud Zat & Siklus Air Mini",
+        "en": "States of Matter & Mini Water Cycle Lab"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/lab-wujud-zat-siklus-air-mini",
+        "en": "/en/virtual-labs/states-of-matter-mini-water-cycle-lab"
+      },
+      "thumbnail": "/assets/creator-publications/fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1.avif",
+      "publishedAt": "2026-12-28T00:45:29.102Z",
+      "visibility": "published"
     }
   ]
 }

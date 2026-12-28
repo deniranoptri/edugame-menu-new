@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
+  "indexVersion": "2.0.0-local-preview+mc08-fc2bc1c9",
   "invertedIndex": {
     "1": [
       4,
@@ -107,7 +107,8 @@
     ],
     "20": [
       5,
-      35
+      35,
+      109
     ],
     "28": [
       104,
@@ -115,6 +116,9 @@
     ],
     "30": [
       8
+    ],
+    "120": [
+      109
     ],
     "180": [
       9
@@ -262,7 +266,8 @@
       94,
       99,
       106,
-      107
+      107,
+      109
     ],
     "abilities.": [
       24
@@ -513,7 +518,8 @@
       103,
       104,
       105,
-      106
+      106,
+      109
     ],
     "anagram": [
       20
@@ -609,7 +615,9 @@
       104,
       105,
       106,
-      107
+      107,
+      108,
+      109
     ],
     "angka": [
       4,
@@ -684,7 +692,8 @@
       29,
       32,
       36,
-      49
+      49,
+      109
     ],
     "arithmetic": [
       3,
@@ -1000,7 +1009,8 @@
     "c": [
       19,
       20,
-      27
+      27,
+      109
     ],
     "calculation": [
       17,
@@ -1015,7 +1025,8 @@
     "can": [
       37,
       96,
-      104
+      104,
+      109
     ],
     "capacity.": [
       15
@@ -1542,7 +1553,8 @@
     "decimals": [
       32,
       49,
-      106
+      106,
+      108
     ],
     "decision": [
       3,
@@ -1600,7 +1612,8 @@
       43,
       48,
       103,
-      107
+      107,
+      109
     ],
     "development": [
       51,
@@ -1686,7 +1699,8 @@
     "discover": [
       57,
       60,
-      107
+      107,
+      108
     ],
     "discovery.": [
       49
@@ -1720,7 +1734,8 @@
       9
     ],
     "distinguish": [
-      5
+      5,
+      109
     ],
     "diverse": [
       60
@@ -1896,7 +1911,8 @@
       47,
       48,
       49,
-      93
+      93,
+      108
     ],
     "educational": [
       1,
@@ -2137,7 +2153,8 @@
       58
     ],
     "experiment": [
-      7
+      7,
+      109
     ],
     "experiments.": [
       7
@@ -2155,7 +2172,8 @@
       84,
       103,
       104,
-      107
+      107,
+      109
     ],
     "exponent": [
       43
@@ -2381,7 +2399,9 @@
       103,
       104,
       105,
-      107
+      107,
+      108,
+      109
     ],
     "forest": [
       19
@@ -2440,13 +2460,15 @@
       28,
       29,
       49,
-      106
+      106,
+      108
     ],
     "free": [
       33,
       63,
       102,
-      107
+      107,
+      108
     ],
     "from": [
       8,
@@ -2457,7 +2479,8 @@
       41,
       56,
       102,
-      104
+      104,
+      109
     ],
     "fruit": [
       3,
@@ -2786,7 +2809,9 @@
       55,
       57,
       66,
-      81
+      81,
+      108,
+      109
     ],
     "huruf": [
       21
@@ -2807,7 +2832,8 @@
       5,
       32,
       104,
-      107
+      107,
+      109
     ],
     "ifp": [
       4,
@@ -2929,7 +2955,8 @@
       66,
       88,
       93,
-      104
+      104,
+      109
     ],
     "including": [
       8,
@@ -3090,7 +3117,9 @@
       104,
       105,
       106,
-      107
+      107,
+      108,
+      109
     ],
     "interactively.": [
       27,
@@ -3410,7 +3439,8 @@
     "lab": [
       7,
       105,
-      106
+      106,
+      109
     ],
     "lagoon": [
       5
@@ -3712,7 +3742,8 @@
       104,
       105,
       106,
-      107
+      107,
+      108
     ],
     "mangosteen.": [
       3
@@ -3812,7 +3843,8 @@
       45,
       49,
       88,
-      106
+      106,
+      108
     ],
     "maximize": [
       87
@@ -4151,7 +4183,8 @@
       7,
       12,
       46,
-      107
+      107,
+      109
     ],
     "ocean": [
       5
@@ -4175,7 +4208,8 @@
       96,
       98,
       103,
-      105
+      105,
+      109
     ],
     "offer": [
       26
@@ -4468,7 +4502,8 @@
     "phase": [
       19,
       20,
-      40
+      40,
+      109
     ],
     "phases": [
       19,
@@ -4685,7 +4720,8 @@
     ],
     "prediction": [
       15,
-      24
+      24,
+      109
     ],
     "preschool": [
       0,
@@ -4931,7 +4967,8 @@
       27,
       30,
       34,
-      45
+      45,
+      109
     ],
     "quizzes": [
       30,
@@ -4991,7 +5028,8 @@
       39,
       40,
       42,
-      48
+      48,
+      109
     ],
     "reasoning.": [
       22,
@@ -5266,7 +5304,8 @@
       45,
       88,
       92,
-      105
+      105,
+      108
     ],
     "science.": [
       40
@@ -5275,7 +5314,8 @@
       40
     ],
     "scientific": [
-      40
+      40,
+      109
     ],
     "score": [
       25
@@ -5454,7 +5494,8 @@
     ],
     "simulation": [
       39,
-      93
+      93,
+      109
     ],
     "simulator": [
       16
@@ -5475,7 +5516,8 @@
       2,
       23,
       24,
-      107
+      107,
+      109
     ],
     "skills.": [
       12,
@@ -5550,7 +5592,8 @@
       85
     ],
     "solids": [
-      39
+      39,
+      109
     ],
     "solo": [
       3,
@@ -5843,7 +5886,8 @@
       42,
       44,
       45,
-      105
+      105,
+      109
     ],
     "students.": [
       26
@@ -5910,7 +5954,8 @@
       45,
       47,
       49,
-      91
+      91,
+      108
     ],
     "support.": [
       28
@@ -6027,7 +6072,8 @@
       89,
       94,
       103,
-      106
+      106,
+      109
     ],
     "teachers": [
       33,
@@ -6167,7 +6213,8 @@
       103,
       104,
       105,
-      107
+      107,
+      109
     ],
     "their": [
       14,
@@ -6213,7 +6260,9 @@
       91,
       104,
       105,
-      107
+      107,
+      108,
+      109
     ],
     "tickets": [
       33
@@ -6315,7 +6364,8 @@
       88,
       89,
       103,
-      104
+      104,
+      109
     ],
     "toggle.": [
       41
@@ -6594,7 +6644,9 @@
       93,
       101,
       105,
-      106
+      106,
+      108,
+      109
     ],
     "vision": [
       1
@@ -6673,7 +6725,8 @@
       7
     ],
     "water": [
-      48
+      48,
+      109
     ],
     "waterfall": [
       5
@@ -6751,7 +6804,8 @@
       94,
       97,
       99,
-      100
+      100,
+      109
     ],
     "within": [
       13,
@@ -6793,7 +6847,8 @@
     ],
     "workspace": [
       33,
-      106
+      106,
+      109
     ],
     "workspace.": [
       56
@@ -6938,12 +6993,14 @@
       93
     ],
     "laboratories": [
-      93
+      93,
+      108
     ],
     "laboratory": [
       93,
       105,
-      106
+      106,
+      109
     ],
     "lets": [
       93
@@ -6956,7 +7013,8 @@
     ],
     "observe": [
       93,
-      105
+      105,
+      109
     ],
     "outputs": [
       93
@@ -7030,7 +7088,8 @@
     "s": [
       94,
       98,
-      107
+      107,
+      108
     ],
     "videos": [
       94,
@@ -7044,7 +7103,8 @@
     ],
     "simulations": [
       96,
-      101
+      101,
+      108
     ],
     "thematic": [
       96,
@@ -7253,7 +7313,8 @@
       104
     ],
     "schools": [
-      104
+      104,
+      108
     ],
     "home": [
       104
@@ -7292,13 +7353,16 @@
       105
     ],
     "experiments": [
-      105
+      105,
+      108
     ],
     "compare": [
-      105
+      105,
+      109
     ],
     "change": [
-      105
+      105,
+      109
     ],
     "voltage": [
       105
@@ -7328,13 +7392,15 @@
       105
     ],
     "electrical": [
-      105
+      105,
+      108
     ],
     "conductivity": [
       105
     ],
     "different": [
-      105
+      105,
+      109
     ],
     "materials": [
       105
@@ -7382,7 +7448,8 @@
       107
     ],
     "includes": [
-      107
+      107,
+      109
     ],
     "passport": [
       107
@@ -7413,6 +7480,96 @@
     ],
     "tolerance": [
       107
+    ],
+    "circuit": [
+      108
+    ],
+    "percentages": [
+      108
+    ],
+    "states": [
+      109
+    ],
+    "matter": [
+      109
+    ],
+    "mini": [
+      109
+    ],
+    "cycle": [
+      109
+    ],
+    "exploring": [
+      109
+    ],
+    "changes": [
+      109
+    ],
+    "heat": [
+      109
+    ],
+    "adjust": [
+      109
+    ],
+    "temperatures": [
+      109
+    ],
+    "particle": [
+      109
+    ],
+    "behavior": [
+      109
+    ],
+    "chocolate": [
+      109
+    ],
+    "camphor": [
+      109
+    ],
+    "condensation": [
+      109
+    ],
+    "rain": [
+      109
+    ],
+    "diagram": [
+      109
+    ],
+    "liquids": [
+      109
+    ],
+    "gases": [
+      109
+    ],
+    "explain": [
+      109
+    ],
+    "affects": [
+      109
+    ],
+    "melting": [
+      109
+    ],
+    "freezing": [
+      109
+    ],
+    "evaporation": [
+      109
+    ],
+    "sublimation": [
+      109
+    ],
+    "deposition": [
+      109
+    ],
+    "substances": [
+      109
+    ],
+    "relationship": [
+      109
+    ],
+    "between": [
+      109
     ]
   },
   "locale": "en",
@@ -9329,6 +9486,34 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "b757c20b-3ce2-43e7-a31e-c1589865db57": {
+      "locale": "en",
+      "title": "Virtual Laboratories: Interactive Experiments for Schools",
+      "description": "Discover how MANDAI's free virtual laboratories support science and mathematics education through interactive electrical circuit simulations, fractions, decimals, and percentages.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [],
+      "routePath": "/en/journal/virtual-laboratories-interactive-experiments-for-schools",
+      "observedUrl": "https://papaninteraktif.com/en/journal/virtual-laboratories-interactive-experiments-for-schools",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
+    },
+    "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1": {
+      "locale": "en",
+      "title": "States of Matter & Mini Water Cycle Lab",
+      "description": "An interactive virtual laboratory for exploring states of matter, phase changes, heat, and the water cycle. Students can adjust temperatures from −20°C to 120°C, observe particle behavior, experiment with water, chocolate, and camphor, and explore condensation through a mini rain simulation. Includes a phase-change diagram, teacher workspace, and interactive quiz arena.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Identify solids, liquids, and gases.\n- Explain how heat affects changes in states of matter.\n- Distinguish melting, freezing, evaporation, condensation, sublimation, and deposition.\n- Compare phase changes in different substances.\n- Explain the relationship between evaporation, condensation, and the water cycle.\n- Develop scientific observation, prediction, and reasoning skills."
+      ],
+      "routePath": "/en/virtual-labs/states-of-matter-mini-water-cycle-lab",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/states-of-matter-mini-water-cycle-lab",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9338,7 +9523,8 @@
       "s",
       "5",
       "6",
-      "3"
+      "3",
+      "c"
     ],
     "2": [
       "10",
@@ -9357,7 +9543,8 @@
       "ya",
       "in",
       "12",
-      "11"
+      "11",
+      "20"
     ],
     "3": [
       "and",
@@ -9370,7 +9557,9 @@
       "use",
       "all",
       "six",
-      "lab"
+      "lab",
+      "how",
+      "120"
     ],
     "4": [
       "17an",
@@ -9505,7 +9694,10 @@
       "bulb",
       "bars",
       "dual",
-      "cafe"
+      "cafe",
+      "mini",
+      "heat",
+      "rain"
     ],
     "5": [
       "about",
@@ -9690,7 +9882,9 @@
       "pizza",
       "south",
       "seven",
-      "foods"
+      "foods",
+      "cycle",
+      "gases"
     ],
     "6": [
       "20satu",
@@ -9868,7 +10062,10 @@
       "change",
       "energy",
       "houses",
-      "dances"
+      "dances",
+      "states",
+      "matter",
+      "adjust"
     ],
     "7": [
       "20garis",
@@ -10049,7 +10246,16 @@
       "battery",
       "culture",
       "symbols",
-      "musical"
+      "musical",
+      "circuit",
+      "changes",
+      "camphor",
+      "diagram",
+      "liquids",
+      "explain",
+      "affects",
+      "melting",
+      "between"
     ],
     "8": [
       "abstract",
@@ -10236,7 +10442,10 @@
       "identity",
       "includes",
       "passport",
-      "clothing"
+      "clothing",
+      "particle",
+      "behavior",
+      "freezing"
     ],
     "9": [
       "accuracy.",
@@ -10367,7 +10576,9 @@
       "nusantara",
       "indonesia",
       "diversity",
-      "tolerance"
+      "tolerance",
+      "exploring",
+      "chocolate"
     ],
     "10": [
       "abilities.",
@@ -10472,7 +10683,9 @@
       "conditions",
       "indicators",
       "electrical",
-      "patriotism"
+      "patriotism",
+      "deposition",
+      "substances"
     ],
     "11": [
       "activities.",
@@ -10553,7 +10766,10 @@
       "experiments",
       "investigate",
       "comparisons",
-      "instruments"
+      "instruments",
+      "percentages",
+      "evaporation",
+      "sublimation"
     ],
     "12": [
       "appreciation",
@@ -10593,7 +10809,10 @@
       "3951ed0a5cd4",
       "0940cd08b6e6",
       "environments",
-      "conductivity"
+      "conductivity",
+      "temperatures",
+      "condensation",
+      "relationship"
     ],
     "13": [
       "brainstorming",

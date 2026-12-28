@@ -927,6 +927,24 @@
         "bytes": 273180,
         "sha256": "40627f294029f119697941e71564139736b9855d923ce32a91ad7df45f4a2930"
       }
+    },
+    "b757c20b-3ce2-43e7-a31e-c1589865db57": {
+      "standard": {
+        "src": "/assets/creator-publications/b757c20b-3ce2-43e7-a31e-c1589865db57.avif",
+        "width": 1672,
+        "height": 941,
+        "bytes": 138330,
+        "sha256": "2d716f3ed316d7571a98e4b2c670ccc312fc58a09381c45d0eba3ac1b6fb8ccb"
+      }
+    },
+    "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1": {
+      "standard": {
+        "src": "/assets/creator-publications/fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1.avif",
+        "width": 960,
+        "height": 540,
+        "bytes": 39491,
+        "sha256": "a1aaabedee329ac334f20de4654ec75e89f7b9f922299e175e8904d46f04c751"
+      }
     }
   }
 }

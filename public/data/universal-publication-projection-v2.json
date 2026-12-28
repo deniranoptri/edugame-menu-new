@@ -245,8 +245,103 @@
         "state": "published",
         "publishedAt": "2026-12-27T14:31:17.101Z"
       }
+    },
+    {
+      "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_4"
+      ],
+      "subjectIds": [
+        "subject_ipas"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Lab Wujud Zat & Siklus Air Mini",
+          "description": "Laboratorium maya interaktif untuk mempelajari wujud zat, perubahan wujud akibat kalor, dan siklus air. Siswa dapat melakukan simulasi suhu dari −20°C hingga 120°C, mengamati perilaku partikel air, cokelat, dan kapur barus, serta mengeksplorasi proses pengembunan melalui simulasi hujan mini. Dilengkapi skema perubahan wujud zat, ruang guru, dan arena kuis interaktif.",
+          "routePath": "/laboratorium-maya/lab-wujud-zat-siklus-air-mini",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-wujud-zat-siklus-air-mini",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "States of Matter & Mini Water Cycle Lab",
+          "description": "An interactive virtual laboratory for exploring states of matter, phase changes, heat, and the water cycle. Students can adjust temperatures from −20°C to 120°C, observe particle behavior, experiment with water, chocolate, and camphor, and explore condensation through a mini rain simulation. Includes a phase-change diagram, teacher workspace, and interactive quiz arena.",
+          "routePath": "/en/virtual-labs/states-of-matter-mini-water-cycle-lab",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/states-of-matter-mini-water-cycle-lab",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-28T00:45:29.102Z"
+      }
     }
   ],
-  "articles": [],
+  "articles": [
+    {
+      "entityId": "b757c20b-3ce2-43e7-a31e-c1589865db57",
+      "entityKind": "article_resource",
+      "primaryCategory": "teacher_journal",
+      "contentType": "article",
+      "secondaryCategories": [],
+      "stageIds": [],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Laboratorium Maya: Praktikum Interaktif Tanpa Batas untuk Sekolah",
+          "description": "Kenali manfaat laboratorium maya MANDAI untuk pembelajaran IPAS dan matematika melalui simulasi rangkaian listrik, pecahan, desimal, dan persen yang dapat diakses secara gratis.",
+          "routePath": "/jurnal-guru/laboratorium-maya-pembelajaran-interaktif",
+          "observedUrl": "https://papaninteraktif.com/jurnal-guru/laboratorium-maya-pembelajaran-interaktif",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Virtual Laboratories: Interactive Experiments for Schools",
+          "description": "Discover how MANDAI's free virtual laboratories support science and mathematics education through interactive electrical circuit simulations, fractions, decimals, and percentages.",
+          "routePath": "/en/journal/virtual-laboratories-interactive-experiments-for-schools",
+          "observedUrl": "https://papaninteraktif.com/en/journal/virtual-laboratories-interactive-experiments-for-schools",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/b757c20b-3ce2-43e7-a31e-c1589865db57.avif",
+      "runtimeReady": false,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-28T00:45:28.354Z"
+      }
+    }
+  ],
   "rejected": []
 }

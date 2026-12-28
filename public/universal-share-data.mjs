@@ -1151,6 +1151,46 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
       "ownerStaticReleaseApproved": true
+    },
+    "/jurnal-guru/laboratorium-maya-pembelajaran-interaktif": {
+      "canonical": "https://papaninteraktif.com/jurnal-guru/laboratorium-maya-pembelajaran-interaktif",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "b757c20b-3ce2-43e7-a31e-c1589865db57",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/journal/virtual-laboratories-interactive-experiments-for-schools": {
+      "canonical": "https://papaninteraktif.com/en/journal/virtual-laboratories-interactive-experiments-for-schools",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "b757c20b-3ce2-43e7-a31e-c1589865db57",
+      "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/lab-wujud-zat-siklus-air-mini": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-wujud-zat-siklus-air-mini",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/states-of-matter-mini-water-cycle-lab": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/states-of-matter-mini-water-cycle-lab",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

@@ -336,6 +336,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1": {
+      "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+      "url": "https://wujudzat.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1236,6 +1246,128 @@
       },
       "academic": {
         "entityId": "76d890fd-7bc9-46ac-86d0-fa3d2665afb2",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "b757c20b-3ce2-43e7-a31e-c1589865db57": {
+      "entityId": "b757c20b-3ce2-43e7-a31e-c1589865db57",
+      "categoryId": "teacher_journal",
+      "thumbnail": "/assets/creator-publications/b757c20b-3ce2-43e7-a31e-c1589865db57.avif",
+      "phase": "",
+      "pedagogicalProfile": "general",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri, S.Pd., M.Pd."
+      },
+      "displayAcademic": {
+        "level": "Umum",
+        "classroom": "Umum",
+        "subject": "IPA, Matematika, Teknologi Pembelajaran",
+        "profile": "general"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Kenali manfaat laboratorium maya MANDAI untuk pembelajaran IPAS dan matematika melalui simulasi rangkaian listrik, pecahan, desimal, dan persen yang dapat diakses secara gratis.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "IPA, Matematika, Teknologi Pembelajaran",
+          "body": "Laboratorium maya membuka kesempatan bagi guru dan siswa untuk melakukan eksplorasi, eksperimen, dan simulasi pembelajaran melalui perangkat digital. Teknologi ini membantu menghadirkan pengalaman belajar yang lebih konkret, terutama ketika sekolah memiliki keterbatasan alat praktikum.\n\n\nMANDAI menghadirkan laboratorium virtual yang dapat digunakan secara gratis melalui komputer, tablet, smartphone, dan papan interaktif digital.\n\n\n## Lab Rangkaian Listrik Seri dan Paralel\n\n\nSiswa dapat mengeksplorasi konsep rangkaian listrik, mengamati hubungan antar-komponen, serta memahami perbedaan rangkaian seri dan paralel melalui simulasi interaktif.\n\n\n**[Buka Lab Rangkaian Listrik](https://papaninteraktif.com/laboratorium-maya/lab-rangkaian-listrik-seri-paralel)**\n\n\n## Lab Pecahan, Desimal, dan Persen\n\n\nLaboratorium matematika interaktif membantu siswa memahami hubungan antara pecahan, desimal, dan persen melalui representasi visual dan aktivitas eksplorasi.\n\n\n**[Buka Lab Pecahan, Desimal, dan Persen](https://papaninteraktif.com/laboratorium-maya/lab-pecahan-desimal-persen)**\n\n\n## Manfaat Laboratorium Maya bagi Guru dan Siswa\n\n\n- Memvisualisasikan konsep pembelajaran abstrak.\n- Mendukung pembelajaran berbasis eksplorasi.\n- Membantu guru mendemonstrasikan materi melalui papan interaktif digital.\n- Memberikan kesempatan kepada siswa untuk belajar secara mandiri dan berulang.\n- Melengkapi kegiatan praktikum langsung di sekolah.\n\n\nMelalui laboratorium maya, MANDAI berupaya menghadirkan pengalaman belajar digital yang mudah diakses, bermakna, dan menyenangkan.\n\n\n**MANDAI — Dari Banua, Menginspirasi Dunia.**",
+          "objectives": [
+            "Membantu guru memahami pemanfaatan laboratorium maya untuk mendukung pembelajaran interaktif, eksplorasi konsep IPAS dan matematika, serta penggunaan teknologi digital dalam kegiatan praktikum di sekolah."
+          ],
+          "subthemes": [],
+          "teacherGuide": [],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Discover how MANDAI's free virtual laboratories support science and mathematics education through interactive electrical circuit simulations, fractions, decimals, and percentages.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "Virtual laboratories provide teachers and students with opportunities to explore scientific and mathematical concepts through digital simulations and interactive experiments.\n\n\nMANDAI offers free virtual laboratories accessible through computers, tablets, smartphones, and interactive flat panels.\n\n\n## Series and Parallel Circuits Virtual Lab\n\n\nStudents can explore electrical circuits, observe connections between components, and understand the differences between series and parallel circuits.\n\n\n**[Explore the Electrical Circuits Virtual Lab](https://papaninteraktif.com/en/virtual-labs/series-parallel-circuits-virtual-lab)**\n\n\n## Fractions, Decimals, and Percentages Virtual Lab\n\n\nThis interactive mathematics laboratory helps students explore the relationships between fractions, decimals, and percentages through visual representations and learning activities.\n\n\n**[Explore the Fractions Virtual Lab](https://papaninteraktif.com/en/virtual-labs/fractions-decimals-percentages)**\n\n\n## Benefits of Virtual Laboratories\n\n\n- Visualize abstract concepts.\n- Support exploration-based learning.\n- Enhance classroom demonstrations using interactive flat panels.\n- Encourage independent and repeated learning.\n- Complement hands-on classroom experiments.\n\n\nMANDAI aims to make interactive digital learning accessible, meaningful, and enjoyable for teachers and students worldwide.\n\n\n**MANDAI — From Banua, Inspiring the World.**",
+          "objectives": [],
+          "subthemes": [],
+          "teacherGuide": [],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "b757c20b-3ce2-43e7-a31e-c1589865db57",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1": {
+      "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/creator-publications/fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1.avif",
+      "phase": "B",
+      "pedagogicalProfile": "school",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD/MI",
+        "classroom": "4",
+        "subject": "IPAS",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Laboratorium maya interaktif untuk mempelajari wujud zat, perubahan wujud akibat kalor, dan siklus air. Siswa dapat melakukan simulasi suhu dari −20°C hingga 120°C, mengamati perilaku partikel air, cokelat, dan kapur barus, serta mengeksplorasi proses pengembunan melalui simulasi hujan mini. Dilengkapi skema perubahan wujud zat, ruang guru, dan arena kuis interaktif.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "IPAS",
+          "body": "",
+          "objectives": [
+            "- Mengidentifikasi karakteristik zat padat, cair, dan gas.\n- Menjelaskan pengaruh kalor terhadap perubahan wujud zat.\n- Membedakan proses mencair, membeku, menguap, mengembun, menyublim, dan mengkristal.\n- Membandingkan perubahan wujud pada berbagai jenis zat.\n- Menjelaskan hubungan penguapan dan pengembunan dengan siklus air.\n- Mengembangkan keterampilan mengamati, memprediksi, dan menyimpulkan hasil percobaan virtual."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka Lab Wujud Zat dan pilih zat yang akan diuji.",
+            "Ubah suhu dan amati perubahan wujud serta gerakan partikel.",
+            "Bandingkan karakteristik air, cokelat, dan kapur barus.",
+            "Eksplorasi skema perubahan wujud zat.",
+            "Aktifkan tutup kaca dingin untuk mengamati proses pengembunan.",
+            "Evaluasi pemahaman melalui arena kuis SOLO, DUEL, TRIO, atau SQUAD."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "An interactive virtual laboratory for exploring states of matter, phase changes, heat, and the water cycle. Students can adjust temperatures from −20°C to 120°C, observe particle behavior, experiment with water, chocolate, and camphor, and explore condensation through a mini rain simulation. Includes a phase-change diagram, teacher workspace, and interactive quiz arena.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Identify solids, liquids, and gases.\n- Explain how heat affects changes in states of matter.\n- Distinguish melting, freezing, evaporation, condensation, sublimation, and deposition.\n- Compare phase changes in different substances.\n- Explain the relationship between evaporation, condensation, and the water cycle.\n- Develop scientific observation, prediction, and reasoning skills."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open the laboratory and select a substance.",
+            "Adjust the temperature and observe particle behavior.",
+            "Compare water, chocolate, and camphor.",
+            "Explore the phase-change diagram.",
+            "Activate the cold glass lid to observe condensation.",
+            "Assess understanding through SOLO, DUEL, TRIO, or SQUAD quizzes."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
         "connections": [],
         "officialCertification": false
       }

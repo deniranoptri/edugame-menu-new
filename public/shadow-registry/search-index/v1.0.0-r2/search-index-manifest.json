@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0-r2",
-  "indexVersion": "2.0.0-local-preview+mc07g-76d890fd",
+  "indexVersion": "2.0.0-local-preview+mc08-fc2bc1c9",
   "productionCutoverAuthorized": false,
   "upstreamHashLocks": {
     "baseShadowRegistrySha256": "39764e6095aafd7cf752d373e9caee26432bc6602d09d7871e73b0f981dc516f",
@@ -10,20 +10,20 @@
     "publicationOverlaySha256": "e7d1d1c984dda6b7fb5d6c5ba0aa714dc35d876c9e589769db00aa6af696a898"
   },
   "corpusCounts": {
-    "totalIndexedEntities": 108,
-    "productsIndexed": 55,
-    "articlesIndexed": 53,
+    "totalIndexedEntities": 110,
+    "productsIndexed": 56,
+    "articlesIndexed": 54,
     "discoveryHubsIndexed": 0,
     "curatedDiscoveryHubRoutesReconciled": 12,
     "excludedUtilityAnd404Routes": 9,
-    "totalLocalizedProductArticleRoutes": 195,
+    "totalLocalizedProductArticleRoutes": 199,
     "totalManifestsReconciled": 111,
     "categoryCounts": {
       "educational_games": 45,
       "interactive_learning_media": 6,
       "teaching_tools": 2,
-      "teacher_journal": 53,
-      "virtual_laboratories": 2
+      "teacher_journal": 54,
+      "virtual_laboratories": 3
     }
   },
   "files": {
@@ -31,9 +31,9 @@
     "localeIdFile": "locale-id.json",
     "localeEnFile": "locale-en.json",
     "fileSha256": {
-      "shared-core.json": "188823e816a707b5353c39c05edaf9c37dc39db26b2b55fcd328327c304f0dc8",
-      "locale-id.json": "a76c2960f42f647ba37c8a9d11c7a19fd0c93a4e8ca22fda54b50112988a2cfa",
-      "locale-en.json": "f7529c946ec9487b596b8bcec7d7fa567677a2b8119c3ff29493811392585ab2"
+      "shared-core.json": "58f57b6a613b4650cc3ae5ed6df07eae96797bc858625941495bc1e3d600384e",
+      "locale-id.json": "d5e182e58a5f9aa145e354f9c0522a48d4465f09c09a106df646e81dbcdf6c4d",
+      "locale-en.json": "eac63b23966fa2b496fcda9332026b542cc195d918877c2c042bfb6c3edca46f"
     }
   },
   "baseR1CombinedIndexSha256": "1c0fdcaa2f07ae52720fd3dae6e70427047a761c11760ddad083e55a07d411f4",
@@ -50,6 +50,6 @@
     "publicationStatus": "OWNER_STATIC_RELEASE_CANDIDATE"
   },
   "deploymentAuthorized": false,
-  "baseCombinedIndexSha256": "1ec3ae092c17b94c07c85ff89f9f0b915a8a84c01639f632a0e52fb140a2638c",
-  "combinedIndexSha256": "76dfc8638239144a64b8f7a90da861ecee3a99aa9267c69cc1047de7d7549eab"
+  "baseCombinedIndexSha256": "cd85e172535c75548fdbefbc5cde163b152fe85a917d78096eb903fabeee4ba8",
+  "combinedIndexSha256": "15b313422cc6ba1420a690bc89230e4d37a4477229439597c99f6e341415b116"
 }
