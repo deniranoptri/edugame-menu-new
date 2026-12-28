@@ -1,0 +1,99 @@
+{
+  "contentId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+  "revisionId": "8b7ee62c-f0aa-41c9-b39b-a09532497bce",
+  "reviewId": "d4991f3a-c79d-483e-aba8-94644c83d53c",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2026-12-28T01:47:18.771Z",
+  "oldCanonicalCount": 207,
+  "newCanonicalCount": 209,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/amazing-transport-world-jelajah-dunia-transportasi",
+    "en": "https://papaninteraktif.com/en/learning/amazing-transport-world-discover-the-world-of-transportation"
+  },
+  "assetPath": "/assets/creator-publications/e63ed2f9-474b-4316-acfc-f73029ba586c.avif",
+  "destination": "https://transport.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "2330683333ad0ba0f736e6e6c6be483981f5e5f535baec8e031020e13ab339a0",
+      "bytes": 176819
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "d05330721bfeaea8bdd53edc3e1ee7e65bf3343c2764d67c51ff63cff6587662",
+      "bytes": 193749
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "d617b720d67cb26819e900adbedadbc447030ea3b9b8dbc3416556261daca139",
+      "bytes": 227154
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "72bf1ac3551010dc56b7f4a2449de52738a8c62a25de0ad05145b5baabc7cd0f",
+      "bytes": 209886
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "ba4e684e2cb039c6e2182dc2aad3ad53865d1c1520240a43b9ccd5ec0bbfbea8",
+      "bytes": 2562
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "feb5f694c028e1966ec77114a448e8575846875e01ebddaabf801dbb4253ecba",
+      "bytes": 27147
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "e6399594932b3d0b3585c676701a63b5a590e267e92767fc6a5981934becb31e",
+      "bytes": 34827
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "288742b96e2a1c61b300a1c2968697e99a6cf05427a16e6abf64f4286155f28d",
+      "bytes": 80561
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "bcd53a86ea8df29f4bd0b479e2db6560dbfa0157fc54ff44e4f613c94db95412",
+      "bytes": 9790
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "2c61c5368e2b920befae4961b739560a9d573c7a9a4d92cc8ff2f72eab32fbd9",
+      "bytes": 50796
+    },
+    {
+      "path": "public/assets/creator-publications/e63ed2f9-474b-4316-acfc-f73029ba586c.avif",
+      "sha256": "b4770eebea121b680258b9d6ae658344d8595473755bf4a3590900b6c4f5c857",
+      "bytes": 164072
+    },
+    {
+      "path": "public/_mandai-pages/creator-e63ed2f9-474b-4316-acfc-f73029ba586c-id.html",
+      "sha256": "957503056eda6d736465bf161fa6e304a73a138badecdab9375be5b8fe6d56ce",
+      "bytes": 7498
+    },
+    {
+      "path": "public/_mandai-pages/creator-e63ed2f9-474b-4316-acfc-f73029ba586c-en.html",
+      "sha256": "f5a3800696805b04e918b9a0949ed17fb14792fce814504caa82a7ce6a713f49",
+      "bytes": 7504
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "045e8a789cba455d72caec3977a431ceb2bc2ec2a5c05955ead4b6fba026dcf5",
+      "bytes": 21446
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "a0981c48e55b320c53a7e5c7354a0fe2271933725d78d80481e2d1127c0f38ce",
+      "bytes": 91158
+    }
+  ],
+  "jobId": "e143a247-7a3b-40c5-a2f4-3fb0309b9bac",
+  "releaseDigest": "38212481a32aa1ebbab3dfb6ea07b00275a92dd2ef6107d489028c655cbc6812"
+}

@@ -376,6 +376,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "e63ed2f9-474b-4316-acfc-f73029ba586c": {
+      "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+      "url": "https://transport.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1605,6 +1615,77 @@
       },
       "academic": {
         "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "e63ed2f9-474b-4316-acfc-f73029ba586c": {
+      "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/e63ed2f9-474b-4316-acfc-f73029ba586c.avif",
+      "phase": "FONDASI",
+      "pedagogicalProfile": "foundation",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD/TK",
+        "classroom": "",
+        "subject": "",
+        "profile": "foundation"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "AMAZING TRANSPORT WORLD! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #07 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan kendaraan darat, kereta api, transportasi laut dan sungai, transportasi udara, kendaraan penolong, keselamatan berlalu lintas, serta transportasi ramah lingkungan. Media mengangkat kearifan lokal melalui perahu kelotok khas Kalimantan dan dilengkapi video pemantik, aktivitas interaktif, kuis edukatif, serta mode SOLO, DUEL, TRIO, dan SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Mengenal berbagai jenis alat transportasi darat, air, dan udara.\n- Mengelompokkan kendaraan berdasarkan fungsi dan tempat beroperasinya.\n- Mengenal kendaraan penolong dan manfaatnya.\n- Memahami aturan dasar keselamatan berlalu lintas.\n- Mengenal perahu kelotok sebagai transportasi khas Kalimantan.\n- Menumbuhkan kepedulian terhadap transportasi ramah lingkungan.\n- Mengembangkan kemampuan mengamati, berkomunikasi, dan bekerja sama."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Klik Mulai Belajar dan saksikan video pemantik.",
+            "Pilih salah satu dari tujuh dunia transportasi.",
+            "Kenali berbagai kendaraan, fungsi, dan tempat beroperasinya.",
+            "Ikuti aktivitas mengelompokkan dan memasangkan kendaraan.",
+            "Pelajari aturan dasar keselamatan berlalu lintas.",
+            "Bermain melalui mode SOLO, DUEL, TRIO, atau SQUAD.",
+            "Akhiri pembelajaran dengan refleksi."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "AMAZING TRANSPORT WORLD! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven transportation learning worlds covering road vehicles, trains, water transportation, air transportation, emergency vehicles, road safety, and environmentally friendly transportation. The resource introduces Kalimantan's traditional kelotok riverboat and features an introductory video, interactive activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Recognize different types of land, water, and air transportation.\n- Classify vehicles according to their functions and environments.\n- Identify emergency vehicles and their purposes.\n- Understand basic road safety rules.\n- Discover Kalimantan's traditional kelotok riverboat.\n- Develop awareness of environmentally friendly transportation.\n- Strengthen observation, communication, and collaboration skills."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Start learning by watching the introductory video.",
+            "Choose one of the seven transportation learning worlds.",
+            "Explore vehicles, their functions, and where they operate.",
+            "Complete vehicle matching and classification activities.",
+            "Learn basic road safety rules.",
+            "Play using SOLO, DUEL, TRIO, or SQUAD mode.",
+            "Complete the learning experience with reflection."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
         "connections": [],
         "officialCertification": false
       }

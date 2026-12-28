@@ -972,6 +972,15 @@
         "bytes": 455577,
         "sha256": "f27f2d75320795bf6720fd17c18a34d2fb02025a92e6414adc791feebafb09d0"
       }
+    },
+    "e63ed2f9-474b-4316-acfc-f73029ba586c": {
+      "standard": {
+        "src": "/assets/creator-publications/e63ed2f9-474b-4316-acfc-f73029ba586c.avif",
+        "width": 2688,
+        "height": 1512,
+        "bytes": 164072,
+        "sha256": "b4770eebea121b680258b9d6ae658344d8595473755bf4a3590900b6c4f5c857"
+      }
     }
   }
 }

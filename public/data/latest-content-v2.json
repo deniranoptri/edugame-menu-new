@@ -260,6 +260,21 @@
       "thumbnail": "/assets/creator-publications/834e22fd-a6be-4a6d-a271-c01e8f97d828.avif",
       "publishedAt": "2026-12-28T01:41:14.625Z",
       "visibility": "published"
+    },
+    {
+      "id": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "AMAZING TRANSPORT WORLD! — Jelajah Dunia Transportasi",
+        "en": "AMAZING TRANSPORT WORLD! — Discover the World of Transportation"
+      },
+      "routes": {
+        "id": "/learning/amazing-transport-world-jelajah-dunia-transportasi",
+        "en": "/en/learning/amazing-transport-world-discover-the-world-of-transportation"
+      },
+      "thumbnail": "/assets/creator-publications/e63ed2f9-474b-4316-acfc-f73029ba586c.avif",
+      "publishedAt": "2026-12-28T01:47:18.771Z",
+      "visibility": "published"
     }
   ]
 }

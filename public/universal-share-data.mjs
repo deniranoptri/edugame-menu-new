@@ -1251,6 +1251,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/amazing-transport-world-jelajah-dunia-transportasi": {
+      "canonical": "https://papaninteraktif.com/learning/amazing-transport-world-jelajah-dunia-transportasi",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/amazing-transport-world-discover-the-world-of-transportation": {
+      "canonical": "https://papaninteraktif.com/en/learning/amazing-transport-world-discover-the-world-of-transportation",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+      "ownerStaticReleaseApproved": true
     }
   }
 };
