@@ -110,7 +110,7 @@ export const I18N = {
     categories: {
       educational_games: { title: 'Game Edukasi', desc: 'Permainan belajar interaktif lintas jenjang dan mata pelajaran.' },
       interactive_learning_media: { title: 'Media Interaktif', desc: 'Media eksplorasi visual untuk memahami konsep secara aktif.' },
-      virtual_laboratories: { title: 'Laboratorium Maya', desc: 'Belum tersedia.' },
+      virtual_laboratories: { title: 'Laboratorium Maya', desc: 'Simulasi sains dan matematika untuk praktikum interaktif.' },
       interactive_cinema: { title: 'Interactive Cinema', desc: 'Video pembelajaran interaktif dan sinema edukatif.' },
       teaching_tools: { title: 'Alat Bantu Guru', desc: 'Kanvas ajar dan alat presentasi seperti NusaBoard dan Ruang.io.' },
       teacher_journal: { title: 'Jurnal Guru', desc: 'Panduan pedagogi dan praktik kelas untuk pendidik.' },
@@ -245,7 +245,7 @@ export const I18N = {
     categories: {
       educational_games: { title: 'Educational Games', desc: 'Interactive learning games across stages and core subjects.' },
       interactive_learning_media: { title: 'Interactive Learning Media', desc: 'Visual exploration tools for active concept understanding.' },
-      virtual_laboratories: { title: 'Virtual Laboratories', desc: 'Not available yet.' },
+      virtual_laboratories: { title: 'Virtual Laboratories', desc: 'Interactive science and mathematics simulations for virtual experiments.' },
       interactive_cinema: { title: 'Interactive Cinema', desc: 'Interactive educational videos and learning cinema.' },
       teaching_tools: { title: 'Teaching Tools', desc: 'Classroom canvases and presentation tools including NusaBoard and Ruang.io.' },
       teacher_journal: { title: 'Teacher Journal', desc: 'Pedagogy guides and classroom practices for educators.' },

@@ -442,7 +442,7 @@ const state = {
 
   locale: document.documentElement.lang === 'en' ? 'en' : 'id',
 
-  selectedCategory: null,
+  selectedCategory: (['/','/en/'].includes(location.pathname) && new URLSearchParams(location.search).get('category') === 'virtual_laboratories') ? 'virtual_laboratories' : null,
 
   selectedStage: null,
 
@@ -4257,7 +4257,82 @@ function resetAllFilters() {
 
 
 
+// MANDAI_MC09B_LATEST_LEARNING_START
+let mandaiLearningHomeVersion = 0;
+function mandaiSelectLatestLearning(items, products) {
+  const byId = new Map(products.map(p => [p.entityId,p]));
+  const safeRoute = (v,lang) => typeof v === 'string' &&
+    (lang === 'en' ? /^\/en\/learning\/[a-z0-9-]+\/?$/ : /^\/learning\/[a-z0-9-]+\/?$/).test(v);
+  const safeThumb = v => typeof v === 'string' &&
+    /^\/assets\/[a-zA-Z0-9_./-]+$/.test(v) && !v.includes('..');
+  const seen = new Set();
+  const result=[];
+  for (const row of items.slice().sort((a,b) =>
+    (Date.parse(b.publishedAt)||0)-(Date.parse(a.publishedAt)||0) ||
+    String(b.id).localeCompare(String(a.id)))) {
+    if(row.categoryId !== 'interactive_learning_media' ||
+       row.visibility !== 'published' ||
+       !Number.isFinite(Date.parse(row.publishedAt)) ||
+       !safeThumb(row.thumbnail)) continue;
+    const p=byId.get(row.id);
+    if(!p || p.primaryCategory !== 'interactive_learning_media' ||
+       !p.stageIds?.some(s=>s==='stage_paud'||s==='stage_tk')) continue;
+    if(!['id','en'].every(lang=>safeRoute(row.routes?.[lang],lang) &&
+      p.localized?.[lang]?.routePath === row.routes[lang] &&
+      typeof row.title?.[lang] === 'string' && row.title[lang].trim())) continue;
+    if(seen.has(row.routes.id)||seen.has(row.routes.en)) continue;
+    seen.add(row.routes.id); seen.add(row.routes.en);
+    result.push({row,p});
+    if(result.length===3) break;
+  }
+  return result;
+}
+function mandaiLearningHomeMarkup(entries,lang) {
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const bilingual=(id,en)=>'<span lang="id" class="ml-id">'+esc(id)+'</span><span lang="en" class="ml-en">'+esc(en)+'</span>';
+  const short=(v,n)=>{v=String(v||'').trim(); if(v.length<=n)return v; const s=v.slice(0,n);return s.slice(0,Math.max(s.lastIndexOf(' '),n-20))+'…';};
+  return entries.map(({row,p})=>{
+    const titles={},themes={},descs={};
+    for(const l of ['id','en']){
+      const parts=row.title[l].split(' — ');
+      titles[l]=parts.shift();
+      themes[l]=parts.join(' — ') || (l==='id'?'Media Pembelajaran Interaktif':'Interactive Learning Media');
+      const raw=String(p.localized[l].description||'');
+      const sentences=raw.split(/\.\s+/);
+      descs[l]=short(sentences[1]||sentences[0]||themes[l],150);
+    }
+    const href=' href="'+esc(row.routes[lang])+'" data-ml-route-id="'+esc(row.routes.id)+'" data-ml-route-en="'+esc(row.routes.en)+'"';
+    return '<article class="ml-card"><a class="ml-image-link"'+href+'><img src="'+esc(row.thumbnail)+'" width="960" height="540" alt="'+esc(titles[lang])+'" loading="lazy" decoding="async"></a><div class="ml-copy"><p class="ml-stage">'+bilingual('PAUD / TK · Fase Fondasi','Preschool / Kindergarten')+'</p><h3><a class="ml-detail-link"'+href+'>'+bilingual(titles.id,titles.en)+'</a></h3><strong>'+bilingual(themes.id,themes.en)+'</strong><p>'+bilingual(descs.id,descs.en)+'</p><a class="ml-status ml-open-button"'+href+'>'+bilingual('Jelajahi materi','Explore learning')+'</a></div></article>';
+  }).join('');
+}
+async function mandaiRenderLearningHome(){
+  const grid=document.querySelector('#mandaiLearningSection .ml-grid');
+  if(!grid)return;
+  const lang=state.locale==='en'?'en':'id';
+  for(const link of grid.querySelectorAll('[data-ml-route-id]')){
+    link.href=lang==='en'?link.dataset.mlRouteEn:link.dataset.mlRouteId;
+  }
+  if(!state.projection?.products)return;
+  const version=++mandaiLearningHomeVersion;
+  try{
+    const feed=await mandaiLoadDynamicLatest();
+    if(version!==mandaiLearningHomeVersion || lang!==state.locale)return;
+    const rows=mandaiSelectLatestLearning(feed,state.projection.products);
+    if(rows.length<3)return; // retain the complete, validated static row on incomplete network/catalog data
+    const html=mandaiLearningHomeMarkup(rows,lang);
+    const key=JSON.stringify([lang,rows.map(({row})=>[row.id,row.publishedAt,row.thumbnail])]);
+    if(grid.dataset.mlLatestKey!==key){
+      grid.innerHTML=html;
+      grid.dataset.mlLatestKey=key;
+    }
+  }catch(error){
+    console.warn('MANDAI Learning latest: static fallback retained',error);
+  }
+}
+// MANDAI_MC09B_LATEST_LEARNING_END
 function renderAll() {
+
+  void mandaiRenderLearningHome();
 
   updateStaticChrome();
 
