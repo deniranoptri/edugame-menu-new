@@ -1,0 +1,99 @@
+{
+  "contentId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+  "revisionId": "2b47b317-8d3f-48fc-837a-acd925e48049",
+  "reviewId": "2f1063a1-dd1e-40e0-b74f-05c2afbfbc3d",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2026-12-28T01:41:14.625Z",
+  "oldCanonicalCount": 205,
+  "newCanonicalCount": 207,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/healthy-heroes-pahlawan-hidup-sehat",
+    "en": "https://papaninteraktif.com/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong"
+  },
+  "assetPath": "/assets/creator-publications/834e22fd-a6be-4a6d-a271-c01e8f97d828.avif",
+  "destination": "https://healthy.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "e149fab513fa11ade31a3164a8c0d4f4118fc2c14dccfd0c1d654d3973a90632",
+      "bytes": 176696
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "73eae1c26270bf1d6475ae7376f094fc123693d839b459282ddb939710645d09",
+      "bytes": 192512
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "26bcd3d096bcdf6de676ed82cb696c4d4a057fe96ea5d59059a70389a0771a07",
+      "bytes": 223968
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "16233b40cdb4eea100fbe4b270019f0319d8d0abd8c31467e307f49ef244eaa8",
+      "bytes": 206988
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "cdddc5cc369856d3f4da9b6a44434ade970a65cf79ed9649aaa3da4acee462ae",
+      "bytes": 2562
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "1f790a55de13177756aea0e74a5922c72119535de191884c7d7628f2e02b9d7c",
+      "bytes": 24357
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "20c3d001ea483f227b5bc5f1940b058ebb918018eb8f06f1aaf97d0250cd5097",
+      "bytes": 34500
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "fccc8493827cea304c956d042a105ea2e40a01af037884b365800a0de9af89a2",
+      "bytes": 75594
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "3e80db2a12e2fccfe91199ef4acf61fc75b039bc33e9102106b74c25181c2523",
+      "bytes": 9125
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "d6291d19b04761af0ea9897886513faaa413767ae2b096ab44bc3092cf1d51a1",
+      "bytes": 49872
+    },
+    {
+      "path": "public/assets/creator-publications/834e22fd-a6be-4a6d-a271-c01e8f97d828.avif",
+      "sha256": "f27f2d75320795bf6720fd17c18a34d2fb02025a92e6414adc791feebafb09d0",
+      "bytes": 455577
+    },
+    {
+      "path": "public/_mandai-pages/creator-834e22fd-a6be-4a6d-a271-c01e8f97d828-id.html",
+      "sha256": "147811f7e64351bb560d751f8e8434aef163d3c62d903323ae3e97ee0dfc407b",
+      "bytes": 6918
+    },
+    {
+      "path": "public/_mandai-pages/creator-834e22fd-a6be-4a6d-a271-c01e8f97d828-en.html",
+      "sha256": "e59bd0a5660cbb62ee3042ec02dbb65745c8df2b8f6b36ce0cf145b9f31161e9",
+      "bytes": 7062
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "f8720fc80b10e551e27971bdf0c33d56ee9466209974e3d378507b2ac1c73998",
+      "bytes": 21165
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "8d3fcd53b0f4ecd4a5b489cde13ee698b6814b74432108ab819dc8211fc5b49d",
+      "bytes": 90057
+    }
+  ],
+  "jobId": "684cde81-6a5a-4b53-8cde-098112805dcd",
+  "releaseDigest": "21997bbcd88e65043a549976da73f1a3fd3efbab8e0402f148e4cad37b7e32da"
+}

@@ -245,6 +245,21 @@
       "thumbnail": "/assets/creator-publications/55f80d1a-475b-4f23-a484-3c6f02b7ec0f.avif",
       "publishedAt": "2026-12-28T01:33:36.301Z",
       "visibility": "published"
+    },
+    {
+      "id": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "HEALTHY HEROES! — Pahlawan Hidup Sehat",
+        "en": "HEALTHY HEROES! — Eat Well, Stay Clean, Move & Grow Strong"
+      },
+      "routes": {
+        "id": "/learning/healthy-heroes-pahlawan-hidup-sehat",
+        "en": "/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong"
+      },
+      "thumbnail": "/assets/creator-publications/834e22fd-a6be-4a6d-a271-c01e8f97d828.avif",
+      "publishedAt": "2026-12-28T01:41:14.625Z",
+      "visibility": "published"
     }
   ]
 }

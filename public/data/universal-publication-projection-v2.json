@@ -392,6 +392,53 @@
         "state": "published",
         "publishedAt": "2026-12-28T01:33:36.301Z"
       }
+    },
+    {
+      "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "HEALTHY HEROES! — Pahlawan Hidup Sehat",
+          "description": "HEALTHY HEROES! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #06 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan buah dan sayur, makanan bergizi seimbang, kebersihan tubuh, aktivitas fisik, istirahat yang cukup, pilihan minuman dan camilan, serta kebiasaan hidup sehat sehari-hari. Media dilengkapi video pemantik, aktivitas visual interaktif, kuis edukatif, dan mode SOLO, DUEL, TRIO, serta SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+          "routePath": "/learning/healthy-heroes-pahlawan-hidup-sehat",
+          "observedUrl": "https://papaninteraktif.com/learning/healthy-heroes-pahlawan-hidup-sehat",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "HEALTHY HEROES! — Eat Well, Stay Clean, Move & Grow Strong",
+          "description": "HEALTHY HEROES! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven learning worlds covering fruits and vegetables, balanced meals, personal hygiene, physical activity, healthy sleep routines, drinks and snacks, and everyday healthy habits. The resource features an introductory video, interactive activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+          "routePath": "/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong",
+          "observedUrl": "https://papaninteraktif.com/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/834e22fd-a6be-4a6d-a271-c01e8f97d828.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-28T01:41:14.625Z"
+      }
     }
   ],
   "articles": [

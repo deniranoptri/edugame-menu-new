@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-55f80d1a",
+  "indexVersion": "2.0.0-local-preview+mc08-834e22fd",
   "invertedIndex": {
     "1": [
       4,
@@ -269,7 +269,8 @@
       107,
       109,
       110,
-      111
+      111,
+      112
     ],
     "abilities.": [
       24
@@ -354,7 +355,8 @@
       34,
       44,
       47,
-      49
+      49,
+      112
     ],
     "activities": [
       4,
@@ -364,14 +366,16 @@
       101,
       103,
       107,
-      111
+      111,
+      112
     ],
     "activities.": [
       37,
       47
     ],
     "activity": [
-      1
+      1,
+      112
     ],
     "adaptive": [
       5,
@@ -523,7 +527,8 @@
       105,
       106,
       109,
-      111
+      111,
+      112
     ],
     "anagram": [
       20
@@ -624,7 +629,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "angka": [
       4,
@@ -807,7 +813,8 @@
       48,
       84,
       110,
-      111
+      111,
+      112
     ],
     "awareness.": [
       16,
@@ -916,7 +923,8 @@
       40,
       107,
       110,
-      111
+      111,
+      112
     ],
     "biodiversity": [
       38,
@@ -1139,7 +1147,8 @@
       103,
       104,
       107,
-      111
+      111,
+      112
     ],
     "chromebooks": [
       49
@@ -1209,7 +1218,8 @@
       103,
       107,
       110,
-      111
+      111,
+      112
     ],
     "classroom.": [
       66,
@@ -1231,7 +1241,8 @@
       30
     ],
     "clean": [
-      48
+      48,
+      112
     ],
     "cleanly": [
       40
@@ -1478,7 +1489,8 @@
       27,
       29,
       39,
-      43
+      43,
+      112
     ],
     "create": [
       58
@@ -1636,7 +1648,8 @@
       107,
       109,
       110,
-      111
+      111,
+      112
     ],
     "development": [
       51,
@@ -1828,7 +1841,8 @@
       45,
       48,
       107,
-      111
+      111,
+      112
     ],
     "dunia": [
       14
@@ -1975,7 +1989,8 @@
       95,
       97,
       100,
-      104
+      104,
+      112
     ],
     "edukasi": [
       43
@@ -2145,7 +2160,8 @@
       19,
       48,
       110,
-      111
+      111,
+      112
     ],
     "equivalent": [
       28
@@ -2159,7 +2175,8 @@
     "everyday": [
       9,
       12,
-      31
+      31,
+      112
     ],
     "exact": [
       22
@@ -2205,7 +2222,8 @@
       107,
       109,
       110,
-      111
+      111,
+      112
     ],
     "exponent": [
       43
@@ -2436,7 +2454,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "forest": [
       19
@@ -2473,7 +2492,8 @@
       45,
       81,
       107,
-      111
+      111,
+      112
     ],
     "foundational": [
       5,
@@ -2525,7 +2545,8 @@
     "fruits": [
       3,
       5,
-      15
+      15,
+      112
     ],
     "gabung": [
       15
@@ -2673,7 +2694,8 @@
       10
     ],
     "grow": [
-      15
+      15,
+      112
     ],
     "guess": [
       13
@@ -2739,7 +2761,8 @@
       21,
       22,
       29,
-      103
+      103,
+      112
     ],
     "hand": [
       3,
@@ -2770,11 +2793,13 @@
       17
     ],
     "health": [
-      1
+      1,
+      112
     ],
     "healthy": [
       0,
-      31
+      31,
+      112
     ],
     "heli": [
       19
@@ -2997,7 +3022,8 @@
       93,
       104,
       109,
-      110
+      110,
+      112
     ],
     "including": [
       8,
@@ -3015,7 +3041,8 @@
     "independence": [
       17,
       47,
-      91
+      91,
+      112
     ],
     "independent": [
       5
@@ -3163,7 +3190,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "interactively.": [
       27,
@@ -3215,7 +3243,8 @@
     ],
     "introductory": [
       13,
-      111
+      111,
+      112
     ],
     "investigation": [
       72
@@ -3293,7 +3322,8 @@
       104,
       107,
       110,
-      111
+      111,
+      112
     ],
     "islamic": [
       8,
@@ -3466,7 +3496,8 @@
       91,
       103,
       107,
-      111
+      111,
+      112
     ],
     "kites": [
       18
@@ -3582,7 +3613,8 @@
       103,
       104,
       107,
-      111
+      111,
+      112
     ],
     "learningresource": [
       38
@@ -4065,7 +4097,8 @@
       48,
       63,
       107,
-      111
+      111,
+      112
     ],
     "modes.": [
       0,
@@ -4117,7 +4150,8 @@
     "move": [
       35,
       42,
-      58
+      58,
+      112
     ],
     "movement": [
       1
@@ -4264,7 +4298,8 @@
       103,
       105,
       109,
-      110
+      110,
+      112
     ],
     "offer": [
       26
@@ -4548,7 +4583,8 @@
       2
     ],
     "personal": [
-      25
+      25,
+      112
     ],
     "petualangan": [
       5,
@@ -4576,7 +4612,8 @@
       1,
       19,
       27,
-      45
+      45,
+      112
     ],
     "physics": [
       15,
@@ -4628,7 +4665,8 @@
       11,
       23,
       45,
-      103
+      103,
+      112
     ],
     "play.": [
       15,
@@ -4732,7 +4770,8 @@
       85,
       87,
       88,
-      89
+      89,
+      112
     ],
     "pre": [
       2,
@@ -4807,7 +4846,8 @@
       91,
       103,
       107,
-      111
+      111,
+      112
     ],
     "presentations": [
       33
@@ -5036,7 +5076,8 @@
       106,
       107,
       110,
-      111
+      111,
+      112
     ],
     "quizzes.": [
       30,
@@ -5127,7 +5168,8 @@
       44,
       103,
       107,
-      111
+      111,
+      112
     ],
     "rectangles": [
       18
@@ -5188,7 +5230,8 @@
       103,
       104,
       107,
-      111
+      111,
+      112
     ],
     "resources": [
       33,
@@ -5693,7 +5736,8 @@
       45,
       48,
       107,
-      111
+      111,
+      112
     ],
     "solutions.": [
       35
@@ -5810,7 +5854,8 @@
       45,
       48,
       107,
-      111
+      111,
+      112
     ],
     "square": [
       43
@@ -6286,7 +6331,8 @@
       107,
       109,
       110,
-      111
+      111,
+      112
     ],
     "their": [
       14,
@@ -6559,7 +6605,8 @@
       41,
       48,
       107,
-      111
+      111,
+      112
     ],
     "tts": [
       20
@@ -6587,7 +6634,8 @@
     ],
     "understand": [
       42,
-      104
+      104,
+      112
     ],
     "understanding": [
       18,
@@ -6947,7 +6995,8 @@
       5,
       48,
       107,
-      111
+      111,
+      112
     ],
     "writing": [
       21
@@ -7118,7 +7167,8 @@
       94,
       96,
       99,
-      111
+      111,
+      112
     ],
     "cinema": [
       94
@@ -7494,7 +7544,8 @@
     "different": [
       105,
       109,
-      111
+      111,
+      112
     ],
     "materials": [
       105
@@ -7541,7 +7592,8 @@
     ],
     "seven": [
       107,
-      111
+      111,
+      112
     ],
     "includes": [
       107,
@@ -7560,7 +7612,8 @@
       107
     ],
     "foods": [
-      107
+      107,
+      112
     ],
     "musical": [
       107
@@ -7744,7 +7797,8 @@
       111
     ],
     "features": [
-      111
+      111,
+      112
     ],
     "characteristics": [
       111
@@ -7757,6 +7811,66 @@
     ],
     "compassion": [
       111
+    ],
+    "heroes": [
+      112
+    ],
+    "eat": [
+      112
+    ],
+    "well": [
+      112
+    ],
+    "stay": [
+      112
+    ],
+    "strong": [
+      112
+    ],
+    "vegetables": [
+      112
+    ],
+    "balanced": [
+      112
+    ],
+    "meals": [
+      112
+    ],
+    "hygiene": [
+      112
+    ],
+    "sleep": [
+      112
+    ],
+    "routines": [
+      112
+    ],
+    "drinks": [
+      112
+    ],
+    "snacks": [
+      112
+    ],
+    "variety": [
+      112
+    ],
+    "nutritious": [
+      112
+    ],
+    "benefits": [
+      112
+    ],
+    "importance": [
+      112
+    ],
+    "sufficient": [
+      112
+    ],
+    "rest": [
+      112
+    ],
+    "cleanliness": [
+      112
     ]
   },
   "locale": "en",
@@ -9731,6 +9845,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "834e22fd-a6be-4a6d-a271-c01e8f97d828": {
+      "locale": "en",
+      "title": "HEALTHY HEROES! — Eat Well, Stay Clean, Move & Grow Strong",
+      "description": "HEALTHY HEROES! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven learning worlds covering fruits and vegetables, balanced meals, personal hygiene, physical activity, healthy sleep routines, drinks and snacks, and everyday healthy habits. The resource features an introductory video, interactive activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Recognize a variety of nutritious foods.\n- Practice personal hygiene habits.\n- Understand the benefits of physical activity and active play.\n- Recognize the importance of sufficient rest and sleep.\n- Explore different drinks and snacks.\n- Develop independence in everyday healthy routines.\n- Foster awareness of personal health and environmental cleanliness."
+      ],
+      "routePath": "/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong",
+      "observedUrl": "https://papaninteraktif.com/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9777,7 +9906,8 @@
       "six",
       "lab",
       "how",
-      "120"
+      "120",
+      "eat"
     ],
     "4": [
       "17an",
@@ -9920,7 +10050,10 @@
       "webs",
       "what",
       "farm",
-      "pets"
+      "pets",
+      "well",
+      "stay",
+      "rest"
     ],
     "5": [
       "about",
@@ -10109,7 +10242,9 @@
       "cycle",
       "gases",
       "chain",
-      "birds"
+      "birds",
+      "meals",
+      "sleep"
     ],
     "6": [
       "20satu",
@@ -10295,7 +10430,11 @@
       "graphs",
       "affect",
       "marine",
-      "native"
+      "native",
+      "heroes",
+      "strong",
+      "drinks",
+      "snacks"
     ],
     "7": [
       "20garis",
@@ -10490,7 +10629,9 @@
       "trophic",
       "amazing",
       "kingdom",
-      "insects"
+      "insects",
+      "hygiene",
+      "variety"
     ],
     "8": [
       "abstract",
@@ -10684,7 +10825,10 @@
       "pyramids",
       "transfer",
       "features",
-      "classify"
+      "classify",
+      "balanced",
+      "routines",
+      "benefits"
     ],
     "9": [
       "accuracy.",
@@ -10929,7 +11073,11 @@
       "substances",
       "ecosystems",
       "population",
-      "compassion"
+      "compassion",
+      "vegetables",
+      "nutritious",
+      "importance",
+      "sufficient"
     ],
     "11": [
       "activities.",
@@ -11013,7 +11161,8 @@
       "instruments",
       "percentages",
       "evaporation",
-      "sublimation"
+      "sublimation",
+      "cleanliness"
     ],
     "12": [
       "appreciation",

@@ -1231,6 +1231,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/healthy-heroes-pahlawan-hidup-sehat": {
+      "canonical": "https://papaninteraktif.com/learning/healthy-heroes-pahlawan-hidup-sehat",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong": {
+      "canonical": "https://papaninteraktif.com/en/learning/healthy-heroes-eat-well-stay-clean-move-grow-strong",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

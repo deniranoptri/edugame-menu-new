@@ -366,6 +366,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "834e22fd-a6be-4a6d-a271-c01e8f97d828": {
+      "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+      "url": "https://healthy.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1526,6 +1536,75 @@
       },
       "academic": {
         "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "834e22fd-a6be-4a6d-a271-c01e8f97d828": {
+      "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/834e22fd-a6be-4a6d-a271-c01e8f97d828.avif",
+      "phase": "FONDASI",
+      "pedagogicalProfile": "foundation",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD/TK",
+        "classroom": "",
+        "subject": "",
+        "profile": "foundation"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "HEALTHY HEROES! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #06 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan buah dan sayur, makanan bergizi seimbang, kebersihan tubuh, aktivitas fisik, istirahat yang cukup, pilihan minuman dan camilan, serta kebiasaan hidup sehat sehari-hari. Media dilengkapi video pemantik, aktivitas visual interaktif, kuis edukatif, dan mode SOLO, DUEL, TRIO, serta SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Mengenal beragam makanan bergizi.\n- Membiasakan diri menjaga kebersihan tubuh.\n- Mengenal manfaat aktivitas fisik dan bermain aktif.\n- Memahami pentingnya istirahat dan tidur yang cukup.\n- Mengenal pilihan minuman dan camilan yang beragam.\n- Mengembangkan kemandirian dalam melakukan kebiasaan sehat.\n- Menumbuhkan kepedulian terhadap kesehatan diri dan lingkungan."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Klik Mulai Belajar untuk menyaksikan video pemantik.",
+            "Pilih salah satu dari tujuh dunia hidup sehat.",
+            "Eksplorasi makanan bergizi dan kebiasaan merawat tubuh.",
+            "Ikuti aktivitas interaktif dan kuis edukatif.",
+            "Gunakan mode SOLO, DUEL, TRIO, atau SQUAD.",
+            "Lakukan refleksi dan praktikkan kebiasaan sehat dalam kehidupan sehari-hari."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "HEALTHY HEROES! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven learning worlds covering fruits and vegetables, balanced meals, personal hygiene, physical activity, healthy sleep routines, drinks and snacks, and everyday healthy habits. The resource features an introductory video, interactive activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Recognize a variety of nutritious foods.\n- Practice personal hygiene habits.\n- Understand the benefits of physical activity and active play.\n- Recognize the importance of sufficient rest and sleep.\n- Explore different drinks and snacks.\n- Develop independence in everyday healthy routines.\n- Foster awareness of personal health and environmental cleanliness."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Start learning by watching the introductory video.",
+            "Choose one of the seven healthy living learning worlds.",
+            "Explore nutritious foods and personal care habits.",
+            "Complete interactive activities and educational quizzes.",
+            "Play using SOLO, DUEL, TRIO, or SQUAD mode.",
+            "Reflect on healthy habits and practice them in everyday life."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "834e22fd-a6be-4a6d-a271-c01e8f97d828",
         "connections": [],
         "officialCertification": false
       }

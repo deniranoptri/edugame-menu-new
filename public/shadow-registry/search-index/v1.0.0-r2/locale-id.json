@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-55f80d1a",
+  "indexVersion": "2.0.0-local-preview+mc08-834e22fd",
   "invertedIndex": {
     "1": [
       4,
@@ -402,7 +402,8 @@
       44,
       47,
       53,
-      83
+      83,
+      112
     ],
     "aktivitas": [
       1,
@@ -424,7 +425,8 @@
       78,
       100,
       107,
-      111
+      111,
+      112
     ],
     "aktivitasipsifp": [
       50
@@ -502,7 +504,8 @@
       103,
       104,
       107,
-      111
+      111,
+      112
     ],
     "anak.": [
       5,
@@ -852,7 +855,8 @@
       90,
       103,
       104,
-      111
+      111,
+      112
     ],
     "benar.": [
       20
@@ -874,7 +878,8 @@
       18
     ],
     "beragam": [
-      14
+      14,
+      112
     ],
     "berbagai": [
       31,
@@ -986,7 +991,8 @@
       47,
       48,
       63,
-      103
+      103,
+      112
     ],
     "bermain.": [
       4
@@ -1089,7 +1095,8 @@
     "buah": [
       3,
       9,
-      15
+      15,
+      112
     ],
     "buat": [
       41
@@ -1328,7 +1335,8 @@
       93,
       97,
       108,
-      110
+      110,
+      112
     ],
     "damkar": [
       16
@@ -1434,7 +1442,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "dapat": [
       29,
@@ -1700,7 +1709,8 @@
       107,
       108,
       110,
-      111
+      111,
+      112
     ],
     "digitalliteracyifp": [
       61
@@ -1723,7 +1733,8 @@
       106,
       109,
       110,
-      111
+      111,
+      112
     ],
     "dimainkan": [
       29
@@ -1757,7 +1768,8 @@
       32,
       36,
       43,
-      84
+      84,
+      112
     ],
     "diskriminasi": [
       11
@@ -1823,7 +1835,8 @@
       45,
       48,
       107,
-      111
+      111,
+      112
     ],
     "duel.": [
       13
@@ -1839,7 +1852,8 @@
       14,
       48,
       107,
-      111
+      111,
+      112
     ],
     "dwibahasa": [
       13
@@ -1893,7 +1907,8 @@
       9,
       16,
       23,
-      66
+      66,
+      112
     ],
     "efektif": [
       25
@@ -2010,7 +2025,8 @@
       5
     ],
     "fisik": [
-      1
+      1,
+      112
     ],
     "fisik.": [
       21
@@ -2513,7 +2529,8 @@
       103,
       104,
       110,
-      111
+      111,
+      112
     ],
     "ifp.": [
       21,
@@ -2765,7 +2782,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "interaktif.": [
       1,
@@ -3229,7 +3247,8 @@
     ],
     "kemandirian": [
       5,
-      91
+      91,
+      112
     ],
     "kemerdekaan": [
       45,
@@ -3286,7 +3305,8 @@
       84
     ],
     "kesehatan": [
-      1
+      1,
+      112
     ],
     "keselamatan": [
       16
@@ -3555,7 +3575,8 @@
       107,
       109,
       110,
-      111
+      111,
+      112
     ],
     "kumpulan": [
       68
@@ -3648,7 +3669,8 @@
       103,
       107,
       110,
-      111
+      111,
+      112
     ],
     "lebih": [
       0,
@@ -3701,7 +3723,8 @@
       48,
       103,
       110,
-      111
+      111,
+      112
     ],
     "link": [
       11,
@@ -3860,7 +3883,8 @@
       107,
       108,
       110,
-      111
+      111,
+      112
     ],
     "mandiri": [
       6
@@ -4016,7 +4040,8 @@
       104,
       107,
       110,
-      111
+      111,
+      112
     ],
     "mediapipe": [
       1
@@ -4133,7 +4158,8 @@
       42,
       58,
       104,
-      108
+      108,
+      112
     ],
     "memaksimalkan": [
       70
@@ -4386,7 +4412,8 @@
       36,
       107,
       109,
-      111
+      111,
+      112
     ],
     "mengenal": [
       14,
@@ -4396,7 +4423,8 @@
       104,
       107,
       110,
-      111
+      111,
+      112
     ],
     "mengenali": [
       13,
@@ -4424,7 +4452,8 @@
       37,
       44,
       47,
-      49
+      49,
+      112
     ],
     "mengendalikan": [
       16
@@ -4483,7 +4512,8 @@
       104,
       107,
       110,
-      111
+      111,
+      112
     ],
     "menghadirkan": [
       18,
@@ -4583,7 +4613,8 @@
       49,
       107,
       110,
-      111
+      111,
+      112
     ],
     "menuntut": [
       24
@@ -4700,7 +4731,8 @@
       48,
       63,
       107,
-      111
+      111,
+      112
     ],
     "model": [
       64,
@@ -4929,7 +4961,8 @@
       109
     ],
     "pahlawan": [
-      2
+      2,
+      112
     ],
     "pai": [
       8,
@@ -5025,7 +5058,8 @@
       104,
       107,
       110,
-      111
+      111,
+      112
     ],
     "partisipasi": [
       9,
@@ -5071,7 +5105,8 @@
       91,
       103,
       107,
-      111
+      111,
+      112
     ],
     "paud.": [
       10
@@ -5262,7 +5297,8 @@
       107,
       108,
       110,
-      111
+      111,
+      112
     ],
     "pembelajaran.": [
       59,
@@ -5457,7 +5493,8 @@
     ],
     "pentingnya": [
       48,
-      103
+      103,
+      112
     ],
     "penulisan": [
       24
@@ -5606,7 +5643,8 @@
       40,
       44,
       48,
-      90
+      90,
+      112
     ],
     "pintar": [
       24,
@@ -6162,11 +6200,13 @@
     ],
     "sehari": [
       12,
-      28
+      28,
+      112
     ],
     "sehat": [
       8,
-      31
+      31,
+      112
     ],
     "sehat.": [
       0
@@ -6278,7 +6318,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "seru.": [
       49
@@ -6500,7 +6541,8 @@
       45,
       48,
       107,
-      111
+      111,
+      112
     ],
     "solusi": [
       87
@@ -6575,7 +6617,8 @@
       45,
       48,
       107,
-      111
+      111,
+      112
     ],
     "squad.": [
       5,
@@ -6849,7 +6892,8 @@
       14,
       109,
       110,
-      111
+      111,
+      112
     ],
     "terisi": [
       11
@@ -6965,7 +7009,8 @@
       91,
       103,
       107,
-      111
+      111,
+      112
     ],
     "tka": [
       26
@@ -7003,7 +7048,8 @@
       41,
       48,
       107,
-      111
+      111,
+      112
     ],
     "trio.": [
       36
@@ -7012,7 +7058,8 @@
       20
     ],
     "tubuh": [
-      1
+      1,
+      112
     ],
     "tubuh.": [
       1
@@ -7119,7 +7166,8 @@
       108,
       109,
       110,
-      111
+      111,
+      112
     ],
     "upload": [
       37
@@ -7191,7 +7239,8 @@
       74,
       89,
       100,
-      107
+      107,
+      112
     ],
     "visual.": [
       11,
@@ -7310,7 +7359,8 @@
       94,
       103,
       108,
-      111
+      111,
+      112
     ],
     "z": [
       5
@@ -7360,7 +7410,8 @@
       100,
       101,
       107,
-      111
+      111,
+      112
     ],
     "kesenjangan": [
       90
@@ -7436,7 +7487,8 @@
       98,
       99,
       101,
-      111
+      111,
+      112
     ],
     "cinema": [
       94
@@ -7505,7 +7557,8 @@
     ],
     "pemantik": [
       99,
-      111
+      111,
+      112
     ],
     "penjelasan": [
       99
@@ -7574,7 +7627,8 @@
       103
     ],
     "kebiasaan": [
-      103
+      103,
+      112
     ],
     "fondasi": [
       103
@@ -7622,7 +7676,8 @@
     "menjelajahi": [
       104,
       107,
-      111
+      111,
+      112
     ],
     "pembeda": [
       104
@@ -7736,11 +7791,13 @@
     "merupakan": [
       107,
       110,
-      111
+      111,
+      112
     ],
     "bilingual": [
       107,
-      111
+      111,
+      112
     ],
     "negaraku": [
       107
@@ -7751,7 +7808,8 @@
     ],
     "tujuh": [
       107,
-      111
+      111,
+      112
     ],
     "narasi": [
       107
@@ -7803,7 +7861,8 @@
       108
     ],
     "manfaat": [
-      108
+      108,
+      112
     ],
     "persen": [
       108
@@ -7834,7 +7893,8 @@
       109
     ],
     "melakukan": [
-      109
+      109,
+      112
     ],
     "suhu": [
       109
@@ -7930,7 +7990,8 @@
     ],
     "makanan": [
       110,
-      111
+      111,
+      112
     ],
     "ekosistem": [
       110
@@ -7981,7 +8042,8 @@
       110
     ],
     "hidup": [
-      110
+      110,
+      112
     ],
     "perpindahan": [
       110
@@ -8006,7 +8068,8 @@
     ],
     "kepedulian": [
       110,
-      111
+      111,
+      112
     ],
     "pelestarian": [
       110
@@ -8058,6 +8121,51 @@
     ],
     "sayang": [
       111
+    ],
+    "healthy": [
+      112
+    ],
+    "heroes": [
+      112
+    ],
+    "06": [
+      112
+    ],
+    "sayur": [
+      112
+    ],
+    "bergizi": [
+      112
+    ],
+    "seimbang": [
+      112
+    ],
+    "kebersihan": [
+      112
+    ],
+    "istirahat": [
+      112
+    ],
+    "cukup": [
+      112
+    ],
+    "minuman": [
+      112
+    ],
+    "camilan": [
+      112
+    ],
+    "hari": [
+      112
+    ],
+    "membiasakan": [
+      112
+    ],
+    "menjaga": [
+      112
+    ],
+    "tidur": [
+      112
     ]
   },
   "locale": "id",
@@ -10257,6 +10365,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "834e22fd-a6be-4a6d-a271-c01e8f97d828": {
+      "locale": "id",
+      "title": "HEALTHY HEROES! — Pahlawan Hidup Sehat",
+      "description": "HEALTHY HEROES! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #06 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan buah dan sayur, makanan bergizi seimbang, kebersihan tubuh, aktivitas fisik, istirahat yang cukup, pilihan minuman dan camilan, serta kebiasaan hidup sehat sehari-hari. Media dilengkapi video pemantik, aktivitas visual interaktif, kuis edukatif, dan mode SOLO, DUEL, TRIO, serta SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Mengenal beragam makanan bergizi.\n- Membiasakan diri menjaga kebersihan tubuh.\n- Mengenal manfaat aktivitas fisik dan bermain aktif.\n- Memahami pentingnya istirahat dan tidur yang cukup.\n- Mengenal pilihan minuman dan camilan yang beragam.\n- Mengembangkan kemandirian dalam melakukan kebiasaan sehat.\n- Menumbuhkan kepedulian terhadap kesehatan diri dan lingkungan."
+      ],
+      "routePath": "/learning/healthy-heroes-pahlawan-hidup-sehat",
+      "observedUrl": "https://papaninteraktif.com/learning/healthy-heroes-pahlawan-hidup-sehat",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10284,7 +10407,8 @@
       "13",
       "if",
       "05",
-      "id"
+      "id",
+      "06"
     ],
     "3": [
       "dan",
@@ -10445,7 +10569,8 @@
       "time",
       "liar",
       "laut",
-      "ciri"
+      "ciri",
+      "hari"
     ],
     "5": [
       ".xlsx",
@@ -10660,7 +10785,10 @@
       "lahan",
       "basah",
       "world",
-      "kasih"
+      "kasih",
+      "sayur",
+      "cukup",
+      "tidur"
     ],
     "6": [
       "20satu",
@@ -10873,7 +11001,8 @@
       "dampak",
       "ternak",
       "burung",
-      "sayang"
+      "sayang",
+      "heroes"
     ],
     "7": [
       "20garis",
@@ -11064,7 +11193,12 @@
       "amazing",
       "jelajah",
       "cirinya",
-      "bekerja"
+      "bekerja",
+      "healthy",
+      "bergizi",
+      "minuman",
+      "camilan",
+      "menjaga"
     ],
     "8": [
       "academy.",
@@ -11219,7 +11353,8 @@
       "populasi",
       "piramida",
       "meliputi",
-      "serangga"
+      "serangga",
+      "seimbang"
     ],
     "9": [
       "abstraksi",
@@ -11356,7 +11491,8 @@
       "penguapan",
       "percobaan",
       "ekosistem",
-      "organisme"
+      "organisme",
+      "istirahat"
     ],
     "10": [
       "alternatif",
@@ -11459,7 +11595,8 @@
       "bersambung",
       "membedakan",
       "kepedulian",
-      "peliharaan"
+      "peliharaan",
+      "kebersihan"
     ],
     "11": [
       "berdasarkan",
@@ -11544,7 +11681,8 @@
       "mengkristal",
       "memprediksi",
       "perpindahan",
-      "pelestarian"
+      "pelestarian",
+      "membiasakan"
     ],
     "12": [
       "berinteraksi",
