@@ -230,6 +230,21 @@
       "thumbnail": "/assets/creator-publications/bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c.avif",
       "publishedAt": "2026-12-28T01:25:17.210Z",
       "visibility": "published"
+    },
+    {
+      "id": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "AMAZING ANIMAL WORLD! — Jelajah Dunia Hewan",
+        "en": "AMAZING ANIMAL WORLD! — Discover the Animal Kingdom"
+      },
+      "routes": {
+        "id": "/learning/amazing-animal-world-jelajah-dunia-hewan",
+        "en": "/en/learning/amazing-animal-world-discover-the-animal-kingdom"
+      },
+      "thumbnail": "/assets/creator-publications/55f80d1a-475b-4f23-a484-3c6f02b7ec0f.avif",
+      "publishedAt": "2026-12-28T01:33:36.301Z",
+      "visibility": "published"
     }
   ]
 }

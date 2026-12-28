@@ -345,6 +345,53 @@
         "state": "published",
         "publishedAt": "2026-12-28T01:25:17.210Z"
       }
+    },
+    {
+      "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "AMAZING ANIMAL WORLD! — Jelajah Dunia Hewan",
+          "description": "AMAZING ANIMAL WORLD! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #05 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang meliputi hewan ternak, satwa liar, hewan laut, burung, serangga, hewan peliharaan, serta satwa khas Kalimantan. Media dilengkapi video pemantik, ilustrasi hewan, pengenalan habitat dan makanan, aktivitas interaktif, kuis, serta mode SOLO, DUEL, TRIO, dan SQUAD untuk mendukung pembelajaran menggunakan papan interaktif digital (IFP).",
+          "routePath": "/learning/amazing-animal-world-jelajah-dunia-hewan",
+          "observedUrl": "https://papaninteraktif.com/learning/amazing-animal-world-jelajah-dunia-hewan",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "AMAZING ANIMAL WORLD! — Discover the Animal Kingdom",
+          "description": "AMAZING ANIMAL WORLD! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven animal learning worlds, including farm animals, wildlife, marine animals, birds, insects, pets, and Kalimantan wildlife. The resource features an introductory video, visual exploration, animal habitats, interactive activities, quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+          "routePath": "/en/learning/amazing-animal-world-discover-the-animal-kingdom",
+          "observedUrl": "https://papaninteraktif.com/en/learning/amazing-animal-world-discover-the-animal-kingdom",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/55f80d1a-475b-4f23-a484-3c6f02b7ec0f.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-28T01:33:36.301Z"
+      }
     }
   ],
   "articles": [

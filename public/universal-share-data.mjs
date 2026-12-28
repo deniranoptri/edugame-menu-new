@@ -1211,6 +1211,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/amazing-animal-world-jelajah-dunia-hewan": {
+      "canonical": "https://papaninteraktif.com/learning/amazing-animal-world-jelajah-dunia-hewan",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/amazing-animal-world-discover-the-animal-kingdom": {
+      "canonical": "https://papaninteraktif.com/en/learning/amazing-animal-world-discover-the-animal-kingdom",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

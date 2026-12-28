@@ -356,6 +356,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "55f80d1a-475b-4f23-a484-3c6f02b7ec0f": {
+      "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+      "url": "https://animal.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1447,6 +1457,75 @@
       },
       "academic": {
         "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "55f80d1a-475b-4f23-a484-3c6f02b7ec0f": {
+      "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/55f80d1a-475b-4f23-a484-3c6f02b7ec0f.avif",
+      "phase": "FONDASI",
+      "pedagogicalProfile": "foundation",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD/TK",
+        "classroom": "",
+        "subject": "",
+        "profile": "foundation"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "AMAZING ANIMAL WORLD! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #05 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang meliputi hewan ternak, satwa liar, hewan laut, burung, serangga, hewan peliharaan, serta satwa khas Kalimantan. Media dilengkapi video pemantik, ilustrasi hewan, pengenalan habitat dan makanan, aktivitas interaktif, kuis, serta mode SOLO, DUEL, TRIO, dan SQUAD untuk mendukung pembelajaran menggunakan papan interaktif digital (IFP).",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "Tujuan pembelajaran ID\n- Mengenal berbagai jenis hewan dan ciri-cirinya.\n- Mengidentifikasi makanan dan habitat hewan.\n- Mengelompokkan hewan berdasarkan karakteristik sederhana.\n- Mengenal satwa khas Kalimantan.\n- Mengembangkan kemampuan mengamati, berbahasa, dan bekerja sama.\n- Menumbuhkan kasih sayang terhadap hewan dan kepedulian terhadap lingkungan."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Klik Mulai Belajar dan saksikan video pemantik.",
+            "Pilih salah satu dari tujuh dunia hewan.",
+            "Kenali nama, ciri tubuh, makanan, dan habitat hewan.",
+            "Ikuti aktivitas memasangkan, mengelompokkan, dan merawat hewan.",
+            "Bermain menggunakan mode SOLO, DUEL, TRIO, atau SQUAD.",
+            "Akhiri pembelajaran dengan refleksi tentang pentingnya menyayangi dan melindungi hewan."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "AMAZING ANIMAL WORLD! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven animal learning worlds, including farm animals, wildlife, marine animals, birds, insects, pets, and Kalimantan wildlife. The resource features an introductory video, visual exploration, animal habitats, interactive activities, quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Recognize different animals and their characteristics.\n- Identify animal food and habitats.\n- Classify animals using simple characteristics.\n- Discover wildlife native to Kalimantan.\n- Develop observation, communication, and collaboration skills.\n- Foster compassion for animals and environmental awareness."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Start learning and watch the introductory video.",
+            "Choose one of the seven animal learning worlds.",
+            "Explore animal names, characteristics, food, and habitats.",
+            "Complete matching, classification, and animal care activities.",
+            "Play using SOLO, DUEL, TRIO, or SQUAD mode.",
+            "Reflect on ways to love and protect animals."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
         "connections": [],
         "officialCertification": false
       }

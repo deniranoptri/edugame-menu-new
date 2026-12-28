@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-bca72a4f",
+  "indexVersion": "2.0.0-local-preview+mc08-55f80d1a",
   "invertedIndex": {
     "1": [
       4,
@@ -268,7 +268,8 @@
       106,
       107,
       109,
-      110
+      110,
+      111
     ],
     "abilities.": [
       24
@@ -362,7 +363,8 @@
       100,
       101,
       103,
-      107
+      107,
+      111
     ],
     "activities.": [
       37,
@@ -520,7 +522,8 @@
       104,
       105,
       106,
-      109
+      109,
+      111
     ],
     "anagram": [
       20
@@ -620,7 +623,8 @@
       107,
       108,
       109,
-      110
+      110,
+      111
     ],
     "angka": [
       4,
@@ -630,11 +634,13 @@
     ],
     "animal": [
       14,
-      38
+      38,
+      111
     ],
     "animals": [
       5,
-      15
+      15,
+      111
     ],
     "answer": [
       26
@@ -800,7 +806,8 @@
       38,
       48,
       84,
-      110
+      110,
+      111
     ],
     "awareness.": [
       16,
@@ -908,7 +915,8 @@
       13,
       40,
       107,
-      110
+      110,
+      111
     ],
     "biodiversity": [
       38,
@@ -1130,7 +1138,8 @@
       35,
       103,
       104,
-      107
+      107,
+      111
     ],
     "chromebooks": [
       49
@@ -1199,7 +1208,8 @@
       89,
       103,
       107,
-      110
+      110,
+      111
     ],
     "classroom.": [
       66,
@@ -1253,7 +1263,8 @@
       25,
       42,
       81,
-      82
+      82,
+      111
     ],
     "collaborative": [
       4,
@@ -1624,7 +1635,8 @@
       103,
       107,
       109,
-      110
+      110,
+      111
     ],
     "development": [
       51,
@@ -1711,7 +1723,8 @@
       57,
       60,
       107,
-      108
+      108,
+      111
     ],
     "discovery.": [
       49
@@ -1814,7 +1827,8 @@
       44,
       45,
       48,
-      107
+      107,
+      111
     ],
     "dunia": [
       14
@@ -2130,7 +2144,8 @@
     "environmental": [
       19,
       48,
-      110
+      110,
+      111
     ],
     "equivalent": [
       28
@@ -2176,7 +2191,8 @@
     "exploration": [
       39,
       91,
-      107
+      107,
+      111
     ],
     "exploration.": [
       39
@@ -2188,7 +2204,8 @@
       104,
       107,
       109,
-      110
+      110,
+      111
     ],
     "exponent": [
       43
@@ -2418,7 +2435,8 @@
       107,
       108,
       109,
-      110
+      110,
+      111
     ],
     "forest": [
       19
@@ -2454,7 +2472,8 @@
       44,
       45,
       81,
-      107
+      107,
+      111
     ],
     "foundational": [
       5,
@@ -2713,7 +2732,8 @@
       89
     ],
     "habitats": [
-      38
+      38,
+      111
     ],
     "habits": [
       21,
@@ -2852,7 +2872,8 @@
       104,
       107,
       109,
-      110
+      110,
+      111
     ],
     "ifp": [
       4,
@@ -2981,7 +3002,8 @@
     "including": [
       8,
       19,
-      63
+      63,
+      111
     ],
     "inclusive": [
       60
@@ -3140,7 +3162,8 @@
       107,
       108,
       109,
-      110
+      110,
+      111
     ],
     "interactively.": [
       27,
@@ -3191,7 +3214,8 @@
       14
     ],
     "introductory": [
-      13
+      13,
+      111
     ],
     "investigation": [
       72
@@ -3268,7 +3292,8 @@
       103,
       104,
       107,
-      110
+      110,
+      111
     ],
     "islamic": [
       8,
@@ -3387,7 +3412,8 @@
     "kalimantan": [
       3,
       107,
-      110
+      110,
+      111
     ],
     "kancil": [
       24
@@ -3439,7 +3465,8 @@
       48,
       91,
       103,
-      107
+      107,
+      111
     ],
     "kites": [
       18
@@ -3554,7 +3581,8 @@
       102,
       103,
       104,
-      107
+      107,
+      111
     ],
     "learningresource": [
       38
@@ -4036,7 +4064,8 @@
       45,
       48,
       63,
-      107
+      107,
+      111
     ],
     "modes.": [
       0,
@@ -4208,7 +4237,8 @@
       12,
       46,
       107,
-      109
+      109,
+      111
     ],
     "ocean": [
       5
@@ -4776,7 +4806,8 @@
       48,
       91,
       103,
-      107
+      107,
+      111
     ],
     "presentations": [
       33
@@ -5004,7 +5035,8 @@
       101,
       106,
       107,
-      110
+      110,
+      111
     ],
     "quizzes.": [
       30,
@@ -5094,7 +5126,8 @@
       32,
       44,
       103,
-      107
+      107,
+      111
     ],
     "rectangles": [
       18
@@ -5154,7 +5187,8 @@
       101,
       103,
       104,
-      107
+      107,
+      111
     ],
     "resources": [
       33,
@@ -5520,7 +5554,8 @@
       5,
       15,
       16,
-      30
+      30,
+      111
     ],
     "simulation": [
       39,
@@ -5548,7 +5583,8 @@
       23,
       24,
       107,
-      109
+      109,
+      111
     ],
     "skills.": [
       12,
@@ -5656,7 +5692,8 @@
       44,
       45,
       48,
-      107
+      107,
+      111
     ],
     "solutions.": [
       35
@@ -5772,7 +5809,8 @@
       44,
       45,
       48,
-      107
+      107,
+      111
     ],
     "square": [
       43
@@ -6247,11 +6285,13 @@
       105,
       107,
       109,
-      110
+      110,
+      111
     ],
     "their": [
       14,
-      103
+      103,
+      111
     ],
     "themed": [
       5,
@@ -6401,7 +6441,8 @@
       89,
       103,
       104,
-      109
+      109,
+      111
     ],
     "toggle.": [
       41
@@ -6517,7 +6558,8 @@
       36,
       41,
       48,
-      107
+      107,
+      111
     ],
     "tts": [
       20
@@ -6628,7 +6670,8 @@
       87,
       88,
       89,
-      103
+      103,
+      111
     ],
     "value": [
       32
@@ -6719,7 +6762,8 @@
       89,
       100,
       104,
-      107
+      107,
+      111
     ],
     "visualization.": [
       39
@@ -6815,7 +6859,8 @@
       98
     ],
     "wildlife": [
-      38
+      38,
+      111
     ],
     "wildlife.": [
       14
@@ -6895,12 +6940,14 @@
     "world": [
       28,
       51,
-      81
+      81,
+      111
     ],
     "worlds": [
       5,
       48,
-      107
+      107,
+      111
     ],
     "writing": [
       21
@@ -6993,7 +7040,8 @@
       91
     ],
     "communication": [
-      91
+      91,
+      111
     ],
     "relationships": [
       91,
@@ -7069,7 +7117,8 @@
     "video": [
       94,
       96,
-      99
+      99,
+      111
     ],
     "cinema": [
       94
@@ -7444,7 +7493,8 @@
     ],
     "different": [
       105,
-      109
+      109,
+      111
     ],
     "materials": [
       105
@@ -7490,7 +7540,8 @@
       110
     ],
     "seven": [
-      107
+      107,
+      111
     ],
     "includes": [
       107,
@@ -7620,7 +7671,8 @@
       110
     ],
     "food": [
-      110
+      110,
+      111
     ],
     "chain": [
       110
@@ -7669,6 +7721,42 @@
     ],
     "conservation": [
       110
+    ],
+    "amazing": [
+      111
+    ],
+    "kingdom": [
+      111
+    ],
+    "farm": [
+      111
+    ],
+    "marine": [
+      111
+    ],
+    "birds": [
+      111
+    ],
+    "insects": [
+      111
+    ],
+    "pets": [
+      111
+    ],
+    "features": [
+      111
+    ],
+    "characteristics": [
+      111
+    ],
+    "classify": [
+      111
+    ],
+    "native": [
+      111
+    ],
+    "compassion": [
+      111
     ]
   },
   "locale": "en",
@@ -9628,6 +9716,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "55f80d1a-475b-4f23-a484-3c6f02b7ec0f": {
+      "locale": "en",
+      "title": "AMAZING ANIMAL WORLD! — Discover the Animal Kingdom",
+      "description": "AMAZING ANIMAL WORLD! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven animal learning worlds, including farm animals, wildlife, marine animals, birds, insects, pets, and Kalimantan wildlife. The resource features an introductory video, visual exploration, animal habitats, interactive activities, quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Recognize different animals and their characteristics.\n- Identify animal food and habitats.\n- Classify animals using simple characteristics.\n- Discover wildlife native to Kalimantan.\n- Develop observation, communication, and collaboration skills.\n- Foster compassion for animals and environmental awareness."
+      ],
+      "routePath": "/en/learning/amazing-animal-world-discover-the-animal-kingdom",
+      "observedUrl": "https://papaninteraktif.com/en/learning/amazing-animal-world-discover-the-animal-kingdom",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9815,7 +9918,9 @@
       "rain",
       "food",
       "webs",
-      "what"
+      "what",
+      "farm",
+      "pets"
     ],
     "5": [
       "about",
@@ -10003,7 +10108,8 @@
       "foods",
       "cycle",
       "gases",
-      "chain"
+      "chain",
+      "birds"
     ],
     "6": [
       "20satu",
@@ -10187,7 +10293,9 @@
       "adjust",
       "chains",
       "graphs",
-      "affect"
+      "affect",
+      "marine",
+      "native"
     ],
     "7": [
       "20garis",
@@ -10379,7 +10487,10 @@
       "melting",
       "between",
       "wetland",
-      "trophic"
+      "trophic",
+      "amazing",
+      "kingdom",
+      "insects"
     ],
     "8": [
       "abstract",
@@ -10571,7 +10682,9 @@
       "behavior",
       "freezing",
       "pyramids",
-      "transfer"
+      "transfer",
+      "features",
+      "classify"
     ],
     "9": [
       "accuracy.",
@@ -10815,7 +10928,8 @@
       "deposition",
       "substances",
       "ecosystems",
-      "population"
+      "population",
+      "compassion"
     ],
     "11": [
       "activities.",
@@ -10993,7 +11107,8 @@
       "interdependence",
       "representations",
       "responsiveness.",
-      "stationrotation"
+      "stationrotation",
+      "characteristics"
     ],
     "16": [
       "characteristics.",

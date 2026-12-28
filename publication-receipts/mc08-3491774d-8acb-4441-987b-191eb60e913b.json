@@ -1,0 +1,99 @@
+{
+  "contentId": "55f80d1a-475b-4f23-a484-3c6f02b7ec0f",
+  "revisionId": "32108f88-cfa3-4ef8-ab45-28335aab9328",
+  "reviewId": "98543356-fe0b-40c8-9def-29b5ae302d06",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2026-12-28T01:33:36.301Z",
+  "oldCanonicalCount": 203,
+  "newCanonicalCount": 205,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/amazing-animal-world-jelajah-dunia-hewan",
+    "en": "https://papaninteraktif.com/en/learning/amazing-animal-world-discover-the-animal-kingdom"
+  },
+  "assetPath": "/assets/creator-publications/55f80d1a-475b-4f23-a484-3c6f02b7ec0f.avif",
+  "destination": "https://animal.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "2821261a1d53789dff5acc8ff064a9272ba888df9cc86059dca4fa85e78d8b7c",
+      "bytes": 176575
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "9404294c587fbfcb948cbac84798c571c24142e9bb88f5045b9450a67bd191ed",
+      "bytes": 191275
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "4a7b2f3f81d5df2befbf0361abcea3aca392b38e8451af7c872ad211b2e3f5db",
+      "bytes": 221117
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "49a534281a5d52164dc11a15f1fb206a0a4cfe237746c443059bb60a812f1a42",
+      "bytes": 204004
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "57d7fcb401b00d18924cf0e2b568b87f622f2b00627b0f6b128906d5fc4e1fb7",
+      "bytes": 2562
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "f948dbda0ec4bd87b6e1f15fdeebda91140bb582b86e1f025d485be2ed5ede73",
+      "bytes": 21778
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "7e853069c6f22ef979e3f01f1d61ceb0518c86dc5984edcfdf6efe32501971cd",
+      "bytes": 34173
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "a56e5a64a674a6e2eabfe8772db53a4ed1f2a0702252cc0a8a1896ef863c275e",
+      "bytes": 70976
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "c9ff7e8a827ac3c012bbf672857e8e29c4507b01b8dd3ffaff4da4cf66362a48",
+      "bytes": 8504
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "6e5af6f807094d0b6ff18751a8f5b454fc5c19b25b509efd6459243ac3eea81f",
+      "bytes": 48996
+    },
+    {
+      "path": "public/assets/creator-publications/55f80d1a-475b-4f23-a484-3c6f02b7ec0f.avif",
+      "sha256": "042840c1ae204dcab25db5161955810b6248ff0c6bcfb3bb17a3a375704a113f",
+      "bytes": 84507
+    },
+    {
+      "path": "public/_mandai-pages/creator-55f80d1a-475b-4f23-a484-3c6f02b7ec0f-id.html",
+      "sha256": "66624db8f2886ed9673b21a19d94e8aae3a5c855a421b4109e2b0569f3b5e301",
+      "bytes": 6701
+    },
+    {
+      "path": "public/_mandai-pages/creator-55f80d1a-475b-4f23-a484-3c6f02b7ec0f-en.html",
+      "sha256": "b71acd31637f704974719d19d92732cf80e7e59627ad49f8177374d1685319cf",
+      "bytes": 6570
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "2387c767f2358b5fa812513706334baf5a0ded36596e7acbda123300119602d5",
+      "bytes": 20908
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "1eb152949a8b25485a40265f1979d23ed38143d9af8ce23ceb814708ea02798b",
+      "bytes": 89058
+    }
+  ],
+  "jobId": "3491774d-8acb-4441-987b-191eb60e913b",
+  "releaseDigest": "c57e2d48c19a8a8045ecb7b717e180d267dd69482987c43a8262dab0ca378766"
+}
