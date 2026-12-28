@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-fc2bc1c9",
+  "indexVersion": "2.0.0-local-preview+mc08-bca72a4f",
   "invertedIndex": {
     "1": [
       4,
@@ -267,7 +267,8 @@
       99,
       106,
       107,
-      109
+      109,
+      110
     ],
     "abilities.": [
       24
@@ -532,7 +533,8 @@
       40
     ],
     "analyze": [
-      40
+      40,
+      110
     ],
     "and": [
       0,
@@ -617,7 +619,8 @@
       106,
       107,
       108,
-      109
+      109,
+      110
     ],
     "angka": [
       4,
@@ -796,7 +799,8 @@
       16,
       38,
       48,
-      84
+      84,
+      110
     ],
     "awareness.": [
       16,
@@ -813,7 +817,8 @@
       66
     ],
     "balance": [
-      44
+      44,
+      110
     ],
     "balloon": [
       34
@@ -835,7 +840,8 @@
     ],
     "banua": [
       3,
-      107
+      107,
+      110
     ],
     "based": [
       1,
@@ -901,10 +907,12 @@
     "bilingual": [
       13,
       40,
-      107
+      107,
+      110
     ],
     "biodiversity": [
-      38
+      38,
+      110
     ],
     "biology": [
       19
@@ -1190,7 +1198,8 @@
       88,
       89,
       103,
-      107
+      107,
+      110
     ],
     "classroom.": [
       66,
@@ -1578,7 +1587,8 @@
       33,
       37,
       103,
-      104
+      104,
+      110
     ],
     "desktop": [
       13
@@ -1613,7 +1623,8 @@
       48,
       103,
       107,
-      109
+      109,
+      110
     ],
     "development": [
       51,
@@ -1912,7 +1923,8 @@
       48,
       49,
       93,
-      108
+      108,
+      110
     ],
     "educational": [
       1,
@@ -2015,7 +2027,8 @@
       47,
       48,
       49,
-      63
+      63,
+      110
     ],
     "emergency": [
       2
@@ -2116,7 +2129,8 @@
     ],
     "environmental": [
       19,
-      48
+      48,
+      110
     ],
     "equivalent": [
       28
@@ -2173,7 +2187,8 @@
       103,
       104,
       107,
-      109
+      109,
+      110
     ],
     "exponent": [
       43
@@ -2316,7 +2331,8 @@
       89,
       98,
       103,
-      104
+      104,
+      110
     ],
     "flexible": [
       6
@@ -2401,7 +2417,8 @@
       105,
       107,
       108,
-      109
+      109,
+      110
     ],
     "forest": [
       19
@@ -2811,7 +2828,8 @@
       66,
       81,
       108,
-      109
+      109,
+      110
     ],
     "huruf": [
       21
@@ -2833,7 +2851,8 @@
       32,
       104,
       107,
-      109
+      109,
+      110
     ],
     "ifp": [
       4,
@@ -2956,7 +2975,8 @@
       88,
       93,
       104,
-      109
+      109,
+      110
     ],
     "including": [
       8,
@@ -3119,7 +3139,8 @@
       106,
       107,
       108,
-      109
+      109,
+      110
     ],
     "interactively.": [
       27,
@@ -3246,7 +3267,8 @@
       98,
       103,
       104,
-      107
+      107,
+      110
     ],
     "islamic": [
       8,
@@ -3364,7 +3386,8 @@
     ],
     "kalimantan": [
       3,
-      107
+      107,
+      110
     ],
     "kancil": [
       24
@@ -3571,7 +3594,8 @@
     ],
     "levels": [
       5,
-      17
+      17,
+      110
     ],
     "levels.": [
       6,
@@ -4209,7 +4233,8 @@
       98,
       103,
       105,
-      109
+      109,
+      110
     ],
     "offer": [
       26
@@ -4341,7 +4366,8 @@
       49,
       98,
       103,
-      104
+      104,
+      110
     ],
     "panels.": [
       0,
@@ -4977,7 +5003,8 @@
       97,
       101,
       106,
-      107
+      107,
+      110
     ],
     "quizzes.": [
       30,
@@ -5017,7 +5044,8 @@
     "real": [
       28,
       51,
-      81
+      81,
+      110
     ],
     "reasoning": [
       2,
@@ -5187,7 +5215,8 @@
     ],
     "roles": [
       16,
-      57
+      57,
+      110
     ],
     "root": [
       43
@@ -5305,7 +5334,8 @@
       88,
       92,
       105,
-      108
+      108,
+      110
     ],
     "science.": [
       40
@@ -5498,7 +5528,8 @@
       109
     ],
     "simulator": [
-      16
+      16,
+      110
     ],
     "simultaneous": [
       17
@@ -5887,7 +5918,8 @@
       44,
       45,
       105,
-      109
+      109,
+      110
     ],
     "students.": [
       26
@@ -6214,7 +6246,8 @@
       104,
       105,
       107,
-      109
+      109,
+      110
     ],
     "their": [
       14,
@@ -6236,7 +6269,8 @@
     ],
     "three": [
       5,
-      23
+      23,
+      110
     ],
     "three.js": [
       39
@@ -6262,7 +6296,8 @@
       105,
       107,
       108,
-      109
+      109,
+      110
     ],
     "tickets": [
       33
@@ -6289,7 +6324,8 @@
     ],
     "time": [
       3,
-      13
+      13,
+      110
     ],
     "timing": [
       1
@@ -6599,7 +6635,8 @@
     ],
     "values": [
       32,
-      42
+      42,
+      110
     ],
     "vegetable": [
       31
@@ -6646,7 +6683,8 @@
       105,
       106,
       108,
-      109
+      109,
+      110
     ],
     "vision": [
       1
@@ -6809,7 +6847,8 @@
     ],
     "within": [
       13,
-      93
+      93,
+      110
     ],
     "without": [
       11,
@@ -6957,7 +6996,8 @@
       91
     ],
     "relationships": [
-      91
+      91,
+      110
     ],
     "developmentally": [
       91
@@ -7000,7 +7040,8 @@
       93,
       105,
       106,
-      109
+      109,
+      110
     ],
     "lets": [
       93
@@ -7104,7 +7145,8 @@
     "simulations": [
       96,
       101,
-      108
+      108,
+      110
     ],
     "thematic": [
       96,
@@ -7383,13 +7425,15 @@
       105
     ],
     "energy": [
-      105
+      105,
+      110
     ],
     "indicators": [
       105
     ],
     "investigate": [
-      105
+      105,
+      110
     ],
     "electrical": [
       105,
@@ -7442,7 +7486,8 @@
       107
     ],
     "south": [
-      107
+      107,
+      110
     ],
     "seven": [
       107
@@ -7503,7 +7548,8 @@
       109
     ],
     "changes": [
-      109
+      109,
+      110
     ],
     "heat": [
       109
@@ -7542,7 +7588,8 @@
       109
     ],
     "explain": [
-      109
+      109,
+      110
     ],
     "affects": [
       109
@@ -7569,7 +7616,59 @@
       109
     ],
     "between": [
-      109
+      109,
+      110
+    ],
+    "food": [
+      110
+    ],
+    "chain": [
+      110
+    ],
+    "ecosystem": [
+      110
+    ],
+    "wetland": [
+      110
+    ],
+    "ecosystems": [
+      110
+    ],
+    "chains": [
+      110
+    ],
+    "webs": [
+      110
+    ],
+    "pyramids": [
+      110
+    ],
+    "what": [
+      110
+    ],
+    "if": [
+      110
+    ],
+    "population": [
+      110
+    ],
+    "graphs": [
+      110
+    ],
+    "organisms": [
+      110
+    ],
+    "transfer": [
+      110
+    ],
+    "trophic": [
+      110
+    ],
+    "affect": [
+      110
+    ],
+    "conservation": [
+      110
     ]
   },
   "locale": "en",
@@ -9514,6 +9613,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c": {
+      "locale": "en",
+      "title": "Banua Food Chain & Ecosystem Simulator",
+      "description": "Banua Food Chain & Ecosystem Simulator is a bilingual virtual laboratory designed for elementary science education. Students explore three South Kalimantan wetland ecosystems through interactive food chains, food webs, energy pyramids, What-If population simulations, real-time graphs, and classroom quizzes designed for interactive flat panels.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Identify the roles of organisms in food chains.\n- Analyze relationships within food webs.\n- Explain energy transfer between trophic levels.\n- Investigate how population changes affect ecosystem balance.\n- Explore South Kalimantan wetland biodiversity.\n- Develop environmental awareness and conservation values."
+      ],
+      "routePath": "/en/virtual-labs/banua-food-chain-ecosystem-simulator",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/banua-food-chain-ecosystem-simulator",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -9544,7 +9658,8 @@
       "in",
       "12",
       "11",
-      "20"
+      "20",
+      "if"
     ],
     "3": [
       "and",
@@ -9697,7 +9812,10 @@
       "cafe",
       "mini",
       "heat",
-      "rain"
+      "rain",
+      "food",
+      "webs",
+      "what"
     ],
     "5": [
       "about",
@@ -9884,7 +10002,8 @@
       "seven",
       "foods",
       "cycle",
-      "gases"
+      "gases",
+      "chain"
     ],
     "6": [
       "20satu",
@@ -10065,7 +10184,10 @@
       "dances",
       "states",
       "matter",
-      "adjust"
+      "adjust",
+      "chains",
+      "graphs",
+      "affect"
     ],
     "7": [
       "20garis",
@@ -10255,7 +10377,9 @@
       "explain",
       "affects",
       "melting",
-      "between"
+      "between",
+      "wetland",
+      "trophic"
     ],
     "8": [
       "abstract",
@@ -10445,7 +10569,9 @@
       "clothing",
       "particle",
       "behavior",
-      "freezing"
+      "freezing",
+      "pyramids",
+      "transfer"
     ],
     "9": [
       "accuracy.",
@@ -10578,7 +10704,9 @@
       "diversity",
       "tolerance",
       "exploring",
-      "chocolate"
+      "chocolate",
+      "ecosystem",
+      "organisms"
     ],
     "10": [
       "abilities.",
@@ -10685,7 +10813,9 @@
       "electrical",
       "patriotism",
       "deposition",
-      "substances"
+      "substances",
+      "ecosystems",
+      "population"
     ],
     "11": [
       "activities.",
@@ -10812,7 +10942,8 @@
       "conductivity",
       "temperatures",
       "condensation",
-      "relationship"
+      "relationship",
+      "conservation"
     ],
     "13": [
       "brainstorming",

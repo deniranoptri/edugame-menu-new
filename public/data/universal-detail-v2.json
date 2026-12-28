@@ -346,6 +346,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c": {
+      "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+      "url": "https://ekosistem.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1368,6 +1378,75 @@
       },
       "academic": {
         "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c": {
+      "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/creator-publications/bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c.avif",
+      "phase": "C",
+      "pedagogicalProfile": "school",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD/MI",
+        "classroom": "5",
+        "subject": "IPAS",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Simulator Rantai Makanan & Ekosistem Banua merupakan laboratorium maya interaktif MANDAI LEARNING #13 untuk pembelajaran IPAS SD Fase C. Siswa dapat mengeksplorasi tiga ekosistem khas Kalimantan Selatan, yaitu sawah rawa, sungai dan rawa gambut, serta hutan mangrove. Media dilengkapi simulasi perubahan populasi What-If, grafik real-time, jaring-jaring makanan, piramida energi, dan arena kuis interaktif untuk mendukung pembelajaran menggunakan papan interaktif digital (IFP).",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "IPAS",
+          "body": "",
+          "objectives": [
+            "- Mengidentifikasi peran organisme dalam rantai makanan.\n- Menganalisis hubungan antarmakhluk hidup dalam jaring-jaring makanan.\n- Menjelaskan perpindahan energi antartingkat trofik.\n- Menganalisis dampak perubahan populasi terhadap keseimbangan ekosistem melalui simulasi.\n- Mengenal keanekaragaman ekosistem lahan basah Kalimantan Selatan.\n- Menumbuhkan kepedulian terhadap pelestarian lingkungan."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Pilih salah satu dari tiga ekosistem Banua.",
+            "Identifikasi produsen, konsumen, dan pengurai.",
+            "Ubah populasi organisme menggunakan simulator What-If.",
+            "Amati perubahan grafik dan keseimbangan ekosistem.",
+            "Eksplorasi jaring-jaring makanan dan piramida energi.",
+            "Selesaikan kuis interaktif dan diskusikan hasilnya."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Banua Food Chain & Ecosystem Simulator is a bilingual virtual laboratory designed for elementary science education. Students explore three South Kalimantan wetland ecosystems through interactive food chains, food webs, energy pyramids, What-If population simulations, real-time graphs, and classroom quizzes designed for interactive flat panels.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Identify the roles of organisms in food chains.\n- Analyze relationships within food webs.\n- Explain energy transfer between trophic levels.\n- Investigate how population changes affect ecosystem balance.\n- Explore South Kalimantan wetland biodiversity.\n- Develop environmental awareness and conservation values."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Select one of the three Banua ecosystems.",
+            "Identify producers, consumers, and decomposers.",
+            "Adjust organism populations using the What-If simulator.",
+            "Observe changes in population graphs.",
+            "Explore food webs and energy pyramids.",
+            "Complete interactive quizzes and discuss the results."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
         "connections": [],
         "officialCertification": false
       }

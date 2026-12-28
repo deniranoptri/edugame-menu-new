@@ -295,6 +295,56 @@
         "state": "published",
         "publishedAt": "2026-12-28T00:45:29.102Z"
       }
+    },
+    {
+      "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5"
+      ],
+      "subjectIds": [
+        "subject_ipas"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Simulator Rantai Makanan & Ekosistem Banua",
+          "description": "Simulator Rantai Makanan & Ekosistem Banua merupakan laboratorium maya interaktif MANDAI LEARNING #13 untuk pembelajaran IPAS SD Fase C. Siswa dapat mengeksplorasi tiga ekosistem khas Kalimantan Selatan, yaitu sawah rawa, sungai dan rawa gambut, serta hutan mangrove. Media dilengkapi simulasi perubahan populasi What-If, grafik real-time, jaring-jaring makanan, piramida energi, dan arena kuis interaktif untuk mendukung pembelajaran menggunakan papan interaktif digital (IFP).",
+          "routePath": "/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Banua Food Chain & Ecosystem Simulator",
+          "description": "Banua Food Chain & Ecosystem Simulator is a bilingual virtual laboratory designed for elementary science education. Students explore three South Kalimantan wetland ecosystems through interactive food chains, food webs, energy pyramids, What-If population simulations, real-time graphs, and classroom quizzes designed for interactive flat panels.",
+          "routePath": "/en/virtual-labs/banua-food-chain-ecosystem-simulator",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/banua-food-chain-ecosystem-simulator",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-28T01:25:17.210Z"
+      }
     }
   ],
   "articles": [

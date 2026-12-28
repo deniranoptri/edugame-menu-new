@@ -1191,6 +1191,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1",
       "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/simulator-rantai-makanan-ekosistem": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/banua-food-chain-ecosystem-simulator": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/banua-food-chain-ecosystem-simulator",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

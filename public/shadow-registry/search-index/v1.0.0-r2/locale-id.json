@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-fc2bc1c9",
+  "indexVersion": "2.0.0-local-preview+mc08-bca72a4f",
   "invertedIndex": {
     "1": [
       4,
@@ -104,7 +104,8 @@
       105
     ],
     "13": [
-      19
+      19,
+      110
     ],
     "15": [
       5,
@@ -607,7 +608,8 @@
       36,
       49,
       106,
-      109
+      109,
+      110
     ],
     "arithmetic": [
       36
@@ -781,7 +783,8 @@
     ],
     "banua": [
       3,
-      107
+      107,
+      110
     ],
     "baru.": [
       7
@@ -1120,7 +1123,8 @@
       27,
       105,
       106,
-      109
+      109,
+      110
     ],
     "cakupan": [
       45
@@ -1316,7 +1320,8 @@
       61,
       93,
       97,
-      108
+      108,
+      110
     ],
     "damkar": [
       16
@@ -1420,14 +1425,16 @@
       106,
       107,
       108,
-      109
+      109,
+      110
     ],
     "dapat": [
       29,
       96,
       104,
       108,
-      109
+      109,
+      110
     ],
     "dari": [
       8,
@@ -1683,7 +1690,8 @@
       103,
       104,
       107,
-      108
+      108,
+      110
     ],
     "digitalliteracyifp": [
       61
@@ -1704,7 +1712,8 @@
       17,
       37,
       106,
-      109
+      109,
+      110
     ],
     "dimainkan": [
       29
@@ -1969,7 +1978,8 @@
       27,
       103,
       105,
-      106
+      106,
+      110
     ],
     "fasilitasi": [
       72,
@@ -2397,7 +2407,8 @@
       104
     ],
     "hutan": [
-      19
+      19,
+      110
     ],
     "ice": [
       23,
@@ -2485,7 +2496,8 @@
       89,
       98,
       103,
-      104
+      104,
+      110
     ],
     "ifp.": [
       21,
@@ -2735,7 +2747,8 @@
       106,
       107,
       108,
-      109
+      109,
+      110
     ],
     "interaktif.": [
       1,
@@ -2783,7 +2796,8 @@
       92,
       105,
       108,
-      109
+      109,
+      110
     ],
     "ips": [
       19,
@@ -2827,7 +2841,8 @@
       35
     ],
     "jaring": [
-      39
+      39,
+      110
     ],
     "jasmani": [
       1
@@ -2947,7 +2962,8 @@
     ],
     "kalimantan": [
       3,
-      107
+      107,
+      110
     ],
     "kalimat": [
       25,
@@ -3009,7 +3025,8 @@
       33
     ],
     "keanekaragaman": [
-      38
+      38,
+      110
     ],
     "kebakaran": [
       16,
@@ -3314,7 +3331,8 @@
       25
     ],
     "khas": [
-      3
+      3,
+      110
     ],
     "kids": [
       14,
@@ -3514,7 +3532,8 @@
       101,
       106,
       107,
-      109
+      109,
+      110
     ],
     "kumpulan": [
       68
@@ -3605,7 +3624,8 @@
       84,
       87,
       103,
-      107
+      107,
+      110
     ],
     "lebih": [
       0,
@@ -3656,7 +3676,8 @@
     "lingkungan": [
       19,
       48,
-      103
+      103,
+      110
     ],
     "link": [
       11,
@@ -3813,7 +3834,8 @@
       105,
       106,
       107,
-      108
+      108,
+      110
     ],
     "mandiri": [
       6
@@ -3967,7 +3989,8 @@
       102,
       103,
       104,
-      107
+      107,
+      110
     ],
     "mediapipe": [
       1
@@ -4012,7 +4035,8 @@
       105,
       107,
       108,
-      109
+      109,
+      110
     ],
     "melatih": [
       0,
@@ -4271,7 +4295,8 @@
       103,
       104,
       107,
-      108
+      108,
+      110
     ],
     "menebak": [
       13
@@ -4341,7 +4366,8 @@
       38,
       103,
       104,
-      107
+      107,
+      110
     ],
     "mengenali": [
       13,
@@ -4426,7 +4452,8 @@
       88,
       89,
       104,
-      107
+      107,
+      110
     ],
     "menghadirkan": [
       18,
@@ -4524,7 +4551,8 @@
       5,
       48,
       49,
-      107
+      107,
+      110
     ],
     "menuntut": [
       24
@@ -4963,7 +4991,8 @@
       66,
       103,
       104,
-      107
+      107,
+      110
     ],
     "partisipasi": [
       9,
@@ -5197,7 +5226,8 @@
       103,
       104,
       107,
-      108
+      108,
+      110
     ],
     "pembelajaran.": [
       59,
@@ -5419,7 +5449,8 @@
     ],
     "peran": [
       16,
-      57
+      57,
+      110
     ],
     "perang": [
       43
@@ -5788,7 +5819,8 @@
       32
     ],
     "real": [
-      33
+      33,
+      110
     ],
     "reflectivelearning": [
       85
@@ -6024,7 +6056,8 @@
       86,
       92,
       105,
-      106
+      106,
+      110
     ],
     "sebab": [
       30
@@ -6204,7 +6237,8 @@
       103,
       105,
       108,
-      109
+      109,
+      110
     ],
     "seru.": [
       49
@@ -6251,10 +6285,12 @@
       96,
       101,
       108,
-      109
+      109,
+      110
     ],
     "simulator": [
-      16
+      16,
+      110
     ],
     "sintaks": [
       24
@@ -6300,7 +6336,8 @@
       94,
       98,
       105,
-      109
+      109,
+      110
     ],
     "siswa.": [
       6,
@@ -6580,7 +6617,8 @@
       38
     ],
     "sungai": [
-      5
+      5,
+      110
     ],
     "surah": [
       8
@@ -6767,7 +6805,8 @@
     ],
     "terhadap": [
       14,
-      109
+      109,
+      110
     ],
     "terisi": [
       11
@@ -7032,7 +7071,8 @@
       105,
       107,
       108,
-      109
+      109,
+      110
     ],
     "upload": [
       37
@@ -7286,7 +7326,8 @@
     ],
     "hubungan": [
       91,
-      109
+      109,
+      110
     ],
     "perkembangan": [
       91
@@ -7303,14 +7344,16 @@
       105,
       106,
       108,
-      109
+      109,
+      110
     ],
     "maya": [
       93,
       105,
       106,
       108,
-      109
+      109,
+      110
     ],
     "memungkinkan": [
       93,
@@ -7608,7 +7651,8 @@
       105
     ],
     "energi": [
-      105
+      105,
+      110
     ],
     "baterai": [
       105
@@ -7636,7 +7680,8 @@
       106
     ],
     "merupakan": [
-      107
+      107,
+      110
     ],
     "bilingual": [
       107
@@ -7645,7 +7690,8 @@
       107
     ],
     "selatan": [
-      107
+      107,
+      110
     ],
     "tujuh": [
       107
@@ -7723,7 +7769,8 @@
       109
     ],
     "perubahan": [
-      109
+      109,
+      110
     ],
     "kalor": [
       109
@@ -7750,7 +7797,8 @@
       109
     ],
     "mengeksplorasi": [
-      109
+      109,
+      110
     ],
     "pengembunan": [
       109
@@ -7762,7 +7810,8 @@
       109
     ],
     "mengidentifikasi": [
-      109
+      109,
+      110
     ],
     "karakteristik": [
       109
@@ -7777,7 +7826,8 @@
       109
     ],
     "menjelaskan": [
-      109
+      109,
+      110
     ],
     "pengaruh": [
       109
@@ -7814,6 +7864,90 @@
     ],
     "percobaan": [
       109
+    ],
+    "rantai": [
+      110
+    ],
+    "makanan": [
+      110
+    ],
+    "ekosistem": [
+      110
+    ],
+    "tiga": [
+      110
+    ],
+    "yaitu": [
+      110
+    ],
+    "sawah": [
+      110
+    ],
+    "rawa": [
+      110
+    ],
+    "gambut": [
+      110
+    ],
+    "mangrove": [
+      110
+    ],
+    "populasi": [
+      110
+    ],
+    "what": [
+      110
+    ],
+    "if": [
+      110
+    ],
+    "grafik": [
+      110
+    ],
+    "time": [
+      110
+    ],
+    "piramida": [
+      110
+    ],
+    "organisme": [
+      110
+    ],
+    "menganalisis": [
+      110
+    ],
+    "antarmakhluk": [
+      110
+    ],
+    "hidup": [
+      110
+    ],
+    "perpindahan": [
+      110
+    ],
+    "antartingkat": [
+      110
+    ],
+    "trofik": [
+      110
+    ],
+    "dampak": [
+      110
+    ],
+    "keseimbangan": [
+      110
+    ],
+    "lahan": [
+      110
+    ],
+    "basah": [
+      110
+    ],
+    "kepedulian": [
+      110
+    ],
+    "pelestarian": [
+      110
     ]
   },
   "locale": "id",
@@ -9983,6 +10117,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "IPAS",
       "isAlternateLocaleFallback": false
+    },
+    "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c": {
+      "locale": "id",
+      "title": "Simulator Rantai Makanan & Ekosistem Banua",
+      "description": "Simulator Rantai Makanan & Ekosistem Banua merupakan laboratorium maya interaktif MANDAI LEARNING #13 untuk pembelajaran IPAS SD Fase C. Siswa dapat mengeksplorasi tiga ekosistem khas Kalimantan Selatan, yaitu sawah rawa, sungai dan rawa gambut, serta hutan mangrove. Media dilengkapi simulasi perubahan populasi What-If, grafik real-time, jaring-jaring makanan, piramida energi, dan arena kuis interaktif untuk mendukung pembelajaran menggunakan papan interaktif digital (IFP).",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Mengidentifikasi peran organisme dalam rantai makanan.\n- Menganalisis hubungan antarmakhluk hidup dalam jaring-jaring makanan.\n- Menjelaskan perpindahan energi antartingkat trofik.\n- Menganalisis dampak perubahan populasi terhadap keseimbangan ekosistem melalui simulasi.\n- Mengenal keanekaragaman ekosistem lahan basah Kalimantan Selatan.\n- Menumbuhkan kepedulian terhadap pelestarian lingkungan."
+      ],
+      "routePath": "/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+      "observedUrl": "https://papaninteraktif.com/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPAS",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10006,7 +10155,9 @@
       "sd",
       "mi",
       "11",
-      "20"
+      "20",
+      "13",
+      "if"
     ],
     "3": [
       "dan",
@@ -10160,7 +10311,11 @@
       "alat",
       "mini",
       "suhu",
-      "cair"
+      "cair",
+      "tiga",
+      "rawa",
+      "what",
+      "time"
     ],
     "5": [
       ".xlsx",
@@ -10368,7 +10523,12 @@
       "barus",
       "hujan",
       "skema",
-      "padat"
+      "padat",
+      "yaitu",
+      "sawah",
+      "hidup",
+      "lahan",
+      "basah"
     ],
     "6": [
       "20satu",
@@ -10573,7 +10733,12 @@
       "bangsa",
       "tarian",
       "persen",
-      "siklus"
+      "siklus",
+      "rantai",
+      "gambut",
+      "grafik",
+      "trofik",
+      "dampak"
     ],
     "7": [
       "20garis",
@@ -10759,7 +10924,8 @@
       "cokelat",
       "mencair",
       "membeku",
-      "menguap"
+      "menguap",
+      "makanan"
     ],
     "8": [
       "academy.",
@@ -10909,7 +11075,10 @@
       "kegiatan",
       "perilaku",
       "partikel",
-      "pengaruh"
+      "pengaruh",
+      "mangrove",
+      "populasi",
+      "piramida"
     ],
     "9": [
       "abstraksi",
@@ -11044,7 +11213,9 @@
       "mengembun",
       "menyublim",
       "penguapan",
-      "percobaan"
+      "percobaan",
+      "ekosistem",
+      "organisme"
     ],
     "10": [
       "alternatif",
@@ -11145,7 +11316,8 @@
       "terjemahan",
       "vocabulary",
       "bersambung",
-      "membedakan"
+      "membedakan",
+      "kepedulian"
     ],
     "11": [
       "berdasarkan",
@@ -11228,7 +11400,9 @@
       "pengembunan",
       "menjelaskan",
       "mengkristal",
-      "memprediksi"
+      "memprediksi",
+      "perpindahan",
+      "pelestarian"
     ],
     "12": [
       "berinteraksi",
@@ -11282,7 +11456,11 @@
       "0940cd08b6e6",
       "dikembangkan",
       "pendampingan",
-      "menyimpulkan"
+      "menyimpulkan",
+      "menganalisis",
+      "antarmakhluk",
+      "antartingkat",
+      "keseimbangan"
     ],
     "13": [
       "aksesibilitas",

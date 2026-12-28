@@ -215,6 +215,21 @@
       "thumbnail": "/assets/creator-publications/fc2bc1c9-eec7-4a76-a0ab-350abd74d7d1.avif",
       "publishedAt": "2026-12-28T00:45:29.102Z",
       "visibility": "published"
+    },
+    {
+      "id": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Simulator Rantai Makanan & Ekosistem Banua",
+        "en": "Banua Food Chain & Ecosystem Simulator"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+        "en": "/en/virtual-labs/banua-food-chain-ecosystem-simulator"
+      },
+      "thumbnail": "/assets/creator-publications/bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c.avif",
+      "publishedAt": "2026-12-28T01:25:17.210Z",
+      "visibility": "published"
     }
   ]
 }

@@ -1,0 +1,99 @@
+{
+  "contentId": "bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c",
+  "revisionId": "b54f539a-609f-47f6-8c54-5a245aa12df3",
+  "reviewId": "0e934962-0a86-4e35-bda4-1af547336c40",
+  "kind": "virtual_lab",
+  "releaseCandidateTimestamp": "2026-12-28T01:25:17.210Z",
+  "oldCanonicalCount": 201,
+  "newCanonicalCount": 203,
+  "routes": {
+    "id": "https://papaninteraktif.com/laboratorium-maya/simulator-rantai-makanan-ekosistem",
+    "en": "https://papaninteraktif.com/en/virtual-labs/banua-food-chain-ecosystem-simulator"
+  },
+  "assetPath": "/assets/creator-publications/bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c.avif",
+  "destination": "https://ekosistem.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "ee46c8bc7b427d3bbfe66d6b275f0c46dd5d93cc7e4898eea989f2cb2b1b3929",
+      "bytes": 176455
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "9ebfff3e50c63a8686bb34f10d5203940b55e79ef0bc823b9be79d190863dae3",
+      "bytes": 190038
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "802c71cf1d6bb6c87d2269f6c4ce1fa4d1068348673414adbabeba0e5b86d281",
+      "bytes": 218252
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "973e1f6effaf4137498e7a63cc15bd7af16770ffaf70f52926aff1643ba348d7",
+      "bytes": 201526
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "62591f23feec3d2d2f1b7730e559e0449c4d3c90e1756d647ab7833c5a681f8c",
+      "bytes": 2562
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "b20002f0d082246a6d32a99de52122845e0dd480d0781ad4cd2d8a50060e7586",
+      "bytes": 19238
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "e8eb379364350dac683d0d950f165f83225b316c72c7d07a7c8ee6a7926a43ac",
+      "bytes": 33847
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "b796e72eaa3f72e01f6c812829157c47b738e5762788a11452184d7ce86c498b",
+      "bytes": 66449
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "e28ccf9e4888159c1bef237dca86cbfdd19f73cef62e4e88d579a63ad364e448",
+      "bytes": 7883
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "62b090aff0d4bc5a9fa2222d6ad928766525fef0a0f2baeaa1fafee4ff35571e",
+      "bytes": 48116
+    },
+    {
+      "path": "public/assets/creator-publications/bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c.avif",
+      "sha256": "66d0740c925df28245346495dcb3fa3c176b74763c0c5e0c888af84451881225",
+      "bytes": 92194
+    },
+    {
+      "path": "public/_mandai-pages/creator-bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c-id.html",
+      "sha256": "f4cd1d22c95fc9e8e4c9ad461aa11c82ee77b03ae3044d1d7eebad2c59e9fa6e",
+      "bytes": 6833
+    },
+    {
+      "path": "public/_mandai-pages/creator-bca72a4f-5ee9-4fc4-bd5b-a7f8e6fe1d0c-en.html",
+      "sha256": "417d799983359dd4c7d7f0c1c27bf440fef616bd05a8e92c208aeb4d8afde101",
+      "bytes": 6348
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "1604fc880ac5de2414eb440fa2bcbc55dd04feaf719a36b6c20683b3697595d3",
+      "bytes": 20649
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "87d8e1182d9e0c9472e8dc96b0b8cc0639b22fd6aec4209b3145c8cdf8db9017",
+      "bytes": 88043
+    }
+  ],
+  "jobId": "9653dca9-42b3-4e20-b6cb-1cc78c19f5f2",
+  "releaseDigest": "8309a66760d4e24f2e794c1f5e9d330b0c69d178fed7849b2019061e774c7a69"
+}
