@@ -1,0 +1,99 @@
+{
+  "contentId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+  "revisionId": "98dbf723-a63f-40ac-a2d7-a6029458be14",
+  "reviewId": "5dc94cbb-5bc1-4f1d-99e2-a01067986bf1",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2026-12-28T01:54:22.503Z",
+  "oldCanonicalCount": 209,
+  "newCanonicalCount": 211,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+    "en": "https://papaninteraktif.com/en/learning/weather-space-explorer-discover-weather-and-the-universe"
+  },
+  "assetPath": "/assets/creator-publications/f0a9b4c7-88d5-434e-a884-83678b53fef6.avif",
+  "destination": "https://space.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "25a3d5ae8ea033c0146036e0841cc3feb30875e9888e364ada81524f073b8955",
+      "bytes": 176938
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "e9b73cff34d9b851ac178d8727481789be8c753953e694d084d97b07d869bd8e",
+      "bytes": 194986
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "9bb2b19a0f5c0f11a5858206eebdfa3808c7d08922dbfc84c23ce3316f565371",
+      "bytes": 230600
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "0be000bf009c2cdd88ddb8d18073606cf71b72795b6bffef3ab979cc63f6c291",
+      "bytes": 213272
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "84f053d58a6ca25a16f2843dd8c1cd58963a8b295e435d93f05d9cf58f605aa8",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "e15cb30ed856e57b7d056d5ce97a551ac6054e098371a3e34364ad6609770823",
+      "bytes": 29832
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "675be460e5088db0b560f1956346d50a40ad11486e9f26122acae597fef1b03c",
+      "bytes": 35152
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "b20643aabe48e95a9dac25acde237ccc240afae25a6df2bfd699de69910f8746",
+      "bytes": 85424
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "47e2deb11a8c36ea12f739f1d13a7d9e8c9f8fad135fadd1acafd067bcc5cf5a",
+      "bytes": 10457
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "2b500c3551b07c037a1cbdb6bfedce727172a7fb7a6630229fc3042cce60ea4e",
+      "bytes": 51718
+    },
+    {
+      "path": "public/assets/creator-publications/f0a9b4c7-88d5-434e-a884-83678b53fef6.avif",
+      "sha256": "c5a45ea3b573ba5180accd7768b2f7cf9b2b30a0aad0f6c0cd5a0d288ce5a9b9",
+      "bytes": 64431
+    },
+    {
+      "path": "public/_mandai-pages/creator-f0a9b4c7-88d5-434e-a884-83678b53fef6-id.html",
+      "sha256": "8c75b45e594bdbea5c7ab993183057b79452195bac114cf35879347dd723a4dd",
+      "bytes": 7390
+    },
+    {
+      "path": "public/_mandai-pages/creator-f0a9b4c7-88d5-434e-a884-83678b53fef6-en.html",
+      "sha256": "ef7cd2609adb4242c6f318960525732cd5907ee7469b74d14e8cc933778a75d9",
+      "bytes": 7453
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "a178e26d810d1bd33666d92d34dc65b413fd9c4805e8670f16daf7d3e528cc23",
+      "bytes": 21726
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "94c07129be743639fb16d908db199dfc3dc7222567533a5b0daa2da0de52cca2",
+      "bytes": 92262
+    }
+  ],
+  "jobId": "184b24b3-e359-4ed9-bd1e-41936568d25f",
+  "releaseDigest": "9c6d19d1f95bdfdc9f78077eb448ac8d21b41ae4a5e5aced11cd677aa1a3fb83"
+}

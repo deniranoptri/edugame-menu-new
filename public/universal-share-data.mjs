@@ -1271,6 +1271,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta": {
+      "canonical": "https://papaninteraktif.com/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/weather-space-explorer-discover-weather-and-the-universe": {
+      "canonical": "https://papaninteraktif.com/en/learning/weather-space-explorer-discover-weather-and-the-universe",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

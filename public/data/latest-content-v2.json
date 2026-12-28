@@ -275,6 +275,21 @@
       "thumbnail": "/assets/creator-publications/e63ed2f9-474b-4316-acfc-f73029ba586c.avif",
       "publishedAt": "2026-12-28T01:47:18.771Z",
       "visibility": "published"
+    },
+    {
+      "id": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "WEATHER & SPACE EXPLORER! — Jelajah Cuaca dan Alam Semesta",
+        "en": "WEATHER & SPACE EXPLORER! — Discover Weather and the Universe"
+      },
+      "routes": {
+        "id": "/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+        "en": "/en/learning/weather-space-explorer-discover-weather-and-the-universe"
+      },
+      "thumbnail": "/assets/creator-publications/f0a9b4c7-88d5-434e-a884-83678b53fef6.avif",
+      "publishedAt": "2026-12-28T01:54:22.503Z",
+      "visibility": "published"
     }
   ]
 }

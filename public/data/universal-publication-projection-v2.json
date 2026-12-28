@@ -486,6 +486,53 @@
         "state": "published",
         "publishedAt": "2026-12-28T01:47:18.771Z"
       }
+    },
+    {
+      "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk"
+      ],
+      "gradeIds": [],
+      "subjectIds": [],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "WEATHER & SPACE EXPLORER! — Jelajah Cuaca dan Alam Semesta",
+          "description": "WEATHER & SPACE EXPLORER! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #09 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan cuaca, hujan dan pelangi, musim tropis Indonesia, siklus siang dan malam, benda langit, planet tata surya, serta eksplorasi luar angkasa. Media dilengkapi video pemantik, ilustrasi visual, aktivitas interaktif, kuis edukatif, serta mode SOLO, DUEL, TRIO, dan SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+          "routePath": "/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+          "observedUrl": "https://papaninteraktif.com/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "WEATHER & SPACE EXPLORER! — Discover Weather and the Universe",
+          "description": "WEATHER & SPACE EXPLORER! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven learning worlds covering weather, rain and rainbows, Indonesia's tropical seasons, day and night cycles, celestial objects, solar system planets, and space exploration. The resource features an introductory video, visual learning activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes designed for interactive flat panels.",
+          "routePath": "/en/learning/weather-space-explorer-discover-weather-and-the-universe",
+          "observedUrl": "https://papaninteraktif.com/en/learning/weather-space-explorer-discover-weather-and-the-universe",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/f0a9b4c7-88d5-434e-a884-83678b53fef6.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-28T01:54:22.503Z"
+      }
     }
   ],
   "articles": [

@@ -386,6 +386,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "f0a9b4c7-88d5-434e-a884-83678b53fef6": {
+      "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+      "url": "https://space.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1686,6 +1696,77 @@
       },
       "academic": {
         "entityId": "e63ed2f9-474b-4316-acfc-f73029ba586c",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "f0a9b4c7-88d5-434e-a884-83678b53fef6": {
+      "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/f0a9b4c7-88d5-434e-a884-83678b53fef6.avif",
+      "phase": "FONDASI",
+      "pedagogicalProfile": "foundation",
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD/TK",
+        "classroom": "",
+        "subject": "",
+        "profile": "foundation"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "WEATHER & SPACE EXPLORER! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #09 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan cuaca, hujan dan pelangi, musim tropis Indonesia, siklus siang dan malam, benda langit, planet tata surya, serta eksplorasi luar angkasa. Media dilengkapi video pemantik, ilustrasi visual, aktivitas interaktif, kuis edukatif, serta mode SOLO, DUEL, TRIO, dan SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Mengenal berbagai kondisi cuaca di lingkungan sekitar.\n- Mengenal hujan, pelangi, dan perlengkapan saat hujan.\n- Membedakan musim hujan dan musim kemarau di Indonesia.\n- Mengenal urutan waktu pagi, siang, sore, dan malam.\n- Mengenal Matahari, Bulan, bintang, dan planet tata surya.\n- Mengenal roket, astronot, teleskop, dan satelit.\n- Mengembangkan rasa ingin tahu, kemampuan mengamati, dan kepedulian terhadap alam."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Klik Mulai Belajar dan saksikan video pemantik.",
+            "Pilih salah satu dari tujuh dunia eksplorasi.",
+            "Kenali berbagai kondisi cuaca dan fenomena alam.",
+            "Jelajahi benda langit, planet, dan perlengkapan penjelajahan luar angkasa.",
+            "Ikuti aktivitas interaktif dan kuis edukatif.",
+            "Bermain melalui mode SOLO, DUEL, TRIO, atau SQUAD.",
+            "Akhiri pembelajaran dengan refleksi."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "WEATHER & SPACE EXPLORER! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven learning worlds covering weather, rain and rainbows, Indonesia's tropical seasons, day and night cycles, celestial objects, solar system planets, and space exploration. The resource features an introductory video, visual learning activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes designed for interactive flat panels.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "",
+          "body": "",
+          "objectives": [
+            "- Recognize different weather conditions.\n- Identify rain, rainbows, and appropriate equipment for rainy weather.\n- Distinguish between rainy and dry seasons in Indonesia.\n- Recognize morning, afternoon, evening, and nighttime.\n- Identify the Sun, Moon, stars, and solar system planets.\n- Discover rockets, astronauts, telescopes, and satellites.\n- Develop curiosity, observation skills, and appreciation for nature."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Start learning by watching the introductory video.",
+            "Select one of the seven exploration worlds.",
+            "Discover weather conditions and natural phenomena.",
+            "Explore celestial objects, planets, and space exploration equipment.",
+            "Complete interactive activities and educational quizzes.",
+            "Play using SOLO, DUEL, TRIO, or SQUAD mode.",
+            "Finish the learning experience with reflection."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
         "connections": [],
         "officialCertification": false
       }

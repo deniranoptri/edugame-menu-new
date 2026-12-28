@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-e63ed2f9",
+  "indexVersion": "2.0.0-local-preview+mc08-f0a9b4c7",
   "invertedIndex": {
     "1": [
       4,
@@ -271,7 +271,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "abilities.": [
       24
@@ -369,7 +370,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "activities.": [
       37,
@@ -531,7 +533,8 @@
       109,
       111,
       112,
-      113
+      113,
+      114
     ],
     "anagram": [
       20
@@ -634,7 +637,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "angka": [
       4,
@@ -689,7 +693,8 @@
       64
     ],
     "appreciation": [
-      47
+      47,
+      114
     ],
     "arab": [
       44
@@ -931,7 +936,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "biodiversity": [
       38,
@@ -1086,7 +1092,8 @@
       40
     ],
     "celestial": [
-      8
+      8,
+      114
     ],
     "cepat": [
       46
@@ -1156,7 +1163,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "chromebooks": [
       49
@@ -1228,7 +1236,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "classroom.": [
       66,
@@ -1501,7 +1510,8 @@
       39,
       43,
       112,
-      113
+      113,
+      114
     ],
     "create": [
       58
@@ -1551,7 +1561,8 @@
     ],
     "curiosity": [
       7,
-      14
+      14,
+      114
     ],
     "curricular": [
       19,
@@ -1588,7 +1599,8 @@
     ],
     "day": [
       17,
-      47
+      47,
+      114
     ],
     "debugging": [
       24
@@ -1622,7 +1634,8 @@
       37,
       103,
       104,
-      110
+      110,
+      114
     ],
     "desktop": [
       13
@@ -1661,7 +1674,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "development": [
       51,
@@ -1750,7 +1764,8 @@
       107,
       108,
       111,
-      113
+      113,
+      114
     ],
     "discovery.": [
       49
@@ -1785,7 +1800,8 @@
     ],
     "distinguish": [
       5,
-      109
+      109,
+      114
     ],
     "diverse": [
       60
@@ -1856,7 +1872,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "dunia": [
       14
@@ -2005,7 +2022,8 @@
       100,
       104,
       112,
-      113
+      113,
+      114
     ],
     "edukasi": [
       43
@@ -2225,7 +2243,8 @@
       39,
       91,
       107,
-      111
+      111,
+      114
     ],
     "exploration.": [
       39
@@ -2240,7 +2259,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "exponent": [
       43
@@ -2384,7 +2404,8 @@
       98,
       103,
       104,
-      110
+      110,
+      114
     ],
     "flexible": [
       6
@@ -2473,7 +2494,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "forest": [
       19
@@ -2917,7 +2939,8 @@
       109,
       110,
       111,
-      113
+      113,
+      114
     ],
     "ifp": [
       4,
@@ -3042,7 +3065,8 @@
       104,
       109,
       110,
-      112
+      112,
+      114
     ],
     "including": [
       8,
@@ -3211,7 +3235,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "interactively.": [
       27,
@@ -3266,7 +3291,8 @@
       13,
       111,
       112,
-      113
+      113,
+      114
     ],
     "investigation": [
       72
@@ -3346,7 +3372,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "islamic": [
       8,
@@ -3522,7 +3549,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "kites": [
       18
@@ -3640,7 +3668,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "learningresource": [
       38
@@ -4125,7 +4154,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "modes.": [
       0,
@@ -4291,7 +4321,8 @@
     "objects": [
       13,
       16,
-      107
+      107,
+      114
     ],
     "observation": [
       7,
@@ -4300,7 +4331,8 @@
       107,
       109,
       111,
-      113
+      113,
+      114
     ],
     "ocean": [
       5
@@ -4461,7 +4493,8 @@
       98,
       103,
       104,
-      110
+      110,
+      114
     ],
     "panels.": [
       0,
@@ -4877,7 +4910,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "presentations": [
       33
@@ -5108,7 +5142,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "quizzes.": [
       30,
@@ -5201,7 +5236,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "rectangles": [
       18
@@ -5264,7 +5300,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "resources": [
       33,
@@ -5662,7 +5699,8 @@
       107,
       109,
       111,
-      113
+      113,
+      114
     ],
     "skills.": [
       12,
@@ -5773,7 +5811,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "solutions.": [
       35
@@ -5808,7 +5847,8 @@
     ],
     "space": [
       43,
-      85
+      85,
+      114
     ],
     "span": [
       46
@@ -5892,7 +5932,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "square": [
       43
@@ -6371,7 +6412,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "their": [
       14,
@@ -6649,7 +6691,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "tts": [
       20
@@ -6856,7 +6899,8 @@
       100,
       104,
       107,
-      111
+      111,
+      114
     ],
     "visualization.": [
       39
@@ -7044,7 +7088,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "writing": [
       21
@@ -7149,7 +7194,8 @@
       91
     ],
     "appropriate": [
-      91
+      91,
+      114
     ],
     "experiences": [
       91
@@ -7218,7 +7264,8 @@
       99,
       111,
       112,
-      113
+      113,
+      114
     ],
     "cinema": [
       94
@@ -7280,7 +7327,8 @@
       98,
       107,
       108,
-      113
+      113,
+      114
     ],
     "videos": [
       94,
@@ -7571,7 +7619,8 @@
       105
     ],
     "conditions": [
-      105
+      105,
+      114
     ],
     "battery": [
       105
@@ -7599,7 +7648,8 @@
       109,
       111,
       112,
-      113
+      113,
+      114
     ],
     "materials": [
       105
@@ -7626,10 +7676,12 @@
       107
     ],
     "explorer": [
-      107
+      107,
+      114
     ],
     "indonesia": [
-      107
+      107,
+      114
     ],
     "national": [
       107
@@ -7648,7 +7700,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "includes": [
       107,
@@ -7735,7 +7788,8 @@
       109
     ],
     "rain": [
-      109
+      109,
+      114
     ],
     "diagram": [
       109
@@ -7776,7 +7830,8 @@
     ],
     "between": [
       109,
-      110
+      110,
+      114
     ],
     "food": [
       110,
@@ -7855,7 +7910,8 @@
     "features": [
       111,
       112,
-      113
+      113,
+      114
     ],
     "characteristics": [
       111
@@ -7971,6 +8027,81 @@
     ],
     "rules": [
       113
+    ],
+    "weather": [
+      114
+    ],
+    "universe": [
+      114
+    ],
+    "rainbows": [
+      114
+    ],
+    "tropical": [
+      114
+    ],
+    "seasons": [
+      114
+    ],
+    "night": [
+      114
+    ],
+    "cycles": [
+      114
+    ],
+    "solar": [
+      114
+    ],
+    "system": [
+      114
+    ],
+    "planets": [
+      114
+    ],
+    "equipment": [
+      114
+    ],
+    "rainy": [
+      114
+    ],
+    "dry": [
+      114
+    ],
+    "morning": [
+      114
+    ],
+    "afternoon": [
+      114
+    ],
+    "evening": [
+      114
+    ],
+    "nighttime": [
+      114
+    ],
+    "sun": [
+      114
+    ],
+    "moon": [
+      114
+    ],
+    "stars": [
+      114
+    ],
+    "rockets": [
+      114
+    ],
+    "astronauts": [
+      114
+    ],
+    "telescopes": [
+      114
+    ],
+    "satellites": [
+      114
+    ],
+    "nature": [
+      114
     ]
   },
   "locale": "en",
@@ -9975,6 +10106,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "f0a9b4c7-88d5-434e-a884-83678b53fef6": {
+      "locale": "en",
+      "title": "WEATHER & SPACE EXPLORER! — Discover Weather and the Universe",
+      "description": "WEATHER & SPACE EXPLORER! is a bilingual interactive learning resource for preschool and kindergarten children. Children explore seven learning worlds covering weather, rain and rainbows, Indonesia's tropical seasons, day and night cycles, celestial objects, solar system planets, and space exploration. The resource features an introductory video, visual learning activities, educational quizzes, and SOLO, DUEL, TRIO, and SQUAD classroom modes designed for interactive flat panels.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Recognize different weather conditions.\n- Identify rain, rainbows, and appropriate equipment for rainy weather.\n- Distinguish between rainy and dry seasons in Indonesia.\n- Recognize morning, afternoon, evening, and nighttime.\n- Identify the Sun, Moon, stars, and solar system planets.\n- Discover rockets, astronauts, telescopes, and satellites.\n- Develop curiosity, observation skills, and appreciation for nature."
+      ],
+      "routePath": "/en/learning/weather-space-explorer-discover-weather-and-the-universe",
+      "observedUrl": "https://papaninteraktif.com/en/learning/weather-space-explorer-discover-weather-and-the-universe",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10023,7 +10169,10 @@
       "how",
       "120",
       "eat",
-      "air"
+      "air",
+      "day",
+      "dry",
+      "sun"
     ],
     "4": [
       "17an",
@@ -10171,7 +10320,8 @@
       "stay",
       "rest",
       "road",
-      "land"
+      "land",
+      "moon"
     ],
     "5": [
       "about",
@@ -10363,7 +10513,11 @@
       "birds",
       "meals",
       "sleep",
-      "rules"
+      "rules",
+      "night",
+      "solar",
+      "rainy",
+      "stars"
     ],
     "6": [
       "20satu",
@@ -10554,7 +10708,10 @@
       "strong",
       "drinks",
       "snacks",
-      "trains"
+      "trains",
+      "cycles",
+      "system",
+      "nature"
     ],
     "7": [
       "20garis",
@@ -10752,7 +10909,13 @@
       "insects",
       "hygiene",
       "variety",
-      "kelotok"
+      "kelotok",
+      "weather",
+      "seasons",
+      "planets",
+      "morning",
+      "evening",
+      "rockets"
     ],
     "8": [
       "abstract",
@@ -10951,7 +11114,10 @@
       "routines",
       "benefits",
       "friendly",
-      "purposes"
+      "purposes",
+      "universe",
+      "rainbows",
+      "tropical"
     ],
     "9": [
       "accuracy.",
@@ -11090,7 +11256,10 @@
       "transport",
       "riverboat",
       "according",
-      "functions"
+      "functions",
+      "equipment",
+      "afternoon",
+      "nighttime"
     ],
     "10": [
       "abilities.",
@@ -11204,7 +11373,10 @@
       "vegetables",
       "nutritious",
       "importance",
-      "sufficient"
+      "sufficient",
+      "astronauts",
+      "telescopes",
+      "satellites"
     ],
     "11": [
       "activities.",

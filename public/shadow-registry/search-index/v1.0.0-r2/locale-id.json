@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-e63ed2f9",
+  "indexVersion": "2.0.0-local-preview+mc08-f0a9b4c7",
   "invertedIndex": {
     "1": [
       4,
@@ -428,7 +428,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "aktivitasipsifp": [
       50
@@ -440,7 +441,8 @@
       8
     ],
     "alam": [
-      38
+      38,
+      114
     ],
     "alfabet": [
       9,
@@ -508,7 +510,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "anak.": [
       5,
@@ -548,7 +551,8 @@
       34
     ],
     "angkasa": [
-      43
+      43,
+      114
     ],
     "animal": [
       14,
@@ -860,14 +864,16 @@
       104,
       111,
       112,
-      113
+      113,
+      114
     ],
     "benar.": [
       20
     ],
     "benda": [
       5,
-      12
+      12,
+      114
     ],
     "bentuk": [
       5,
@@ -895,7 +901,8 @@
       105,
       109,
       111,
-      113
+      113,
+      114
     ],
     "berbahasa": [
       25,
@@ -1450,7 +1457,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "dapat": [
       29,
@@ -1669,7 +1677,8 @@
       88,
       103,
       104,
-      108
+      108,
+      114
     ],
     "diagnostic": [
       51,
@@ -1719,7 +1728,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "digitalliteracyifp": [
       61
@@ -1744,7 +1754,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "dimainkan": [
       29
@@ -1847,7 +1858,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "duel.": [
       13
@@ -1865,7 +1877,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "dwibahasa": [
       13
@@ -1921,7 +1934,8 @@
       23,
       66,
       112,
-      113
+      113,
+      114
     ],
     "efektif": [
       25
@@ -1942,7 +1956,8 @@
       39,
       74,
       91,
-      108
+      108,
+      114
     ],
     "eksplorasi.": [
       30
@@ -1998,7 +2013,8 @@
     ],
     "explorer": [
       5,
-      107
+      107,
+      114
     ],
     "extreme": [
       43
@@ -2544,7 +2560,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "ifp.": [
       21,
@@ -2618,7 +2635,8 @@
       52,
       53,
       80,
-      107
+      107,
+      114
     ],
     "indonesia.": [
       20,
@@ -2656,7 +2674,8 @@
       44
     ],
     "ingin": [
-      7
+      7,
+      114
     ],
     "ini": [
       23,
@@ -2798,7 +2817,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "interaktif.": [
       1,
@@ -3261,7 +3281,8 @@
       61,
       107,
       111,
-      113
+      113,
+      114
     ],
     "kemandirian": [
       5,
@@ -3597,7 +3618,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "kumpulan": [
       68
@@ -3692,7 +3714,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "lebih": [
       0,
@@ -3747,7 +3770,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "link": [
       11,
@@ -3849,7 +3873,8 @@
       42
     ],
     "luar": [
-      43
+      43,
+      114
     ],
     "luas": [
       18
@@ -3910,7 +3935,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "mandiri": [
       6
@@ -4068,7 +4094,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "mediapipe": [
       1
@@ -4444,7 +4471,8 @@
       109,
       111,
       112,
-      113
+      113,
+      114
     ],
     "mengenal": [
       14,
@@ -4456,7 +4484,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "mengenali": [
       13,
@@ -4486,7 +4515,8 @@
       47,
       49,
       112,
-      113
+      113,
+      114
     ],
     "mengendalikan": [
       16
@@ -4547,7 +4577,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "menghadirkan": [
       18,
@@ -4768,7 +4799,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "model": [
       64,
@@ -5096,7 +5128,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "partisipasi": [
       9,
@@ -5144,7 +5177,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "paud.": [
       10
@@ -5337,7 +5371,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "pembelajaran.": [
       59,
@@ -5921,7 +5956,8 @@
       14,
       32,
       36,
-      107
+      107,
+      114
     ],
     "rating": [
       85
@@ -6038,7 +6074,8 @@
     ],
     "saat": [
       10,
-      47
+      47,
+      114
     ],
     "sains": [
       7,
@@ -6362,7 +6399,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "seru.": [
       49
@@ -6586,7 +6624,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "solusi": [
       87
@@ -6605,7 +6644,8 @@
       91
     ],
     "space": [
-      43
+      43,
+      114
     ],
     "span": [
       46
@@ -6663,7 +6703,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "squad.": [
       5,
@@ -6775,7 +6816,8 @@
       48
     ],
     "tahu": [
-      7
+      7,
+      114
     ],
     "tahun": [
       5,
@@ -6831,7 +6873,8 @@
       35
     ],
     "tata": [
-      25
+      25,
+      114
     ],
     "tatap": [
       17,
@@ -6941,7 +6984,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "terisi": [
       11
@@ -7059,7 +7103,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "tka": [
       26
@@ -7099,7 +7144,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "trio.": [
       36
@@ -7218,7 +7264,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "upload": [
       37
@@ -7231,7 +7278,8 @@
       4,
       8,
       24,
-      42
+      42,
+      114
     ],
     "usia": [
       4,
@@ -7291,7 +7339,8 @@
       89,
       100,
       107,
-      112
+      112,
+      114
     ],
     "visual.": [
       11,
@@ -7412,7 +7461,8 @@
       108,
       111,
       112,
-      113
+      113,
+      114
     ],
     "z": [
       5
@@ -7464,7 +7514,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "kesenjangan": [
       90
@@ -7525,7 +7576,8 @@
       107,
       109,
       111,
-      113
+      113,
+      114
     ],
     "keluaran": [
       93
@@ -7543,7 +7595,8 @@
       101,
       111,
       112,
-      113
+      113,
+      114
     ],
     "cinema": [
       94
@@ -7587,7 +7640,8 @@
     ],
     "ilustrasi": [
       96,
-      111
+      111,
+      114
     ],
     "tematik": [
       96,
@@ -7615,7 +7669,8 @@
       99,
       111,
       112,
-      113
+      113,
+      114
     ],
     "penjelasan": [
       99
@@ -7735,7 +7790,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "pembeda": [
       104
@@ -7809,7 +7865,8 @@
       105
     ],
     "kondisi": [
-      105
+      105,
+      114
     ],
     "lampu": [
       105
@@ -7851,13 +7908,15 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "bilingual": [
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "negaraku": [
       107
@@ -7870,7 +7929,8 @@
       107,
       111,
       112,
-      113
+      113,
+      114
     ],
     "narasi": [
       107
@@ -7941,7 +8001,8 @@
       109
     ],
     "siklus": [
-      109
+      109,
+      114
     ],
     "mini": [
       109
@@ -7986,7 +8047,8 @@
       109
     ],
     "hujan": [
-      109
+      109,
+      114
     ],
     "skema": [
       109
@@ -8017,7 +8079,8 @@
       109
     ],
     "membedakan": [
-      109
+      109,
+      114
     ],
     "mencair": [
       109
@@ -8134,7 +8197,8 @@
       110,
       111,
       112,
-      113
+      113,
+      114
     ],
     "pelestarian": [
       110
@@ -8149,7 +8213,8 @@
     ],
     "jelajah": [
       111,
-      113
+      113,
+      114
     ],
     "05": [
       111
@@ -8284,6 +8349,81 @@
     ],
     "berkomunikasi": [
       113
+    ],
+    "weather": [
+      114
+    ],
+    "cuaca": [
+      114
+    ],
+    "semesta": [
+      114
+    ],
+    "09": [
+      114
+    ],
+    "pelangi": [
+      114
+    ],
+    "musim": [
+      114
+    ],
+    "tropis": [
+      114
+    ],
+    "siang": [
+      114
+    ],
+    "malam": [
+      114
+    ],
+    "langit": [
+      114
+    ],
+    "planet": [
+      114
+    ],
+    "surya": [
+      114
+    ],
+    "sekitar": [
+      114
+    ],
+    "perlengkapan": [
+      114
+    ],
+    "kemarau": [
+      114
+    ],
+    "waktu": [
+      114
+    ],
+    "pagi": [
+      114
+    ],
+    "sore": [
+      114
+    ],
+    "matahari": [
+      114
+    ],
+    "bulan": [
+      114
+    ],
+    "bintang": [
+      114
+    ],
+    "roket": [
+      114
+    ],
+    "astronot": [
+      114
+    ],
+    "teleskop": [
+      114
+    ],
+    "satelit": [
+      114
     ]
   },
   "locale": "id",
@@ -10513,6 +10653,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "f0a9b4c7-88d5-434e-a884-83678b53fef6": {
+      "locale": "id",
+      "title": "WEATHER & SPACE EXPLORER! — Jelajah Cuaca dan Alam Semesta",
+      "description": "WEATHER & SPACE EXPLORER! merupakan multimedia pembelajaran interaktif bilingual MANDAI LEARNING #09 untuk anak PAUD dan TK. Anak menjelajahi tujuh dunia belajar yang mengenalkan cuaca, hujan dan pelangi, musim tropis Indonesia, siklus siang dan malam, benda langit, planet tata surya, serta eksplorasi luar angkasa. Media dilengkapi video pemantik, ilustrasi visual, aktivitas interaktif, kuis edukatif, serta mode SOLO, DUEL, TRIO, dan SQUAD untuk pembelajaran menggunakan papan interaktif digital (IFP).",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Mengenal berbagai kondisi cuaca di lingkungan sekitar.\n- Mengenal hujan, pelangi, dan perlengkapan saat hujan.\n- Membedakan musim hujan dan musim kemarau di Indonesia.\n- Mengenal urutan waktu pagi, siang, sore, dan malam.\n- Mengenal Matahari, Bulan, bintang, dan planet tata surya.\n- Mengenal roket, astronot, teleskop, dan satelit.\n- Mengembangkan rasa ingin tahu, kemampuan mengamati, dan kepedulian terhadap alam."
+      ],
+      "routePath": "/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+      "observedUrl": "https://papaninteraktif.com/learning/weather-space-explorer-jelajah-cuaca-dan-alam-semesta",
+      "gradeDisplay": "",
+      "subjectDisplay": "",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10542,7 +10697,8 @@
       "05",
       "id",
       "06",
-      "07"
+      "07",
+      "09"
     ],
     "3": [
       "dan",
@@ -10705,7 +10861,9 @@
       "liar",
       "laut",
       "ciri",
-      "hari"
+      "hari",
+      "pagi",
+      "sore"
     ],
     "5": [
       ".xlsx",
@@ -10925,7 +11083,15 @@
       "cukup",
       "tidur",
       "darat",
-      "udara"
+      "udara",
+      "cuaca",
+      "musim",
+      "siang",
+      "malam",
+      "surya",
+      "waktu",
+      "bulan",
+      "roket"
     ],
     "6": [
       "20satu",
@@ -11142,7 +11308,10 @@
       "heroes",
       "kereta",
       "perahu",
-      "aturan"
+      "aturan",
+      "tropis",
+      "langit",
+      "planet"
     ],
     "7": [
       "20garis",
@@ -11340,7 +11509,14 @@
       "camilan",
       "menjaga",
       "berlalu",
-      "kelotok"
+      "kelotok",
+      "weather",
+      "semesta",
+      "pelangi",
+      "sekitar",
+      "kemarau",
+      "bintang",
+      "satelit"
     ],
     "8": [
       "academy.",
@@ -11497,7 +11673,10 @@
       "meliputi",
       "serangga",
       "seimbang",
-      "penolong"
+      "penolong",
+      "matahari",
+      "astronot",
+      "teleskop"
     ],
     "9": [
       "abstraksi",
@@ -11887,7 +12066,8 @@
       "antarmakhluk",
       "antartingkat",
       "keseimbangan",
-      "transportasi"
+      "transportasi",
+      "perlengkapan"
     ],
     "13": [
       "aksesibilitas",
