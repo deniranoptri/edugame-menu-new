@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-77be9aae",
+  "indexVersion": "2.0.0-local-preview+mc08-7fcd49da",
   "invertedIndex": {
     "1": [
       4,
@@ -76,7 +76,8 @@
       20,
       25,
       39,
-      45
+      45,
+      116
     ],
     "8": [
       5
@@ -254,7 +255,8 @@
       29,
       39,
       93,
-      101
+      101,
+      116
     ],
     "3d.": [
       39
@@ -324,7 +326,8 @@
       48,
       49,
       103,
-      104
+      104,
+      116
     ],
     "adaptif": [
       5,
@@ -512,7 +515,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "anak.": [
       5,
@@ -739,7 +743,8 @@
       2,
       7,
       26,
-      48
+      48,
+      116
     ],
     "bahasa": [
       5,
@@ -757,7 +762,8 @@
       52,
       53,
       62,
-      104
+      104,
+      116
     ],
     "bahasa.": [
       9,
@@ -800,7 +806,8 @@
     "banua": [
       3,
       107,
-      110
+      110,
+      116
     ],
     "baru.": [
       7
@@ -869,7 +876,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "benar.": [
       20
@@ -925,7 +933,8 @@
       82,
       89,
       96,
-      115
+      115,
+      116
     ],
     "berbeda": [
       28,
@@ -1116,7 +1125,8 @@
       3,
       9,
       15,
-      112
+      112,
+      116
     ],
     "buat": [
       41
@@ -1216,7 +1226,8 @@
       43
     ],
     "ceria": [
-      15
+      15,
+      116
     ],
     "ceria.": [
       9
@@ -1469,7 +1480,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "dapat": [
       29,
@@ -1577,7 +1589,8 @@
       100,
       106,
       107,
-      109
+      109,
+      116
     ],
     "desa": [
       17
@@ -1690,7 +1703,8 @@
       103,
       104,
       108,
-      114
+      114,
+      116
     ],
     "diagnostic": [
       51,
@@ -1742,7 +1756,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "digitalliteracyifp": [
       61
@@ -1753,7 +1768,8 @@
       104
     ],
     "dijalankan": [
-      45
+      45,
+      116
     ],
     "dikenal": [
       32
@@ -1780,7 +1796,8 @@
       14,
       31,
       34,
-      91
+      91,
+      116
     ],
     "dini.": [
       4,
@@ -1796,7 +1813,8 @@
     "dirancang": [
       28,
       49,
-      103
+      103,
+      116
     ],
     "diri": [
       32,
@@ -1891,7 +1909,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "dwibahasa": [
       13
@@ -1939,7 +1958,8 @@
       63,
       68,
       70,
-      104
+      104,
+      116
     ],
     "edukatif": [
       9,
@@ -2227,7 +2247,8 @@
       80,
       83,
       86,
-      101
+      101,
+      116
     ],
     "game.": [
       45
@@ -2451,7 +2472,8 @@
       73,
       77,
       81,
-      109
+      109,
+      116
     ],
     "hipotesis": [
       72,
@@ -2576,7 +2598,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "ifp.": [
       21,
@@ -2651,7 +2674,8 @@
       53,
       80,
       107,
-      114
+      114,
+      116
     ],
     "indonesia.": [
       20,
@@ -2681,7 +2705,8 @@
       27,
       40,
       45,
-      62
+      62,
+      116
     ],
     "inggris.": [
       5,
@@ -2835,7 +2860,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "interaktif.": [
       1,
@@ -3056,7 +3082,8 @@
       110,
       111,
       113,
-      115
+      115,
+      116
     ],
     "kalimat": [
       25,
@@ -3088,7 +3115,8 @@
       1
     ],
     "kasturi": [
-      3
+      3,
+      116
     ],
     "kata": [
       5,
@@ -3119,7 +3147,8 @@
     ],
     "keanekaragaman": [
       38,
-      110
+      110,
+      116
     ],
     "kebakaran": [
       16,
@@ -3302,7 +3331,8 @@
       107,
       111,
       113,
-      114
+      114,
+      116
     ],
     "kemandirian": [
       5,
@@ -3435,7 +3465,8 @@
       3,
       110,
       111,
-      113
+      113,
+      116
     ],
     "kids": [
       14,
@@ -3475,7 +3506,8 @@
       69,
       78,
       82,
-      84
+      84,
+      116
     ],
     "kolaboratif": [
       56
@@ -3739,7 +3771,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "lebih": [
       0,
@@ -3795,7 +3828,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "link": [
       11,
@@ -3962,7 +3996,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "mandiri": [
       6
@@ -4092,7 +4127,8 @@
       23,
       25,
       45,
-      104
+      104,
+      116
     ],
     "media": [
       21,
@@ -4123,7 +4159,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "mediapipe": [
       1
@@ -4245,7 +4282,8 @@
       108,
       112,
       113,
-      115
+      115,
+      116
     ],
     "memaksimalkan": [
       70
@@ -4516,7 +4554,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "mengenali": [
       13,
@@ -4548,7 +4587,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "mengendalikan": [
       16
@@ -4712,7 +4752,8 @@
       110,
       111,
       112,
-      113
+      113,
+      116
     ],
     "menuntut": [
       24
@@ -5020,7 +5061,8 @@
     ],
     "optimal": [
       45,
-      49
+      49,
+      116
     ],
     "otak": [
       35
@@ -5082,7 +5124,8 @@
       19,
       27,
       45,
-      80
+      80,
+      116
     ],
     "pancasilaifp": [
       80
@@ -5162,7 +5205,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "partisipasi": [
       9,
@@ -5211,7 +5255,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "paud.": [
       10
@@ -5406,7 +5451,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "pembelajaran.": [
       59,
@@ -5498,7 +5544,8 @@
       45,
       79,
       80,
-      93
+      93,
+      116
     ],
     "penentuan": [
       32
@@ -5985,7 +6032,8 @@
     ],
     "ramah": [
       5,
-      113
+      113,
+      116
     ],
     "rasa": [
       7,
@@ -6322,7 +6370,8 @@
     "sehat": [
       8,
       31,
-      112
+      112,
+      116
     ],
     "sehat.": [
       0
@@ -6438,7 +6487,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "seru.": [
       49
@@ -6590,7 +6640,8 @@
       17,
       41,
       63,
-      98
+      98,
+      116
     ],
     "smp": [
       1,
@@ -6844,7 +6895,8 @@
     ],
     "tablet": [
       45,
-      104
+      104,
+      116
     ],
     "tabung": [
       39
@@ -6871,7 +6923,8 @@
       45
     ],
     "tanaman": [
-      48
+      48,
+      116
     ],
     "tangan": [
       1,
@@ -7145,7 +7198,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "tka": [
       26
@@ -7196,7 +7250,8 @@
     ],
     "tubuh": [
       1,
-      112
+      112,
+      116
     ],
     "tubuh.": [
       1
@@ -7307,7 +7362,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "upload": [
       37
@@ -7333,7 +7389,8 @@
       23,
       31,
       48,
-      91
+      91,
+      116
     ],
     "usia.": [
       5
@@ -7382,7 +7439,8 @@
       100,
       107,
       112,
-      114
+      114,
+      116
     ],
     "visual.": [
       11,
@@ -7431,7 +7489,8 @@
     ],
     "web": [
       33,
-      47
+      47,
+      116
     ],
     "webgl": [
       39
@@ -7505,7 +7564,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "z": [
       5
@@ -7680,7 +7740,8 @@
       94
     ],
     "bagian": [
-      96
+      96,
+      116
     ],
     "ilustrasi": [
       96,
@@ -7962,7 +8023,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "negaraku": [
       107
@@ -8218,7 +8280,8 @@
     ],
     "hidup": [
       110,
-      112
+      112,
+      116
     ],
     "perpindahan": [
       110
@@ -8253,11 +8316,13 @@
     ],
     "amazing": [
       111,
-      113
+      113,
+      116
     ],
     "world": [
       111,
-      113
+      113,
+      116
     ],
     "jelajah": [
       111,
@@ -8315,7 +8380,8 @@
       112
     ],
     "sayur": [
-      112
+      112,
+      116
     ],
     "bergizi": [
       112
@@ -8418,7 +8484,8 @@
       114
     ],
     "tropis": [
-      114
+      114,
+      116
     ],
     "siang": [
       114
@@ -8533,6 +8600,105 @@
     ],
     "privasi": [
       115
+    ],
+    "garden": [
+      116
+    ],
+    "tumbuhan": [
+      116
+    ],
+    "toga": [
+      116
+    ],
+    "segar": [
+      116
+    ],
+    "obat": [
+      116
+    ],
+    "keluarga": [
+      116
+    ],
+    "bunga": [
+      116
+    ],
+    "taman": [
+      116
+    ],
+    "cerah": [
+      116
+    ],
+    "laptop": [
+      116
+    ],
+    "terdapat": [
+      116
+    ],
+    "w01": [
+      116
+    ],
+    "w07": [
+      116
+    ],
+    "kebun": [
+      116
+    ],
+    "apotek": [
+      116
+    ],
+    "rahasia": [
+      116
+    ],
+    "cempedak": [
+      116
+    ],
+    "rambutan": [
+      116
+    ],
+    "durian": [
+      116
+    ],
+    "langsat": [
+      116
+    ],
+    "manggis": [
+      116
+    ],
+    "sahabat": [
+      116
+    ],
+    "penjaga": [
+      116
+    ],
+    "pangan": [
+      116
+    ],
+    "w02": [
+      116
+    ],
+    "w03": [
+      116
+    ],
+    "w04": [
+      116
+    ],
+    "w05": [
+      116
+    ],
+    "mencintai": [
+      116
+    ],
+    "daerah": [
+      116
+    ],
+    "w06": [
+      116
+    ],
+    "sikap": [
+      116
+    ],
+    "peduli": [
+      116
     ]
   },
   "locale": "id",
@@ -10792,6 +10958,25 @@
       "gradeDisplay": "",
       "subjectDisplay": "Matematika, IPAS, Koding dan Kecerdasan Artifisial (KKA)",
       "isAlternateLocaleFallback": false
+    },
+    "7fcd49da-44ac-47d5-842d-157ddbdfcaf7": {
+      "locale": "id",
+      "title": "Amazing Garden World —  Game Edukasi Tumbuhan, Buah, Sayur & TOGA PAUD/TK",
+      "description": "Amazing Garden World (MANDAI LEARNING) adalah media pembelajaran interaktif berbasis web untuk mengenalkan tumbuhan, buah tropis segar, sayur sehat, tanaman obat keluarga (TOGA), bunga taman, bagian-bagian tumbuhan, hingga buah khas Kalimantan (Banua) bagi anak usia dini PAUD dan TK.\n\nDirancang ramah anak dengan visual 3D yang cerah, bilingual (Indonesia & Inggris), serta optimal dijalankan di Papan Interaktif Digital (IFP/Smartboard), laptop, maupun tablet. Terdapat 7 dunia belajar (W01–W07): Kebun Buah Segar, Kebun Sayur Sehat, Apotek Hidup (TOGA), Taman Bunga Ceria, Rahasia Tubuh Tumbuhan, Buah Khas Banua (kasturi, cempedak/mandai, rambutan, durian, langsat, manggis), dan Sahabat Penjaga Kebun.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Mengenal Keanekaragaman Tumbuhan & Pangan Sehat (W01–W02):",
+        "Mengenal Tanaman Obat Keluarga & Bunga Taman (W03–W04):",
+        "Memahami Bagian-Bagian Tubuh Tumbuhan (W05):",
+        "Mengenal & Mencintai Buah Khas Daerah / Banua (W06):",
+        "Menumbuhkan Sikap Peduli Lingkungan & Kemampuan Kolaborasi (W07):"
+      ],
+      "routePath": "/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+      "observedUrl": "https://papaninteraktif.com/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+      "gradeDisplay": "",
+      "subjectDisplay": "Bahasa Indonesia, Pendidikan Pancasila",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10801,7 +10986,8 @@
       "6",
       "c",
       "3",
-      "b"
+      "b",
+      "7"
     ],
     "2": [
       "10",
@@ -10839,7 +11025,15 @@
       "gas",
       "api",
       "bot",
-      "kka"
+      "kka",
+      "web",
+      "w01",
+      "w07",
+      "w02",
+      "w03",
+      "w04",
+      "w05",
+      "w06"
     ],
     "4": [
       "17an",
@@ -10993,7 +11187,9 @@
       "pagi",
       "sore",
       "beki",
-      "then"
+      "then",
+      "toga",
+      "obat"
     ],
     "5": [
       ".xlsx",
@@ -11225,7 +11421,13 @@
       "mandi",
       "etika",
       "mampu",
-      "jawab"
+      "jawab",
+      "segar",
+      "bunga",
+      "taman",
+      "cerah",
+      "kebun",
+      "sikap"
     ],
     "6": [
       "20satu",
@@ -11447,7 +11649,14 @@
       "langit",
       "planet",
       "prompt",
-      "kepada"
+      "kepada",
+      "garden",
+      "laptop",
+      "apotek",
+      "durian",
+      "pangan",
+      "daerah",
+      "peduli"
     ],
     "7": [
       "20garis",
@@ -11655,7 +11864,12 @@
       "satelit",
       "konteks",
       "batasan",
-      "privasi"
+      "privasi",
+      "rahasia",
+      "langsat",
+      "manggis",
+      "sahabat",
+      "penjaga"
     ],
     "8": [
       "academy.",
@@ -11817,7 +12031,12 @@
       "astronot",
       "teleskop",
       "bekantan",
-      "keamanan"
+      "keamanan",
+      "tumbuhan",
+      "keluarga",
+      "terdapat",
+      "cempedak",
+      "rambutan"
     ],
     "9": [
       "abstraksi",
@@ -11959,7 +12178,8 @@
       "transport",
       "kendaraan",
       "kesalahan",
-      "kebenaran"
+      "kebenaran",
+      "mencintai"
     ],
     "10": [
       "alternatif",

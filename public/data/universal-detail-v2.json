@@ -406,6 +406,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "7fcd49da-44ac-47d5-842d-157ddbdfcaf7": {
+      "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+      "url": "https://garden.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1869,6 +1879,118 @@
       },
       "academic": {
         "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "7fcd49da-44ac-47d5-842d-157ddbdfcaf7": {
+      "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/7fcd49da-44ac-47d5-842d-157ddbdfcaf7.avif",
+      "phase": [
+        "FONDASI",
+        "A"
+      ],
+      "pedagogicalProfile": "mixed",
+      "academicTargets": [
+        {
+          "level": "foundation",
+          "grades": [],
+          "subjects": []
+        },
+        {
+          "level": "sd",
+          "grades": [
+            1,
+            2
+          ],
+          "subjects": [
+            "subject_bahasa_indonesia",
+            "subject_pendidikan_pancasila"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "PAUD / TK · SD / MI",
+          "phase": "Fondasi, A",
+          "classroom": "PAUD/TK, 1, 2",
+          "subject": "Bahasa Indonesia, Pendidikan Pancasila"
+        },
+        "en": {
+          "level": "Preschool / Kindergarten · Elementary",
+          "phase": "Foundation, A",
+          "classroom": "PAUD/TK, 1, 2",
+          "subject": "Indonesian Language, Pancasila Education"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD / TK · SD / MI",
+        "classroom": "PAUD/TK, 1, 2",
+        "subject": "Bahasa Indonesia, Pendidikan Pancasila",
+        "profile": "mixed"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Amazing Garden World (MANDAI LEARNING) adalah media pembelajaran interaktif berbasis web untuk mengenalkan tumbuhan, buah tropis segar, sayur sehat, tanaman obat keluarga (TOGA), bunga taman, bagian-bagian tumbuhan, hingga buah khas Kalimantan (Banua) bagi anak usia dini PAUD dan TK.\n\nDirancang ramah anak dengan visual 3D yang cerah, bilingual (Indonesia & Inggris), serta optimal dijalankan di Papan Interaktif Digital (IFP/Smartboard), laptop, maupun tablet. Terdapat 7 dunia belajar (W01–W07): Kebun Buah Segar, Kebun Sayur Sehat, Apotek Hidup (TOGA), Taman Bunga Ceria, Rahasia Tubuh Tumbuhan, Buah Khas Banua (kasturi, cempedak/mandai, rambutan, durian, langsat, manggis), dan Sahabat Penjaga Kebun.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Bahasa Indonesia, Pendidikan Pancasila",
+          "body": "",
+          "objectives": [
+            "Mengenal Keanekaragaman Tumbuhan & Pangan Sehat (W01–W02):",
+            "Mengenal Tanaman Obat Keluarga & Bunga Taman (W03–W04):",
+            "Memahami Bagian-Bagian Tubuh Tumbuhan (W05):",
+            "Mengenal & Mencintai Buah Khas Daerah / Banua (W06):",
+            "Menumbuhkan Sikap Peduli Lingkungan & Kemampuan Kolaborasi (W07):"
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka tautan media pada Papan Interaktif Digital (IFP/Smartboard), laptop, atau tablet.",
+            "Pilih bahasa Indonesia (ID) atau Inggris (EN) di pojok kanan atas sesuai kebutuhan kelas.",
+            "Klik tombol \"MULAI BELAJAR\" untuk menonton video pemantik petualangan kebun bersama anak-anak.",
+            "Masuk ke \"JELAJAH DUNIA KEBUN\", lalu pilih salah satu dari 7 dunia belajar (W01–W07).",
+            "Pandu anak mengikuti 5 tahap belajar: Kenali (pengenalan & pertanyaan guru), Jelajahi (fakta seru), Berinteraksi (seret & cocokkan), Bermain (kuis multi-sentuh SOLO, DUEL, TRIO, SQUAD), dan Refleksi (klaim stempel Paspor Petualang).",
+            "Gunakan \"RUANG GURU\" untuk melihat panduan fasilitasi, progres paspor kelas, dan pengingat kebersihan/keamanan tanaman."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Amazing Garden World (MANDAI LEARNING) is an interactive educational web game designed for preschool and kindergarten learners to discover plants, tropical fruits, healthy vegetables, family medicinal herbs (TOGA), garden flowers, parts of a plant, and native Borneo fruits from Kalimantan.\n\nBuilt with vibrant 3D visuals, bilingual support (Indonesian & English), and multi-touch classroom play tailored for Interactive Flat Panels (IFP/Smartboards), tablets, and laptops. Explore 7 themed worlds: Fresh Fruit Garden, Healthy Veggie Patch, Medicinal Herb Garden, Cheerful Flower Garden, Plant Parts Secret, Borneo Local Fruits (kasturi, cempedak, rambutan, durian, langsat, mangosteen), and Garden Guardians.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Indonesian Language, Pancasila Education",
+          "body": "",
+          "objectives": [
+            "Identify Plant Diversity & Healthy Foods (W01–W02):",
+            "Discover Medicinal Herbs & Garden Flowers (W03–W04):",
+            "Understand Basic Parts of a Plant (W05):",
+            "Appreciate Native Borneo / Local Fruits (W06):",
+            "Build Environmental Care & Classroom Collaboration (W07):"
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open the link on an Interactive Flat Panel (IFP/Smartboard), laptop, or tablet.",
+            "Switch between Indonesian (ID) and English (EN) anytime using the top-right language button.",
+            "Tap \"START LEARNING\" to play the animated garden introduction video.",
+            "Open \"EXPLORE GARDEN WORLDS\" and select any of the 7 themed worlds (W01–W07).",
+            "Guide learners through the 5-stage flow: Discover, Explore, Interact (drag & match), Play (multi-touch SOLO, DUEL, TRIO, SQUAD quiz), and Reflect (claim Adventure Passport stamps).",
+            "Use the \"TEACHER WORKSPACE\" for facilitation tips, classroom stamp progress, and plant safety reminders."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
         "connections": [],
         "officialCertification": false
       }

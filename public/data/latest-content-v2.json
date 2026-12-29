@@ -305,6 +305,21 @@
       "thumbnail": "/assets/creator-publications/77be9aae-0b9b-4cb7-a3ce-db98992a60b8.avif",
       "publishedAt": "2026-12-29T12:12:47.572Z",
       "visibility": "published"
+    },
+    {
+      "id": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "Amazing Garden World —  Game Edukasi Tumbuhan, Buah, Sayur & TOGA PAUD/TK",
+        "en": "Amazing Garden World — Interactive Plant, Fruit & Veggie Game for Preschool"
+      },
+      "routes": {
+        "id": "/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+        "en": "/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool"
+      },
+      "thumbnail": "/assets/creator-publications/7fcd49da-44ac-47d5-842d-157ddbdfcaf7.avif",
+      "publishedAt": "2026-12-29T15:30:46.423Z",
+      "visibility": "published"
     }
   ]
 }

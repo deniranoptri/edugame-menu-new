@@ -1311,6 +1311,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk": {
+      "canonical": "https://papaninteraktif.com/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool": {
+      "canonical": "https://papaninteraktif.com/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

@@ -1,0 +1,99 @@
+{
+  "contentId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+  "revisionId": "cf113ceb-bc8b-4c09-b045-c94862a26d70",
+  "reviewId": "7ed3e7e9-acd0-4cdd-87bb-e6714e733388",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2026-12-29T15:30:46.423Z",
+  "oldCanonicalCount": 213,
+  "newCanonicalCount": 215,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+    "en": "https://papaninteraktif.com/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool"
+  },
+  "assetPath": "/assets/creator-publications/7fcd49da-44ac-47d5-842d-157ddbdfcaf7.avif",
+  "destination": "https://garden.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "91687dffe8c2c1eda536a15b70143c52a6fbc692a8ee8ec6dc0a7b1b8f1123b1",
+      "bytes": 182833
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "184e3fa771ef41f7dfe82163f275d35e6ca229a75a8a9cdb7c9a8673ada75199",
+      "bytes": 198877
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "997dbe44f4dda5266200735718611107ea6aa9ddfd71559fef042704c26a4ad3",
+      "bytes": 237420
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "e5d69ac42c69fb9e1553e861abb365bc803ccf011859ddb3637f070735fa1180",
+      "bytes": 220721
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "246352162cdfd0d6623dc0ca21efb485aa87b0424d535a2af99e05a2b4abe635",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "d637c049210ebc8b9bf7c822e1ed4d4dcab4928d8162f9edb23f58f821889cab",
+      "bytes": 36663
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "c5587dc09c4b77ff01885bda64b830655830d01baa04b3b631a09548f1595f4e",
+      "bytes": 35805
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "1e96d98492a707e80f631d96bcf10deec58338e09dbadc39e8e0af8764b6d506",
+      "bytes": 97209
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "71dd52357a9fe66348449ede4ed0e19acbf228ab7f96077f72148dc1d584d6b1",
+      "bytes": 11721
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "1f09f1937217906bd8eebf5944796fcd90a9c5967420304b53202a4f21ec77be",
+      "bytes": 53500
+    },
+    {
+      "path": "public/assets/creator-publications/7fcd49da-44ac-47d5-842d-157ddbdfcaf7.avif",
+      "sha256": "1eb7501bd9af89d75b11a147e856f97a4ebc2a811bf75630341fb2b6aa248e71",
+      "bytes": 322648
+    },
+    {
+      "path": "public/_mandai-pages/creator-7fcd49da-44ac-47d5-842d-157ddbdfcaf7-id.html",
+      "sha256": "091a225d5dc4cdfd8790d2c1a192a3e535c333a011a90927c21a708b84a1e568",
+      "bytes": 8048
+    },
+    {
+      "path": "public/_mandai-pages/creator-7fcd49da-44ac-47d5-842d-157ddbdfcaf7-en.html",
+      "sha256": "232f8da73c1775372b93f787afc92b452d8ee65ceb046222739c675dff26579f",
+      "bytes": 8380
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "d1b9308d26f3912d6d22d17dc942d5c0bd9baa3a00b5e4fb04d63b00162d527f",
+      "bytes": 22255
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "e5bf11962afd5d857a4eb6a96a9114a0359a5848650a99ee2c7547ab8a95b386",
+      "bytes": 94347
+    }
+  ],
+  "jobId": "5d59945a-191f-42dc-a7f8-07b303d9d680",
+  "releaseDigest": "98a509334e5060f3b31ec59928c00c4143cc4db3c1b5986fd4212500fee7cc8f"
+}

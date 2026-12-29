@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-77be9aae",
+  "indexVersion": "2.0.0-local-preview+mc08-7fcd49da",
   "invertedIndex": {
     "1": [
       4,
@@ -70,7 +70,8 @@
       20,
       25,
       39,
-      45
+      45,
+      116
     ],
     "9": [
       20,
@@ -223,7 +224,8 @@
       29,
       39,
       93,
-      101
+      101,
+      116
     ],
     "a": [
       0,
@@ -272,7 +274,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "abilities.": [
       24
@@ -536,7 +539,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "anagram": [
       20
@@ -641,7 +645,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "angka": [
       4,
@@ -892,7 +897,8 @@
       27,
       35,
       43,
-      113
+      113,
+      116
     ],
     "basket": [
       1,
@@ -941,7 +947,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "biodiversity": [
       38,
@@ -969,7 +976,8 @@
       21
     ],
     "borneo": [
-      3
+      3,
+      116
     ],
     "brainstorming": [
       33
@@ -1019,7 +1027,8 @@
       38,
       43,
       46,
-      104
+      104,
+      116
     ],
     "building": [
       20,
@@ -1035,7 +1044,8 @@
     "built": [
       20,
       26,
-      40
+      40,
+      116
     ],
     "bungas": [
       42
@@ -1242,7 +1252,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "classroom.": [
       66,
@@ -1300,7 +1311,8 @@
       81,
       82,
       111,
-      113
+      113,
+      116
     ],
     "collaborative": [
       4,
@@ -1642,7 +1654,8 @@
       103,
       104,
       110,
-      114
+      114,
+      116
     ],
     "desktop": [
       13
@@ -1773,7 +1786,8 @@
       108,
       111,
       113,
-      114
+      114,
+      116
     ],
     "discovery.": [
       49
@@ -1991,7 +2005,8 @@
       49,
       93,
       108,
-      110
+      110,
+      116
     ],
     "educational": [
       1,
@@ -2031,7 +2046,8 @@
       104,
       112,
       113,
-      114
+      114,
+      116
     ],
     "edukasi": [
       43
@@ -2173,7 +2189,8 @@
       40,
       41,
       44,
-      45
+      45,
+      116
     ],
     "enhance": [
       10,
@@ -2205,7 +2222,8 @@
       48,
       110,
       111,
-      112
+      112,
+      116
     ],
     "equivalent": [
       28
@@ -2271,7 +2289,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "exponent": [
       43
@@ -2416,7 +2435,8 @@
       103,
       104,
       110,
-      114
+      114,
+      116
     ],
     "flexible": [
       6
@@ -2506,7 +2526,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "forest": [
       19
@@ -2587,17 +2608,20 @@
       56,
       102,
       104,
-      109
+      109,
+      116
     ],
     "fruit": [
       3,
-      9
+      9,
+      116
     ],
     "fruits": [
       3,
       5,
       15,
-      112
+      112,
+      116
     ],
     "gabung": [
       15
@@ -2641,7 +2665,8 @@
       46,
       48,
       49,
-      107
+      107,
+      116
     ],
     "gameplay": [
       43
@@ -2851,7 +2876,8 @@
     "healthy": [
       0,
       31,
-      112
+      112,
+      116
     ],
     "heli": [
       19
@@ -2952,7 +2978,8 @@
       110,
       111,
       113,
-      114
+      114,
+      116
     ],
     "ifp": [
       4,
@@ -2982,7 +3009,8 @@
       85,
       87,
       88,
-      89
+      89,
+      116
     ],
     "ifp.": [
       51,
@@ -3119,7 +3147,8 @@
       47,
       49,
       104,
-      107
+      107,
+      116
     ],
     "indonesias": [
       17,
@@ -3251,7 +3280,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "interactively.": [
       27,
@@ -3390,7 +3420,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "islamic": [
       8,
@@ -3512,13 +3543,15 @@
       110,
       111,
       113,
-      115
+      115,
+      116
     ],
     "kancil": [
       24
     ],
     "kasturi": [
-      3
+      3,
+      116
     ],
     "kata": [
       20,
@@ -3568,7 +3601,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "kites": [
       18
@@ -3612,7 +3646,8 @@
       25,
       27,
       41,
-      45
+      45,
+      116
     ],
     "languages": [
       5,
@@ -3647,7 +3682,8 @@
       93,
       103,
       104,
-      115
+      115,
+      116
     ],
     "learners.": [
       2,
@@ -3690,7 +3726,8 @@
       112,
       113,
       114,
-      115
+      115,
+      116
     ],
     "learningresource": [
       38
@@ -3800,7 +3837,8 @@
       5,
       37,
       63,
-      107
+      107,
+      116
     ],
     "logi": [
       10
@@ -3904,7 +3942,8 @@
       105,
       106,
       107,
-      108
+      108,
+      116
     ],
     "mangosteen.": [
       3
@@ -4242,7 +4281,8 @@
       28,
       35,
       36,
-      48
+      48,
+      116
     ],
     "multiplayer": [
       23,
@@ -4383,7 +4423,8 @@
       109,
       110,
       112,
-      113
+      113,
+      116
     ],
     "offer": [
       26
@@ -4517,7 +4558,8 @@
       103,
       104,
       110,
-      114
+      114,
+      116
     ],
     "panels.": [
       0,
@@ -4752,7 +4794,8 @@
       23,
       45,
       103,
-      112
+      112,
+      116
     ],
     "play.": [
       15,
@@ -4935,7 +4978,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "presentations": [
       33
@@ -6179,7 +6223,8 @@
       47,
       49,
       91,
-      108
+      108,
+      116
     ],
     "support.": [
       28
@@ -6455,7 +6500,8 @@
     ],
     "themed": [
       5,
-      43
+      43,
+      116
     ],
     "theory": [
       7
@@ -6605,7 +6651,8 @@
       109,
       111,
       113,
-      115
+      115,
+      116
     ],
     "toggle.": [
       41
@@ -6634,7 +6681,8 @@
       37,
       49,
       98,
-      104
+      104,
+      116
     ],
     "touchscreen": [
       4,
@@ -6756,7 +6804,8 @@
       42,
       104,
       112,
-      113
+      113,
+      116
     ],
     "understanding": [
       18,
@@ -6998,7 +7047,8 @@
       33,
       37,
       40,
-      42
+      42,
+      116
     ],
     "webgl": [
       39
@@ -7061,7 +7111,8 @@
       97,
       99,
       100,
-      109
+      109,
+      116
     ],
     "within": [
       13,
@@ -7115,7 +7166,8 @@
       51,
       81,
       111,
-      113
+      113,
+      116
     ],
     "worlds": [
       5,
@@ -7124,7 +7176,8 @@
       111,
       112,
       113,
-      114
+      114,
+      116
     ],
     "writing": [
       21
@@ -7412,7 +7465,8 @@
     ],
     "smartboards": [
       98,
-      104
+      104,
+      116
     ],
     "delivering": [
       99
@@ -7606,7 +7660,8 @@
       104
     ],
     "tablets": [
-      104
+      104,
+      116
     ],
     "enabled": [
       104
@@ -7728,7 +7783,8 @@
       107
     ],
     "diversity": [
-      107
+      107,
+      116
     ],
     "south": [
       107,
@@ -7759,7 +7815,8 @@
     ],
     "foods": [
       107,
-      112
+      112,
+      116
     ],
     "musical": [
       107
@@ -7926,7 +7983,8 @@
     ],
     "amazing": [
       111,
-      113
+      113,
+      116
     ],
     "kingdom": [
       111
@@ -7960,7 +8018,8 @@
       113
     ],
     "native": [
-      111
+      111,
+      116
     ],
     "compassion": [
       111
@@ -7981,7 +8040,8 @@
       112
     ],
     "vegetables": [
-      112
+      112,
+      116
     ],
     "balanced": [
       112
@@ -8077,7 +8137,8 @@
       114
     ],
     "tropical": [
-      114
+      114,
+      116
     ],
     "seasons": [
       114
@@ -8237,6 +8298,114 @@
     ],
     "critically": [
       115
+    ],
+    "garden": [
+      116
+    ],
+    "plant": [
+      116
+    ],
+    "veggie": [
+      116
+    ],
+    "plants": [
+      116
+    ],
+    "family": [
+      116
+    ],
+    "medicinal": [
+      116
+    ],
+    "herbs": [
+      116
+    ],
+    "toga": [
+      116
+    ],
+    "flowers": [
+      116
+    ],
+    "parts": [
+      116
+    ],
+    "vibrant": [
+      116
+    ],
+    "visuals": [
+      116
+    ],
+    "tailored": [
+      116
+    ],
+    "laptops": [
+      116
+    ],
+    "fresh": [
+      116
+    ],
+    "patch": [
+      116
+    ],
+    "herb": [
+      116
+    ],
+    "cheerful": [
+      116
+    ],
+    "flower": [
+      116
+    ],
+    "secret": [
+      116
+    ],
+    "cempedak": [
+      116
+    ],
+    "rambutan": [
+      116
+    ],
+    "durian": [
+      116
+    ],
+    "langsat": [
+      116
+    ],
+    "mangosteen": [
+      116
+    ],
+    "guardians": [
+      116
+    ],
+    "pancasila": [
+      116
+    ],
+    "w01": [
+      116
+    ],
+    "w02": [
+      116
+    ],
+    "w03": [
+      116
+    ],
+    "w04": [
+      116
+    ],
+    "w05": [
+      116
+    ],
+    "appreciate": [
+      116
+    ],
+    "w06": [
+      116
+    ],
+    "care": [
+      116
+    ],
+    "w07": [
+      116
     ]
   },
   "locale": "en",
@@ -10271,6 +10440,25 @@
       "gradeDisplay": "",
       "subjectDisplay": "Mathematics, IPAS Science, Coding and Artificial Intelligence (KKA)",
       "isAlternateLocaleFallback": false
+    },
+    "7fcd49da-44ac-47d5-842d-157ddbdfcaf7": {
+      "locale": "en",
+      "title": "Amazing Garden World — Interactive Plant, Fruit & Veggie Game for Preschool",
+      "description": "Amazing Garden World (MANDAI LEARNING) is an interactive educational web game designed for preschool and kindergarten learners to discover plants, tropical fruits, healthy vegetables, family medicinal herbs (TOGA), garden flowers, parts of a plant, and native Borneo fruits from Kalimantan.\n\nBuilt with vibrant 3D visuals, bilingual support (Indonesian & English), and multi-touch classroom play tailored for Interactive Flat Panels (IFP/Smartboards), tablets, and laptops. Explore 7 themed worlds: Fresh Fruit Garden, Healthy Veggie Patch, Medicinal Herb Garden, Cheerful Flower Garden, Plant Parts Secret, Borneo Local Fruits (kasturi, cempedak, rambutan, durian, langsat, mangosteen), and Garden Guardians.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Identify Plant Diversity & Healthy Foods (W01–W02):",
+        "Discover Medicinal Herbs & Garden Flowers (W03–W04):",
+        "Understand Basic Parts of a Plant (W05):",
+        "Appreciate Native Borneo / Local Fruits (W06):",
+        "Build Environmental Care & Classroom Collaboration (W07):"
+      ],
+      "routePath": "/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool",
+      "observedUrl": "https://papaninteraktif.com/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool",
+      "gradeDisplay": "",
+      "subjectDisplay": "Indonesian Language, Pancasila Education",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10281,7 +10469,8 @@
       "5",
       "6",
       "3",
-      "c"
+      "c",
+      "7"
     ],
     "2": [
       "10",
@@ -10326,7 +10515,16 @@
       "dry",
       "sun",
       "bot",
-      "kka"
+      "kka",
+      "web",
+      "ifp",
+      "w01",
+      "w02",
+      "w03",
+      "w04",
+      "w05",
+      "w06",
+      "w07"
     ],
     "4": [
       "17an",
@@ -10479,7 +10677,10 @@
       "beki",
       "then",
       "will",
-      "able"
+      "able",
+      "toga",
+      "herb",
+      "care"
     ],
     "5": [
       "about",
@@ -10677,7 +10878,12 @@
       "rainy",
       "stars",
       "mandi",
-      "apply"
+      "apply",
+      "plant",
+      "herbs",
+      "parts",
+      "fresh",
+      "patch"
     ],
     "6": [
       "20satu",
@@ -10876,7 +11082,14 @@
       "monkey",
       "ethics",
       "online",
-      "verify"
+      "verify",
+      "garden",
+      "veggie",
+      "plants",
+      "family",
+      "flower",
+      "secret",
+      "durian"
     ],
     "7": [
       "20garis",
@@ -11084,7 +11297,12 @@
       "privacy",
       "prompts",
       "context",
-      "against"
+      "against",
+      "flowers",
+      "vibrant",
+      "visuals",
+      "laptops",
+      "langsat"
     ],
     "8": [
       "abstract",
@@ -11286,7 +11504,11 @@
       "purposes",
       "universe",
       "rainbows",
-      "tropical"
+      "tropical",
+      "tailored",
+      "cheerful",
+      "cempedak",
+      "rambutan"
     ],
     "9": [
       "accuracy.",
@@ -11434,7 +11656,10 @@
       "detection",
       "construct",
       "generated",
-      "behaviour"
+      "behaviour",
+      "medicinal",
+      "guardians",
+      "pancasila"
     ],
     "10": [
       "abilities.",
@@ -11554,7 +11779,9 @@
       "satellites",
       "protecting",
       "evaluating",
-      "critically"
+      "critically",
+      "mangosteen",
+      "appreciate"
     ],
     "11": [
       "activities.",

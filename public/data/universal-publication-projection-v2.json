@@ -611,6 +611,91 @@
         "state": "published",
         "publishedAt": "2026-12-29T12:12:47.572Z"
       }
+    },
+    {
+      "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "foundation",
+          "stageIds": [
+            "stage_paud",
+            "stage_tk"
+          ],
+          "gradeIds": [],
+          "subjectIds": [],
+          "phases": [
+            "FONDASI"
+          ]
+        },
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_1",
+            "grade_2"
+          ],
+          "subjectIds": [
+            "subject_bahasa_indonesia",
+            "subject_pendidikan_pancasila"
+          ],
+          "phases": [
+            "A"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk",
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_1",
+        "grade_2"
+      ],
+      "subjectIds": [
+        "subject_bahasa_indonesia",
+        "subject_pendidikan_pancasila"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Amazing Garden World —  Game Edukasi Tumbuhan, Buah, Sayur & TOGA PAUD/TK",
+          "description": "Amazing Garden World (MANDAI LEARNING) adalah media pembelajaran interaktif berbasis web untuk mengenalkan tumbuhan, buah tropis segar, sayur sehat, tanaman obat keluarga (TOGA), bunga taman, bagian-bagian tumbuhan, hingga buah khas Kalimantan (Banua) bagi anak usia dini PAUD dan TK.\n\nDirancang ramah anak dengan visual 3D yang cerah, bilingual (Indonesia & Inggris), serta optimal dijalankan di Papan Interaktif Digital (IFP/Smartboard), laptop, maupun tablet. Terdapat 7 dunia belajar (W01–W07): Kebun Buah Segar, Kebun Sayur Sehat, Apotek Hidup (TOGA), Taman Bunga Ceria, Rahasia Tubuh Tumbuhan, Buah Khas Banua (kasturi, cempedak/mandai, rambutan, durian, langsat, manggis), dan Sahabat Penjaga Kebun.",
+          "routePath": "/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+          "observedUrl": "https://papaninteraktif.com/learning/amazing-garden-world-game-edukasi-tumbuhan-buah-sayur-toga-paud-tk",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Amazing Garden World — Interactive Plant, Fruit & Veggie Game for Preschool",
+          "description": "Amazing Garden World (MANDAI LEARNING) is an interactive educational web game designed for preschool and kindergarten learners to discover plants, tropical fruits, healthy vegetables, family medicinal herbs (TOGA), garden flowers, parts of a plant, and native Borneo fruits from Kalimantan.\n\nBuilt with vibrant 3D visuals, bilingual support (Indonesian & English), and multi-touch classroom play tailored for Interactive Flat Panels (IFP/Smartboards), tablets, and laptops. Explore 7 themed worlds: Fresh Fruit Garden, Healthy Veggie Patch, Medicinal Herb Garden, Cheerful Flower Garden, Plant Parts Secret, Borneo Local Fruits (kasturi, cempedak, rambutan, durian, langsat, mangosteen), and Garden Guardians.",
+          "routePath": "/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool",
+          "observedUrl": "https://papaninteraktif.com/en/learning/amazing-garden-world-interactive-plant-fruit-veggie-game-for-preschool",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/7fcd49da-44ac-47d5-842d-157ddbdfcaf7.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-29T15:30:46.423Z"
+      }
     }
   ],
   "articles": [
