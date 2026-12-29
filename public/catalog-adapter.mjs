@@ -103,6 +103,7 @@ export function buildCatalogProjection({ sharedCore, localeId, localeEn, destina
       entityKind: doc.entityKind,
       primaryCategory: doc.primaryCategory,
       secondaryCategories: Array.isArray(doc.secondaryCategories) ? doc.secondaryCategories : [],
+      ...(Array.isArray(doc.academicTargets) ? {academicTargets: doc.academicTargets} : {}),
       stageIds: Array.isArray(doc.stageIds) ? doc.stageIds : [],
       gradeIds: Array.isArray(doc.gradeIds) ? doc.gradeIds : [],
       subjectIds: Array.isArray(doc.subjectIds) ? doc.subjectIds : [],

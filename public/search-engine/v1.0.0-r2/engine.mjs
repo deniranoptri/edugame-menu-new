@@ -82,7 +82,26 @@ function overlaps(docArr, filterArr) {
   return false;
 }
 
+// MC10D: OR within each facet, AND across facets within the same target.
+const ACADEMIC_KEYS = ['stageIds','gradeIds','subjectIds'];
+function matchingAcademicGroups(doc, filters, skipFacetKey = null, textual = null) {
+  if (!Array.isArray(doc.academicTargets)) return null;
+  return doc.academicTargets.filter(group => ACADEMIC_KEYS.every(key =>
+    (key === skipFacetKey || !filters?.[key] || overlaps(group[key], filters[key])) &&
+    (!textual?.[key]?.length || overlaps(group[key], textual[key]))
+  ));
+}
+export function matchesAcademicTargets(doc, filters, skipFacetKey = null, textual = null) {
+  const groups = matchingAcademicGroups(doc, filters, skipFacetKey, textual);
+  return groups === null || groups.length > 0;
+}
+export function academicFacetValues(doc, filters, key, textual = null) {
+  const groups = matchingAcademicGroups(doc, filters, key, textual);
+  return groups === null ? (doc[key] || []) :
+    [...new Set(groups.flatMap(group => group[key] || []))];
+}
 export function matchesHardFilters(doc, filters, skipFacetKey = null) {
+  if (!matchesAcademicTargets(doc, filters, skipFacetKey)) return false;
   if (!filters) return true;
   if (skipFacetKey !== 'categories' && filters.categories) {
     if (!filters.categories.includes(doc.primaryCategory)) return false;
@@ -381,36 +400,36 @@ export function createSearchEngine({ sharedCore, localeId, localeEn, manifest = 
     const inc = (map, key) => { map[key] = (map[key] || 0) + 1; };
 
     for (let i = 0; i < scoredEntries.length; i++) {
-      const { doc } = scoredEntries[i];
+      const { doc, textualAcademic } = scoredEntries[i];
       if (!doc.searchEligible) continue;
 
-      if (matchesHardFilters(doc, filters, 'categories')) inc(facets.categories, doc.primaryCategory);
-      if (matchesHardFilters(doc, filters, 'entityKinds')) inc(facets.entityKinds, doc.entityKind);
+      if (matchesAcademicTargets(doc, filters, 'categories', textualAcademic) && matchesHardFilters(doc, filters, 'categories')) inc(facets.categories, doc.primaryCategory);
+      if (matchesAcademicTargets(doc, filters, 'entityKinds', textualAcademic) && matchesHardFilters(doc, filters, 'entityKinds')) inc(facets.entityKinds, doc.entityKind);
       if (matchesHardFilters(doc, filters, 'stageIds') && doc.stageIds) {
-        for (let j = 0; j < doc.stageIds.length; j++) inc(facets.stages, doc.stageIds[j]);
+        for (const value of academicFacetValues(doc, filters, 'stageIds', scoredEntries[i].textualAcademic)) inc(facets.stages, value);
       }
       if (matchesHardFilters(doc, filters, 'gradeIds') && doc.gradeIds) {
-        for (let j = 0; j < doc.gradeIds.length; j++) inc(facets.grades, doc.gradeIds[j]);
+        for (const value of academicFacetValues(doc, filters, 'gradeIds', scoredEntries[i].textualAcademic)) inc(facets.grades, value);
       }
       if (matchesHardFilters(doc, filters, 'subjectIds') && doc.subjectIds) {
-        for (let j = 0; j < doc.subjectIds.length; j++) inc(facets.subjects, doc.subjectIds[j]);
+        for (const value of academicFacetValues(doc, filters, 'subjectIds', scoredEntries[i].textualAcademic)) inc(facets.subjects, value);
       }
-      if (matchesHardFilters(doc, filters, 'topicIds') && doc.topicIds) {
+      if (matchesAcademicTargets(doc, filters, 'topicIds', textualAcademic) && matchesHardFilters(doc, filters, 'topicIds') && doc.topicIds) {
         for (let j = 0; j < doc.topicIds.length; j++) inc(facets.topics, doc.topicIds[j]);
       }
-      if (matchesHardFilters(doc, filters, 'modes') && doc.verifiedModes) {
+      if (matchesAcademicTargets(doc, filters, 'modes', textualAcademic) && matchesHardFilters(doc, filters, 'modes') && doc.verifiedModes) {
         for (let j = 0; j < doc.verifiedModes.length; j++) inc(facets.modes, doc.verifiedModes[j]);
       }
-      if (matchesHardFilters(doc, filters, 'devices') && doc.verifiedDevices) {
+      if (matchesAcademicTargets(doc, filters, 'devices', textualAcademic) && matchesHardFilters(doc, filters, 'devices') && doc.verifiedDevices) {
         for (let j = 0; j < doc.verifiedDevices.length; j++) inc(facets.devices, doc.verifiedDevices[j]);
       }
-      if (matchesHardFilters(doc, filters, 'locales') && doc.availableLocales) {
+      if (matchesAcademicTargets(doc, filters, 'locales', textualAcademic) && matchesHardFilters(doc, filters, 'locales') && doc.availableLocales) {
         for (let j = 0; j < doc.availableLocales.length; j++) inc(facets.locales, doc.availableLocales[j]);
       }
-      if (matchesHardFilters(doc, filters, 'teacherUseCases') && doc.teachingUseCaseIds) {
+      if (matchesAcademicTargets(doc, filters, 'teacherUseCases', textualAcademic) && matchesHardFilters(doc, filters, 'teacherUseCases') && doc.teachingUseCaseIds) {
         for (let j = 0; j < doc.teachingUseCaseIds.length; j++) inc(facets.teacherUseCases, doc.teachingUseCaseIds[j]);
       }
-      if (matchesHardFilters(doc, filters, 'fourPlayerOnly') && doc.verifiedFourPlayer === true) {
+      if (matchesAcademicTargets(doc, filters, 'fourPlayerOnly', textualAcademic) && matchesHardFilters(doc, filters, 'fourPlayerOnly') && doc.verifiedFourPlayer === true) {
         facets.fourPlayerCount += 1;
       }
     }
@@ -451,6 +470,7 @@ export function createSearchEngine({ sharedCore, localeId, localeEn, manifest = 
   function passesExplicitTextualHardConstraints(p, hc, isExactBrandHit) {
     // Exact brand matches bypass accidental textual constraint misinterpretation (e.g., "Geo Squad")
     if (isExactBrandHit) return true;
+    if (!matchesAcademicTargets(p.doc, null, null, hc)) return false;
 
     if (hc.excludeJournals && p.doc.entityKind === 'article_resource') return false;
     if (hc.categoryIds.length > 0 && !hc.categoryIds.includes(p.primaryCat)) return false;
@@ -1048,7 +1068,7 @@ export function createSearchEngine({ sharedCore, localeId, localeEn, manifest = 
 
       const score = scorePrecomputed(p, projRes, isExactBrandHit, false);
       if (score === null) continue;
-      scoredCandidates.push({ p, doc, projRes, score, isExactBrandHit });
+      scoredCandidates.push({ p, doc, projRes, score, isExactBrandHit, textualAcademic: isExactBrandHit ? null : hc });
     }
 
     const facets = computeFacets(scoredCandidates, appliedFilters);
@@ -1056,6 +1076,7 @@ export function createSearchEngine({ sharedCore, localeId, localeEn, manifest = 
     const filtered = [];
     for (let i = 0; i < scoredCandidates.length; i++) {
       const entry = scoredCandidates[i];
+      if (!matchesAcademicTargets(entry.doc, appliedFilters, null, entry.textualAcademic)) continue;
       if (!matchesHardFilters(entry.doc, appliedFilters, null)) continue;
       filtered.push(entry);
     }
@@ -1108,6 +1129,7 @@ export function createSearchEngine({ sharedCore, localeId, localeEn, manifest = 
         observedUrl: p.observedUrl,
         gradeDisplay: p.gradeDisplay,
         subjectDisplay: p.subjectDisplay,
+        ...(Array.isArray(d.academicTargets) ? { academicTargets: d.academicTargets } : {}),
         stageIds: d.stageIds,
         gradeIds: d.gradeIds,
         subjectIds: d.subjectIds,

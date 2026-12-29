@@ -399,11 +399,11 @@ async function mandaiRenderDynamicLatest(en, host) {
 
  */
 
-import { createSearchEngine } from '/search-engine/v1.0.0-r2/engine.mjs';
+import { createSearchEngine, matchesAcademicTargets } from '/search-engine/v1.0.0-r2/engine.mjs?mc10d=1';
 
 import { I18N, PRIMARY_CATEGORY_ORDER, CATEGORY_CANONICAL_PATHS, CATEGORY_ACCENTS } from '/i18n.mjs';
 
-import { buildCatalogProjection } from '/catalog-adapter.mjs';
+import { buildCatalogProjection } from '/catalog-adapter.mjs?mc10d=1';
 import { mergeCreatorCatalog, creatorEntryFor, creatorRouteFor, creatorLatestItems } from '/creator-catalog.mjs';
 
 import { buildSharePayload, invokeNativeShare, copyLinkText } from '/share.mjs';
@@ -1640,7 +1640,8 @@ function mandaiAppendContentDetail(
   const data = detail.locales?.[locale];
   if (!data) return;
 
-  if (detail.phase === 'FONDASI') {
+  const grouped = Array.isArray(detail.academicTargets);
+  if (!grouped && detail.phase === 'FONDASI') {
     addRow(
       id ? 'Fase kurikulum' : 'Curriculum phase',
       [id ? 'Fase Fondasi' : 'Foundation Phase'],
@@ -1677,7 +1678,7 @@ function mandaiAppendContentDetail(
   };
 
 
-  if(detail.phase && detail.phase!=="FONDASI"){
+  if(!grouped && detail.phase && detail.phase!=="FONDASI"){
     addRow(
       id ? "Fase kurikulum" : "Curriculum phase",
       [isVirtualLab
@@ -1688,7 +1689,7 @@ function mandaiAppendContentDetail(
     );
   }
 
-  if(meta.profile!=="foundation"){
+  if(!grouped && meta.profile!=="foundation"){
 
     if(meta.classroom &&
        /^\d+$/.test(meta.classroom) &&
@@ -2311,6 +2312,21 @@ const addRow = (label, values, chips = false) => {
     dl.appendChild(wrap);
   };
 
+  if (Array.isArray(item.academicTargets)) {
+    for (const group of item.academicTargets) {
+      const levels = getMandaiCompactStageLabels(group.stageIds, dict, locale);
+      const grades = (group.gradeIds || []).map(g => dict.grades[g] || g);
+      const subjects = (group.subjectIds || []).map(s => dict.subjects[s] || s);
+      const phase = (group.phases || []).map(p => p === 'FONDASI'
+        ? (id ? 'Fondasi' : 'Foundation') : p).join(', ');
+      const values = [
+        ...(phase ? [(id ? 'Fase: ' : 'Phase: ') + phase] : []),
+        ...(grades.length ? [(id ? 'Kelas: ' : 'Grades: ') + grades.join(', ')] : []),
+        ...subjects
+      ];
+      addRow(levels.join(' / '), values.length ? values : [id ? 'Umum' : 'General']);
+    }
+  } else {
   addRow(
     id ? 'Jenjang pendidikan' : 'Education levels',
     getMandaiCompactStageLabels(
@@ -2334,6 +2350,8 @@ const addRow = (label, values, chips = false) => {
       .map(s => dict.subjects[s])
       .filter(Boolean)
   );
+
+  }
 
   addRow(
     id ? 'Mode permainan' : 'Play modes',
@@ -3547,7 +3565,9 @@ function renderFilters() {
   for (const subId of SUBJECT_ORDER) {
 
     if (!mandaiExplorerProducts().some(
-    p => p.subjectIds?.includes(subId)
+    p => p.subjectIds?.includes(subId) && matchesAcademicTargets(p, {
+      ...(state.selectedStage ? {stageIds:[state.selectedStage]} : {}), subjectIds:[subId]
+    })
   )) continue;
 
     subjectWrap.appendChild(mkBtn(dict.subjects[subId] || subId, state.selectedSubject === subId, () => {
@@ -3656,6 +3676,10 @@ function renderProducts() {
     if (state.selectedStage && !p.stageIds.includes(state.selectedStage)) return false;
 
     if (state.selectedSubject && !p.subjectIds.includes(state.selectedSubject)) return false;
+    if (!matchesAcademicTargets(p, {
+      ...(state.selectedStage ? {stageIds:[state.selectedStage]} : {}),
+      ...(state.selectedSubject ? {subjectIds:[state.selectedSubject]} : {})
+    })) return false;
 
     if (!mandaiAcademicMatches(
       p,state.selectedStage,
