@@ -1,0 +1,99 @@
+{
+  "contentId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+  "revisionId": "38564942-797f-42d1-a907-a2817a440fdd",
+  "reviewId": "81f15e08-32cb-4c29-9866-ccaab87d2bfe",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2026-12-29T12:12:47.572Z",
+  "oldCanonicalCount": 211,
+  "newCanonicalCount": 213,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/studio-prompt-detektif-ai",
+    "en": "https://papaninteraktif.com/en/learning/prompt-studio-ai-detective"
+  },
+  "assetPath": "/assets/creator-publications/77be9aae-0b9b-4cb7-a3ce-db98992a60b8.avif",
+  "destination": "https://mandai15.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "1df0f461dc9c4edf3f1429d24e2cc3b83e22645030effdd140a252598f57ae70",
+      "bytes": 182713
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "7749b4fbd29b6b236f1276edde03c2586f77fb27f51f8ff111ff1884a1eeeb27",
+      "bytes": 196849
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "e669606845be80aeb7782a5e9f376b8d0a08bbe018ea39f687f2bc0eb7d4d37f",
+      "bytes": 233383
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "1069943dffae644227e808e43850397cfdc36ff5705bcf11772b69540c746388",
+      "bytes": 216577
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "5e458303a195e9ad4f1290c0d2b799998665abe4b1bfeb7bbd1aa780edd9d07b",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "54bf404e3d12be500453f9cdeedc8cdbc2edcbcf0feb59215e3fa5acfe9c554f",
+      "bytes": 32672
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "988c17eff9b1cccab279b4d1584582d88c5901d4547143933c854f5bdfbb9fc0",
+      "bytes": 35478
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "648cdceb45aee3c8ced2bd50faa7a11244859da78bced861aa11f72dfaa5fdd5",
+      "bytes": 90510
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "973a8f3615558c7fc644f28855b32b22aa57913074c2d55519abfe6669f0bc26",
+      "bytes": 10998
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "846f8135b3d53c53bd92e4b5d1d6e711b79af43aa9047b152cc7de64f9f756cc",
+      "bytes": 52524
+    },
+    {
+      "path": "public/assets/creator-publications/77be9aae-0b9b-4cb7-a3ce-db98992a60b8.avif",
+      "sha256": "8de170372511dc571a756222e8dba16610000ac9327c50207de096d1874f6a0b",
+      "bytes": 116123
+    },
+    {
+      "path": "public/_mandai-pages/creator-77be9aae-0b9b-4cb7-a3ce-db98992a60b8-id.html",
+      "sha256": "1d25ed5ec2474fd2321858b99e50cb81f9091006a19a75cb00c6ef9820fbbd53",
+      "bytes": 6075
+    },
+    {
+      "path": "public/_mandai-pages/creator-77be9aae-0b9b-4cb7-a3ce-db98992a60b8-en.html",
+      "sha256": "d968400aa3c6c155e366faa3fe5adba2d14ca966876ea3968bca5c1bf3599629",
+      "bytes": 6091
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "b4beefdcccde6e69865ec7d3af5c965ff3fd9b3b65c7496ac7c4a467e90ad050",
+      "bytes": 21948
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "5eacbcaf411943e7225819f4997d6216d63ad7f9b3b85e60bbdf0d6e97db49f1",
+      "bytes": 93136
+    }
+  ],
+  "jobId": "0f45a1f3-e940-453f-a686-0683db41396c",
+  "releaseDigest": "a73572125977c441ab4457b0ede2d518024c7239de9d426848cd3cd7c33b8724"
+}

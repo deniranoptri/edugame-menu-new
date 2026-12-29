@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-f0a9b4c7",
+  "indexVersion": "2.0.0-local-preview+mc08-77be9aae",
   "invertedIndex": {
     "1": [
       4,
@@ -416,7 +416,8 @@
     "ai": [
       1,
       13,
-      19
+      19,
+      115
     ],
     "aiming": [
       16
@@ -534,7 +535,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "anagram": [
       20
@@ -638,7 +640,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "angka": [
       4,
@@ -738,7 +741,8 @@
       88
     ],
     "artificial": [
-      13
+      13,
+      115
     ],
     "artistic": [
       31
@@ -1041,7 +1045,8 @@
       17,
       36,
       103,
-      104
+      104,
+      115
     ],
     "c": [
       19,
@@ -1282,7 +1287,8 @@
       10
     ],
     "coding": [
-      19
+      19,
+      115
     ],
     "coding.": [
       24
@@ -1414,7 +1420,8 @@
       33,
       39,
       40,
-      89
+      89,
+      115
     ],
     "concepts.": [
       16,
@@ -1745,7 +1752,8 @@
       51,
       93,
       101,
-      103
+      103,
+      115
     ],
     "dino": [
       0
@@ -2033,7 +2041,8 @@
       40
     ],
     "effective": [
-      55
+      55,
+      115
     ],
     "eight": [
       5
@@ -2090,7 +2099,8 @@
       48,
       49,
       63,
-      110
+      110,
+      115
     ],
     "emergency": [
       2,
@@ -2260,7 +2270,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "exponent": [
       43
@@ -2770,7 +2781,8 @@
     "guided": [
       6,
       7,
-      103
+      103,
+      115
     ],
     "guiding": [
       21
@@ -3131,7 +3143,8 @@
       82
     ],
     "inspired": [
-      17
+      17,
+      115
     ],
     "instruction": [
       59,
@@ -3151,7 +3164,8 @@
       88
     ],
     "intelligence": [
-      13
+      13,
+      115
     ],
     "interaction": [
       0,
@@ -3236,7 +3250,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "interactively.": [
       27,
@@ -3285,7 +3300,8 @@
       113
     ],
     "introducing": [
-      14
+      14,
+      115
     ],
     "introductory": [
       13,
@@ -3314,7 +3330,8 @@
     "ipas": [
       19,
       27,
-      45
+      45,
+      115
     ],
     "ips": [
       45
@@ -3494,7 +3511,8 @@
       107,
       110,
       111,
-      113
+      113,
+      115
     ],
     "kancil": [
       24
@@ -3556,7 +3574,8 @@
       18
     ],
     "kka": [
-      19
+      19,
+      115
     ],
     "knowledge.": [
       85
@@ -3627,7 +3646,8 @@
       34,
       93,
       103,
-      104
+      104,
+      115
     ],
     "learners.": [
       2,
@@ -3669,7 +3689,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "learningresource": [
       38
@@ -3795,7 +3816,8 @@
       35,
       37,
       40,
-      48
+      48,
+      115
     ],
     "logical": [
       2,
@@ -3983,7 +4005,8 @@
       49,
       88,
       106,
-      108
+      108,
+      115
     ],
     "maximize": [
       87
@@ -4646,7 +4669,8 @@
     ],
     "personal": [
       25,
-      112
+      112,
+      115
     ],
     "petualangan": [
       5,
@@ -5056,7 +5080,8 @@
       48
     ],
     "prompt": [
-      30
+      30,
+      115
     ],
     "prompted": [
       13
@@ -5301,7 +5326,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "resources": [
       33,
@@ -5363,7 +5389,8 @@
     "roles": [
       16,
       57,
-      110
+      110,
+      115
     ],
     "root": [
       43
@@ -5469,7 +5496,8 @@
       92,
       103,
       105,
-      106
+      106,
+      115
     ],
     "science": [
       7,
@@ -5483,7 +5511,8 @@
       92,
       105,
       108,
-      110
+      110,
+      115
     ],
     "science.": [
       40
@@ -6081,7 +6110,8 @@
       45,
       105,
       109,
-      110
+      110,
+      115
     ],
     "students.": [
       26
@@ -6221,7 +6251,8 @@
     ],
     "tasks": [
       51,
-      96
+      96,
+      115
     ],
     "tasks.": [
       12,
@@ -6413,7 +6444,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "their": [
       14,
@@ -6465,7 +6497,8 @@
       107,
       108,
       109,
-      110
+      110,
+      115
     ],
     "tickets": [
       33
@@ -6571,7 +6604,8 @@
       104,
       109,
       111,
-      113
+      113,
+      115
     ],
     "toggle.": [
       41
@@ -6806,7 +6840,8 @@
       88,
       89,
       103,
-      111
+      111,
+      115
     ],
     "value": [
       32
@@ -7250,7 +7285,8 @@
       109
     ],
     "outputs": [
-      93
+      93,
+      115
     ],
     "test": [
       93
@@ -7344,7 +7380,8 @@
       96,
       101,
       108,
-      110
+      110,
+      115
     ],
     "thematic": [
       96,
@@ -7366,7 +7403,8 @@
       98
     ],
     "evidence": [
-      98
+      98,
+      115
     ],
     "not": [
       98,
@@ -7862,7 +7900,8 @@
       110
     ],
     "if": [
-      110
+      110,
+      115
     ],
     "population": [
       110
@@ -8102,6 +8141,102 @@
     ],
     "nature": [
       114
+    ],
+    "studio": [
+      115
+    ],
+    "detective": [
+      115
+    ],
+    "mandi": [
+      115
+    ],
+    "bot": [
+      115
+    ],
+    "beki": [
+      115
+    ],
+    "proboscis": [
+      115
+    ],
+    "monkey": [
+      115
+    ],
+    "construction": [
+      115
+    ],
+    "hallucination": [
+      115
+    ],
+    "detection": [
+      115
+    ],
+    "then": [
+      115
+    ],
+    "ethics": [
+      115
+    ],
+    "online": [
+      115
+    ],
+    "privacy": [
+      115
+    ],
+    "will": [
+      115
+    ],
+    "be": [
+      115
+    ],
+    "able": [
+      115
+    ],
+    "construct": [
+      115
+    ],
+    "prompts": [
+      115
+    ],
+    "context": [
+      115
+    ],
+    "constraints": [
+      115
+    ],
+    "verify": [
+      115
+    ],
+    "generated": [
+      115
+    ],
+    "information": [
+      115
+    ],
+    "against": [
+      115
+    ],
+    "apply": [
+      115
+    ],
+    "demonstrate": [
+      115
+    ],
+    "responsible": [
+      115
+    ],
+    "behaviour": [
+      115
+    ],
+    "protecting": [
+      115
+    ],
+    "evaluating": [
+      115
+    ],
+    "critically": [
+      115
     ]
   },
   "locale": "en",
@@ -10121,6 +10256,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "77be9aae-0b9b-4cb7-a3ce-db98992a60b8": {
+      "locale": "en",
+      "title": "Prompt Studio & AI Detective",
+      "description": "An interactive learning resource introducing coding and artificial intelligence concepts to elementary school students. Guided by Mandi-Bot and Beki the proboscis monkey, learners explore effective prompt construction, AI hallucination detection, If-Then logic, digital ethics and online privacy through simulations inspired by Kalimantan.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Students will be able to construct effective prompts using roles, tasks, context and constraints; verify AI-generated information against evidence; apply If-Then logic; and demonstrate responsible digital behaviour by protecting personal information and evaluating AI outputs critically."
+      ],
+      "routePath": "/en/learning/prompt-studio-ai-detective",
+      "observedUrl": "https://papaninteraktif.com/en/learning/prompt-studio-ai-detective",
+      "gradeDisplay": "",
+      "subjectDisplay": "Mathematics, IPAS Science, Coding and Artificial Intelligence (KKA)",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10152,7 +10302,9 @@
       "12",
       "11",
       "20",
-      "if"
+      "if",
+      "ai",
+      "be"
     ],
     "3": [
       "and",
@@ -10172,7 +10324,9 @@
       "air",
       "day",
       "dry",
-      "sun"
+      "sun",
+      "bot",
+      "kka"
     ],
     "4": [
       "17an",
@@ -10321,7 +10475,11 @@
       "rest",
       "road",
       "land",
-      "moon"
+      "moon",
+      "beki",
+      "then",
+      "will",
+      "able"
     ],
     "5": [
       "about",
@@ -10517,7 +10675,9 @@
       "night",
       "solar",
       "rainy",
-      "stars"
+      "stars",
+      "mandi",
+      "apply"
     ],
     "6": [
       "20satu",
@@ -10711,7 +10871,12 @@
       "trains",
       "cycles",
       "system",
-      "nature"
+      "nature",
+      "studio",
+      "monkey",
+      "ethics",
+      "online",
+      "verify"
     ],
     "7": [
       "20garis",
@@ -10915,7 +11080,11 @@
       "planets",
       "morning",
       "evening",
-      "rockets"
+      "rockets",
+      "privacy",
+      "prompts",
+      "context",
+      "against"
     ],
     "8": [
       "abstract",
@@ -11259,7 +11428,13 @@
       "functions",
       "equipment",
       "afternoon",
-      "nighttime"
+      "nighttime",
+      "detective",
+      "proboscis",
+      "detection",
+      "construct",
+      "generated",
+      "behaviour"
     ],
     "10": [
       "abilities.",
@@ -11376,7 +11551,10 @@
       "sufficient",
       "astronauts",
       "telescopes",
-      "satellites"
+      "satellites",
+      "protecting",
+      "evaluating",
+      "critically"
     ],
     "11": [
       "activities.",
@@ -11461,7 +11639,11 @@
       "percentages",
       "evaporation",
       "sublimation",
-      "cleanliness"
+      "cleanliness",
+      "constraints",
+      "information",
+      "demonstrate",
+      "responsible"
     ],
     "12": [
       "appreciation",
@@ -11505,7 +11687,8 @@
       "temperatures",
       "condensation",
       "relationship",
-      "conservation"
+      "conservation",
+      "construction"
     ],
     "13": [
       "brainstorming",
@@ -11531,7 +11714,8 @@
       "sportsmanship",
       "touchscreens.",
       "understanding",
-      "investigating"
+      "investigating",
+      "hallucination"
     ],
     "14": [
       "classification",

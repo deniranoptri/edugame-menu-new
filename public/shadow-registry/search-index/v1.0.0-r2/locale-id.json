@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-f0a9b4c7",
+  "indexVersion": "2.0.0-local-preview+mc08-77be9aae",
   "invertedIndex": {
     "1": [
       4,
@@ -356,7 +356,8 @@
       13,
       75,
       83,
-      86
+      86,
+      115
     ],
     "air": [
       5,
@@ -642,7 +643,8 @@
     "artifisial": [
       13,
       19,
-      75
+      75,
+      115
     ],
     "asah": [
       35
@@ -718,7 +720,8 @@
     "b": [
       19,
       20,
-      106
+      106,
+      115
     ],
     "b.": [
       19
@@ -865,7 +868,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "benar.": [
       20
@@ -920,7 +924,8 @@
       81,
       82,
       89,
-      96
+      96,
+      115
     ],
     "berbeda": [
       28,
@@ -930,7 +935,8 @@
       18,
       54,
       111,
-      113
+      113,
+      115
     ],
     "berdiferensiasi": [
       49,
@@ -1034,7 +1040,8 @@
       6,
       96,
       98,
-      103
+      103,
+      115
     ],
     "bersih": [
       48
@@ -1136,7 +1143,8 @@
     ],
     "bukti": [
       51,
-      98
+      98,
+      115
     ],
     "bulat": [
       42
@@ -1151,7 +1159,8 @@
       105,
       106,
       109,
-      110
+      110,
+      115
     ],
     "cakupan": [
       45
@@ -1349,7 +1358,8 @@
       97,
       108,
       110,
-      112
+      112,
+      115
     ],
     "damkar": [
       16
@@ -1458,7 +1468,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "dapat": [
       29,
@@ -1584,7 +1595,8 @@
       1
     ],
     "detektif": [
-      12
+      12,
+      115
     ],
     "detik": [
       9
@@ -1729,7 +1741,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "digitalliteracyifp": [
       61
@@ -1938,7 +1951,8 @@
       114
     ],
     "efektif": [
-      25
+      25,
+      115
     ],
     "ejaan": [
       20
@@ -2035,7 +2049,8 @@
       103,
       105,
       106,
-      110
+      110,
+      115
     ],
     "fasilitasi": [
       72,
@@ -2646,7 +2661,8 @@
       0,
       26,
       38,
-      61
+      61,
+      115
     ],
     "informasi.": [
       33
@@ -2818,7 +2834,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "interaktif.": [
       1,
@@ -2867,7 +2884,8 @@
       105,
       108,
       109,
-      110
+      110,
+      115
     ],
     "ips": [
       19,
@@ -3037,7 +3055,8 @@
       107,
       110,
       111,
-      113
+      113,
+      115
     ],
     "kalimat": [
       25,
@@ -3134,7 +3153,8 @@
     "kecerdasan": [
       13,
       19,
-      75
+      75,
+      115
     ],
     "kecil.": [
       0
@@ -3302,7 +3322,8 @@
     ],
     "keputusan": [
       19,
-      22
+      22,
+      115
     ],
     "keputusan.": [
       22,
@@ -3422,7 +3443,8 @@
     ],
     "kka": [
       19,
-      75
+      75,
+      115
     ],
     "kkaifp": [
       75
@@ -3437,7 +3459,8 @@
     ],
     "koding": [
       19,
-      75
+      75,
+      115
     ],
     "kognitif": [
       49
@@ -3536,7 +3559,8 @@
       64,
       89,
       105,
-      108
+      108,
+      115
     ],
     "konseptual": [
       75
@@ -3841,7 +3865,8 @@
       37,
       40,
       42,
-      48
+      48,
+      115
     ],
     "logis": [
       2,
@@ -3861,7 +3886,8 @@
       47,
       63,
       107,
-      113
+      113,
+      115
     ],
     "lomba": [
       17,
@@ -4018,7 +4044,8 @@
       76,
       77,
       106,
-      108
+      108,
+      115
     ],
     "matematika.": [
       0,
@@ -4095,7 +4122,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "mediapipe": [
       1
@@ -4142,7 +4170,8 @@
       108,
       109,
       110,
-      113
+      113,
+      115
     ],
     "melatih": [
       0,
@@ -4215,7 +4244,8 @@
       104,
       108,
       112,
-      113
+      113,
+      115
     ],
     "memaksimalkan": [
       70
@@ -4420,7 +4450,8 @@
     "menerapkan": [
       66,
       71,
-      82
+      82,
+      115
     ],
     "mengaitkan": [
       28
@@ -4516,7 +4547,8 @@
       49,
       112,
       113,
-      114
+      114,
+      115
     ],
     "mengendalikan": [
       16
@@ -4719,7 +4751,8 @@
       25,
       52,
       78,
-      104
+      104,
+      115
     ],
     "merah": [
       33
@@ -5372,7 +5405,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "pembelajaran.": [
       59,
@@ -5482,7 +5516,8 @@
     ],
     "pengambilan": [
       22,
-      26
+      26,
+      115
     ],
     "pengelolaan": [
       55,
@@ -5597,7 +5632,8 @@
     "peran": [
       16,
       57,
-      110
+      110,
+      115
     ],
     "perang": [
       43
@@ -6211,7 +6247,8 @@
       92,
       105,
       106,
-      110
+      110,
+      115
     ],
     "sebab": [
       30
@@ -6400,7 +6437,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "seru.": [
       49
@@ -6427,7 +6465,8 @@
     ],
     "si": [
       41,
-      42
+      42,
+      115
     ],
     "sifat": [
       18
@@ -6448,7 +6487,8 @@
       101,
       108,
       109,
-      110
+      110,
+      115
     ],
     "simulator": [
       16,
@@ -6499,7 +6539,8 @@
       98,
       105,
       109,
-      110
+      110,
+      115
     ],
     "siswa.": [
       6,
@@ -7265,7 +7306,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "upload": [
       37
@@ -7462,7 +7504,8 @@
       111,
       112,
       113,
-      114
+      114,
+      115
     ],
     "z": [
       5
@@ -7614,7 +7657,8 @@
       95
     ],
     "memeriksa": [
-      95
+      95,
+      115
     ],
     "apakah": [
       95
@@ -7648,7 +7692,8 @@
       101
     ],
     "tugas": [
-      96
+      96,
+      115
     ],
     "ketika": [
       97
@@ -7780,7 +7825,8 @@
       104
     ],
     "studio": [
-      104
+      104,
+      115
     ],
     "kerajaan": [
       104
@@ -8025,7 +8071,8 @@
       109
     ],
     "perilaku": [
-      109
+      109,
+      115
     ],
     "partikel": [
       109
@@ -8148,7 +8195,8 @@
       110
     ],
     "if": [
-      110
+      110,
+      115
     ],
     "grafik": [
       110
@@ -8297,7 +8345,8 @@
       112
     ],
     "menjaga": [
-      112
+      112,
+      115
     ],
     "tidur": [
       112
@@ -8424,6 +8473,66 @@
     ],
     "satelit": [
       114
+    ],
+    "prompt": [
+      115
+    ],
+    "kepada": [
+      115
+    ],
+    "mandi": [
+      115
+    ],
+    "bot": [
+      115
+    ],
+    "beki": [
+      115
+    ],
+    "bekantan": [
+      115
+    ],
+    "mendeteksi": [
+      115
+    ],
+    "kesalahan": [
+      115
+    ],
+    "then": [
+      115
+    ],
+    "etika": [
+      115
+    ],
+    "keamanan": [
+      115
+    ],
+    "konteks": [
+      115
+    ],
+    "mampu": [
+      115
+    ],
+    "batasan": [
+      115
+    ],
+    "kebenaran": [
+      115
+    ],
+    "dihasilkan": [
+      115
+    ],
+    "menunjukkan": [
+      115
+    ],
+    "bertanggung": [
+      115
+    ],
+    "jawab": [
+      115
+    ],
+    "privasi": [
+      115
     ]
   },
   "locale": "id",
@@ -10668,6 +10777,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "",
       "isAlternateLocaleFallback": false
+    },
+    "77be9aae-0b9b-4cb7-a3ce-db98992a60b8": {
+      "locale": "id",
+      "title": "Studio Prompt & Detektif AI",
+      "description": "Media pembelajaran interaktif untuk mengenalkan konsep Koding dan Kecerdasan Artifisial kepada siswa SD Fase B dan C. Bersama Mandi-Bot dan Beki si Bekantan, siswa belajar menyusun prompt efektif, mendeteksi kesalahan informasi AI, memahami logika If-Then, serta menerapkan etika dan keamanan digital melalui simulasi interaktif berbasis konteks lokal Kalimantan.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Siswa mampu menyusun prompt berdasarkan peran, tugas, konteks, dan batasan; memeriksa kebenaran informasi yang dihasilkan AI berdasarkan bukti; menerapkan logika If-Then dalam pengambilan keputusan; serta menunjukkan perilaku bertanggung jawab dalam menjaga privasi dan keamanan digital."
+      ],
+      "routePath": "/learning/studio-prompt-detektif-ai",
+      "observedUrl": "https://papaninteraktif.com/learning/studio-prompt-detektif-ai",
+      "gradeDisplay": "",
+      "subjectDisplay": "Matematika, IPAS, Koding dan Kecerdasan Artifisial (KKA)",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10698,7 +10822,9 @@
       "id",
       "06",
       "07",
-      "09"
+      "09",
+      "ai",
+      "si"
     ],
     "3": [
       "dan",
@@ -10711,7 +10837,9 @@
       "zat",
       "120",
       "gas",
-      "api"
+      "api",
+      "bot",
+      "kka"
     ],
     "4": [
       "17an",
@@ -10863,7 +10991,9 @@
       "ciri",
       "hari",
       "pagi",
-      "sore"
+      "sore",
+      "beki",
+      "then"
     ],
     "5": [
       ".xlsx",
@@ -11091,7 +11221,11 @@
       "surya",
       "waktu",
       "bulan",
-      "roket"
+      "roket",
+      "mandi",
+      "etika",
+      "mampu",
+      "jawab"
     ],
     "6": [
       "20satu",
@@ -11311,7 +11445,9 @@
       "aturan",
       "tropis",
       "langit",
-      "planet"
+      "planet",
+      "prompt",
+      "kepada"
     ],
     "7": [
       "20garis",
@@ -11516,7 +11652,10 @@
       "sekitar",
       "kemarau",
       "bintang",
-      "satelit"
+      "satelit",
+      "konteks",
+      "batasan",
+      "privasi"
     ],
     "8": [
       "academy.",
@@ -11676,7 +11815,9 @@
       "penolong",
       "matahari",
       "astronot",
-      "teleskop"
+      "teleskop",
+      "bekantan",
+      "keamanan"
     ],
     "9": [
       "abstraksi",
@@ -11816,7 +11957,9 @@
       "organisme",
       "istirahat",
       "transport",
-      "kendaraan"
+      "kendaraan",
+      "kesalahan",
+      "kebenaran"
     ],
     "10": [
       "alternatif",
@@ -11921,7 +12064,9 @@
       "kepedulian",
       "peliharaan",
       "kebersihan",
-      "manfaatnya"
+      "manfaatnya",
+      "mendeteksi",
+      "dihasilkan"
     ],
     "11": [
       "berdasarkan",
@@ -12007,7 +12152,9 @@
       "memprediksi",
       "perpindahan",
       "pelestarian",
-      "membiasakan"
+      "membiasakan",
+      "menunjukkan",
+      "bertanggung"
     ],
     "12": [
       "berinteraksi",

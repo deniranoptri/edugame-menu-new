@@ -396,6 +396,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "77be9aae-0b9b-4cb7-a3ce-db98992a60b8": {
+      "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+      "url": "https://mandai15.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -1767,6 +1777,98 @@
       },
       "academic": {
         "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "77be9aae-0b9b-4cb7-a3ce-db98992a60b8": {
+      "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/77be9aae-0b9b-4cb7-a3ce-db98992a60b8.avif",
+      "phase": [
+        "B",
+        "C"
+      ],
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_matematika",
+            "subject_ipas",
+            "subject_kka_coding_ai"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI",
+          "phase": "B, C",
+          "classroom": "3, 4, 5, 6",
+          "subject": "Matematika, IPAS, Koding dan Kecerdasan Artifisial (KKA)"
+        },
+        "en": {
+          "level": "Elementary",
+          "phase": "B, C",
+          "classroom": "3, 4, 5, 6",
+          "subject": "Mathematics, IPAS Science, Coding and Artificial Intelligence (KKA)"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD / MI",
+        "classroom": "3, 4, 5, 6",
+        "subject": "Matematika, IPAS, Koding dan Kecerdasan Artifisial (KKA)",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Media pembelajaran interaktif untuk mengenalkan konsep Koding dan Kecerdasan Artifisial kepada siswa SD Fase B dan C. Bersama Mandi-Bot dan Beki si Bekantan, siswa belajar menyusun prompt efektif, mendeteksi kesalahan informasi AI, memahami logika If-Then, serta menerapkan etika dan keamanan digital melalui simulasi interaktif berbasis konteks lokal Kalimantan.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Matematika, IPAS, Koding dan Kecerdasan Artifisial (KKA)",
+          "body": "",
+          "objectives": [
+            "Siswa mampu menyusun prompt berdasarkan peran, tugas, konteks, dan batasan; memeriksa kebenaran informasi yang dihasilkan AI berdasarkan bukti; menerapkan logika If-Then dalam pengambilan keputusan; serta menunjukkan perilaku bertanggung jawab dalam menjaga privasi dan keamanan digital."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Pilih Fase B atau C sesuai jenjang kelas. Mulai dengan aktivitas Rakit Prompt, lanjutkan ke Detektif AI untuk memeriksa informasi berdasarkan bukti, kemudian gunakan Logika If-Then untuk melatih pengambilan keputusan yang aman. Guru dapat menggunakan Mode Guru dan mencetak kartu kasus untuk kegiatan unplugged serta pembelajaran menggunakan papan interaktif."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "An interactive learning resource introducing coding and artificial intelligence concepts to elementary school students. Guided by Mandi-Bot and Beki the proboscis monkey, learners explore effective prompt construction, AI hallucination detection, If-Then logic, digital ethics and online privacy through simulations inspired by Kalimantan.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Mathematics, IPAS Science, Coding and Artificial Intelligence (KKA)",
+          "body": "",
+          "objectives": [
+            "Students will be able to construct effective prompts using roles, tasks, context and constraints; verify AI-generated information against evidence; apply If-Then logic; and demonstrate responsible digital behaviour by protecting personal information and evaluating AI outputs critically."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Select Phase B or C according to the students' grade level. Begin with Prompt Building, continue with AI Detective to verify information using evidence, and explore If-Then Logic to practise safe decision-making. Teachers can use printable activity cards and Teacher Mode to combine unplugged activities with interactive classroom learning."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
         "connections": [],
         "officialCertification": false
       }

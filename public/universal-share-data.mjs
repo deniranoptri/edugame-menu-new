@@ -1291,6 +1291,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "f0a9b4c7-88d5-434e-a884-83678b53fef6",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/studio-prompt-detektif-ai": {
+      "canonical": "https://papaninteraktif.com/learning/studio-prompt-detektif-ai",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/prompt-studio-ai-detective": {
+      "canonical": "https://papaninteraktif.com/en/learning/prompt-studio-ai-detective",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

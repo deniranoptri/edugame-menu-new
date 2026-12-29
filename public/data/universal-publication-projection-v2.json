@@ -533,6 +533,84 @@
         "state": "published",
         "publishedAt": "2026-12-28T01:54:22.503Z"
       }
+    },
+    {
+      "entityId": "77be9aae-0b9b-4cb7-a3ce-db98992a60b8",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_3",
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_matematika",
+            "subject_ipas",
+            "subject_kka_coding_ai"
+          ],
+          "phases": [
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_matematika",
+        "subject_ipas",
+        "subject_kka_coding_ai"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Studio Prompt & Detektif AI",
+          "description": "Media pembelajaran interaktif untuk mengenalkan konsep Koding dan Kecerdasan Artifisial kepada siswa SD Fase B dan C. Bersama Mandi-Bot dan Beki si Bekantan, siswa belajar menyusun prompt efektif, mendeteksi kesalahan informasi AI, memahami logika If-Then, serta menerapkan etika dan keamanan digital melalui simulasi interaktif berbasis konteks lokal Kalimantan.",
+          "routePath": "/learning/studio-prompt-detektif-ai",
+          "observedUrl": "https://papaninteraktif.com/learning/studio-prompt-detektif-ai",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Prompt Studio & AI Detective",
+          "description": "An interactive learning resource introducing coding and artificial intelligence concepts to elementary school students. Guided by Mandi-Bot and Beki the proboscis monkey, learners explore effective prompt construction, AI hallucination detection, If-Then logic, digital ethics and online privacy through simulations inspired by Kalimantan.",
+          "routePath": "/en/learning/prompt-studio-ai-detective",
+          "observedUrl": "https://papaninteraktif.com/en/learning/prompt-studio-ai-detective",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/77be9aae-0b9b-4cb7-a3ce-db98992a60b8.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-29T12:12:47.572Z"
+      }
     }
   ],
   "articles": [
