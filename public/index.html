@@ -16,6 +16,9 @@
 <link rel="modulepreload" href="/search-engine/v1.0.0-r2/engine.mjs">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#102b46">
+  <link rel="apple-touch-icon" href="/assets/pwa/mandai-180.png">
 <script type="application/ld+json" id="mandai-r9c1">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://papaninteraktif.com/#organization","name":"MANDAI","url":"https://papaninteraktif.com/","alternateName":["Papan Interaktif","Papan Interaktif Digital"],"founder":{"@id":"https://papaninteraktif.com/#founder"},"brand":{"@id":"https://papaninteraktif.com/#brand-mandai"},"logo":{"@id":"https://papaninteraktif.com/#logo"}},{"@type":"WebSite","@id":"https://papaninteraktif.com/#website","name":"MANDAI","url":"https://papaninteraktif.com/","publisher":{"@id":"https://papaninteraktif.com/#organization"},"inLanguage":["id","en"],"creator":{"@id":"https://papaninteraktif.com/#founder"},"alternateName":"Papan Interaktif Digital"},{"@type":"WebPage","@id":"https://papaninteraktif.com/#webpage","url":"https://papaninteraktif.com/","name":"Game Edukasi & Media Pembelajaran Interaktif | Papan Interaktif","inLanguage":"id","isPartOf":{"@id":"https://papaninteraktif.com/#website"},"description":"Jelajahi game edukasi dan media pembelajaran interaktif PAUD, TK, SD, SMP, SMA, dan SMK untuk IFP, papan interaktif digital (PID), HP, laptop, dan tablet."},{"@type":"Person","@id":"https://papaninteraktif.com/#founder","name":"Deni Ranoptri, S.Pd., M.Pd.","alternateName":"Deni Ranoptri","url":"https://papaninteraktif.com/about","jobTitle":"Pendidik dan Pengembang Media Pembelajaran Interaktif","description":"Pendidik dan pengembang media pembelajaran interaktif berbasis web, pencipta ekosistem game edukasi MANDAI serta pendiri portal Papan Interaktif.","knowsAbout":["Media Pembelajaran Interaktif","Game Edukasi","Interactive Flat Panel (IFP)","Pembelajaran Berbasis Permainan"],"sameAs":["https://www.youtube.com/@DeniRanoptri","https://www.tiktok.com/@denipositif"],"image":"https://papaninteraktif.com/assets/mandai-global/founder-deni.png"},{"@type":"Brand","@id":"https://papaninteraktif.com/#brand-mandai","name":"MANDAI","alternateName":["Media Anak Nusantara Digital Aktif Inspiratif","MANDAI Educational Games"],"description":"Ekosistem game edukasi dan media pembelajaran interaktif berbasis web di portal Papan Interaktif.","url":"https://papaninteraktif.com/","logo":{"@id":"https://papaninteraktif.com/#logo"}},{"@type":"ImageObject","@id":"https://papaninteraktif.com/#logo","url":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png","contentUrl":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-AFY6CzbyV_3kY-lPLVY1gjufXp-BZFWWYxoctjjlkHvHbrbkARO5hz9dJFf9AaigBxU_dA44v6LgDANS4ThUIpI1-jVc8dRI-As9gTrKgF8Vx-VQ2zc97J0rvZZFxR6gRIlhkjDgGv4BgoRtA7Q2VxVsAK6KpKciwGThtrakO58nTxEkDEGSJ70jvI/s512/Media%20Papan%20Interaktif%20Digital%20(512%20x%20512%20px).png","width":512,"height":512,"caption":"Papan Interaktif"}]}</script>
 <link rel="stylesheet" href="/mandai-ad-preview.css">
 <link rel="stylesheet" href="/mandai-ad-production.css">
@@ -66,7 +69,20 @@
             <button type="button" class="search-clear-btn hidden" id="searchClearBtn">Hapus</button>
           </form>
 
+          <div id="mandaiInstallSlot">
           <p class="hero-evidence-line" id="heroTagline">Belajar Interaktif · Eksplorasi Media Edukasi · Untuk Guru dan Siswa</p>
+          <section id="mandaiInstallNotice" aria-labelledby="mandaiInstallTitle" hidden>
+            <div>
+              <strong id="mandaiInstallTitle"></strong>
+              <p id="mandaiInstallDescription"></p>
+            </div>
+            <div id="mandaiInstallActions">
+              <button id="mandaiInstallNow" type="button" aria-controls="mandaiInstallHelp" aria-expanded="false"></button>
+              <button id="mandaiInstallLater" type="button"></button>
+            </div>
+            <p id="mandaiInstallHelp" aria-live="polite" hidden></p>
+          </section>
+          </div>
         </div>
 
         <figure class="hero-art-wrapper" id="heroArtWrapper" data-asset-status="available_local_avif">
@@ -359,6 +375,7 @@
           <li><a class="footer-link" href="#exploreSection" id="footerNavExplore">Jelajah</a></li>
           <li><a class="footer-link" href="#toolsSection" id="footerNavTools">Alat Guru</a></li>
           <li><a class="footer-link" href="#journalSection" id="footerNavJournal">Jurnal Guru</a></li>
+          <li id="mandaiInstallFooter" hidden><button class="footer-link" id="mandaiInstallFooterButton" type="button" aria-controls="mandaiInstallFooterHelp" aria-expanded="false"></button><p id="mandaiInstallFooterHelp" aria-live="polite" hidden></p></li>
         </ul>
       </div>
       <div>

@@ -759,3 +759,22 @@
  #aboutFooter:has(.mh-footer-links) .mh-legacy-links{grid-column:1/-1;grid-row:5;gap:0 12px;}
  #aboutFooter:has(.mh-footer-links) .footer-link,#aboutFooter .mh-footer-links a,#aboutFooter .mh-coming{font-size:.85rem;padding:5px 0;min-height:44px;}
 }
+
+/* MC11B-R1: reserved in-flow slot; no overlay and no automatic native prompt. */
+#mandaiInstallNotice[hidden],#mandaiInstallFooter[hidden],#mandaiInstallHelp[hidden],#mandaiInstallFooterHelp[hidden],#mandaiInstallSlot #heroTagline[hidden]{display:none!important}
+#mandaiInstallSlot{display:grid;align-items:center;min-height:88px;margin-top:6px}
+#mandaiInstallSlot #heroTagline{margin:0}
+#mandaiInstallNotice{width:min(100%,48rem);margin:0 auto;padding:9px 12px;border:1px solid #b8d6e5;border-left:4px solid #0284c7;border-radius:10px;background:#fff;color:#102b46;text-align:left;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px}
+#mandaiInstallTitle{display:block;margin:0;font-size:1rem;line-height:1.35}
+#mandaiInstallDescription,#mandaiInstallHelp{margin:3px 0 0;font-size:.875rem;line-height:1.45}
+#mandaiInstallHelp{grid-column:1/-1}
+#mandaiInstallActions{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#mandaiInstallActions button,#mandaiInstallFooterButton{font:inherit;cursor:pointer}
+#mandaiInstallActions button{padding:8px 10px;min-height:44px;border-radius:8px;font-weight:650;font-size:.875rem}
+#mandaiInstallNow{color:#fff;background:#075985;border:1px solid #075985}
+#mandaiInstallLater{background:#fff;color:#102b46;border:1px solid #a9bac8}
+#mandaiInstallFooterButton{background:none;border:0;text-decoration:underline;text-align:left;padding:0;min-height:44px}
+#mandaiInstallFooterHelp{font-size:.8rem;line-height:1.45;margin:0 0 8px}
+#mandaiInstallActions button:focus-visible,#mandaiInstallFooterButton:focus-visible{outline:2px solid #0284c7;outline-offset:3px}
+#mandaiInstallActions button:disabled,#mandaiInstallFooterButton:disabled{opacity:.6;cursor:default}
+@media(max-width:680px){#mandaiInstallSlot{min-height:142px}#mandaiInstallNotice{grid-template-columns:1fr}}
