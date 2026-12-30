@@ -320,6 +320,21 @@
       "thumbnail": "/assets/creator-publications/7fcd49da-44ac-47d5-842d-157ddbdfcaf7.avif",
       "publishedAt": "2026-12-29T15:30:46.423Z",
       "visibility": "published"
+    },
+    {
+      "id": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Lab Sistem Peredaran Darah — IPAS SD Kelas 5",
+        "en": "Human Circulatory System Lab — Grade 5 Science"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+        "en": "/en/virtual-labs/human-circulatory-system-lab-grade-5-science"
+      },
+      "thumbnail": "/assets/creator-publications/7f8c636e-04c8-4b35-8a3d-6e964707dc50.avif",
+      "publishedAt": "2026-12-30T16:56:41.284Z",
+      "visibility": "published"
     }
   ]
 }

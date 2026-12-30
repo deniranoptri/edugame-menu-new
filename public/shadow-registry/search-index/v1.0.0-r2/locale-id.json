@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-7fcd49da",
+  "indexVersion": "2.0.0-local-preview+mc08-7f8c636e",
   "invertedIndex": {
     "1": [
       4,
@@ -58,7 +58,8 @@
       41,
       48,
       105,
-      106
+      106,
+      117
     ],
     "6": [
       17,
@@ -433,7 +434,8 @@
       111,
       112,
       113,
-      114
+      114,
+      117
     ],
     "aktivitasipsifp": [
       50
@@ -469,7 +471,8 @@
     "alur": [
       35,
       36,
-      48
+      48,
+      117
     ],
     "ambulans": [
       2
@@ -763,7 +766,8 @@
       53,
       62,
       104,
-      116
+      116,
+      117
     ],
     "bahasa.": [
       9,
@@ -1082,7 +1086,8 @@
     "besar": [
       0,
       15,
-      98
+      98,
+      117
     ],
     "beserta": [
       39
@@ -1370,7 +1375,8 @@
       108,
       110,
       112,
-      115
+      115,
+      117
     ],
     "damkar": [
       16
@@ -1481,7 +1487,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "dapat": [
       29,
@@ -1590,7 +1597,8 @@
       106,
       107,
       109,
-      116
+      116,
+      117
     ],
     "desa": [
       17
@@ -2090,7 +2098,8 @@
     ],
     "fisik": [
       1,
-      112
+      112,
+      117
     ],
     "fisik.": [
       21
@@ -2248,7 +2257,8 @@
       83,
       86,
       101,
-      116
+      116,
+      117
     ],
     "game.": [
       45
@@ -2675,7 +2685,8 @@
       80,
       107,
       114,
-      116
+      116,
+      117
     ],
     "indonesia.": [
       20,
@@ -2861,7 +2872,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "interaktif.": [
       1,
@@ -2911,7 +2923,8 @@
       108,
       109,
       110,
-      115
+      115,
+      117
     ],
     "ips": [
       19,
@@ -3275,7 +3288,8 @@
       98,
       103,
       105,
-      106
+      106,
+      117
     ],
     "kelas.": [
       1,
@@ -3592,7 +3606,8 @@
       89,
       105,
       108,
-      115
+      115,
+      117
     ],
     "konseptual": [
       75
@@ -3675,13 +3690,15 @@
       111,
       112,
       113,
-      114
+      114,
+      117
     ],
     "kumpulan": [
       68
     ],
     "kurikulum": [
-      49
+      49,
+      117
     ],
     "kustom": [
       41
@@ -3691,7 +3708,8 @@
       86,
       105,
       106,
-      109
+      109,
+      117
     ],
     "laguna": [
       5
@@ -4283,7 +4301,8 @@
       112,
       113,
       115,
-      116
+      116,
+      117
     ],
     "memaksimalkan": [
       70
@@ -4327,7 +4346,8 @@
       58,
       94,
       103,
-      108
+      108,
+      117
     ],
     "membentuk": [
       18
@@ -4492,7 +4512,8 @@
       115
     ],
     "mengaitkan": [
-      28
+      28,
+      117
     ],
     "mengajak": [
       4,
@@ -4806,7 +4827,8 @@
       13
     ],
     "merdeka": [
-      49
+      49,
+      117
     ],
     "merefleksikan": [
       58
@@ -5101,7 +5123,8 @@
       46,
       49,
       63,
-      109
+      109,
+      117
     ],
     "pahlawan": [
       2,
@@ -5680,7 +5703,8 @@
       16,
       57,
       110,
-      115
+      115,
+      117
     ],
     "perang": [
       43
@@ -6296,7 +6320,8 @@
       105,
       106,
       110,
-      115
+      115,
+      117
     ],
     "sebab": [
       30
@@ -6488,7 +6513,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "seru.": [
       49
@@ -6590,7 +6616,8 @@
       105,
       109,
       110,
-      115
+      115,
+      117
     ],
     "siswa.": [
       6,
@@ -6758,7 +6785,8 @@
       6
     ],
     "split": [
-      0
+      0,
+      117
     ],
     "spok": [
       25
@@ -7363,7 +7391,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "upload": [
       37
@@ -7652,7 +7681,8 @@
       106,
       108,
       109,
-      110
+      110,
+      117
     ],
     "maya": [
       93,
@@ -7660,7 +7690,8 @@
       106,
       108,
       109,
-      110
+      110,
+      117
     ],
     "memungkinkan": [
       93,
@@ -7731,7 +7762,8 @@
     ],
     "fungsi": [
       95,
-      113
+      113,
+      117
     ],
     "pengguna": [
       95
@@ -7996,7 +8028,8 @@
     ],
     "mi": [
       105,
-      106
+      106,
+      117
     ],
     "pizza": [
       106
@@ -8005,7 +8038,8 @@
       106
     ],
     "ganda": [
-      106
+      106,
+      117
     ],
     "kafe": [
       106
@@ -8113,14 +8147,16 @@
       114
     ],
     "mini": [
-      109
+      109,
+      117
     ],
     "mempelajari": [
       109
     ],
     "perubahan": [
       109,
-      110
+      110,
+      117
     ],
     "kalor": [
       109
@@ -8165,7 +8201,8 @@
     "mengidentifikasi": [
       109,
       110,
-      111
+      111,
+      117
     ],
     "karakteristik": [
       109,
@@ -8182,7 +8219,8 @@
     ],
     "menjelaskan": [
       109,
-      110
+      110,
+      117
     ],
     "pengaruh": [
       109
@@ -8578,7 +8616,8 @@
       115
     ],
     "mampu": [
-      115
+      115,
+      117
     ],
     "batasan": [
       115
@@ -8699,6 +8738,87 @@
     ],
     "peduli": [
       116
+    ],
+    "sistem": [
+      117
+    ],
+    "peredaran": [
+      117
+    ],
+    "darah": [
+      117
+    ],
+    "manusia": [
+      117
+    ],
+    "kecil": [
+      117
+    ],
+    "jantung": [
+      117
+    ],
+    "paru": [
+      117
+    ],
+    "pembuluh": [
+      117
+    ],
+    "x": [
+      117
+    ],
+    "ray": [
+      117
+    ],
+    "slider": [
+      117
+    ],
+    "detak": [
+      117
+    ],
+    "bpm": [
+      117
+    ],
+    "narator": [
+      117
+    ],
+    "kapiler": [
+      117
+    ],
+    "o2": [
+      117
+    ],
+    "lkpd": [
+      117
+    ],
+    "a4": [
+      117
+    ],
+    "siap": [
+      117
+    ],
+    "cetak": [
+      117
+    ],
+    "peserta": [
+      117
+    ],
+    "didik": [
+      117
+    ],
+    "pertukaran": [
+      117
+    ],
+    "oksigen": [
+      117
+    ],
+    "karbon": [
+      117
+    ],
+    "dioksida": [
+      117
+    ],
+    "denyut": [
+      117
     ]
   },
   "locale": "id",
@@ -10977,6 +11097,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "Bahasa Indonesia, Pendidikan Pancasila",
       "isAlternateLocaleFallback": false
+    },
+    "7f8c636e-04c8-4b35-8a3d-6e964707dc50": {
+      "locale": "id",
+      "title": "Lab Sistem Peredaran Darah — IPAS SD Kelas 5",
+      "description": "Laboratorium maya interaktif sistem peredaran darah ganda manusia untuk IPAS SD/MI Kelas 5 Kurikulum Merdeka. Membantu siswa memahami alur peredaran darah kecil dan besar, fungsi jantung, paru-paru, pembuluh darah, X-Ray split slider, detak jantung (BPM), narator Bahasa Indonesia, kuis konsep, mini-game kapiler O2, dan LKPD A4 siap cetak.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Peserta didik mampu menjelaskan alur peredaran darah kecil dan peredaran darah besar pada manusia, mengidentifikasi peran jantung, paru-paru, serta pembuluh darah dalam pertukaran oksigen dan karbon dioksida, dan mengaitkan aktivitas fisik dengan perubahan denyut jantung."
+      ],
+      "routePath": "/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+      "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPAS",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10987,7 +11122,8 @@
       "c",
       "3",
       "b",
-      "7"
+      "7",
+      "x"
     ],
     "2": [
       "10",
@@ -11010,7 +11146,9 @@
       "07",
       "09",
       "ai",
-      "si"
+      "si",
+      "o2",
+      "a4"
     ],
     "3": [
       "dan",
@@ -11033,7 +11171,9 @@
       "w03",
       "w04",
       "w05",
-      "w06"
+      "w06",
+      "ray",
+      "bpm"
     ],
     "4": [
       "17an",
@@ -11189,7 +11329,10 @@
       "beki",
       "then",
       "toga",
-      "obat"
+      "obat",
+      "paru",
+      "lkpd",
+      "siap"
     ],
     "5": [
       ".xlsx",
@@ -11427,7 +11570,12 @@
       "taman",
       "cerah",
       "kebun",
-      "sikap"
+      "sikap",
+      "darah",
+      "kecil",
+      "detak",
+      "cetak",
+      "didik"
     ],
     "6": [
       "20satu",
@@ -11656,7 +11804,11 @@
       "durian",
       "pangan",
       "daerah",
-      "peduli"
+      "peduli",
+      "sistem",
+      "slider",
+      "karbon",
+      "denyut"
     ],
     "7": [
       "20garis",
@@ -11869,7 +12021,13 @@
       "langsat",
       "manggis",
       "sahabat",
-      "penjaga"
+      "penjaga",
+      "manusia",
+      "jantung",
+      "narator",
+      "kapiler",
+      "peserta",
+      "oksigen"
     ],
     "8": [
       "academy.",
@@ -12036,7 +12194,9 @@
       "keluarga",
       "terdapat",
       "cempedak",
-      "rambutan"
+      "rambutan",
+      "pembuluh",
+      "dioksida"
     ],
     "9": [
       "abstraksi",
@@ -12179,7 +12339,8 @@
       "kendaraan",
       "kesalahan",
       "kebenaran",
-      "mencintai"
+      "mencintai",
+      "peredaran"
     ],
     "10": [
       "alternatif",
@@ -12286,7 +12447,8 @@
       "kebersihan",
       "manfaatnya",
       "mendeteksi",
-      "dihasilkan"
+      "dihasilkan",
+      "pertukaran"
     ],
     "11": [
       "berdasarkan",

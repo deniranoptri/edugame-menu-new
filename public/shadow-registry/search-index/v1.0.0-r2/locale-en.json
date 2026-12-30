@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-7fcd49da",
+  "indexVersion": "2.0.0-local-preview+mc08-7f8c636e",
   "invertedIndex": {
     "1": [
       4,
@@ -52,7 +52,8 @@
       41,
       48,
       105,
-      106
+      106,
+      117
     ],
     "6": [
       17,
@@ -382,7 +383,8 @@
     ],
     "activity": [
       1,
-      112
+      112,
+      117
     ],
     "adaptive": [
       5,
@@ -540,7 +542,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "anagram": [
       20
@@ -646,7 +649,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "angka": [
       4,
@@ -1421,7 +1425,8 @@
       27,
       33,
       38,
-      64
+      64,
+      117
     ],
     "concepts": [
       18,
@@ -1458,7 +1463,8 @@
       6,
       11,
       40,
-      49
+      49,
+      117
     ],
     "consumption": [
       58
@@ -2116,7 +2122,8 @@
       49,
       63,
       110,
-      115
+      115,
+      117
     ],
     "emergency": [
       2,
@@ -2527,7 +2534,8 @@
       112,
       113,
       114,
-      116
+      116,
+      117
     ],
     "forest": [
       19
@@ -2666,7 +2674,8 @@
       48,
       49,
       107,
-      116
+      116,
+      117
     ],
     "gameplay": [
       43
@@ -2728,7 +2737,8 @@
     ],
     "grade": [
       4,
-      23
+      23,
+      117
     ],
     "grades": [
       4,
@@ -2979,7 +2989,8 @@
       111,
       113,
       114,
-      116
+      116,
+      117
     ],
     "ifp": [
       4,
@@ -3106,7 +3117,8 @@
       109,
       110,
       112,
-      114
+      114,
+      117
     ],
     "including": [
       8,
@@ -3148,7 +3160,8 @@
       49,
       104,
       107,
-      116
+      116,
+      117
     ],
     "indonesias": [
       17,
@@ -3281,7 +3294,8 @@
       113,
       114,
       115,
-      116
+      116,
+      117
     ],
     "interactively.": [
       27,
@@ -3361,7 +3375,8 @@
       19,
       27,
       45,
-      115
+      115,
+      117
     ],
     "ips": [
       45
@@ -3434,7 +3449,8 @@
       27,
       40,
       103,
-      104
+      104,
+      117
     ],
     "its": [
       7
@@ -3627,7 +3643,8 @@
       7,
       105,
       106,
-      109
+      109,
+      117
     ],
     "lagoon": [
       5
@@ -4298,7 +4315,8 @@
     ],
     "narration": [
       5,
-      107
+      107,
+      117
     ],
     "nas": [
       8
@@ -4309,7 +4327,8 @@
     "natural": [
       14,
       38,
-      40
+      40,
+      117
     ],
     "negative": [
       42
@@ -4424,7 +4443,8 @@
       110,
       112,
       113,
-      116
+      116,
+      117
     ],
     "offer": [
       26
@@ -4447,7 +4467,8 @@
       40,
       42,
       45,
-      49
+      49,
+      117
     ],
     "on.": [
       11
@@ -4741,7 +4762,8 @@
       19,
       27,
       45,
-      112
+      112,
+      117
     ],
     "physics": [
       15,
@@ -5212,7 +5234,8 @@
       111,
       112,
       113,
-      114
+      114,
+      117
     ],
     "quizzes.": [
       30,
@@ -5434,7 +5457,8 @@
       16,
       57,
       110,
-      115
+      115,
+      117
     ],
     "root": [
       43
@@ -5556,7 +5580,8 @@
       105,
       108,
       110,
-      115
+      115,
+      117
     ],
     "science.": [
       40
@@ -5961,7 +5986,8 @@
       47
     ],
     "split": [
-      0
+      0,
+      117
     ],
     "spok": [
       25
@@ -6155,7 +6181,8 @@
       105,
       109,
       110,
-      115
+      115,
+      117
     ],
     "students.": [
       26
@@ -6490,7 +6517,8 @@
       112,
       113,
       114,
-      115
+      115,
+      117
     ],
     "their": [
       14,
@@ -6652,7 +6680,8 @@
       111,
       113,
       115,
-      116
+      116,
+      117
     ],
     "toggle.": [
       41
@@ -6805,7 +6834,8 @@
       104,
       112,
       113,
-      116
+      116,
+      117
     ],
     "understanding": [
       18,
@@ -6947,7 +6977,8 @@
       106,
       108,
       109,
-      110
+      110,
+      117
     ],
     "vision": [
       1
@@ -7017,7 +7048,8 @@
     ],
     "voice": [
       5,
-      9
+      9,
+      117
     ],
     "war": [
       0,
@@ -7321,7 +7353,8 @@
       105,
       106,
       109,
-      110
+      110,
+      117
     ],
     "lets": [
       93
@@ -7846,7 +7879,8 @@
       109
     ],
     "mini": [
-      109
+      109,
+      117
     ],
     "cycle": [
       109
@@ -7856,7 +7890,8 @@
     ],
     "changes": [
       109,
-      110
+      110,
+      117
     ],
     "heat": [
       109
@@ -7897,7 +7932,8 @@
     ],
     "explain": [
       109,
-      110
+      110,
+      117
     ],
     "affects": [
       109
@@ -8119,7 +8155,8 @@
       113
     ],
     "functions": [
-      113
+      113,
+      117
     ],
     "purposes": [
       113
@@ -8153,7 +8190,8 @@
       114
     ],
     "system": [
-      114
+      114,
+      117
     ],
     "planets": [
       114
@@ -8246,13 +8284,16 @@
       115
     ],
     "will": [
-      115
+      115,
+      117
     ],
     "be": [
-      115
+      115,
+      117
     ],
     "able": [
-      115
+      115,
+      117
     ],
     "construct": [
       115
@@ -8406,6 +8447,99 @@
     ],
     "w07": [
       116
+    ],
+    "human": [
+      117
+    ],
+    "circulatory": [
+      117
+    ],
+    "double": [
+      117
+    ],
+    "madrasah": [
+      117
+    ],
+    "kurikulum": [
+      117
+    ],
+    "merdeka": [
+      117
+    ],
+    "helps": [
+      117
+    ],
+    "pulmonary": [
+      117
+    ],
+    "systemic": [
+      117
+    ],
+    "circulation": [
+      117
+    ],
+    "heart": [
+      117
+    ],
+    "lungs": [
+      117
+    ],
+    "blood": [
+      117
+    ],
+    "vessels": [
+      117
+    ],
+    "x": [
+      117
+    ],
+    "ray": [
+      117
+    ],
+    "slider": [
+      117
+    ],
+    "rate": [
+      117
+    ],
+    "bpm": [
+      117
+    ],
+    "o2": [
+      117
+    ],
+    "capillary": [
+      117
+    ],
+    "print": [
+      117
+    ],
+    "ready": [
+      117
+    ],
+    "a4": [
+      117
+    ],
+    "worksheets": [
+      117
+    ],
+    "lkpd": [
+      117
+    ],
+    "humans": [
+      117
+    ],
+    "oxygen": [
+      117
+    ],
+    "carbon": [
+      117
+    ],
+    "dioxide": [
+      117
+    ],
+    "exchange": [
+      117
     ]
   },
   "locale": "en",
@@ -10459,6 +10593,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "Indonesian Language, Pancasila Education",
       "isAlternateLocaleFallback": false
+    },
+    "7f8c636e-04c8-4b35-8a3d-6e964707dc50": {
+      "locale": "en",
+      "title": "Human Circulatory System Lab — Grade 5 Science",
+      "description": "An interactive virtual laboratory on the human double circulatory system for Grade 5 elementary/madrasah natural science (Kurikulum Merdeka). It helps students understand pulmonary and systemic circulation, the functions of the heart, lungs, and blood vessels, an X-Ray split slider, heart rate (BPM), Indonesian voice narration, concept quizzes, an O2 capillary mini-game, and print-ready A4 worksheets (LKPD).",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Students will be able to explain pulmonary and systemic circulation in humans, identify the roles of the heart, lungs, and blood vessels in oxygen and carbon dioxide exchange, and connect physical activity to changes in heart rate."
+      ],
+      "routePath": "/en/virtual-labs/human-circulatory-system-lab-grade-5-science",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/human-circulatory-system-lab-grade-5-science",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPAS Science",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10470,7 +10619,8 @@
       "6",
       "3",
       "c",
-      "7"
+      "7",
+      "x"
     ],
     "2": [
       "10",
@@ -10493,7 +10643,10 @@
       "20",
       "if",
       "ai",
-      "be"
+      "be",
+      "on",
+      "o2",
+      "a4"
     ],
     "3": [
       "and",
@@ -10524,7 +10677,9 @@
       "w04",
       "w05",
       "w06",
-      "w07"
+      "w07",
+      "ray",
+      "bpm"
     ],
     "4": [
       "17an",
@@ -10680,7 +10835,9 @@
       "able",
       "toga",
       "herb",
-      "care"
+      "care",
+      "rate",
+      "lkpd"
     ],
     "5": [
       "about",
@@ -10883,7 +11040,14 @@
       "herbs",
       "parts",
       "fresh",
-      "patch"
+      "patch",
+      "human",
+      "helps",
+      "heart",
+      "lungs",
+      "blood",
+      "print",
+      "ready"
     ],
     "6": [
       "20satu",
@@ -11089,7 +11253,12 @@
       "family",
       "flower",
       "secret",
-      "durian"
+      "durian",
+      "double",
+      "slider",
+      "humans",
+      "oxygen",
+      "carbon"
     ],
     "7": [
       "20garis",
@@ -11302,7 +11471,10 @@
       "vibrant",
       "visuals",
       "laptops",
-      "langsat"
+      "langsat",
+      "merdeka",
+      "vessels",
+      "dioxide"
     ],
     "8": [
       "abstract",
@@ -11508,7 +11680,10 @@
       "tailored",
       "cheerful",
       "cempedak",
-      "rambutan"
+      "rambutan",
+      "madrasah",
+      "systemic",
+      "exchange"
     ],
     "9": [
       "accuracy.",
@@ -11659,7 +11834,10 @@
       "behaviour",
       "medicinal",
       "guardians",
-      "pancasila"
+      "pancasila",
+      "kurikulum",
+      "pulmonary",
+      "capillary"
     ],
     "10": [
       "abilities.",
@@ -11781,7 +11959,8 @@
       "evaluating",
       "critically",
       "mangosteen",
-      "appreciate"
+      "appreciate",
+      "worksheets"
     ],
     "11": [
       "activities.",
@@ -11870,7 +12049,9 @@
       "constraints",
       "information",
       "demonstrate",
-      "responsible"
+      "responsible",
+      "circulatory",
+      "circulation"
     ],
     "12": [
       "appreciation",

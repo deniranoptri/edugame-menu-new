@@ -1,0 +1,99 @@
+{
+  "contentId": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
+  "revisionId": "3c82f5f8-2da8-4c62-9bbf-81d4b01ae01a",
+  "reviewId": "2af4d2ec-0904-4087-a45c-82fecdd8ba61",
+  "kind": "virtual_lab",
+  "releaseCandidateTimestamp": "2026-12-30T16:56:41.284Z",
+  "oldCanonicalCount": 215,
+  "newCanonicalCount": 217,
+  "routes": {
+    "id": "https://papaninteraktif.com/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+    "en": "https://papaninteraktif.com/en/virtual-labs/human-circulatory-system-lab-grade-5-science"
+  },
+  "assetPath": "/assets/creator-publications/7f8c636e-04c8-4b35-8a3d-6e964707dc50.avif",
+  "destination": "https://peredaran-darah.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "216d0cc5201ef9f1a805b7c1e666597f1825890552f71ad2413df207c35006a3",
+      "bytes": 182962
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "2747d76dab64e61bc7d648b2fb381f747ab397c7eca8486b1bd3276a41ee4ed7",
+      "bytes": 200491
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "a23edde30f58e1b7915845ddb66340a3dc7fbb5e5e6271293ba8e48d4d03be7a",
+      "bytes": 240314
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "9eabc5c39d77cbad9a2d2a05f7d61805447d298d845624a7bb50d7786efeb9a8",
+      "bytes": 223915
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "55da640749db0ffd6e3ae2a1eb9fb705b0cd94c1347d955e0b4fe6216c5ab5a1",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "c9e150d8f34492ca4a3176a1b1d9911997291657d1c0fc834e110fcfebe8c82a",
+      "bytes": 39446
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "35f92dbd5a47d58359e1d003345e13e44dd4c3c011d9cf34e2305de6bbf9658d",
+      "bytes": 36132
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "8e49142b547e9003f9618c08f40ee71a451f1d514c0621aeb11bba224a11b474",
+      "bytes": 101936
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "e217945050d0218600b450ea68621aeac1bed912349f4c0b23d5594040a2b25e",
+      "bytes": 12343
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "cd0d91d488fd56ac3e90211d210374c442043849cc29e22658cd692fb2e744cd",
+      "bytes": 54402
+    },
+    {
+      "path": "public/assets/creator-publications/7f8c636e-04c8-4b35-8a3d-6e964707dc50.avif",
+      "sha256": "bae93ea5c1daf2c365426a56af2113948db160fbb755221b71e8fbdaa8a7dbfb",
+      "bytes": 340458
+    },
+    {
+      "path": "public/_mandai-pages/creator-7f8c636e-04c8-4b35-8a3d-6e964707dc50-id.html",
+      "sha256": "d2950b7f2b3a0acc06f57fe4f0b17c1f408a57ffbf281228cfab407c160aa054",
+      "bytes": 6435
+    },
+    {
+      "path": "public/_mandai-pages/creator-7f8c636e-04c8-4b35-8a3d-6e964707dc50-en.html",
+      "sha256": "7aba3d2fa01ceebee1c0364f246bec991d4173892561c01f6a8fdd701773a6a7",
+      "bytes": 6537
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "2a0fd5d3deef0f42c571f3c44d9a88ddccc080bd651542ca30bdb54a53905100",
+      "bytes": 22525
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "9f676e64f6c0b39254e311fc414ac68b47520519da6332b27f16e5dbe1dcf302",
+      "bytes": 95417
+    }
+  ],
+  "jobId": "019c934a-1724-4f2e-807d-d2a05204ff8d",
+  "releaseDigest": "da0e1f1bebd724e1f1eed09dea2f78e2b7677e78902bd984064e0028994b59ce"
+}

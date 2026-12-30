@@ -1331,6 +1331,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "7fcd49da-44ac-47d5-842d-157ddbdfcaf7",
       "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/human-circulatory-system-lab-grade-5-science": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/human-circulatory-system-lab-grade-5-science",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

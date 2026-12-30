@@ -696,6 +696,75 @@
         "state": "published",
         "publishedAt": "2026-12-29T15:30:46.423Z"
       }
+    },
+    {
+      "entityId": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_ipas"
+          ],
+          "phases": [
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_ipas"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Lab Sistem Peredaran Darah — IPAS SD Kelas 5",
+          "description": "Laboratorium maya interaktif sistem peredaran darah ganda manusia untuk IPAS SD/MI Kelas 5 Kurikulum Merdeka. Membantu siswa memahami alur peredaran darah kecil dan besar, fungsi jantung, paru-paru, pembuluh darah, X-Ray split slider, detak jantung (BPM), narator Bahasa Indonesia, kuis konsep, mini-game kapiler O2, dan LKPD A4 siap cetak.",
+          "routePath": "/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-sistem-peredaran-darah-ipas-sd-kelas-5",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Human Circulatory System Lab — Grade 5 Science",
+          "description": "An interactive virtual laboratory on the human double circulatory system for Grade 5 elementary/madrasah natural science (Kurikulum Merdeka). It helps students understand pulmonary and systemic circulation, the functions of the heart, lungs, and blood vessels, an X-Ray split slider, heart rate (BPM), Indonesian voice narration, concept quizzes, an O2 capillary mini-game, and print-ready A4 worksheets (LKPD).",
+          "routePath": "/en/virtual-labs/human-circulatory-system-lab-grade-5-science",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/human-circulatory-system-lab-grade-5-science",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/7f8c636e-04c8-4b35-8a3d-6e964707dc50.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-30T16:56:41.284Z"
+      }
     }
   ],
   "articles": [
