@@ -350,6 +350,21 @@
       "thumbnail": "/assets/creator-publications/45a50425-a7cb-411f-ae0e-ed30a75563cb.avif",
       "publishedAt": "2026-12-31T00:10:06.185Z",
       "visibility": "published"
+    },
+    {
+      "id": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+      "categoryId": "educational_games",
+      "title": {
+        "id": "Petualangan Dunia Huruf – Game Literasi Membaca Permulaan",
+        "en": "Alphabet Adventure – Indonesian Early Literacy Game"
+      },
+      "routes": {
+        "id": "/game/petualangan-dunia-huruf",
+        "en": "/en/game/alphabet-adventure"
+      },
+      "thumbnail": "/assets/creator-publications/a9283d93-ad34-4811-b4f4-fac6cb8b84eb.avif",
+      "publishedAt": "2026-12-31T01:09:16.241Z",
+      "visibility": "published"
     }
   ]
 }

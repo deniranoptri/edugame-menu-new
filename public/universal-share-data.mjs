@@ -1371,6 +1371,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
       "ownerStaticReleaseApproved": true
+    },
+    "/game/petualangan-dunia-huruf": {
+      "canonical": "https://papaninteraktif.com/game/petualangan-dunia-huruf",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/game/alphabet-adventure": {
+      "canonical": "https://papaninteraktif.com/en/game/alphabet-adventure",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

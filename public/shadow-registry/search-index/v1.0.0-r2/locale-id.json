@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-45a50425",
+  "indexVersion": "2.0.0-local-preview+mc08-a9283d93",
   "invertedIndex": {
     "1": [
       4,
@@ -13,7 +13,8 @@
       45,
       48,
       49,
-      87
+      87,
+      119
     ],
     "2": [
       17,
@@ -266,7 +267,8 @@
     "a": [
       5,
       20,
-      27
+      27,
+      119
     ],
     "abstraksi": [
       39
@@ -329,7 +331,8 @@
       49,
       103,
       104,
-      116
+      116,
+      119
     ],
     "adaptif": [
       5,
@@ -437,7 +440,8 @@
       113,
       114,
       117,
-      118
+      118,
+      119
     ],
     "aktivitasipsifp": [
       50
@@ -455,7 +459,8 @@
     "alfabet": [
       9,
       21,
-      34
+      34,
+      119
     ],
     "alfabet.": [
       21
@@ -521,7 +526,8 @@
       112,
       113,
       114,
-      116
+      116,
+      119
     ],
     "anak.": [
       5,
@@ -712,7 +718,8 @@
       31,
       34,
       59,
-      99
+      99,
+      119
     ],
     "awal.": [
       5
@@ -770,7 +777,8 @@
       62,
       104,
       116,
-      117
+      117,
+      119
     ],
     "bahasa.": [
       9,
@@ -792,7 +800,8 @@
       23
     ],
     "balik": [
-      44
+      44,
+      119
     ],
     "balok": [
       39
@@ -884,7 +893,8 @@
       113,
       114,
       115,
-      116
+      116,
+      119
     ],
     "benar.": [
       20
@@ -902,7 +912,8 @@
       21,
       33,
       104,
-      118
+      118,
+      119
     ],
     "bentuk.": [
       18
@@ -1038,7 +1049,8 @@
     "bermakna": [
       58,
       94,
-      100
+      100,
+      119
     ],
     "bermakna.": [
       76
@@ -1311,7 +1323,8 @@
       10,
       45,
       104,
-      118
+      118,
+      119
     ],
     "coding": [
       24
@@ -1386,7 +1399,8 @@
       112,
       115,
       117,
-      118
+      118,
+      119
     ],
     "damkar": [
       16
@@ -1499,7 +1513,8 @@
       115,
       116,
       117,
-      118
+      118,
+      119
     ],
     "dapat": [
       29,
@@ -1555,7 +1570,8 @@
       48,
       92,
       113,
-      118
+      118,
+      119
     ],
     "dasar.": [
       16,
@@ -1612,7 +1628,8 @@
       107,
       109,
       116,
-      117
+      117,
+      119
     ],
     "desa": [
       17
@@ -1726,7 +1743,8 @@
       104,
       108,
       114,
-      116
+      116,
+      119
     ],
     "diagnostic": [
       51,
@@ -1789,7 +1807,8 @@
       45,
       97,
       104,
-      118
+      118,
+      119
     ],
     "dijalankan": [
       45,
@@ -1838,14 +1857,16 @@
       28,
       49,
       103,
-      116
+      116,
+      119
     ],
     "diri": [
       32,
       36,
       43,
       84,
-      112
+      112,
+      119
     ],
     "diskriminasi": [
       11
@@ -1934,7 +1955,8 @@
       112,
       113,
       114,
-      116
+      116,
+      119
     ],
     "dwibahasa": [
       13
@@ -1983,7 +2005,8 @@
       68,
       70,
       104,
-      116
+      116,
+      119
     ],
     "edukatif": [
       9,
@@ -2096,7 +2119,8 @@
       106,
       110,
       115,
-      118
+      118,
+      119
     ],
     "fasilitasi": [
       72,
@@ -2276,7 +2300,8 @@
       86,
       101,
       116,
-      117
+      117,
+      119
     ],
     "game.": [
       45
@@ -2529,11 +2554,13 @@
       21,
       27,
       34,
-      104
+      104,
+      119
     ],
     "hutan": [
       19,
-      110
+      110,
+      119
     ],
     "ice": [
       23,
@@ -2706,7 +2733,8 @@
       107,
       114,
       116,
-      117
+      117,
+      119
     ],
     "indonesia.": [
       20,
@@ -2753,7 +2781,8 @@
       23,
       103,
       104,
-      118
+      118,
+      119
     ],
     "inklusif": [
       71
@@ -2895,7 +2924,8 @@
       115,
       116,
       117,
-      118
+      118,
+      119
     ],
     "interaktif.": [
       1,
@@ -3164,7 +3194,8 @@
       79,
       80,
       83,
-      104
+      104,
+      119
     ],
     "kata.": [
       6,
@@ -3312,7 +3343,8 @@
       105,
       106,
       117,
-      118
+      118,
+      119
     ],
     "kelas.": [
       1,
@@ -3374,7 +3406,8 @@
     "kemandirian": [
       5,
       91,
-      112
+      112,
+      119
     ],
     "kemerdekaan": [
       45,
@@ -3385,7 +3418,8 @@
       108
     ],
     "kepercayaan": [
-      43
+      43,
+      119
     ],
     "keputusan": [
       19,
@@ -3475,7 +3509,8 @@
       38,
       42,
       44,
-      46
+      46,
+      119
     ],
     "ketelitian.": [
       29
@@ -3489,7 +3524,8 @@
     "keterampilan": [
       25,
       36,
-      109
+      109,
+      119
     ],
     "keterangan": [
       25
@@ -3677,7 +3713,8 @@
       20,
       23,
       25,
-      44
+      44,
+      119
     ],
     "kreatif.": [
       86
@@ -3902,7 +3939,8 @@
       40,
       61,
       92,
-      101
+      101,
+      119
     ],
     "little": [
       5
@@ -4173,7 +4211,8 @@
       25,
       45,
       104,
-      116
+      116,
+      119
     ],
     "media": [
       21,
@@ -4206,7 +4245,8 @@
       114,
       115,
       116,
-      118
+      118,
+      119
     ],
     "mediapipe": [
       1
@@ -4255,7 +4295,8 @@
       110,
       113,
       115,
-      118
+      118,
+      119
     ],
     "melatih": [
       0,
@@ -4331,7 +4372,8 @@
       113,
       115,
       116,
-      117
+      117,
+      119
     ],
     "memaksimalkan": [
       70
@@ -4351,7 +4393,8 @@
       20,
       38,
       52,
-      53
+      53,
+      119
     ],
     "membangun": [
       0,
@@ -4376,7 +4419,8 @@
       94,
       103,
       108,
-      117
+      117,
+      119
     ],
     "membentuk": [
       18
@@ -4432,7 +4476,8 @@
     "memperkaya": [
       6,
       20,
-      25
+      25,
+      119
     ],
     "memperkenalkan": [
       13
@@ -4458,7 +4503,8 @@
       11
     ],
     "menarik": [
-      10
+      10,
+      119
     ],
     "menarik.": [
       23
@@ -4525,7 +4571,8 @@
       108,
       110,
       111,
-      118
+      118,
+      119
     ],
     "menebak": [
       13
@@ -4596,7 +4643,8 @@
       112,
       113,
       114,
-      118
+      118,
+      119
     ],
     "mengenal": [
       14,
@@ -4611,11 +4659,13 @@
       113,
       114,
       116,
-      118
+      118,
+      119
     ],
     "mengenali": [
       13,
-      104
+      104,
+      119
     ],
     "mengenalkan": [
       0,
@@ -4653,7 +4703,8 @@
       15,
       19,
       94,
-      100
+      100,
+      119
     ],
     "menggambar": [
       13
@@ -4711,7 +4762,8 @@
     ],
     "menghadirkan": [
       18,
-      47
+      47,
+      119
     ],
     "menghidupkan": [
       47
@@ -4783,7 +4835,8 @@
       25,
       64,
       96,
-      97
+      97,
+      119
     ],
     "menjatuhkan": [
       15
@@ -4828,7 +4881,8 @@
     ],
     "menyenangkan": [
       13,
-      103
+      103,
+      119
     ],
     "menyenangkan.": [
       15,
@@ -4856,7 +4910,8 @@
       33
     ],
     "merangkai": [
-      8
+      8,
+      119
     ],
     "merangsang": [
       7,
@@ -5164,7 +5219,8 @@
       63,
       109,
       117,
-      118
+      118,
+      119
     ],
     "pahlawan": [
       2,
@@ -5518,7 +5574,8 @@
       114,
       115,
       116,
-      118
+      118,
+      119
     ],
     "pembelajaran.": [
       59,
@@ -5590,7 +5647,8 @@
     ],
     "pendamping": [
       79,
-      118
+      118,
+      119
     ],
     "pendek": [
       8,
@@ -5658,7 +5716,8 @@
       37,
       44,
       48,
-      111
+      111,
+      119
     ],
     "pengetahuan": [
       14,
@@ -5686,7 +5745,8 @@
       36
     ],
     "penguatan": [
-      26
+      26,
+      119
     ],
     "pengujian": [
       72
@@ -5830,7 +5890,8 @@
       46,
       47,
       77,
-      107
+      107,
+      119
     ],
     "persiapan": [
       21
@@ -5851,7 +5912,8 @@
       35,
       48,
       49,
-      103
+      103,
+      119
     ],
     "petugas": [
       16
@@ -6369,7 +6431,8 @@
       110,
       115,
       117,
-      118
+      118,
+      119
     ],
     "sebab": [
       30
@@ -6380,7 +6443,8 @@
       70,
       79,
       113,
-      118
+      118,
+      119
     ],
     "sebelum": [
       59,
@@ -6428,7 +6492,8 @@
       5,
       10,
       15,
-      111
+      111,
+      119
     ],
     "sederhana.": [
       7,
@@ -6565,7 +6630,8 @@
       115,
       116,
       117,
-      118
+      118,
+      119
     ],
     "seru.": [
       49
@@ -6585,7 +6651,8 @@
       95
     ],
     "setiap": [
-      49
+      49,
+      119
     ],
     "sharing": [
       69
@@ -6948,7 +7015,8 @@
     ],
     "suku": [
       5,
-      20
+      20,
+      119
     ],
     "sulit": [
       41,
@@ -7030,7 +7098,8 @@
     ],
     "tantangan": [
       2,
-      18
+      18,
+      119
     ],
     "tanzib": [
       44,
@@ -7358,7 +7427,8 @@
       54
     ],
     "umpan": [
-      44
+      44,
+      119
     ],
     "umum": [
       24,
@@ -7447,7 +7517,8 @@
       115,
       116,
       117,
-      118
+      118,
+      119
     ],
     "upload": [
       37
@@ -7652,7 +7723,8 @@
       114,
       115,
       116,
-      118
+      118,
+      119
     ],
     "z": [
       5
@@ -7684,7 +7756,8 @@
     ],
     "pengembangan": [
       90,
-      118
+      118,
+      119
     ],
     "addie": [
       90
@@ -7841,7 +7914,8 @@
     "ilustrasi": [
       96,
       111,
-      114
+      114,
+      119
     ],
     "tematik": [
       96,
@@ -7993,14 +8067,16 @@
       111,
       112,
       113,
-      114
+      114,
+      119
     ],
     "pembeda": [
       104
     ],
     "memasangkan": [
       104,
-      107
+      107,
+      119
     ],
     "harakat": [
       104
@@ -8031,7 +8107,8 @@
     ],
     "rumah": [
       104,
-      107
+      107,
+      119
     ],
     "listrik": [
       105,
@@ -8095,7 +8172,8 @@
       105,
       106,
       117,
-      118
+      118,
+      119
     ],
     "pizza": [
       106
@@ -8203,7 +8281,8 @@
       108
     ],
     "kegiatan": [
-      108
+      108,
+      119
     ],
     "wujud": [
       109
@@ -8273,7 +8352,8 @@
       110,
       111,
       117,
-      118
+      118,
+      119
     ],
     "karakteristik": [
       109,
@@ -8299,7 +8379,8 @@
     ],
     "membedakan": [
       109,
-      114
+      114,
+      119
     ],
     "mencair": [
       109
@@ -8347,7 +8428,8 @@
       118
     ],
     "yaitu": [
-      110
+      110,
+      119
     ],
     "sawah": [
       110
@@ -8638,7 +8720,8 @@
       114
     ],
     "bintang": [
-      114
+      114,
+      119
     ],
     "roket": [
       114
@@ -8691,7 +8774,8 @@
     "mampu": [
       115,
       117,
-      118
+      118,
+      119
     ],
     "batasan": [
       115
@@ -8703,7 +8787,8 @@
       115
     ],
     "menunjukkan": [
-      115
+      115,
+      119
     ],
     "bertanggung": [
       115
@@ -8736,7 +8821,8 @@
       116
     ],
     "taman": [
-      116
+      116,
+      119
     ],
     "cerah": [
       116
@@ -8826,7 +8912,8 @@
       117
     ],
     "kecil": [
-      117
+      117,
+      119
     ],
     "jantung": [
       117
@@ -8875,11 +8962,13 @@
     ],
     "peserta": [
       117,
-      118
+      118,
+      119
     ],
     "didik": [
       117,
-      118
+      118,
+      119
     ],
     "pertukaran": [
       117
@@ -8972,7 +9061,8 @@
       118
     ],
     "berupa": [
-      118
+      118,
+      119
     ],
     "mengapresiasi": [
       118
@@ -8985,6 +9075,33 @@
     ],
     "cabang": [
       118
+    ],
+    "permulaan": [
+      119
+    ],
+    "bunyi": [
+      119
+    ],
+    "kapital": [
+      119
+    ],
+    "lima": [
+      119
+    ],
+    "kastil": [
+      119
+    ],
+    "jembatan": [
+      119
+    ],
+    "kota": [
+      119
+    ],
+    "bertahap": [
+      119
+    ],
+    "penghargaan": [
+      119
     ]
   },
   "locale": "id",
@@ -11293,6 +11410,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "Seni Budaya",
       "isAlternateLocaleFallback": false
+    },
+    "a9283d93-ad34-4811-b4f4-fac6cb8b84eb": {
+      "locale": "id",
+      "title": "Petualangan Dunia Huruf – Game Literasi Membaca Permulaan",
+      "description": "Petualangan Dunia Huruf adalah game edukasi interaktif Bahasa Indonesia yang dirancang untuk membantu peserta didik mengenal huruf, memahami bunyi awal kata, membedakan huruf kapital dan huruf kecil, merangkai suku kata, serta membaca kata sederhana melalui petualangan yang menyenangkan.\n\nPeserta didik menjelajahi lima dunia pembelajaran, yaitu Taman Alfabet, Kastil Huruf, Hutan Bunyi, Jembatan Suku Kata, dan Kota Kata. Setiap dunia menghadirkan tantangan literasi bertahap dengan ilustrasi menarik, aktivitas interaktif, umpan balik, dan penghargaan berupa bintang.\n\nGame ini mendukung pembelajaran membaca permulaan, penguatan literasi dasar, pengenalan kosakata, serta pengembangan kepercayaan diri anak dalam belajar membaca. Cocok digunakan sebagai media pembelajaran Bahasa Indonesia kelas 1 SD/MI Fase A, kegiatan penguatan literasi, maupun pendamping belajar di rumah.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Melalui permainan edukasi interaktif Petualangan Dunia Huruf, peserta didik mampu mengenali bentuk dan bunyi huruf alfabet, membedakan serta memasangkan huruf kapital dan huruf kecil, mengidentifikasi bunyi awal pada kosakata sederhana, menggabungkan huruf menjadi suku kata, serta merangkai suku kata menjadi kata bermakna. Peserta didik mampu mengembangkan keterampilan membaca permulaan, memperkaya kosakata Bahasa Indonesia, serta menunjukkan ketelitian, kemandirian, dan kepercayaan diri dalam kegiatan literasi dasar."
+      ],
+      "routePath": "/game/petualangan-dunia-huruf",
+      "observedUrl": "https://papaninteraktif.com/game/petualangan-dunia-huruf",
+      "gradeDisplay": "",
+      "subjectDisplay": "Bahasa Indonesia",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11305,7 +11437,9 @@
       "b",
       "7",
       "x",
-      "v"
+      "v",
+      "1",
+      "a"
     ],
     "2": [
       "10",
@@ -11517,7 +11651,9 @@
       "paru",
       "lkpd",
       "siap",
-      "tari"
+      "tari",
+      "lima",
+      "kota"
     ],
     "5": [
       ".xlsx",
@@ -11763,7 +11899,8 @@
       "didik",
       "karya",
       "bekas",
-      "unsur"
+      "unsur",
+      "bunyi"
     ],
     "6": [
       "20satu",
@@ -12000,7 +12137,8 @@
       "teater",
       "teknik",
       "berupa",
-      "cabang"
+      "cabang",
+      "kastil"
     ],
     "7": [
       "20garis",
@@ -12226,7 +12364,8 @@
       "anyaman",
       "diorama",
       "estetis",
-      "praktik"
+      "praktik",
+      "kapital"
     ],
     "8": [
       "academy.",
@@ -12400,7 +12539,9 @@
       "berkarya",
       "kepekaan",
       "estetika",
-      "artistik"
+      "artistik",
+      "jembatan",
+      "bertahap"
     ],
     "9": [
       "abstraksi",
@@ -12549,7 +12690,8 @@
       "pewarnaan",
       "pembuatan",
       "imajinasi",
-      "apresiasi"
+      "apresiasi",
+      "permulaan"
     ],
     "10": [
       "alternatif",
@@ -12746,7 +12888,8 @@
       "membiasakan",
       "menunjukkan",
       "bertanggung",
-      "perancangan"
+      "perancangan",
+      "penghargaan"
     ],
     "12": [
       "berinteraksi",

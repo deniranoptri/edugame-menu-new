@@ -1,0 +1,99 @@
+{
+  "contentId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+  "revisionId": "4d9fd565-a0fb-49ca-ae50-c61b470fa9d2",
+  "reviewId": "e410c306-2d92-409c-a906-4876d10bedfe",
+  "kind": "game",
+  "releaseCandidateTimestamp": "2026-12-31T01:09:16.241Z",
+  "oldCanonicalCount": 219,
+  "newCanonicalCount": 221,
+  "routes": {
+    "id": "https://papaninteraktif.com/game/petualangan-dunia-huruf",
+    "en": "https://papaninteraktif.com/en/game/alphabet-adventure"
+  },
+  "assetPath": "/assets/creator-publications/a9283d93-ad34-4811-b4f4-fac6cb8b84eb.avif",
+  "destination": "https://petualangan-huruf.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "237e07d9ad466acc439a5607be4a88a023c6e887c068ba59bb7f5abaa173ca6f",
+      "bytes": 183219
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "fbbbb1497714adf56cd7d939a22f33139075a0daa15ba66b278ef9229406ee7f",
+      "bytes": 203752
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "9e8760b922e33476e9bc0ec19af1bc77734f9f8d694eee7e00ac0e18f4311a05",
+      "bytes": 247859
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "9b4f3b73a1153bfe3d0aef027ba7022875d509c5dbd68150ba5c9cd047b25937",
+      "bytes": 231566
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "ec611b4cfa14acff6da9f8b776e0a019aa666e8e219844d851e4a4b87d27845b",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "303dffd5cb4287b46aa689a2bfaf1b6e565871dc5b4e97cba5ddd0808e4640c5",
+      "bytes": 46658
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "75d1e5e1980b8a7e374656ae40fb19716c29d091d0c34577a67b2343afb88b55",
+      "bytes": 36797
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "7fd80f4343a2c1e4871f1cbd795d85f223fd7b7d898293ce036f6880a3c867a4",
+      "bytes": 116072
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "999745c639208635b5336a37afcc14b868657eae7d3ba63b6879e007d5ecf7b7",
+      "bytes": 13499
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "c128d79eef99c6b6a390e2fbd0ce96fa8a8eeaa424299c846d05741e5e6f3156",
+      "bytes": 55946
+    },
+    {
+      "path": "public/assets/creator-publications/a9283d93-ad34-4811-b4f4-fac6cb8b84eb.avif",
+      "sha256": "5c2ecfd43ef8d13fd6fc5d2da85c863e78f40324aba4dacbb475a98670114d32",
+      "bytes": 266858
+    },
+    {
+      "path": "public/_mandai-pages/creator-a9283d93-ad34-4811-b4f4-fac6cb8b84eb-id.html",
+      "sha256": "9b4e726d6ace1d25a0b9f1088fd96fafb17e6288ce19b49594866885ec26a6fb",
+      "bytes": 9176
+    },
+    {
+      "path": "public/_mandai-pages/creator-a9283d93-ad34-4811-b4f4-fac6cb8b84eb-en.html",
+      "sha256": "d273197120262cd884c50eff115c652307a151955fc98a45b7f3a1342f74b457",
+      "bytes": 8903
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "25d137f017a4a0c5ae3a93b64e7aa1de3f422e78694ed971d4f38f3c2f853217",
+      "bytes": 22935
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "141fe9dd1e0bd7e180783317a364ffae2a003837f4e328d685d98276592b22c7",
+      "bytes": 97043
+    }
+  ],
+  "jobId": "0f92b18e-f4d0-48a7-b258-4960efd649ec",
+  "releaseDigest": "b3a9ab201296bf5b5e1e8a9e5dc2884cc26712c2d78e345c2b429029b1eca565"
+}

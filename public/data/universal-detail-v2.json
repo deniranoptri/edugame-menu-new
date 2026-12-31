@@ -436,6 +436,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "a9283d93-ad34-4811-b4f4-fac6cb8b84eb": {
+      "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+      "url": "https://petualangan-huruf.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2185,6 +2195,96 @@
       },
       "academic": {
         "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "a9283d93-ad34-4811-b4f4-fac6cb8b84eb": {
+      "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+      "categoryId": "educational_games",
+      "thumbnail": "/assets/creator-publications/a9283d93-ad34-4811-b4f4-fac6cb8b84eb.avif",
+      "phase": "A",
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            1,
+            2
+          ],
+          "subjects": [
+            "subject_bahasa_indonesia"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI",
+          "phase": "A",
+          "classroom": "1, 2",
+          "subject": "Bahasa Indonesia"
+        },
+        "en": {
+          "level": "Elementary",
+          "phase": "A",
+          "classroom": "1, 2",
+          "subject": "Indonesian Language"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Bilqis Gaya Hasanah - SD Muhammadiyah Metro Pusat"
+      },
+      "displayAcademic": {
+        "level": "SD / MI",
+        "classroom": "1, 2",
+        "subject": "Bahasa Indonesia",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Petualangan Dunia Huruf adalah game edukasi interaktif Bahasa Indonesia yang dirancang untuk membantu peserta didik mengenal huruf, memahami bunyi awal kata, membedakan huruf kapital dan huruf kecil, merangkai suku kata, serta membaca kata sederhana melalui petualangan yang menyenangkan.\n\nPeserta didik menjelajahi lima dunia pembelajaran, yaitu Taman Alfabet, Kastil Huruf, Hutan Bunyi, Jembatan Suku Kata, dan Kota Kata. Setiap dunia menghadirkan tantangan literasi bertahap dengan ilustrasi menarik, aktivitas interaktif, umpan balik, dan penghargaan berupa bintang.\n\nGame ini mendukung pembelajaran membaca permulaan, penguatan literasi dasar, pengenalan kosakata, serta pengembangan kepercayaan diri anak dalam belajar membaca. Cocok digunakan sebagai media pembelajaran Bahasa Indonesia kelas 1 SD/MI Fase A, kegiatan penguatan literasi, maupun pendamping belajar di rumah.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Bahasa Indonesia",
+          "body": "",
+          "objectives": [
+            "Melalui permainan edukasi interaktif Petualangan Dunia Huruf, peserta didik mampu mengenali bentuk dan bunyi huruf alfabet, membedakan serta memasangkan huruf kapital dan huruf kecil, mengidentifikasi bunyi awal pada kosakata sederhana, menggabungkan huruf menjadi suku kata, serta merangkai suku kata menjadi kata bermakna. Peserta didik mampu mengembangkan keterampilan membaca permulaan, memperkaya kosakata Bahasa Indonesia, serta menunjukkan ketelitian, kemandirian, dan kepercayaan diri dalam kegiatan literasi dasar."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka Petualangan Dunia Huruf melalui browser, kemudian ikuti petunjuk permainan dan pilih pulau petualangan yang tersedia. Guru dapat mengawali pembelajaran dengan mengenalkan bentuk dan bunyi huruf, kemudian membimbing peserta didik menyelesaikan tantangan secara bertahap, mulai dari mengenal alfabet, memasangkan huruf kapital dan huruf kecil, mengenali bunyi awal kata, merangkai suku kata, hingga membaca kata sederhana.",
+            "Ajak peserta didik mengamati, menyebutkan, memilih, dan menyusun huruf atau suku kata sesuai instruksi permainan. Gunakan perolehan bintang dan umpan balik sebagai bahan refleksi pembelajaran. Lanjutkan dengan kegiatan membaca nyaring, menyusun kartu huruf, dan mengenal kosakata dalam kehidupan sehari-hari.",
+            "Game dapat digunakan untuk pembelajaran terbimbing oleh guru maupun latihan literasi secara mandiri dengan pendampingan sesuai kebutuhan peserta didik."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Alphabet Adventure (Petualangan Dunia Huruf) is an interactive Indonesian literacy game designed to help young learners recognize alphabet letters, identify letter sounds, match uppercase and lowercase letters, combine syllables, and read simple Indonesian words.\n\nChildren explore five exciting learning worlds: Alphabet Garden, Letter Castle, Sound Forest, Syllable Bridge, and Word Town. Each world introduces progressive literacy challenges through colorful illustrations, interactive activities, feedback, and star rewards.\n\nThis educational game supports foundational reading skills, vocabulary development, letter recognition, and early literacy confidence. It is designed for Grade 1 elementary school students and can also serve as a supplementary resource for Indonesian language learners.\n\nThe game is currently available in Indonesian.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Indonesian Language",
+          "body": "",
+          "objectives": [
+            "Through the interactive Alphabet Adventure educational game, students will be able to recognize alphabet letter shapes and sounds, distinguish and match uppercase and lowercase letters, identify initial sounds in simple words, combine letters into syllables, and arrange syllables into meaningful words. Students will develop foundational reading skills, expand their Indonesian vocabulary, and demonstrate accuracy, independence, and confidence in early literacy activities."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open Alphabet Adventure in a web browser and follow the on-screen instructions to begin the learning journey.",
+            "Teachers can introduce alphabet letters and their sounds before guiding students through the five adventure worlds. Encourage learners to recognize letters, match uppercase and lowercase forms, identify initial sounds, combine letters into syllables, and arrange syllables into meaningful Indonesian words.",
+            "Use the interactive challenges, feedback, and star rewards to encourage participation and reflect on students' learning progress. Extend the experience with reading aloud, alphabet flashcards, syllable-building exercises, and everyday vocabulary activities.",
+            "This educational resource is designed for teacher-guided instruction, independent literacy practice, and supported learning at home."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
         "connections": [],
         "officialCertification": false
       }
