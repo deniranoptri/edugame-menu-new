@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-7f8c636e",
+  "indexVersion": "2.0.0-local-preview+mc08-45a50425",
   "invertedIndex": {
     "1": [
       4,
@@ -257,7 +257,8 @@
       39,
       93,
       101,
-      116
+      116,
+      118
     ],
     "3d.": [
       39
@@ -435,7 +436,8 @@
       112,
       113,
       114,
-      117
+      117,
+      118
     ],
     "aktivitasipsifp": [
       50
@@ -747,7 +749,8 @@
       7,
       26,
       48,
-      116
+      116,
+      118
     ],
     "bahasa": [
       5,
@@ -898,7 +901,8 @@
       18,
       21,
       33,
-      104
+      104,
+      118
     ],
     "bentuk.": [
       18
@@ -918,7 +922,8 @@
       109,
       111,
       113,
-      114
+      114,
+      118
     ],
     "berbahasa": [
       25,
@@ -938,7 +943,8 @@
       89,
       96,
       115,
-      116
+      116,
+      118
     ],
     "berbeda": [
       28,
@@ -1148,7 +1154,8 @@
       47,
       49,
       80,
-      107
+      107,
+      118
     ],
     "budaya.": [
       50
@@ -1175,7 +1182,8 @@
       106,
       109,
       110,
-      115
+      115,
+      118
     ],
     "cakupan": [
       45
@@ -1302,7 +1310,8 @@
     "cocok": [
       10,
       45,
-      104
+      104,
+      118
     ],
     "coding": [
       24
@@ -1376,7 +1385,8 @@
       110,
       112,
       115,
-      117
+      117,
+      118
     ],
     "damkar": [
       16
@@ -1488,7 +1498,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "dapat": [
       29,
@@ -1496,7 +1507,8 @@
       104,
       108,
       109,
-      110
+      110,
+      118
     ],
     "dari": [
       8,
@@ -1518,7 +1530,8 @@
       102,
       103,
       104,
-      109
+      109,
+      118
     ],
     "dasar": [
       0,
@@ -1541,7 +1554,8 @@
       44,
       48,
       92,
-      113
+      113,
+      118
     ],
     "dasar.": [
       16,
@@ -1765,7 +1779,8 @@
       113,
       114,
       115,
-      116
+      116,
+      118
     ],
     "digitalliteracyifp": [
       61
@@ -1773,7 +1788,8 @@
     "digunakan": [
       45,
       97,
-      104
+      104,
+      118
     ],
     "dijalankan": [
       45,
@@ -1999,7 +2015,8 @@
       74,
       91,
       108,
-      114
+      114,
+      118
     ],
     "eksplorasi.": [
       30
@@ -2078,7 +2095,8 @@
       105,
       106,
       110,
-      115
+      115,
+      118
     ],
     "fasilitasi": [
       72,
@@ -2429,7 +2447,8 @@
     ],
     "hasil": [
       17,
-      109
+      109,
+      118
     ],
     "hayati": [
       38
@@ -2609,7 +2628,8 @@
       112,
       113,
       114,
-      116
+      116,
+      118
     ],
     "ifp.": [
       21,
@@ -2732,7 +2752,8 @@
     "ini": [
       23,
       103,
-      104
+      104,
+      118
     ],
     "inklusif": [
       71
@@ -2873,7 +2894,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "interaktif.": [
       1,
@@ -3289,7 +3311,8 @@
       103,
       105,
       106,
-      117
+      117,
+      118
     ],
     "kelas.": [
       1,
@@ -3663,7 +3686,8 @@
       13,
       31,
       33,
-      107
+      107,
+      118
     ],
     "kritis": [
       73
@@ -3698,7 +3722,8 @@
     ],
     "kurikulum": [
       49,
-      117
+      117,
+      118
     ],
     "kustom": [
       41
@@ -3709,7 +3734,8 @@
       105,
       106,
       109,
-      117
+      117,
+      118
     ],
     "laguna": [
       5
@@ -4069,7 +4095,8 @@
       27,
       34,
       45,
-      46
+      46,
+      118
     ],
     "match": [
       14
@@ -4178,7 +4205,8 @@
       113,
       114,
       115,
-      116
+      116,
+      118
     ],
     "mediapipe": [
       1
@@ -4226,7 +4254,8 @@
       109,
       110,
       113,
-      115
+      115,
+      118
     ],
     "melatih": [
       0,
@@ -4442,7 +4471,8 @@
       43,
       48,
       57,
-      101
+      101,
+      118
     ],
     "mencampur": [
       7
@@ -4461,7 +4491,8 @@
       67
     ],
     "mencoba": [
-      35
+      35,
+      118
     ],
     "mencocokkan": [
       14,
@@ -4493,7 +4524,8 @@
       107,
       108,
       110,
-      111
+      111,
+      118
     ],
     "menebak": [
       13
@@ -4509,7 +4541,8 @@
       66,
       71,
       82,
-      115
+      115,
+      118
     ],
     "mengaitkan": [
       28,
@@ -4562,7 +4595,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "mengenal": [
       14,
@@ -4576,7 +4610,8 @@
       112,
       113,
       114,
-      116
+      116,
+      118
     ],
     "mengenali": [
       13,
@@ -4671,7 +4706,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "menghadirkan": [
       18,
@@ -4828,10 +4864,12 @@
     ],
     "merdeka": [
       49,
-      117
+      117,
+      118
     ],
     "merefleksikan": [
-      58
+      58,
+      118
     ],
     "merepresentasikan": [
       13
@@ -4995,7 +5033,8 @@
     "nilai": [
       32,
       42,
-      47
+      47,
+      118
     ],
     "node": [
       33
@@ -5124,7 +5163,8 @@
       49,
       63,
       109,
-      117
+      117,
+      118
     ],
     "pahlawan": [
       2,
@@ -5229,7 +5269,8 @@
       112,
       113,
       114,
-      116
+      116,
+      118
     ],
     "partisipasi": [
       9,
@@ -5355,7 +5396,8 @@
       27,
       37,
       45,
-      99
+      99,
+      118
     ],
     "pelajari": [
       60,
@@ -5475,7 +5517,8 @@
       113,
       114,
       115,
-      116
+      116,
+      118
     ],
     "pembelajaran.": [
       59,
@@ -5546,7 +5589,8 @@
       14
     ],
     "pendamping": [
-      79
+      79,
+      118
     ],
     "pendek": [
       8,
@@ -5568,7 +5612,8 @@
       79,
       80,
       93,
-      116
+      116,
+      118
     ],
     "penentuan": [
       32
@@ -6162,7 +6207,8 @@
       54,
       88,
       106,
-      109
+      109,
+      118
     ],
     "ruang.": [
       39
@@ -6178,7 +6224,8 @@
     ],
     "rupa": [
       31,
-      86
+      86,
+      118
     ],
     "saat": [
       10,
@@ -6321,7 +6368,8 @@
       106,
       110,
       115,
-      117
+      117,
+      118
     ],
     "sebab": [
       30
@@ -6331,7 +6379,8 @@
       45,
       70,
       79,
-      113
+      113,
+      118
     ],
     "sebelum": [
       59,
@@ -6447,7 +6496,8 @@
       19,
       27,
       31,
-      86
+      86,
+      118
     ],
     "senirupaifp": [
       86
@@ -6514,7 +6564,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "seru.": [
       49
@@ -6564,7 +6615,8 @@
       108,
       109,
       110,
-      115
+      115,
+      118
     ],
     "simulator": [
       16,
@@ -6617,7 +6669,8 @@
       109,
       110,
       115,
-      117
+      117,
+      118
     ],
     "siswa.": [
       6,
@@ -7107,7 +7160,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "terisi": [
       11
@@ -7392,7 +7446,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "upload": [
       37
@@ -7469,7 +7524,8 @@
       107,
       112,
       114,
-      116
+      116,
+      118
     ],
     "visual.": [
       11,
@@ -7501,7 +7557,8 @@
       11,
       31,
       48,
-      86
+      86,
+      118
     ],
     "warna.": [
       7
@@ -7594,7 +7651,8 @@
       113,
       114,
       115,
-      116
+      116,
+      118
     ],
     "z": [
       5
@@ -7625,7 +7683,8 @@
       95
     ],
     "pengembangan": [
-      90
+      90,
+      118
     ],
     "addie": [
       90
@@ -7682,7 +7741,8 @@
       108,
       109,
       110,
-      117
+      117,
+      118
     ],
     "maya": [
       93,
@@ -7691,7 +7751,8 @@
       108,
       109,
       110,
-      117
+      117,
+      118
     ],
     "memungkinkan": [
       93,
@@ -7763,7 +7824,8 @@
     "fungsi": [
       95,
       113,
-      117
+      117,
+      118
     ],
     "pengguna": [
       95
@@ -7773,7 +7835,8 @@
     ],
     "bagian": [
       96,
-      116
+      116,
+      118
     ],
     "ilustrasi": [
       96,
@@ -7992,7 +8055,8 @@
     ],
     "membandingkan": [
       105,
-      109
+      109,
+      118
     ],
     "tegangan": [
       105
@@ -8024,12 +8088,14 @@
       105
     ],
     "bahan": [
-      105
+      105,
+      118
     ],
     "mi": [
       105,
       106,
-      117
+      117,
+      118
     ],
     "pizza": [
       106
@@ -8050,7 +8116,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "bilingual": [
       107,
@@ -8101,10 +8168,12 @@
     ],
     "alat": [
       107,
-      113
+      113,
+      118
     ],
     "musik": [
-      107
+      107,
+      118
     ],
     "tarian": [
       107
@@ -8186,7 +8255,8 @@
     ],
     "mengeksplorasi": [
       109,
-      110
+      110,
+      118
     ],
     "pengembunan": [
       109
@@ -8202,11 +8272,13 @@
       109,
       110,
       111,
-      117
+      117,
+      118
     ],
     "karakteristik": [
       109,
-      111
+      111,
+      118
     ],
     "padat": [
       109
@@ -8271,7 +8343,8 @@
       110
     ],
     "tiga": [
-      110
+      110,
+      118
     ],
     "yaitu": [
       110
@@ -8617,7 +8690,8 @@
     ],
     "mampu": [
       115,
-      117
+      117,
+      118
     ],
     "batasan": [
       115
@@ -8800,10 +8874,12 @@
       117
     ],
     "peserta": [
-      117
+      117,
+      118
     ],
     "didik": [
-      117
+      117,
+      118
     ],
     "pertukaran": [
       117
@@ -8819,6 +8895,96 @@
     ],
     "denyut": [
       117
+    ],
+    "karya": [
+      118
+    ],
+    "khususnya": [
+      118
+    ],
+    "v": [
+      118
+    ],
+    "vi": [
+      118
+    ],
+    "tari": [
+      118
+    ],
+    "teater": [
+      118
+    ],
+    "berfokus": [
+      118
+    ],
+    "tekstur": [
+      118
+    ],
+    "teknik": [
+      118
+    ],
+    "berkarya": [
+      118
+    ],
+    "dimensi": [
+      118
+    ],
+    "makrame": [
+      118
+    ],
+    "anyaman": [
+      118
+    ],
+    "pewarnaan": [
+      118
+    ],
+    "pembuatan": [
+      118
+    ],
+    "vas": [
+      118
+    ],
+    "bekas": [
+      118
+    ],
+    "perancangan": [
+      118
+    ],
+    "diorama": [
+      118
+    ],
+    "imajinasi": [
+      118
+    ],
+    "kepekaan": [
+      118
+    ],
+    "estetis": [
+      118
+    ],
+    "apresiasi": [
+      118
+    ],
+    "praktik": [
+      118
+    ],
+    "unsur": [
+      118
+    ],
+    "berupa": [
+      118
+    ],
+    "mengapresiasi": [
+      118
+    ],
+    "estetika": [
+      118
+    ],
+    "artistik": [
+      118
+    ],
+    "cabang": [
+      118
     ]
   },
   "locale": "id",
@@ -11112,6 +11278,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "IPAS",
       "isAlternateLocaleFallback": false
+    },
+    "45a50425-a7cb-411f-ae0e-ed30a75563cb": {
+      "locale": "id",
+      "title": "Lab Karya 3D – Laboratorium Maya Seni Rupa SD",
+      "description": "Lab Karya 3D merupakan media pembelajaran interaktif berbasis laboratorium maya untuk mata pelajaran Seni Budaya, khususnya Seni Rupa, bagi siswa SD/MI kelas V dan VI Fase C. Sebagai bagian dari pendidikan Seni Budaya yang mencakup Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater, media ini berfokus pada eksplorasi alat, bahan, warna, bentuk, tekstur, dan teknik berkarya tiga dimensi.\n\nPeserta didik dapat mencoba simulasi makrame, anyaman, pewarnaan, pembuatan vas dari bahan bekas, serta perancangan diorama. Aktivitas ini mendukung pengembangan kreativitas, imajinasi, kepekaan estetis, dan apresiasi terhadap karya seni. Cocok digunakan sebagai media pembelajaran Kurikulum Merdeka, pendamping praktik Seni Budaya, serta pembelajaran menggunakan papan interaktif digital (IFP).",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Peserta didik mampu mengenal Seni Rupa sebagai bagian dari Seni Budaya, mengidentifikasi fungsi alat dan karakteristik bahan, mengeksplorasi unsur visual berupa warna, bentuk, tekstur, dan ruang, serta menerapkan teknik makrame, anyaman, dan perancangan karya tiga dimensi melalui simulasi interaktif. Peserta didik mampu mengembangkan kreativitas, membandingkan dan merefleksikan hasil karya, serta mengapresiasi nilai estetika sebagai dasar pengembangan kepekaan artistik dalam berbagai cabang seni."
+      ],
+      "routePath": "/laboratorium-maya/lab-karya-3d",
+      "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-karya-3d",
+      "gradeDisplay": "",
+      "subjectDisplay": "Seni Budaya",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11123,7 +11304,8 @@
       "3",
       "b",
       "7",
-      "x"
+      "x",
+      "v"
     ],
     "2": [
       "10",
@@ -11148,7 +11330,8 @@
       "ai",
       "si",
       "o2",
-      "a4"
+      "a4",
+      "vi"
     ],
     "3": [
       "dan",
@@ -11173,7 +11356,8 @@
       "w05",
       "w06",
       "ray",
-      "bpm"
+      "bpm",
+      "vas"
     ],
     "4": [
       "17an",
@@ -11332,7 +11516,8 @@
       "obat",
       "paru",
       "lkpd",
-      "siap"
+      "siap",
+      "tari"
     ],
     "5": [
       ".xlsx",
@@ -11575,7 +11760,10 @@
       "kecil",
       "detak",
       "cetak",
-      "didik"
+      "didik",
+      "karya",
+      "bekas",
+      "unsur"
     ],
     "6": [
       "20satu",
@@ -11808,7 +11996,11 @@
       "sistem",
       "slider",
       "karbon",
-      "denyut"
+      "denyut",
+      "teater",
+      "teknik",
+      "berupa",
+      "cabang"
     ],
     "7": [
       "20garis",
@@ -12027,7 +12219,14 @@
       "narator",
       "kapiler",
       "peserta",
-      "oksigen"
+      "oksigen",
+      "tekstur",
+      "dimensi",
+      "makrame",
+      "anyaman",
+      "diorama",
+      "estetis",
+      "praktik"
     ],
     "8": [
       "academy.",
@@ -12196,7 +12395,12 @@
       "cempedak",
       "rambutan",
       "pembuluh",
-      "dioksida"
+      "dioksida",
+      "berfokus",
+      "berkarya",
+      "kepekaan",
+      "estetika",
+      "artistik"
     ],
     "9": [
       "abstraksi",
@@ -12340,7 +12544,12 @@
       "kesalahan",
       "kebenaran",
       "mencintai",
-      "peredaran"
+      "peredaran",
+      "khususnya",
+      "pewarnaan",
+      "pembuatan",
+      "imajinasi",
+      "apresiasi"
     ],
     "10": [
       "alternatif",
@@ -12536,7 +12745,8 @@
       "pelestarian",
       "membiasakan",
       "menunjukkan",
-      "bertanggung"
+      "bertanggung",
+      "perancangan"
     ],
     "12": [
       "berinteraksi",
@@ -12621,7 +12831,8 @@
       "membandingkan",
       "karakteristik",
       "beroperasinya",
-      "berkomunikasi"
+      "berkomunikasi",
+      "mengapresiasi"
     ],
     "14": [
       "differentiated",

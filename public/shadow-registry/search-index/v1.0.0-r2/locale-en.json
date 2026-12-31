@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-7f8c636e",
+  "indexVersion": "2.0.0-local-preview+mc08-45a50425",
   "invertedIndex": {
     "1": [
       4,
@@ -53,7 +53,8 @@
       48,
       105,
       106,
-      117
+      117,
+      118
     ],
     "6": [
       17,
@@ -64,7 +65,8 @@
       45,
       48,
       49,
-      105
+      105,
+      118
     ],
     "7": [
       5,
@@ -226,7 +228,8 @@
       39,
       93,
       101,
-      116
+      116,
+      118
     ],
     "a": [
       0,
@@ -276,7 +279,8 @@
       112,
       113,
       114,
-      116
+      116,
+      118
     ],
     "abilities.": [
       24
@@ -348,7 +352,8 @@
       42,
       45,
       49,
-      104
+      104,
+      118
     ],
     "action": [
       39
@@ -375,7 +380,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "activities.": [
       37,
@@ -543,7 +549,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "anagram": [
       20
@@ -650,7 +657,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "angka": [
       4,
@@ -702,11 +710,13 @@
     ],
     "application": [
       33,
-      64
+      64,
+      118
     ],
     "appreciation": [
       47,
-      114
+      114,
+      118
     ],
     "arab": [
       44
@@ -747,14 +757,16 @@
     ],
     "art": [
       31,
-      88
+      88,
+      118
     ],
     "artificial": [
       13,
       115
     ],
     "artistic": [
-      31
+      31,
+      118
     ],
     "arts": [
       5,
@@ -764,11 +776,13 @@
       20,
       25,
       27,
-      45
+      45,
+      118
     ],
     "as": [
       3,
-      41
+      41,
+      118
     ],
     "assembly": [
       20
@@ -826,7 +840,8 @@
       20
     ],
     "available": [
-      26
+      26,
+      118
     ],
     "awareness": [
       14,
@@ -837,7 +852,8 @@
       110,
       111,
       112,
-      113
+      113,
+      118
     ],
     "awareness.": [
       16,
@@ -1082,7 +1098,8 @@
       37,
       96,
       104,
-      109
+      109,
+      118
     ],
     "capacity.": [
       15
@@ -1257,7 +1274,8 @@
       112,
       113,
       114,
-      116
+      116,
+      118
     ],
     "classroom.": [
       66,
@@ -1338,14 +1356,17 @@
       7,
       10,
       11,
-      31
+      31,
+      118
     ],
     "coloring": [
-      31
+      31,
+      118
     ],
     "colors": [
       5,
-      7
+      7,
+      118
     ],
     "combination": [
       22
@@ -1542,12 +1563,14 @@
       58
     ],
     "creative": [
-      31
+      31,
+      118
     ],
     "creativity": [
       13,
       31,
-      107
+      107,
+      118
     ],
     "creek": [
       5
@@ -1701,7 +1724,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "development": [
       51,
@@ -2012,7 +2036,8 @@
       93,
       108,
       110,
-      116
+      116,
+      118
     ],
     "educational": [
       1,
@@ -2123,7 +2148,8 @@
       63,
       110,
       115,
-      117
+      117,
+      118
     ],
     "emergency": [
       2,
@@ -2154,7 +2180,8 @@
       35,
       40,
       47,
-      49
+      49,
+      118
     ],
     "encyclopedia": [
       38
@@ -2269,7 +2296,8 @@
     ],
     "experiment": [
       7,
-      109
+      109,
+      118
     ],
     "experiments.": [
       7
@@ -2297,7 +2325,8 @@
       113,
       114,
       115,
-      116
+      116,
+      118
     ],
     "exponent": [
       43
@@ -2443,7 +2472,8 @@
       104,
       110,
       114,
-      116
+      116,
+      118
     ],
     "flexible": [
       6
@@ -2473,7 +2503,8 @@
       35,
       45,
       46,
-      55
+      55,
+      118
     ],
     "focused": [
       46
@@ -2535,7 +2566,8 @@
       113,
       114,
       116,
-      117
+      117,
+      118
     ],
     "forest": [
       19
@@ -2738,7 +2770,8 @@
     "grade": [
       4,
       23,
-      117
+      117,
+      118
     ],
     "grades": [
       4,
@@ -2860,7 +2893,8 @@
     ],
     "hands": [
       13,
-      39
+      39,
+      118
     ],
     "handwriting.": [
       21
@@ -2990,7 +3024,8 @@
       113,
       114,
       116,
-      117
+      117,
+      118
     ],
     "ifp": [
       4,
@@ -3021,7 +3056,8 @@
       87,
       88,
       89,
-      116
+      116,
+      118
     ],
     "ifp.": [
       51,
@@ -3118,7 +3154,8 @@
       110,
       112,
       114,
-      117
+      117,
+      118
     ],
     "including": [
       8,
@@ -3161,7 +3198,8 @@
       104,
       107,
       116,
-      117
+      117,
+      118
     ],
     "indonesias": [
       17,
@@ -3295,7 +3333,8 @@
       114,
       115,
       116,
-      117
+      117,
+      118
     ],
     "interactively.": [
       27,
@@ -3436,7 +3475,8 @@
       112,
       113,
       114,
-      116
+      116,
+      118
     ],
     "islamic": [
       8,
@@ -3644,7 +3684,8 @@
       105,
       106,
       109,
-      117
+      117,
+      118
     ],
     "lagoon": [
       5
@@ -3744,7 +3785,8 @@
       113,
       114,
       115,
-      116
+      116,
+      118
     ],
     "learningresource": [
       38
@@ -3761,7 +3803,8 @@
       99
     ],
     "lessons": [
-      28
+      28,
+      118
     ],
     "lessons.": [
       44
@@ -4444,7 +4487,8 @@
       112,
       113,
       116,
-      117
+      117,
+      118
     ],
     "offer": [
       26
@@ -4468,7 +4512,8 @@
       42,
       45,
       49,
-      117
+      117,
+      118
     ],
     "on.": [
       11
@@ -4563,7 +4608,8 @@
       85,
       87,
       88,
-      89
+      89,
+      118
     ],
     "panel.": [
       72,
@@ -4601,7 +4647,8 @@
     "part": [
       28,
       37,
-      96
+      96,
+      118
     ],
     "participation": [
       13,
@@ -5329,7 +5376,8 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "rectangles": [
       18
@@ -5394,7 +5442,8 @@
       112,
       113,
       114,
-      115
+      115,
+      118
     ],
     "resources": [
       33,
@@ -5565,7 +5614,8 @@
       103,
       105,
       106,
-      115
+      115,
+      118
     ],
     "science": [
       7,
@@ -5736,12 +5786,14 @@
     "shape": [
       5,
       10,
-      18
+      18,
+      118
     ],
     "shapes": [
       5,
       15,
-      21
+      21,
+      118
     ],
     "shared": [
       45,
@@ -5946,7 +5998,8 @@
     "space": [
       43,
       85,
-      114
+      114,
+      118
     ],
     "span": [
       46
@@ -6182,7 +6235,8 @@
       109,
       110,
       115,
-      117
+      117,
+      118
     ],
     "students.": [
       26
@@ -6221,7 +6275,8 @@
       4
     ],
     "such": [
-      3
+      3,
+      118
     ],
     "suika": [
       15
@@ -6262,7 +6317,8 @@
     "supports": [
       27,
       103,
-      104
+      104,
+      118
     ],
     "surahs": [
       8
@@ -6518,13 +6574,15 @@
       113,
       114,
       115,
-      117
+      117,
+      118
     ],
     "their": [
       14,
       103,
       111,
-      113
+      113,
+      118
     ],
     "themed": [
       5,
@@ -6544,7 +6602,8 @@
     "three": [
       5,
       23,
-      110
+      110,
+      118
     ],
     "three.js": [
       39
@@ -6572,7 +6631,8 @@
       108,
       109,
       110,
-      115
+      115,
+      118
     ],
     "tickets": [
       33
@@ -6681,7 +6741,8 @@
       113,
       115,
       116,
-      117
+      117,
+      118
     ],
     "toggle.": [
       41
@@ -6928,7 +6989,8 @@
     "values": [
       32,
       42,
-      110
+      110,
+      118
     ],
     "vegetable": [
       31
@@ -6978,7 +7040,8 @@
       108,
       109,
       110,
-      117
+      117,
+      118
     ],
     "vision": [
       1
@@ -7015,7 +7078,8 @@
       104,
       107,
       111,
-      114
+      114,
+      118
     ],
     "visualization.": [
       39
@@ -7144,12 +7208,14 @@
       99,
       100,
       109,
-      116
+      116,
+      118
     ],
     "within": [
       13,
       93,
-      110
+      110,
+      118
     ],
     "without": [
       11,
@@ -7354,7 +7420,8 @@
       106,
       109,
       110,
-      117
+      117,
+      118
     ],
     "lets": [
       93
@@ -7424,7 +7491,8 @@
       95
     ],
     "design": [
-      95
+      95,
+      118
     ],
     "functionality": [
       95
@@ -7467,7 +7535,8 @@
       101,
       108,
       110,
-      115
+      115,
+      118
     ],
     "thematic": [
       96,
@@ -7676,7 +7745,8 @@
       104
     ],
     "this": [
-      104
+      104,
+      118
     ],
     "schools": [
       104,
@@ -7726,7 +7796,8 @@
     ],
     "compare": [
       105,
-      109
+      109,
+      118
     ],
     "change": [
       105,
@@ -7775,10 +7846,12 @@
       111,
       112,
       113,
-      114
+      114,
+      118
     ],
     "materials": [
-      105
+      105,
+      118
     ],
     "pizza": [
       106
@@ -7799,7 +7872,8 @@
       107
     ],
     "culture": [
-      107
+      107,
+      118
     ],
     "explorer": [
       107,
@@ -7832,7 +7906,8 @@
     ],
     "includes": [
       107,
-      109
+      109,
+      118
     ],
     "passport": [
       107
@@ -7886,7 +7961,8 @@
       109
     ],
     "exploring": [
-      109
+      109,
+      118
     ],
     "changes": [
       109,
@@ -8047,7 +8123,8 @@
       114
     ],
     "characteristics": [
-      111
+      111,
+      118
     ],
     "classify": [
       111,
@@ -8156,7 +8233,8 @@
     ],
     "functions": [
       113,
-      117
+      117,
+      118
     ],
     "purposes": [
       113
@@ -8285,15 +8363,18 @@
     ],
     "will": [
       115,
-      117
+      117,
+      118
     ],
     "be": [
       115,
-      117
+      117,
+      118
     ],
     "able": [
       115,
-      117
+      117,
+      118
     ],
     "construct": [
       115
@@ -8320,7 +8401,8 @@
       115
     ],
     "apply": [
-      115
+      115,
+      118
     ],
     "demonstrate": [
       115
@@ -8437,7 +8519,8 @@
       116
     ],
     "appreciate": [
-      116
+      116,
+      118
     ],
     "w06": [
       116
@@ -8540,6 +8623,96 @@
     ],
     "exchange": [
       117
+    ],
+    "particular": [
+      118
+    ],
+    "broader": [
+      118
+    ],
+    "field": [
+      118
+    ],
+    "which": [
+      118
+    ],
+    "music": [
+      118
+    ],
+    "dance": [
+      118
+    ],
+    "theatre": [
+      118
+    ],
+    "focuses": [
+      118
+    ],
+    "tools": [
+      118
+    ],
+    "textures": [
+      118
+    ],
+    "dimensional": [
+      118
+    ],
+    "techniques": [
+      118
+    ],
+    "macrame": [
+      118
+    ],
+    "weaving": [
+      118
+    ],
+    "recycled": [
+      118
+    ],
+    "bottle": [
+      118
+    ],
+    "vase": [
+      118
+    ],
+    "diorama": [
+      118
+    ],
+    "creation": [
+      118
+    ],
+    "these": [
+      118
+    ],
+    "imagination": [
+      118
+    ],
+    "aesthetic": [
+      118
+    ],
+    "projects": [
+      118
+    ],
+    "currently": [
+      118
+    ],
+    "elements": [
+      118
+    ],
+    "texture": [
+      118
+    ],
+    "reflect": [
+      118
+    ],
+    "artwork": [
+      118
+    ],
+    "foundation": [
+      118
+    ],
+    "forms": [
+      118
     ]
   },
   "locale": "en",
@@ -10608,6 +10781,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "IPAS Science",
       "isAlternateLocaleFallback": false
+    },
+    "45a50425-a7cb-411f-ae0e-ed30a75563cb": {
+      "locale": "en",
+      "title": "3D Art Lab – Virtual Art Laboratory for Elementary Students",
+      "description": "3D Art Lab is an interactive virtual laboratory for Arts and Culture education, with a particular focus on Visual Arts for Grade 5 and Grade 6 elementary school students. Within the broader field of arts education, which includes Visual Arts, Music, Dance, and Theatre, this resource focuses on exploring art tools, materials, colors, shapes, textures, and three-dimensional art techniques.\n\nStudents can experiment with macramé, weaving, coloring, recycled bottle vase design, and diorama creation through interactive simulations. These activities encourage creativity, imagination, aesthetic awareness, and artistic appreciation. The resource supports classroom art lessons, hands-on creative projects, and interactive flat panel (IFP) learning. The application is currently available in Indonesian.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Students will be able to recognize Visual Arts as part of Arts and Culture education, identify the functions of art tools and the characteristics of materials, explore visual elements such as color, shape, texture, and space, and apply macramé, weaving, and three-dimensional design techniques through interactive simulations. Students will develop creativity, compare and reflect on their artwork, and appreciate aesthetic values as a foundation for artistic awareness across different art forms."
+      ],
+      "routePath": "/en/virtual-labs/3d-art-lab",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/3d-art-lab",
+      "gradeDisplay": "",
+      "subjectDisplay": "Arts & Culture",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -10646,7 +10834,8 @@
       "be",
       "on",
       "o2",
-      "a4"
+      "a4",
+      "as"
     ],
     "3": [
       "and",
@@ -10679,7 +10868,8 @@
       "w06",
       "w07",
       "ray",
-      "bpm"
+      "bpm",
+      "art"
     ],
     "4": [
       "17an",
@@ -10837,7 +11027,8 @@
       "herb",
       "care",
       "rate",
-      "lkpd"
+      "lkpd",
+      "vase"
     ],
     "5": [
       "about",
@@ -11047,7 +11238,14 @@
       "lungs",
       "blood",
       "print",
-      "ready"
+      "ready",
+      "field",
+      "which",
+      "music",
+      "dance",
+      "tools",
+      "these",
+      "forms"
     ],
     "6": [
       "20satu",
@@ -11258,7 +11456,8 @@
       "slider",
       "humans",
       "oxygen",
-      "carbon"
+      "carbon",
+      "bottle"
     ],
     "7": [
       "20garis",
@@ -11474,7 +11673,16 @@
       "langsat",
       "merdeka",
       "vessels",
-      "dioxide"
+      "dioxide",
+      "broader",
+      "theatre",
+      "focuses",
+      "macrame",
+      "weaving",
+      "diorama",
+      "texture",
+      "reflect",
+      "artwork"
     ],
     "8": [
       "abstract",
@@ -11683,7 +11891,12 @@
       "rambutan",
       "madrasah",
       "systemic",
-      "exchange"
+      "exchange",
+      "textures",
+      "recycled",
+      "creation",
+      "projects",
+      "elements"
     ],
     "9": [
       "accuracy.",
@@ -11837,7 +12050,9 @@
       "pancasila",
       "kurikulum",
       "pulmonary",
-      "capillary"
+      "capillary",
+      "aesthetic",
+      "currently"
     ],
     "10": [
       "abilities.",
@@ -11960,7 +12175,10 @@
       "critically",
       "mangosteen",
       "appreciate",
-      "worksheets"
+      "worksheets",
+      "particular",
+      "techniques",
+      "foundation"
     ],
     "11": [
       "activities.",
@@ -12051,7 +12269,9 @@
       "demonstrate",
       "responsible",
       "circulatory",
-      "circulation"
+      "circulation",
+      "dimensional",
+      "imagination"
     ],
     "12": [
       "appreciation",

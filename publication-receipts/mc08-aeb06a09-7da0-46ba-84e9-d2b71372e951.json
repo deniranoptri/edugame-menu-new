@@ -1,0 +1,99 @@
+{
+  "contentId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+  "revisionId": "6dc71bb7-f917-4cef-bb6d-6cb3b0d1796b",
+  "reviewId": "a9564578-64cf-4355-b266-fb49a26fa7c2",
+  "kind": "virtual_lab",
+  "releaseCandidateTimestamp": "2026-12-31T00:10:06.185Z",
+  "oldCanonicalCount": 217,
+  "newCanonicalCount": 219,
+  "routes": {
+    "id": "https://papaninteraktif.com/laboratorium-maya/lab-karya-3d",
+    "en": "https://papaninteraktif.com/en/virtual-labs/3d-art-lab"
+  },
+  "assetPath": "/assets/creator-publications/45a50425-a7cb-411f-ae0e-ed30a75563cb.avif",
+  "destination": "https://lab-karya-3d.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "53a627e864ed2a5928a715ed55b343b7da557ecdcab40811316f62d6a346084e",
+      "bytes": 183088
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "c263c1343bb2dd8e3bb69bd0b14a848050e5a7d9a7372cfdbff260a288f464e5",
+      "bytes": 202119
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "b1dfafc0d0a45227c942ab3005109c6f5c523d852aa455dd216dc70db7c52724",
+      "bytes": 244466
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "d79090558b980b53906625e739eeaf6e88d275257eb6906e942a0c79b1d3e03e",
+      "bytes": 228214
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "03e62b4a22325169b578618904c8b922e8901de8624326359d76457c11471400",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "17e2b51aab73d354478e4e72073fd40d931878e745eeb55994402d362a28242e",
+      "bytes": 42982
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "7a165b25c6cebb81563b0e195d5124eda5749bb19867a672c14f488741e5ac8b",
+      "bytes": 36471
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "23f30711c0881c414df400da97fc692b432ce00caec4c9ab98216382b1e8df71",
+      "bytes": 108782
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "75d894d6d8fe69d87b48d9eb98c1a0ada81388414ae53dd8668b0929a479e6e3",
+      "bytes": 12928
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "ce485cab7309b06ea7421a8c79f14046bb57153b46c32c747567e56afd74e2ff",
+      "bytes": 55176
+    },
+    {
+      "path": "public/assets/creator-publications/45a50425-a7cb-411f-ae0e-ed30a75563cb.avif",
+      "sha256": "9f573f45ea9260d2df2421d90ff679199155fcbd58ee096a72bee3cd39277fde",
+      "bytes": 228452
+    },
+    {
+      "path": "public/_mandai-pages/creator-45a50425-a7cb-411f-ae0e-ed30a75563cb-id.html",
+      "sha256": "c89eef898106b51062a206b303a0b0e194f741fe35abeb2ef4db4b3717a950de",
+      "bytes": 8083
+    },
+    {
+      "path": "public/_mandai-pages/creator-45a50425-a7cb-411f-ae0e-ed30a75563cb-en.html",
+      "sha256": "e3e6fa625a0b70c4a6e99853631f2e0f8261dc4c5145de3958d7139a6ebb0558",
+      "bytes": 8572
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "767bef28c282ecca4c75ae8be0da55fd5ce9d02c4dfff8a33e9c631c1b78916a",
+      "bytes": 22731
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "63f2f7835fa3c905a0a4ade0596755eb280f9d3cee2f2fb04a0062267b67e05c",
+      "bytes": 96235
+    }
+  ],
+  "jobId": "aeb06a09-7da0-46ba-84e9-d2b71372e951",
+  "releaseDigest": "405669a06fdf1a37e6a5af0ae2a7c86c3180edf719235074d36d3402c6ada152"
+}

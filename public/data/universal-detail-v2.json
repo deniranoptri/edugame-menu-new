@@ -426,6 +426,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "45a50425-a7cb-411f-ae0e-ed30a75563cb": {
+      "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+      "url": "https://lab-karya-3d.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2086,6 +2096,95 @@
       },
       "academic": {
         "entityId": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "45a50425-a7cb-411f-ae0e-ed30a75563cb": {
+      "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/creator-publications/45a50425-a7cb-411f-ae0e-ed30a75563cb.avif",
+      "phase": "C",
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_seni_budaya"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI",
+          "phase": "C",
+          "classroom": "5, 6",
+          "subject": "Seni Budaya"
+        },
+        "en": {
+          "level": "Elementary",
+          "phase": "C",
+          "classroom": "5, 6",
+          "subject": "Arts & Culture"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Bilqis Gaya Hasanah – SD Muhammadiyah Metro Pusat"
+      },
+      "displayAcademic": {
+        "level": "SD / MI",
+        "classroom": "5, 6",
+        "subject": "Seni Budaya",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Lab Karya 3D merupakan media pembelajaran interaktif berbasis laboratorium maya untuk mata pelajaran Seni Budaya, khususnya Seni Rupa, bagi siswa SD/MI kelas V dan VI Fase C. Sebagai bagian dari pendidikan Seni Budaya yang mencakup Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater, media ini berfokus pada eksplorasi alat, bahan, warna, bentuk, tekstur, dan teknik berkarya tiga dimensi.\n\nPeserta didik dapat mencoba simulasi makrame, anyaman, pewarnaan, pembuatan vas dari bahan bekas, serta perancangan diorama. Aktivitas ini mendukung pengembangan kreativitas, imajinasi, kepekaan estetis, dan apresiasi terhadap karya seni. Cocok digunakan sebagai media pembelajaran Kurikulum Merdeka, pendamping praktik Seni Budaya, serta pembelajaran menggunakan papan interaktif digital (IFP).",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Seni Budaya",
+          "body": "",
+          "objectives": [
+            "Peserta didik mampu mengenal Seni Rupa sebagai bagian dari Seni Budaya, mengidentifikasi fungsi alat dan karakteristik bahan, mengeksplorasi unsur visual berupa warna, bentuk, tekstur, dan ruang, serta menerapkan teknik makrame, anyaman, dan perancangan karya tiga dimensi melalui simulasi interaktif. Peserta didik mampu mengembangkan kreativitas, membandingkan dan merefleksikan hasil karya, serta mengapresiasi nilai estetika sebagai dasar pengembangan kepekaan artistik dalam berbagai cabang seni."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka Lab Karya 3D melalui browser, tekan tombol Mulai, kemudian ikuti petunjuk yang tersedia. Guru dapat mengawali pembelajaran dengan mengenalkan alat, bahan, dan teknik seni rupa tiga dimensi. Pilih aktivitas makrame, anyaman, pewarnaan, pembuatan vas dari bahan bekas, atau diorama. Ajak peserta didik mencoba simulasi, mengeksplorasi pilihan bahan dan teknik, membandingkan hasil karya, serta melakukan refleksi. Lanjutkan dengan praktik menggunakan bahan nyata di kelas sesuai tujuan pembelajaran."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "3D Art Lab is an interactive virtual laboratory for Arts and Culture education, with a particular focus on Visual Arts for Grade 5 and Grade 6 elementary school students. Within the broader field of arts education, which includes Visual Arts, Music, Dance, and Theatre, this resource focuses on exploring art tools, materials, colors, shapes, textures, and three-dimensional art techniques.\n\nStudents can experiment with macramé, weaving, coloring, recycled bottle vase design, and diorama creation through interactive simulations. These activities encourage creativity, imagination, aesthetic awareness, and artistic appreciation. The resource supports classroom art lessons, hands-on creative projects, and interactive flat panel (IFP) learning. The application is currently available in Indonesian.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Arts & Culture",
+          "body": "",
+          "objectives": [
+            "Students will be able to recognize Visual Arts as part of Arts and Culture education, identify the functions of art tools and the characteristics of materials, explore visual elements such as color, shape, texture, and space, and apply macramé, weaving, and three-dimensional design techniques through interactive simulations. Students will develop creativity, compare and reflect on their artwork, and appreciate aesthetic values as a foundation for artistic awareness across different art forms."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open 3D Art Lab in a web browser and select Start to begin an interactive visual arts learning adventure.",
+            "Teachers can use this virtual art laboratory to introduce three-dimensional art tools, materials, colors, textures, and creative techniques. Guide students through interactive activities such as macramé knotting, weaving, recycled bottle vase design, and diorama creation.",
+            "Encourage students to experiment with different materials, explore artistic techniques, compare their creations, and reflect on their creative process. Extend the virtual learning experience into hands-on art projects using real materials in the classroom.",
+            "This educational resource is suitable for teacher-led instruction, independent learning, classroom discussions, and interactive flat panel (IFP) or interactive whiteboard activities for Grade 5 and Grade 6 elementary school students.",
+            "The application is currently available in Indonesian."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
         "connections": [],
         "officialCertification": false
       }

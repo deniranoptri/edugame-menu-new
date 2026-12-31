@@ -1351,6 +1351,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "7f8c636e-04c8-4b35-8a3d-6e964707dc50",
       "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/lab-karya-3d": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/lab-karya-3d",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/3d-art-lab": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/3d-art-lab",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

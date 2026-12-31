@@ -765,6 +765,75 @@
         "state": "published",
         "publishedAt": "2026-12-30T16:56:41.284Z"
       }
+    },
+    {
+      "entityId": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_seni_budaya"
+          ],
+          "phases": [
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_seni_budaya"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Lab Karya 3D – Laboratorium Maya Seni Rupa SD",
+          "description": "Lab Karya 3D merupakan media pembelajaran interaktif berbasis laboratorium maya untuk mata pelajaran Seni Budaya, khususnya Seni Rupa, bagi siswa SD/MI kelas V dan VI Fase C. Sebagai bagian dari pendidikan Seni Budaya yang mencakup Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater, media ini berfokus pada eksplorasi alat, bahan, warna, bentuk, tekstur, dan teknik berkarya tiga dimensi.\n\nPeserta didik dapat mencoba simulasi makrame, anyaman, pewarnaan, pembuatan vas dari bahan bekas, serta perancangan diorama. Aktivitas ini mendukung pengembangan kreativitas, imajinasi, kepekaan estetis, dan apresiasi terhadap karya seni. Cocok digunakan sebagai media pembelajaran Kurikulum Merdeka, pendamping praktik Seni Budaya, serta pembelajaran menggunakan papan interaktif digital (IFP).",
+          "routePath": "/laboratorium-maya/lab-karya-3d",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/lab-karya-3d",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "3D Art Lab – Virtual Art Laboratory for Elementary Students",
+          "description": "3D Art Lab is an interactive virtual laboratory for Arts and Culture education, with a particular focus on Visual Arts for Grade 5 and Grade 6 elementary school students. Within the broader field of arts education, which includes Visual Arts, Music, Dance, and Theatre, this resource focuses on exploring art tools, materials, colors, shapes, textures, and three-dimensional art techniques.\n\nStudents can experiment with macramé, weaving, coloring, recycled bottle vase design, and diorama creation through interactive simulations. These activities encourage creativity, imagination, aesthetic awareness, and artistic appreciation. The resource supports classroom art lessons, hands-on creative projects, and interactive flat panel (IFP) learning. The application is currently available in Indonesian.",
+          "routePath": "/en/virtual-labs/3d-art-lab",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/3d-art-lab",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/45a50425-a7cb-411f-ae0e-ed30a75563cb.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-31T00:10:06.185Z"
+      }
     }
   ],
   "articles": [

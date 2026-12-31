@@ -335,6 +335,21 @@
       "thumbnail": "/assets/creator-publications/7f8c636e-04c8-4b35-8a3d-6e964707dc50.avif",
       "publishedAt": "2026-12-30T16:56:41.284Z",
       "visibility": "published"
+    },
+    {
+      "id": "45a50425-a7cb-411f-ae0e-ed30a75563cb",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Lab Karya 3D – Laboratorium Maya Seni Rupa SD",
+        "en": "3D Art Lab – Virtual Art Laboratory for Elementary Students"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/lab-karya-3d",
+        "en": "/en/virtual-labs/3d-art-lab"
+      },
+      "thumbnail": "/assets/creator-publications/45a50425-a7cb-411f-ae0e-ed30a75563cb.avif",
+      "publishedAt": "2026-12-31T00:10:06.185Z",
+      "visibility": "published"
     }
   ]
 }
