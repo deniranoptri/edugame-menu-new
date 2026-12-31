@@ -1,0 +1,99 @@
+{
+  "contentId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+  "revisionId": "f5a521ea-eb7a-4fd9-adb0-a2d3053b2061",
+  "reviewId": "998af6a3-8706-419f-b87c-5b798fd6e1c7",
+  "kind": "game",
+  "releaseCandidateTimestamp": "2026-12-31T11:24:30.900Z",
+  "oldCanonicalCount": 225,
+  "newCanonicalCount": 227,
+  "routes": {
+    "id": "https://papaninteraktif.com/game/game-bedug-beduk-ramadhan",
+    "en": "https://papaninteraktif.com/en/game/bedug-battle-ramadan-rhythm-championship"
+  },
+  "assetPath": "/assets/creator-publications/7a058090-80f9-425f-9c83-31f9fc86124f.avif",
+  "destination": "https://bedug-battle.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "9266fbba3c10d856dc5a51cc69109e2d231d3afcad0f4b7f1d89c1bc5198cec5",
+      "bytes": 183604
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "5e02adee0ec7cd1500196b8e7ec353a189432dc5d341bc33fcd19b43a9f212c7",
+      "bytes": 210525
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "5716e7c7ae690d410b1efeb468357c55f7cd680e3e42df2dd008c6368965ae36",
+      "bytes": 259396
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "9f89e0d403b9dc0aeddffefbde4578b14fa793a5c0cbe716c28dc798949b934e",
+      "bytes": 241742
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "9c46401e20bab914f708b0a671e632373263b406375feb209034bd7972ee4e85",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "90ed8fd946863305d130d7151985d0aa49c13bc38057571a4e90eb1115d5644a",
+      "bytes": 58852
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "85e196db0df181d4b34e75ed36e67f57ff244918cb4dffe762c0b8ccf4a8a9ee",
+      "bytes": 37775
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "c4898c593f64e447d4dc42d5ba3d5e68d0ef33f0400bf48ea802627a19108521",
+      "bytes": 135694
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "8043cc8be6d33cf66713794f88dd59756d599b83c695e168f006c4fea7f46b0c",
+      "bytes": 15213
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "5daf67077e24189a0a0d2e55b03b5ec4d6f40c59229cac4433d8064c94be329d",
+      "bytes": 58332
+    },
+    {
+      "path": "public/assets/creator-publications/7a058090-80f9-425f-9c83-31f9fc86124f.avif",
+      "sha256": "b82cff98c5e23ef76ef6aec2d5e148440bf744a8d70ffd67b4d394d4039f35c2",
+      "bytes": 217873
+    },
+    {
+      "path": "public/_mandai-pages/creator-7a058090-80f9-425f-9c83-31f9fc86124f-id.html",
+      "sha256": "05ed185e62d4101fcc3a551b522f9a7641cf1f9e8b51e52c40e93e3b87dfe73a",
+      "bytes": 6352
+    },
+    {
+      "path": "public/_mandai-pages/creator-7a058090-80f9-425f-9c83-31f9fc86124f-en.html",
+      "sha256": "db3b015678fc6dc5d6a2d6dc0c46559aaddc588735ce0e3d8589be3986e39485",
+      "bytes": 5971
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "e523c8c8d1b634d172a371871647805386042b2cc9a5029933d64efb12a9745b",
+      "bytes": 23585
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "88f0b101a7a8f7dec2034f8faf9f7a87bbb55e1efe9f26aadd499dd9508e44fb",
+      "bytes": 99597
+    }
+  ],
+  "jobId": "77364b94-d086-45c3-a156-e470405250bd",
+  "releaseDigest": "d9c748377a4d1fa2b1339305579623385f63d61dd053a088a59360366c17989b"
+}

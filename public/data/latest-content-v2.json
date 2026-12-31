@@ -395,6 +395,21 @@
       "thumbnail": "/assets/creator-publications/a90744a3-5cc8-4858-93f1-2f8e5ea6da16.avif",
       "publishedAt": "2026-12-31T09:16:16.203Z",
       "visibility": "published"
+    },
+    {
+      "id": "7a058090-80f9-425f-9c83-31f9fc86124f",
+      "categoryId": "educational_games",
+      "title": {
+        "id": "BEDUG BATTLE – Game Bedug Ramadhan",
+        "en": "BEDUG BATTLE – Ramadan Rhythm Championship"
+      },
+      "routes": {
+        "id": "/game/game-bedug-beduk-ramadhan",
+        "en": "/en/game/bedug-battle-ramadan-rhythm-championship"
+      },
+      "thumbnail": "/assets/creator-publications/7a058090-80f9-425f-9c83-31f9fc86124f.avif",
+      "publishedAt": "2026-12-31T11:24:30.900Z",
+      "visibility": "published"
     }
   ]
 }

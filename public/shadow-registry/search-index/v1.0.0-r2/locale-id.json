@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-a90744a3",
+  "indexVersion": "2.0.0-local-preview+mc08-7a058090",
   "invertedIndex": {
     "1": [
       4,
@@ -343,7 +343,8 @@
       104,
       116,
       119,
-      120
+      120,
+      122
     ],
     "adaptif": [
       5,
@@ -542,7 +543,8 @@
       113,
       114,
       116,
-      119
+      119,
+      122
     ],
     "anak.": [
       5,
@@ -622,7 +624,8 @@
       46,
       47,
       64,
-      90
+      90,
+      122
     ],
     "aplikasi.": [
       40
@@ -706,7 +709,8 @@
       17,
       27,
       37,
-      102
+      102,
+      122
     ],
     "attention": [
       46
@@ -1119,7 +1123,8 @@
       45,
       103,
       104,
-      107
+      107,
+      122
     ],
     "bertingkat.": [
       36
@@ -1170,7 +1175,8 @@
       47
     ],
     "browser": [
-      33
+      33,
+      122
     ],
     "buah": [
       3,
@@ -1196,7 +1202,8 @@
       80,
       107,
       118,
-      120
+      120,
+      122
     ],
     "budaya.": [
       50
@@ -1356,7 +1363,8 @@
       45,
       104,
       118,
-      119
+      119,
+      122
     ],
     "coding": [
       24
@@ -1434,7 +1442,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "damkar": [
       16
@@ -1550,7 +1559,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "dapat": [
       29,
@@ -1561,7 +1571,8 @@
       110,
       118,
       120,
-      121
+      121,
+      122
     ],
     "dari": [
       8,
@@ -1585,7 +1596,8 @@
       104,
       109,
       118,
-      121
+      121,
+      122
     ],
     "dasar": [
       0,
@@ -1671,7 +1683,8 @@
       117,
       119,
       120,
-      121
+      121,
+      122
     ],
     "desa": [
       17
@@ -1788,7 +1801,8 @@
       116,
       119,
       120,
-      121
+      121,
+      122
     ],
     "diagnostic": [
       51,
@@ -1876,7 +1890,8 @@
       121
     ],
     "dimainkan": [
-      29
+      29,
+      122
     ],
     "dini": [
       5,
@@ -1984,7 +1999,8 @@
       112,
       113,
       114,
-      121
+      121,
+      122
     ],
     "duel.": [
       13
@@ -2057,7 +2073,8 @@
       116,
       119,
       120,
-      121
+      121,
+      122
     ],
     "edukatif": [
       9,
@@ -2356,7 +2373,8 @@
       117,
       119,
       120,
-      121
+      121,
+      122
     ],
     "game.": [
       45
@@ -2716,7 +2734,8 @@
       114,
       116,
       118,
-      121
+      121,
+      122
     ],
     "ifp.": [
       21,
@@ -2796,7 +2815,8 @@
       117,
       119,
       120,
-      121
+      121,
+      122
     ],
     "indonesia.": [
       20,
@@ -2991,7 +3011,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "interaktif.": [
       1,
@@ -3675,7 +3696,8 @@
     ],
     "kompetisi": [
       0,
-      8
+      8,
+      122
     ],
     "kompetitif": [
       23,
@@ -3718,7 +3740,8 @@
       29,
       32,
       35,
-      46
+      46,
+      122
     ],
     "konsep": [
       0,
@@ -3772,7 +3795,8 @@
       21,
       34,
       46,
-      47
+      47,
+      122
     ],
     "kosa": [
       20,
@@ -4217,7 +4241,8 @@
       34,
       45,
       46,
-      118
+      118,
+      122
     ],
     "match": [
       14
@@ -4386,7 +4411,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "melatih": [
       0,
@@ -4434,7 +4460,8 @@
       45,
       46,
       48,
-      73
+      73,
+      122
     ],
     "melewati": [
       15
@@ -4499,7 +4526,8 @@
       46,
       47,
       61,
-      99
+      99,
+      122
     ],
     "membantu": [
       8,
@@ -4742,7 +4770,8 @@
       114,
       118,
       119,
-      120
+      120,
+      122
     ],
     "mengenal": [
       14,
@@ -4794,7 +4823,8 @@
       113,
       114,
       115,
-      116
+      116,
+      122
     ],
     "mengendalikan": [
       16
@@ -4858,12 +4888,14 @@
       112,
       113,
       114,
-      118
+      118,
+      122
     ],
     "menghadirkan": [
       18,
       47,
-      119
+      119,
+      122
     ],
     "menghidupkan": [
       47
@@ -4877,7 +4909,8 @@
       94
     ],
     "mengikuti": [
-      21
+      21,
+      122
     ],
     "mengoptimalkan": [
       87
@@ -4927,7 +4960,8 @@
       43,
       46,
       49,
-      82
+      82,
+      122
     ],
     "menjadi": [
       7,
@@ -5093,7 +5127,8 @@
       111,
       112,
       113,
-      114
+      114,
+      122
     ],
     "model": [
       64,
@@ -5232,7 +5267,8 @@
     "nusantara": [
       37,
       49,
-      107
+      107,
+      122
     ],
     "object": [
       12
@@ -5336,7 +5372,8 @@
       27,
       44,
       45,
-      79
+      79,
+      122
     ],
     "paiifp": [
       79
@@ -5432,7 +5469,8 @@
       114,
       116,
       118,
-      121
+      121,
+      122
     ],
     "partisipasi": [
       9,
@@ -5684,7 +5722,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "pembelajaran.": [
       59,
@@ -5792,7 +5831,8 @@
       58,
       91,
       103,
-      120
+      120,
+      122
     ],
     "pengamatan": [
       12,
@@ -6006,13 +6046,15 @@
       77,
       107,
       119,
-      120
+      120,
+      122
     ],
     "persiapan": [
       21
     ],
     "pertandingan": [
-      49
+      49,
+      122
     ],
     "peta": [
       50,
@@ -6566,7 +6608,8 @@
       113,
       118,
       119,
-      120
+      120,
+      122
     ],
     "sebelum": [
       59,
@@ -6662,7 +6705,8 @@
       103,
       104,
       108,
-      120
+      120,
+      122
     ],
     "selektif.": [
       34
@@ -6688,7 +6732,8 @@
       27,
       31,
       86,
-      118
+      118,
+      122
     ],
     "senirupaifp": [
       86
@@ -6759,7 +6804,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "seru.": [
       49
@@ -6996,7 +7042,8 @@
       112,
       113,
       114,
-      121
+      121,
+      122
     ],
     "solusi": [
       87
@@ -7055,7 +7102,8 @@
       25,
       45,
       47,
-      49
+      49,
+      122
     ],
     "squad": [
       4,
@@ -7076,7 +7124,8 @@
       111,
       112,
       113,
-      114
+      114,
+      122
     ],
     "squad.": [
       5,
@@ -7216,7 +7265,8 @@
       19,
       21,
       30,
-      34
+      34,
+      122
     ],
     "tangan.": [
       3
@@ -7228,12 +7278,14 @@
       45,
       83,
       102,
-      108
+      108,
+      122
     ],
     "tantangan": [
       2,
       18,
-      119
+      119,
+      122
     ],
     "tanzib": [
       44,
@@ -7366,7 +7418,8 @@
       113,
       114,
       118,
-      120
+      120,
+      122
     ],
     "terisi": [
       11
@@ -7530,7 +7583,8 @@
       111,
       112,
       113,
-      114
+      114,
+      122
     ],
     "trio.": [
       36
@@ -7660,7 +7714,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "upload": [
       37
@@ -7704,7 +7759,8 @@
       47,
       101,
       105,
-      109
+      109,
+      122
     ],
     "visible": [
       89
@@ -7870,7 +7926,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "z": [
       5
@@ -8061,7 +8118,8 @@
     "bagian": [
       96,
       116,
-      118
+      118,
+      122
     ],
     "ilustrasi": [
       96,
@@ -8109,7 +8167,8 @@
       100
     ],
     "efek": [
-      100
+      100,
+      122
     ],
     "menjamin": [
       100
@@ -8410,7 +8469,8 @@
     ],
     "musik": [
       107,
-      118
+      118,
+      122
     ],
     "tarian": [
       107
@@ -8442,7 +8502,8 @@
     "kegiatan": [
       108,
       119,
-      120
+      120,
+      122
     ],
     "wujud": [
       109
@@ -8594,7 +8655,8 @@
     ],
     "tiga": [
       110,
-      118
+      118,
+      122
     ],
     "yaitu": [
       110,
@@ -8892,7 +8954,8 @@
       114
     ],
     "bulan": [
-      114
+      114,
+      122
     ],
     "bintang": [
       114,
@@ -9227,7 +9290,8 @@
       118
     ],
     "kepekaan": [
-      118
+      118,
+      122
     ],
     "estetis": [
       118
@@ -9401,6 +9465,87 @@
     ],
     "merumuskan": [
       121
+    ],
+    "bedug": [
+      122
+    ],
+    "battle": [
+      122
+    ],
+    "ramadhan": [
+      122
+    ],
+    "ramadan": [
+      122
+    ],
+    "menabuh": [
+      122
+    ],
+    "beduk": [
+      122
+    ],
+    "irama": [
+      122
+    ],
+    "perkusi": [
+      122
+    ],
+    "nikmati": [
+      122
+    ],
+    "keseruan": [
+      122
+    ],
+    "animasi": [
+      122
+    ],
+    "penabuh": [
+      122
+    ],
+    "membran": [
+      122
+    ],
+    "ritme": [
+      122
+    ],
+    "combo": [
+      122
+    ],
+    "selama": [
+      122
+    ],
+    "menit": [
+      122
+    ],
+    "menyambut": [
+      122
+    ],
+    "suci": [
+      122
+    ],
+    "pesantren": [
+      122
+    ],
+    "kilat": [
+      122
+    ],
+    "ngabuburit": [
+      122
+    ],
+    "instalasi": [
+      122
+    ],
+    "budi": [
+      122
+    ],
+    "pekerti": [
+      122
+    ],
+    "tempo": [
+      122
+    ],
+    "tradisi": [
+      122
     ]
   },
   "locale": "id",
@@ -11765,6 +11910,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "IPAS",
       "isAlternateLocaleFallback": false
+    },
+    "7a058090-80f9-425f-9c83-31f9fc86124f": {
+      "locale": "id",
+      "title": "BEDUG BATTLE – Game Bedug Ramadhan",
+      "description": "BEDUG BATTLE adalah game edukasi interaktif bertema Ramadan yang menghadirkan pengalaman menabuh bedug atau beduk virtual mengikuti irama musik perkusi Nusantara. Nikmati keseruan kompetisi dalam mode SOLO, DUEL, TRIO dan SQUAD dengan animasi penabuh, efek membran bedug, tantangan ritme, combo dan pertandingan selama tiga menit.\n\nCocok untuk kegiatan menyambut bulan suci Ramadhan, pesantren kilat, ngabuburit, pembelajaran seni musik, permainan anak sekolah dan kompetisi menggunakan papan interaktif (IFP). Dapat dimainkan melalui browser tanpa instalasi aplikasi.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Mengembangkan kepekaan terhadap irama dan tempo, melatih koordinasi mata dan tangan, meningkatkan konsentrasi, membangun sportivitas serta mengenalkan bedug sebagai bagian dari tradisi budaya Ramadan di Indonesia."
+      ],
+      "routePath": "/game/game-bedug-beduk-ramadhan",
+      "observedUrl": "https://papaninteraktif.com/game/game-bedug-beduk-ramadhan",
+      "gradeDisplay": "",
+      "subjectDisplay": "PAI & Budi Pekerti, Seni Budaya",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11835,7 +11995,8 @@
       "ray",
       "bpm",
       "vas",
-      "isi"
+      "isi",
+      "pai"
     ],
     "4": [
       "17an",
@@ -12002,7 +12163,9 @@
       "sisa",
       "gizi",
       "vili",
-      "usus"
+      "usus",
+      "suci",
+      "budi"
     ],
     "5": [
       ".xlsx",
@@ -12253,7 +12416,15 @@
       "pesan",
       "organ",
       "mulut",
-      "serat"
+      "serat",
+      "bedug",
+      "beduk",
+      "irama",
+      "ritme",
+      "combo",
+      "menit",
+      "kilat",
+      "tempo"
     ],
     "6": [
       "20satu",
@@ -12495,7 +12666,9 @@
       "pantun",
       "sastra",
       "diajak",
-      "piring"
+      "piring",
+      "battle",
+      "selama"
     ],
     "7": [
       "20garis",
@@ -12727,7 +12900,16 @@
       "warisan",
       "mekanis",
       "kimiawi",
-      "saluran"
+      "saluran",
+      "ramadan",
+      "menabuh",
+      "perkusi",
+      "nikmati",
+      "animasi",
+      "penabuh",
+      "membran",
+      "pekerti",
+      "tradisi"
     ],
     "8": [
       "academy.",
@@ -12906,7 +13088,9 @@
       "bertahap",
       "sampiran",
       "jelajahi",
-      "pemindai"
+      "pemindai",
+      "ramadhan",
+      "keseruan"
     ],
     "9": [
       "abstraksi",
@@ -13058,7 +13242,10 @@
       "apresiasi",
       "permulaan",
       "perakitan",
-      "fungsinya"
+      "fungsinya",
+      "menyambut",
+      "pesantren",
+      "instalasi"
     ],
     "10": [
       "alternatif",
@@ -13175,7 +13362,8 @@
       "penyerapan",
       "smartphone",
       "menyajikan",
-      "merumuskan"
+      "merumuskan",
+      "ngabuburit"
     ],
     "11": [
       "berdasarkan",

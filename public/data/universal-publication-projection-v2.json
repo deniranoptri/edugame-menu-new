@@ -1041,6 +1041,162 @@
         "state": "published",
         "publishedAt": "2026-12-31T09:16:16.203Z"
       }
+    },
+    {
+      "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+      "entityKind": "product_resource",
+      "primaryCategory": "educational_games",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "foundation",
+          "stageIds": [
+            "stage_paud",
+            "stage_tk"
+          ],
+          "gradeIds": [],
+          "subjectIds": [],
+          "phases": [
+            "FONDASI"
+          ]
+        },
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_1",
+            "grade_2",
+            "grade_3",
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ],
+          "phases": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "level": "smp",
+          "stageIds": [
+            "stage_smp"
+          ],
+          "gradeIds": [
+            "grade_7",
+            "grade_8",
+            "grade_9"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ],
+          "phases": [
+            "D"
+          ]
+        },
+        {
+          "level": "sma",
+          "stageIds": [
+            "stage_sma"
+          ],
+          "gradeIds": [],
+          "subjectIds": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ],
+          "phases": []
+        },
+        {
+          "level": "smk",
+          "stageIds": [
+            "stage_smk"
+          ],
+          "gradeIds": [],
+          "subjectIds": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ],
+          "phases": []
+        },
+        {
+          "level": "general",
+          "stageIds": [
+            "stage_umum"
+          ],
+          "gradeIds": [],
+          "subjectIds": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ],
+          "phases": []
+        }
+      ],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk",
+        "stage_sd",
+        "stage_smp",
+        "stage_sma",
+        "stage_smk",
+        "stage_umum"
+      ],
+      "gradeIds": [
+        "grade_1",
+        "grade_2",
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6",
+        "grade_7",
+        "grade_8",
+        "grade_9"
+      ],
+      "subjectIds": [
+        "subject_pai_budi_pekerti",
+        "subject_seni_budaya"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "BEDUG BATTLE – Game Bedug Ramadhan",
+          "description": "BEDUG BATTLE adalah game edukasi interaktif bertema Ramadan yang menghadirkan pengalaman menabuh bedug atau beduk virtual mengikuti irama musik perkusi Nusantara. Nikmati keseruan kompetisi dalam mode SOLO, DUEL, TRIO dan SQUAD dengan animasi penabuh, efek membran bedug, tantangan ritme, combo dan pertandingan selama tiga menit.\n\nCocok untuk kegiatan menyambut bulan suci Ramadhan, pesantren kilat, ngabuburit, pembelajaran seni musik, permainan anak sekolah dan kompetisi menggunakan papan interaktif (IFP). Dapat dimainkan melalui browser tanpa instalasi aplikasi.",
+          "routePath": "/game/game-bedug-beduk-ramadhan",
+          "observedUrl": "https://papaninteraktif.com/game/game-bedug-beduk-ramadhan",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "BEDUG BATTLE – Ramadan Rhythm Championship",
+          "description": "Celebrate Ramadan with BEDUG BATTLE, an interactive rhythm game inspired by Indonesian traditional bedug drums. Follow moving rhythm notes, build combos and compete in exciting three-minute percussion challenges with up to four local players. Designed for children, families, classrooms and interactive flat panels.",
+          "routePath": "/en/game/bedug-battle-ramadan-rhythm-championship",
+          "observedUrl": "https://papaninteraktif.com/en/game/bedug-battle-ramadan-rhythm-championship",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/7a058090-80f9-425f-9c83-31f9fc86124f.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-31T11:24:30.900Z"
+      }
     }
   ],
   "articles": [

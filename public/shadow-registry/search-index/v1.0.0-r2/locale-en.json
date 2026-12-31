@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-a90744a3",
+  "indexVersion": "2.0.0-local-preview+mc08-7a058090",
   "invertedIndex": {
     "1": [
       4,
@@ -575,7 +575,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "anagram": [
       20
@@ -686,7 +687,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "angka": [
       4,
@@ -807,7 +809,8 @@
       25,
       27,
       45,
-      118
+      118,
+      122
     ],
     "as": [
       3,
@@ -888,7 +891,8 @@
       111,
       112,
       113,
-      118
+      118,
+      122
     ],
     "awareness.": [
       16,
@@ -1085,7 +1089,8 @@
       43,
       46,
       104,
-      116
+      116,
+      122
     ],
     "building": [
       20,
@@ -1114,7 +1119,8 @@
       103,
       104,
       115,
-      121
+      121,
+      122
     ],
     "c": [
       19,
@@ -1180,7 +1186,8 @@
     "challenges": [
       3,
       25,
-      119
+      119,
+      122
     ],
     "challenges.": [
       7,
@@ -1242,7 +1249,8 @@
       112,
       113,
       114,
-      119
+      119,
+      122
     ],
     "chromebooks": [
       49
@@ -1332,7 +1340,8 @@
       6,
       40,
       63,
-      104
+      104,
+      122
     ],
     "classrooms.": [
       60
@@ -1487,7 +1496,8 @@
       32,
       41,
       43,
-      46
+      46,
+      122
     ],
     "concept": [
       27,
@@ -1573,7 +1583,8 @@
       16,
       19,
       21,
-      34
+      34,
+      122
     ],
     "coordination.": [
       10
@@ -1656,7 +1667,8 @@
       47,
       49,
       107,
-      120
+      120,
+      122
     ],
     "curiosity": [
       7,
@@ -1738,7 +1750,8 @@
       116,
       119,
       120,
-      121
+      121,
+      122
     ],
     "desktop": [
       13
@@ -1781,7 +1794,8 @@
       114,
       118,
       119,
-      120
+      120,
+      122
     ],
     "development": [
       51,
@@ -2104,7 +2118,8 @@
       110,
       116,
       118,
-      121
+      121,
+      122
     ],
     "educational": [
       1,
@@ -2427,7 +2442,8 @@
       16,
       21,
       27,
-      34
+      34,
+      122
     ],
     "f": [
       19
@@ -2557,7 +2573,8 @@
       114,
       116,
       118,
-      121
+      121,
+      122
     ],
     "flexible": [
       6
@@ -2654,7 +2671,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "forest": [
       19,
@@ -2708,7 +2726,8 @@
     ],
     "four": [
       17,
-      43
+      43,
+      122
     ],
     "fraction": [
       28,
@@ -2799,7 +2818,8 @@
       116,
       117,
       119,
-      120
+      120,
+      122
     ],
     "gameplay": [
       43
@@ -2986,7 +3006,8 @@
       16,
       21,
       27,
-      34
+      34,
+      122
     ],
     "hands": [
       13,
@@ -3263,7 +3284,8 @@
       117,
       118,
       119,
-      121
+      121,
+      122
     ],
     "including": [
       8,
@@ -3314,7 +3336,8 @@
       118,
       119,
       120,
-      121
+      121,
+      122
     ],
     "indonesias": [
       17,
@@ -3339,7 +3362,8 @@
     ],
     "inspired": [
       17,
-      115
+      115,
+      122
     ],
     "instruction": [
       59,
@@ -3451,7 +3475,8 @@
       117,
       118,
       119,
-      121
+      121,
+      122
     ],
     "interactively.": [
       27,
@@ -3607,7 +3632,8 @@
       27,
       44,
       45,
-      104
+      104,
+      122
     ],
     "it": [
       27,
@@ -4039,7 +4065,8 @@
       37,
       63,
       107,
-      116
+      116,
+      122
     ],
     "logi": [
       10
@@ -4777,7 +4804,8 @@
       110,
       114,
       116,
-      121
+      121,
+      122
     ],
     "panels.": [
       0,
@@ -5039,7 +5067,8 @@
       20,
       27,
       43,
-      44
+      44,
+      122
     ],
     "players.": [
       9
@@ -6226,7 +6255,8 @@
     ],
     "sportsmanship": [
       25,
-      47
+      47,
+      122
     ],
     "squad": [
       0,
@@ -6798,7 +6828,8 @@
       5,
       23,
       110,
-      118
+      118,
+      122
     ],
     "three.js": [
       39
@@ -6942,7 +6973,8 @@
       117,
       118,
       119,
-      120
+      120,
+      122
     ],
     "toggle.": [
       41
@@ -7007,10 +7039,12 @@
       51,
       107,
       113,
-      120
+      120,
+      122
     ],
     "traditions": [
-      47
+      47,
+      122
     ],
     "traffic.": [
       2
@@ -7372,7 +7406,8 @@
     ],
     "while": [
       13,
-      30
+      30,
+      122
     ],
     "whiteboard": [
       33,
@@ -7416,7 +7451,8 @@
       100,
       109,
       116,
-      118
+      118,
+      122
     ],
     "within": [
       13,
@@ -8097,7 +8133,8 @@
     ],
     "culture": [
       107,
-      118
+      118,
+      122
     ],
     "explorer": [
       107,
@@ -8187,7 +8224,8 @@
     ],
     "exploring": [
       109,
-      118
+      118,
+      122
     ],
     "changes": [
       109,
@@ -8967,7 +9005,8 @@
       119
     ],
     "exciting": [
-      119
+      119,
+      122
     ],
     "castle": [
       119
@@ -9127,6 +9166,57 @@
     ],
     "propose": [
       121
+    ],
+    "bedug": [
+      122
+    ],
+    "battle": [
+      122
+    ],
+    "ramadan": [
+      122
+    ],
+    "rhythm": [
+      122
+    ],
+    "championship": [
+      122
+    ],
+    "celebrate": [
+      122
+    ],
+    "drums": [
+      122
+    ],
+    "follow": [
+      122
+    ],
+    "moving": [
+      122
+    ],
+    "notes": [
+      122
+    ],
+    "combos": [
+      122
+    ],
+    "compete": [
+      122
+    ],
+    "minute": [
+      122
+    ],
+    "percussion": [
+      122
+    ],
+    "up": [
+      122
+    ],
+    "families": [
+      122
+    ],
+    "drumming": [
+      122
     ]
   },
   "locale": "en",
@@ -11266,6 +11356,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "IPAS Science",
       "isAlternateLocaleFallback": false
+    },
+    "7a058090-80f9-425f-9c83-31f9fc86124f": {
+      "locale": "en",
+      "title": "BEDUG BATTLE – Ramadan Rhythm Championship",
+      "description": "Celebrate Ramadan with BEDUG BATTLE, an interactive rhythm game inspired by Indonesian traditional bedug drums. Follow moving rhythm notes, build combos and compete in exciting three-minute percussion challenges with up to four local players. Designed for children, families, classrooms and interactive flat panels.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Develop rhythm awareness, hand-eye coordination, concentration and sportsmanship while exploring traditional Indonesian bedug drumming and Ramadan cultural traditions."
+      ],
+      "routePath": "/en/game/bedug-battle-ramadan-rhythm-championship",
+      "observedUrl": "https://papaninteraktif.com/en/game/bedug-battle-ramadan-rhythm-championship",
+      "gradeDisplay": "",
+      "subjectDisplay": "Islamic Education, Arts & Culture",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11309,7 +11414,8 @@
       "a4",
       "as",
       "5d",
-      "18"
+      "18",
+      "up"
     ],
     "3": [
       "and",
@@ -11344,7 +11450,8 @@
       "ray",
       "bpm",
       "art",
-      "isi"
+      "isi",
+      "eye"
     ],
     "4": [
       "17an",
@@ -11734,7 +11841,10 @@
       "organ",
       "tract",
       "fiber",
-      "plate"
+      "plate",
+      "bedug",
+      "drums",
+      "notes"
     ],
     "6": [
       "20satu",
@@ -11952,7 +12062,13 @@
       "pantun",
       "hunter",
       "poetry",
-      "organs"
+      "organs",
+      "battle",
+      "rhythm",
+      "follow",
+      "moving",
+      "combos",
+      "minute"
     ],
     "7": [
       "20garis",
@@ -12185,7 +12301,9 @@
       "dietary",
       "created",
       "analyse",
-      "propose"
+      "propose",
+      "ramadan",
+      "compete"
     ],
     "8": [
       "abstract",
@@ -12410,7 +12528,9 @@
       "chemical",
       "nutrient",
       "platform",
-      "describe"
+      "describe",
+      "families",
+      "drumming"
     ],
     "9": [
       "accuracy.",
@@ -12572,7 +12692,8 @@
       "digestive",
       "digestion",
       "intestine",
-      "nutrition"
+      "nutrition",
+      "celebrate"
     ],
     "10": [
       "abilities.",
@@ -12701,7 +12822,8 @@
       "foundation",
       "mechanical",
       "absorption",
-      "reflection"
+      "reflection",
+      "percussion"
     ],
     "11": [
       "activities.",
@@ -12844,7 +12966,8 @@
       "conservation",
       "construction",
       "particularly",
-      "observations"
+      "observations",
+      "championship"
     ],
     "13": [
       "brainstorming",

@@ -466,6 +466,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "7a058090-80f9-425f-9c83-31f9fc86124f": {
+      "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+      "url": "https://bedug-battle.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2517,6 +2527,147 @@
       },
       "academic": {
         "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "7a058090-80f9-425f-9c83-31f9fc86124f": {
+      "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+      "categoryId": "educational_games",
+      "thumbnail": "/assets/creator-publications/7a058090-80f9-425f-9c83-31f9fc86124f.avif",
+      "phase": [
+        "FONDASI",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "pedagogicalProfile": "mixed",
+      "academicTargets": [
+        {
+          "level": "foundation",
+          "grades": [],
+          "subjects": []
+        },
+        {
+          "level": "sd",
+          "grades": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ]
+        },
+        {
+          "level": "smp",
+          "grades": [
+            7,
+            8,
+            9
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ]
+        },
+        {
+          "level": "sma",
+          "grades": [],
+          "subjects": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ]
+        },
+        {
+          "level": "smk",
+          "grades": [],
+          "subjects": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ]
+        },
+        {
+          "level": "general",
+          "grades": [],
+          "subjects": [
+            "subject_pai_budi_pekerti",
+            "subject_seni_budaya"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "PAUD / TK · SD / MI · SMP / MTs · SMA / MA · SMK · Umum",
+          "phase": "Fondasi, A, B, C, D",
+          "classroom": "PAUD/TK, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+          "subject": "PAI & Budi Pekerti, Seni Budaya"
+        },
+        "en": {
+          "level": "Preschool / Kindergarten · Elementary · Middle School · High School · Vocational School · General",
+          "phase": "Foundation, A, B, C, D",
+          "classroom": "PAUD/TK, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+          "subject": "Islamic Education, Arts & Culture"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD / TK · SD / MI · SMP / MTs · SMA / MA · SMK · Umum",
+        "classroom": "PAUD/TK, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+        "subject": "PAI & Budi Pekerti, Seni Budaya",
+        "profile": "mixed"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "BEDUG BATTLE adalah game edukasi interaktif bertema Ramadan yang menghadirkan pengalaman menabuh bedug atau beduk virtual mengikuti irama musik perkusi Nusantara. Nikmati keseruan kompetisi dalam mode SOLO, DUEL, TRIO dan SQUAD dengan animasi penabuh, efek membran bedug, tantangan ritme, combo dan pertandingan selama tiga menit.\n\nCocok untuk kegiatan menyambut bulan suci Ramadhan, pesantren kilat, ngabuburit, pembelajaran seni musik, permainan anak sekolah dan kompetisi menggunakan papan interaktif (IFP). Dapat dimainkan melalui browser tanpa instalasi aplikasi.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "PAI & Budi Pekerti, Seni Budaya",
+          "body": "",
+          "objectives": [
+            "Mengembangkan kepekaan terhadap irama dan tempo, melatih koordinasi mata dan tangan, meningkatkan konsentrasi, membangun sportivitas serta mengenalkan bedug sebagai bagian dari tradisi budaya Ramadan di Indonesia."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka BEDUG BATTLE melalui browser.",
+            "Pilih mode SOLO, DUEL, TRIO atau SQUAD.",
+            "Sesuaikan tingkat ritme dengan kemampuan peserta.",
+            "Tabuh bedug mengikuti not bergerak dan irama musik.",
+            "Kumpulkan skor, pertahankan combo dan raih kemenangan dalam tiga menit."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Celebrate Ramadan with BEDUG BATTLE, an interactive rhythm game inspired by Indonesian traditional bedug drums. Follow moving rhythm notes, build combos and compete in exciting three-minute percussion challenges with up to four local players. Designed for children, families, classrooms and interactive flat panels.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Islamic Education, Arts & Culture",
+          "body": "",
+          "objectives": [
+            "Develop rhythm awareness, hand-eye coordination, concentration and sportsmanship while exploring traditional Indonesian bedug drumming and Ramadan cultural traditions."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Choose SOLO, DUEL, TRIO or SQUAD. Select your rhythm difficulty, follow the moving notes and strike the virtual drums in time with the music. Build combos and compete for the highest score in three minutes."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
         "connections": [],
         "officialCertification": false
       }

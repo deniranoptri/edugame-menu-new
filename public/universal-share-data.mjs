@@ -1431,6 +1431,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
       "ownerStaticReleaseApproved": true
+    },
+    "/game/game-bedug-beduk-ramadhan": {
+      "canonical": "https://papaninteraktif.com/game/game-bedug-beduk-ramadhan",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/game/bedug-battle-ramadan-rhythm-championship": {
+      "canonical": "https://papaninteraktif.com/en/game/bedug-battle-ramadan-rhythm-championship",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+      "ownerStaticReleaseApproved": true
     }
   }
 };
