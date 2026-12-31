@@ -903,6 +903,75 @@
         "state": "published",
         "publishedAt": "2026-12-31T01:09:16.241Z"
       }
+    },
+    {
+      "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+      "entityKind": "product_resource",
+      "primaryCategory": "educational_games",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_bahasa_indonesia"
+          ],
+          "phases": [
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_bahasa_indonesia"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Kampung Pantun – Petualangan Pemburu Rima",
+          "description": "Kampung Pantun – Petualangan Pemburu Rima adalah game edukasi Bahasa Indonesia berbasis petualangan yang dirancang untuk membantu siswa sekolah dasar mengenal pantun sebagai warisan sastra dan budaya Indonesia dengan cara menyenangkan.\n\nMelalui pengalaman bermain interaktif, siswa diajak mengembangkan pemahaman tentang ciri-ciri pantun, sampiran dan isi, pola rima a-b-a-b, serta makna yang terkandung dalam pantun. Permainan ini mendukung pengembangan literasi, keterampilan berbahasa, kemampuan berpikir kritis, dan kreativitas siswa.\n\nKampung Pantun dapat dimanfaatkan sebagai media pembelajaran Bahasa Indonesia kelas 5 dan 6 SD, kegiatan penguatan literasi, latihan materi pantun, maupun alternatif pembelajaran berbasis permainan yang menarik di sekolah dan di rumah. Guru dapat menggunakannya untuk melengkapi pembelajaran Kurikulum Merdeka Fase C serta menciptakan pengalaman belajar yang aktif, bermakna, dan menyenangkan.",
+          "routePath": "/game/kampung-pantun",
+          "observedUrl": "https://papaninteraktif.com/game/kampung-pantun",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Pantun Village – The Rhyme Hunter Adventure",
+          "description": "Pantun Village – The Rhyme Hunter Adventure is an educational adventure game that introduces elementary school students to pantun, a traditional form of Indonesian and Malay poetry, through engaging game-based learning.\n\nStudents explore traditional poetry, pantun structure, ABAB rhyme patterns, and the relationship between opening lines (sampiran) and meaningful lines (isi). The learning experience encourages literacy development, critical thinking, language creativity, and appreciation of Indonesian cultural heritage.\n\nDesigned to complement Indonesian language lessons for Grades 5–6, this educational game can support classroom literacy activities, poetry practice, and independent learning.",
+          "routePath": "/en/game/pantun-village",
+          "observedUrl": "https://papaninteraktif.com/en/game/pantun-village",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/b345b19c-33d3-4368-a84a-8abcd0ff1e8e.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-31T01:31:20.501Z"
+      }
     }
   ],
   "articles": [

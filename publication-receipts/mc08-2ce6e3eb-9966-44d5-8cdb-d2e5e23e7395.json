@@ -1,0 +1,99 @@
+{
+  "contentId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+  "revisionId": "2a831d06-060a-472e-9a99-171b9b576816",
+  "reviewId": "716495f2-b283-4436-8f91-7c97cf301db7",
+  "kind": "game",
+  "releaseCandidateTimestamp": "2026-12-31T01:31:20.501Z",
+  "oldCanonicalCount": 221,
+  "newCanonicalCount": 223,
+  "routes": {
+    "id": "https://papaninteraktif.com/game/kampung-pantun",
+    "en": "https://papaninteraktif.com/en/game/pantun-village"
+  },
+  "assetPath": "/assets/creator-publications/b345b19c-33d3-4368-a84a-8abcd0ff1e8e.avif",
+  "destination": "https://kampung-pantun.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "640250a7fc380d47df8f055baf0604e910073df8aeab956c8e0cd1093c7053f5",
+      "bytes": 183347
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "40abe9691c2df8243e5974a31e23632e5614f3fea167d9b1f58e70de289eb992",
+      "bytes": 205385
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "7e7ec0d793e72a05e93440c93c43e81983b1dc59ebd5fcbbf92f5f4fd1d7e6e1",
+      "bytes": 251506
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "1988c82f2abcf10562aa923f7c4ed5b20035062eed39578a00ca87041b2167d5",
+      "bytes": 234742
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "af458d44acf1b474e47384bda14d6d6f0362b8a970e6d48979848b83bcdae1b8",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "1099ff16f3110ebe3b84abf45a91cff318cddd7fc0676bf0b0401bf7b91d193e",
+      "bytes": 50195
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "6bf26ea365c6ee432ea68c30aaeb920a84c52179c43dca892327463ce6a28196",
+      "bytes": 37123
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "cb1ae841db6a92d606abd36f6a39656983bd52820d77d556996279f2c4e5ea35",
+      "bytes": 122588
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "873cc28c532563e91d64eddb4663b9495780e6a6d708fa5e27c6acdb3a5c0505",
+      "bytes": 14033
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "be0a5f524706a55922747c5e13f5f0df739f2fb82b1a27f792bf48b2cd8c2fd3",
+      "bytes": 56690
+    },
+    {
+      "path": "public/assets/creator-publications/b345b19c-33d3-4368-a84a-8abcd0ff1e8e.avif",
+      "sha256": "e9066677775b8c8962bc4e8371452446f36a12b7990639061155462936479b87",
+      "bytes": 299433
+    },
+    {
+      "path": "public/_mandai-pages/creator-b345b19c-33d3-4368-a84a-8abcd0ff1e8e-id.html",
+      "sha256": "00cc1003b248bcb6d169602d02acc2f0abce8fad9cc103024e5fb9c21211522f",
+      "bytes": 8000
+    },
+    {
+      "path": "public/_mandai-pages/creator-b345b19c-33d3-4368-a84a-8abcd0ff1e8e-en.html",
+      "sha256": "9851d54ae98036b21bc2925140e8b7870c456ecb43a7adcca4f8ac7878c1d4e6",
+      "bytes": 7482
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "7797e3d977194afa5887ca7c5e4e3f977de5b5a14087eb796e77680d1c6fbf10",
+      "bytes": 23126
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "478bea5ae6bafb2f31eaf63ce48a0d424cb2ed71c2b15a5e2aea276e4e48a5ca",
+      "bytes": 97794
+    }
+  ],
+  "jobId": "2ce6e3eb-9966-44d5-8cdb-d2e5e23e7395",
+  "releaseDigest": "434f061cbe5685410a62fb484ee335ed6f46e6265f35f0751dec3faf74f89d22"
+}

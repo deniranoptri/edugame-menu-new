@@ -446,6 +446,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "b345b19c-33d3-4368-a84a-8abcd0ff1e8e": {
+      "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+      "url": "https://kampung-pantun.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2285,6 +2295,111 @@
       },
       "academic": {
         "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "b345b19c-33d3-4368-a84a-8abcd0ff1e8e": {
+      "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+      "categoryId": "educational_games",
+      "thumbnail": "/assets/creator-publications/b345b19c-33d3-4368-a84a-8abcd0ff1e8e.avif",
+      "phase": "C",
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_bahasa_indonesia"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI",
+          "phase": "C",
+          "classroom": "5, 6",
+          "subject": "Bahasa Indonesia"
+        },
+        "en": {
+          "level": "Elementary",
+          "phase": "C",
+          "classroom": "5, 6",
+          "subject": "Indonesian Language"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Bilqis Gaya Hasanah – SD Muhammadiyah Metro Pusat"
+      },
+      "displayAcademic": {
+        "level": "SD / MI",
+        "classroom": "5, 6",
+        "subject": "Bahasa Indonesia",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Kampung Pantun – Petualangan Pemburu Rima adalah game edukasi Bahasa Indonesia berbasis petualangan yang dirancang untuk membantu siswa sekolah dasar mengenal pantun sebagai warisan sastra dan budaya Indonesia dengan cara menyenangkan.\n\nMelalui pengalaman bermain interaktif, siswa diajak mengembangkan pemahaman tentang ciri-ciri pantun, sampiran dan isi, pola rima a-b-a-b, serta makna yang terkandung dalam pantun. Permainan ini mendukung pengembangan literasi, keterampilan berbahasa, kemampuan berpikir kritis, dan kreativitas siswa.\n\nKampung Pantun dapat dimanfaatkan sebagai media pembelajaran Bahasa Indonesia kelas 5 dan 6 SD, kegiatan penguatan literasi, latihan materi pantun, maupun alternatif pembelajaran berbasis permainan yang menarik di sekolah dan di rumah. Guru dapat menggunakannya untuk melengkapi pembelajaran Kurikulum Merdeka Fase C serta menciptakan pengalaman belajar yang aktif, bermakna, dan menyenangkan.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Bahasa Indonesia",
+          "body": "",
+          "objectives": [
+            "Menjelaskan pengertian dan ciri-ciri pantun sebagai karya sastra tradisional.",
+            "Mengidentifikasi struktur pantun, termasuk sampiran dan isi.",
+            "Mengenali dan menentukan pola rima a-b-a-b.",
+            "Memahami pesan dan makna yang terkandung dalam pantun.",
+            "Melengkapi dan menyusun pantun sederhana dengan memperhatikan struktur dan rima melalui kegiatan pembelajaran berbasis permainan.",
+            "Mengembangkan kreativitas berbahasa serta apresiasi terhadap sastra dan budaya Indonesia."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka Kampung Pantun melalui browser pada perangkat yang tersedia.",
+            "Guru memperkenalkan pengertian pantun, ciri-ciri pantun, sampiran, isi, dan pola rima.",
+            "Siswa mengikuti petunjuk permainan dan menyelesaikan tantangan yang tersedia.",
+            "Ajak siswa mendiskusikan jawaban dan alasan pemilihan rima yang tepat.",
+            "Lakukan refleksi pembelajaran dengan mengajak siswa membuat dan membacakan pantun sederhana.",
+            "Gunakan permainan sebagai kegiatan penguatan materi, latihan literasi, atau evaluasi formatif."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Pantun Village – The Rhyme Hunter Adventure is an educational adventure game that introduces elementary school students to pantun, a traditional form of Indonesian and Malay poetry, through engaging game-based learning.\n\nStudents explore traditional poetry, pantun structure, ABAB rhyme patterns, and the relationship between opening lines (sampiran) and meaningful lines (isi). The learning experience encourages literacy development, critical thinking, language creativity, and appreciation of Indonesian cultural heritage.\n\nDesigned to complement Indonesian language lessons for Grades 5–6, this educational game can support classroom literacy activities, poetry practice, and independent learning.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Indonesian Language",
+          "body": "",
+          "objectives": [
+            "Explain the meaning and characteristics of traditional pantun poetry.",
+            "Identify the structure of pantun, including sampiran and isi.",
+            "Recognize and determine ABAB rhyme patterns.",
+            "Interpret the messages and meanings conveyed through pantun.",
+            "Complete and compose simple pantun poems through learning activities.",
+            "Develop literacy skills, language creativity, and appreciation of Indonesian cultural heritage."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open Pantun Village using a web browser.",
+            "Introduce students to traditional pantun poetry, its structure, and rhyme patterns.",
+            "Follow the game instructions and complete the available challenges.",
+            "Discuss the answers and encourage students to explain their reasoning.",
+            "Extend the learning activity by creating and reciting simple pantun poems.",
+            "Use the game for classroom literacy enrichment, lesson reinforcement, or formative assessment."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
         "connections": [],
         "officialCertification": false
       }

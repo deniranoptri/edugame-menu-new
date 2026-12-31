@@ -7246,8 +7246,69 @@
       "provenanceSources": [],
       "overlayCorrectionsApplied": [],
       "runtimeLanguageEvidence": "UNVERIFIED"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+      "entityKind": "product_resource",
+      "primaryCategory": "educational_games",
+      "primaryType": "educational_game",
+      "secondaryCategories": [],
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_bahasa_indonesia"
+          ],
+          "phases": [
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_bahasa_indonesia"
+      ],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": false,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
     }
   ],
-  "indexVersion": "2.0.0-local-preview+mc08-a9283d93",
+  "indexVersion": "2.0.0-local-preview+mc08-b345b19c",
   "schemaVersion": "1.0.0-r2"
 }

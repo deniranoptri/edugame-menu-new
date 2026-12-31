@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-a9283d93",
+  "indexVersion": "2.0.0-local-preview+mc08-b345b19c",
   "invertedIndex": {
     "1": [
       4,
@@ -55,7 +55,8 @@
       105,
       106,
       117,
-      118
+      118,
+      120
     ],
     "6": [
       17,
@@ -67,7 +68,8 @@
       48,
       49,
       105,
-      118
+      118,
+      120
     ],
     "7": [
       5,
@@ -282,7 +284,8 @@
       114,
       116,
       118,
-      119
+      119,
+      120
     ],
     "abilities.": [
       24
@@ -385,7 +388,8 @@
       113,
       114,
       118,
-      119
+      119,
+      120
     ],
     "activities.": [
       37,
@@ -420,7 +424,8 @@
       5,
       18,
       48,
-      119
+      119,
+      120
     ],
     "age": [
       5,
@@ -558,7 +563,8 @@
       116,
       117,
       118,
-      119
+      119,
+      120
     ],
     "anagram": [
       20
@@ -667,7 +673,8 @@
       116,
       117,
       118,
-      119
+      119,
+      120
     ],
     "angka": [
       4,
@@ -725,7 +732,8 @@
     "appreciation": [
       47,
       114,
-      118
+      118,
+      120
     ],
     "arab": [
       44
@@ -917,7 +925,8 @@
       81,
       82,
       96,
-      103
+      103,
+      120
     ],
     "basic": [
       0,
@@ -1113,7 +1122,8 @@
       104,
       109,
       118,
-      119
+      119,
+      120
     ],
     "capacity.": [
       15
@@ -1291,7 +1301,8 @@
       113,
       114,
       116,
-      118
+      118,
+      120
     ],
     "classroom.": [
       66,
@@ -1414,11 +1425,13 @@
       66
     ],
     "complement": [
-      25
+      25,
+      120
     ],
     "complete": [
       66,
-      87
+      87,
+      120
     ],
     "complex": [
       89
@@ -1588,13 +1601,15 @@
       13,
       31,
       107,
-      118
+      118,
+      120
     ],
     "creek": [
       5
     ],
     "critical": [
-      81
+      81,
+      120
     ],
     "cross": [
       19,
@@ -1623,7 +1638,8 @@
     "cultural": [
       47,
       49,
-      107
+      107,
+      120
     ],
     "curiosity": [
       7,
@@ -1703,7 +1719,8 @@
       110,
       114,
       116,
-      119
+      119,
+      120
     ],
     "desktop": [
       13
@@ -1745,7 +1762,8 @@
       113,
       114,
       118,
-      119
+      119,
+      120
     ],
     "development": [
       51,
@@ -1768,7 +1786,8 @@
       88,
       89,
       90,
-      119
+      119,
+      120
     ],
     "develops": [
       10,
@@ -2104,7 +2123,8 @@
       113,
       114,
       116,
-      119
+      119,
+      120
     ],
     "edukasi": [
       43
@@ -2176,7 +2196,8 @@
       115,
       117,
       118,
-      119
+      119,
+      120
     ],
     "emergency": [
       2,
@@ -2235,7 +2256,8 @@
     ],
     "engaging": [
       26,
-      43
+      43,
+      120
     ],
     "engineering": [
       88
@@ -2317,7 +2339,8 @@
       119
     ],
     "experience": [
-      47
+      47,
+      120
     ],
     "experiences.": [
       58
@@ -2355,7 +2378,8 @@
       115,
       116,
       118,
-      119
+      119,
+      120
     ],
     "exponent": [
       43
@@ -2598,7 +2622,8 @@
       116,
       117,
       118,
-      119
+      119,
+      120
     ],
     "forest": [
       19,
@@ -2606,7 +2631,8 @@
     ],
     "form": [
       6,
-      96
+      96,
+      120
     ],
     "format": [
       0
@@ -2741,7 +2767,8 @@
       107,
       116,
       117,
-      119
+      119,
+      120
     ],
     "gameplay": [
       43
@@ -2822,7 +2849,8 @@
       48,
       49,
       105,
-      106
+      106,
+      120
     ],
     "grammatically": [
       25
@@ -2981,7 +3009,8 @@
     ],
     "heritage": [
       47,
-      107
+      107,
+      120
     ],
     "hero": [
       48
@@ -3063,7 +3092,8 @@
       116,
       117,
       118,
-      119
+      119,
+      120
     ],
     "ifp": [
       4,
@@ -3200,7 +3230,8 @@
       8,
       19,
       63,
-      111
+      111,
+      120
     ],
     "inclusive": [
       60
@@ -3217,7 +3248,8 @@
       119
     ],
     "independent": [
-      5
+      5,
+      120
     ],
     "individual": [
       6
@@ -3240,7 +3272,8 @@
       116,
       117,
       118,
-      119
+      119,
+      120
     ],
     "indonesias": [
       17,
@@ -3424,7 +3457,8 @@
     "introduces": [
       30,
       113,
-      119
+      119,
+      120
     ],
     "introducing": [
       14,
@@ -3521,7 +3555,8 @@
       114,
       116,
       118,
-      119
+      119,
+      120
     ],
     "islamic": [
       8,
@@ -3752,7 +3787,8 @@
       41,
       45,
       116,
-      119
+      119,
+      120
     ],
     "languages": [
       5,
@@ -3835,7 +3871,8 @@
       115,
       116,
       118,
-      119
+      119,
+      120
     ],
     "learningresource": [
       38
@@ -3853,7 +3890,8 @@
     ],
     "lessons": [
       28,
-      118
+      118,
+      120
     ],
     "lessons.": [
       44
@@ -3896,7 +3934,8 @@
     "lines": [
       11,
       42,
-      106
+      106,
+      120
     ],
     "linguistic": [
       20
@@ -3923,7 +3962,8 @@
       92,
       101,
       104,
-      119
+      119,
+      120
     ],
     "live": [
       1,
@@ -4168,10 +4208,12 @@
       58,
       94,
       100,
-      119
+      119,
+      120
     ],
     "meanings": [
-      8
+      8,
+      120
     ],
     "media": [
       63,
@@ -4543,7 +4585,8 @@
       113,
       116,
       117,
-      118
+      118,
+      120
     ],
     "offer": [
       26
@@ -5025,7 +5068,8 @@
       87,
       88,
       89,
-      112
+      112,
+      120
     ],
     "pre": [
       2,
@@ -5437,7 +5481,8 @@
       113,
       114,
       118,
-      119
+      119,
+      120
     ],
     "rectangles": [
       18
@@ -5678,7 +5723,8 @@
       106,
       115,
       118,
-      119
+      119,
+      120
     ],
     "science": [
       7,
@@ -5884,7 +5930,8 @@
       16,
       30,
       111,
-      119
+      119,
+      120
     ],
     "simulation": [
       39,
@@ -5916,7 +5963,8 @@
       111,
       113,
       114,
-      119
+      119,
+      120
     ],
     "skills.": [
       12,
@@ -6249,7 +6297,8 @@
     "structure": [
       25,
       27,
-      57
+      57,
+      120
     ],
     "structured": [
       19,
@@ -6304,7 +6353,8 @@
       115,
       117,
       118,
-      119
+      119,
+      120
     ],
     "students.": [
       26
@@ -6374,7 +6424,8 @@
       49,
       91,
       108,
-      116
+      116,
+      120
     ],
     "support.": [
       28
@@ -6601,7 +6652,8 @@
       25,
       30,
       34,
-      94
+      94,
+      120
     ],
     "the": [
       1,
@@ -6647,7 +6699,8 @@
       115,
       117,
       118,
-      119
+      119,
+      120
     ],
     "their": [
       14,
@@ -6670,7 +6723,8 @@
       25,
       33,
       36,
-      81
+      81,
+      120
     ],
     "three": [
       5,
@@ -6706,7 +6760,8 @@
       110,
       115,
       118,
-      119
+      119,
+      120
     ],
     "tickets": [
       33
@@ -6817,7 +6872,8 @@
       116,
       117,
       118,
-      119
+      119,
+      120
     ],
     "toggle.": [
       41
@@ -6881,7 +6937,8 @@
       47,
       51,
       107,
-      113
+      113,
+      120
     ],
     "traditions": [
       47
@@ -7103,7 +7160,8 @@
       49
     ],
     "village": [
-      9
+      9,
+      120
     ],
     "virtual": [
       7,
@@ -7667,7 +7725,8 @@
       119
     ],
     "opening": [
-      99
+      99,
+      120
     ],
     "purpose": [
       99
@@ -7741,7 +7800,8 @@
       103
     ],
     "encourages": [
-      103
+      103,
+      120
     ],
     "members": [
       103
@@ -7831,7 +7891,8 @@
     "this": [
       104,
       118,
-      119
+      119,
+      120
     ],
     "schools": [
       104,
@@ -8094,7 +8155,8 @@
     "explain": [
       109,
       110,
-      117
+      117,
+      120
     ],
     "affects": [
       109
@@ -8118,12 +8180,14 @@
       109
     ],
     "relationship": [
-      109
+      109,
+      120
     ],
     "between": [
       109,
       110,
-      114
+      114,
+      120
     ],
     "food": [
       110,
@@ -8209,7 +8273,8 @@
     ],
     "characteristics": [
       111,
-      118
+      118,
+      120
     ],
     "classify": [
       111,
@@ -8834,6 +8899,54 @@
     ],
     "supplementary": [
       119
+    ],
+    "pantun": [
+      120
+    ],
+    "rhyme": [
+      120
+    ],
+    "hunter": [
+      120
+    ],
+    "malay": [
+      120
+    ],
+    "poetry": [
+      120
+    ],
+    "abab": [
+      120
+    ],
+    "patterns": [
+      120
+    ],
+    "sampiran": [
+      120
+    ],
+    "isi": [
+      120
+    ],
+    "meaning": [
+      120
+    ],
+    "determine": [
+      120
+    ],
+    "interpret": [
+      120
+    ],
+    "messages": [
+      120
+    ],
+    "conveyed": [
+      120
+    ],
+    "compose": [
+      120
+    ],
+    "poems": [
+      120
     ]
   },
   "locale": "en",
@@ -10932,6 +11045,26 @@
       "gradeDisplay": "",
       "subjectDisplay": "Indonesian Language",
       "isAlternateLocaleFallback": false
+    },
+    "b345b19c-33d3-4368-a84a-8abcd0ff1e8e": {
+      "locale": "en",
+      "title": "Pantun Village – The Rhyme Hunter Adventure",
+      "description": "Pantun Village – The Rhyme Hunter Adventure is an educational adventure game that introduces elementary school students to pantun, a traditional form of Indonesian and Malay poetry, through engaging game-based learning.\n\nStudents explore traditional poetry, pantun structure, ABAB rhyme patterns, and the relationship between opening lines (sampiran) and meaningful lines (isi). The learning experience encourages literacy development, critical thinking, language creativity, and appreciation of Indonesian cultural heritage.\n\nDesigned to complement Indonesian language lessons for Grades 5–6, this educational game can support classroom literacy activities, poetry practice, and independent learning.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Explain the meaning and characteristics of traditional pantun poetry.",
+        "Identify the structure of pantun, including sampiran and isi.",
+        "Recognize and determine ABAB rhyme patterns.",
+        "Interpret the messages and meanings conveyed through pantun.",
+        "Complete and compose simple pantun poems through learning activities.",
+        "Develop literacy skills, language creativity, and appreciation of Indonesian cultural heritage."
+      ],
+      "routePath": "/en/game/pantun-village",
+      "observedUrl": "https://papaninteraktif.com/en/game/pantun-village",
+      "gradeDisplay": "",
+      "subjectDisplay": "Indonesian Language",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11006,7 +11139,8 @@
       "w07",
       "ray",
       "bpm",
-      "art"
+      "art",
+      "isi"
     ],
     "4": [
       "17an",
@@ -11168,7 +11302,8 @@
       "vase",
       "read",
       "town",
-      "star"
+      "star",
+      "abab"
     ],
     "5": [
       "about",
@@ -11386,7 +11521,10 @@
       "tools",
       "these",
       "forms",
-      "serve"
+      "serve",
+      "rhyme",
+      "malay",
+      "poems"
     ],
     "6": [
       "20satu",
@@ -11600,7 +11738,10 @@
       "carbon",
       "bottle",
       "sounds",
-      "castle"
+      "castle",
+      "pantun",
+      "hunter",
+      "poetry"
     ],
     "7": [
       "20garis",
@@ -11825,7 +11966,9 @@
       "diorama",
       "texture",
       "reflect",
-      "artwork"
+      "artwork",
+      "meaning",
+      "compose"
     ],
     "8": [
       "abstract",
@@ -12042,7 +12185,11 @@
       "elements",
       "exciting",
       "colorful",
-      "feedback"
+      "feedback",
+      "patterns",
+      "sampiran",
+      "messages",
+      "conveyed"
     ],
     "9": [
       "accuracy.",
@@ -12198,7 +12345,9 @@
       "pulmonary",
       "capillary",
       "aesthetic",
-      "currently"
+      "currently",
+      "determine",
+      "interpret"
     ],
     "10": [
       "abilities.",

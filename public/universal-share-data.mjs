@@ -1391,6 +1391,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "a9283d93-ad34-4811-b4f4-fac6cb8b84eb",
       "ownerStaticReleaseApproved": true
+    },
+    "/game/kampung-pantun": {
+      "canonical": "https://papaninteraktif.com/game/kampung-pantun",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/game/pantun-village": {
+      "canonical": "https://papaninteraktif.com/en/game/pantun-village",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+      "ownerStaticReleaseApproved": true
     }
   }
 };
