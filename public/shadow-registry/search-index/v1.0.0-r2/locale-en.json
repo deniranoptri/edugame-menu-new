@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-b345b19c",
+  "indexVersion": "2.0.0-local-preview+mc08-a90744a3",
   "invertedIndex": {
     "1": [
       4,
@@ -21,7 +21,8 @@
       23,
       27,
       32,
-      41
+      41,
+      121
     ],
     "3": [
       4,
@@ -56,7 +57,8 @@
       106,
       117,
       118,
-      120
+      120,
+      121
     ],
     "6": [
       17,
@@ -69,7 +71,8 @@
       49,
       105,
       118,
-      120
+      120,
+      121
     ],
     "7": [
       5,
@@ -111,6 +114,9 @@
       29,
       47,
       49
+    ],
+    "18": [
+      121
     ],
     "20": [
       5,
@@ -232,7 +238,8 @@
       93,
       101,
       116,
-      118
+      118,
+      121
     ],
     "a": [
       0,
@@ -285,13 +292,15 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "abilities.": [
       24
     ],
     "about": [
-      14
+      14,
+      121
     ],
     "abstract": [
       39
@@ -389,7 +398,8 @@
       114,
       118,
       119,
-      120
+      120,
+      121
     ],
     "activities.": [
       37,
@@ -564,7 +574,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "anagram": [
       20
@@ -674,7 +685,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "angka": [
       4,
@@ -801,10 +813,12 @@
       3,
       41,
       118,
-      119
+      119,
+      121
     ],
     "assembly": [
-      20
+      20,
+      121
     ],
     "assessment": [
       51,
@@ -861,7 +875,8 @@
     "available": [
       26,
       118,
-      119
+      119,
+      121
     ],
     "awareness": [
       14,
@@ -1098,7 +1113,8 @@
       36,
       103,
       104,
-      115
+      115,
+      121
     ],
     "c": [
       19,
@@ -1302,7 +1318,8 @@
       114,
       116,
       118,
-      120
+      120,
+      121
     ],
     "classroom.": [
       66,
@@ -1720,7 +1737,8 @@
       114,
       116,
       119,
-      120
+      120,
+      121
     ],
     "desktop": [
       13
@@ -1857,7 +1875,8 @@
       111,
       113,
       114,
-      116
+      116,
+      121
     ],
     "discovery.": [
       49
@@ -1870,7 +1889,8 @@
       98
     ],
     "discussions": [
-      33
+      33,
+      121
     ],
     "display.": [
       57
@@ -1894,7 +1914,8 @@
       5,
       109,
       114,
-      119
+      119,
+      121
     ],
     "diverse": [
       60
@@ -1966,7 +1987,8 @@
       111,
       112,
       113,
-      114
+      114,
+      121
     ],
     "dunia": [
       14,
@@ -2081,7 +2103,8 @@
       108,
       110,
       116,
-      118
+      118,
+      121
     ],
     "educational": [
       1,
@@ -2124,7 +2147,8 @@
       114,
       116,
       119,
-      120
+      120,
+      121
     ],
     "edukasi": [
       43
@@ -2197,7 +2221,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "emergency": [
       2,
@@ -2257,7 +2282,8 @@
     "engaging": [
       26,
       43,
-      120
+      120,
+      121
     ],
     "engineering": [
       88
@@ -2273,7 +2299,8 @@
       41,
       44,
       45,
-      116
+      116,
+      121
     ],
     "enhance": [
       10,
@@ -2321,7 +2348,8 @@
       9,
       12,
       31,
-      112
+      112,
+      121
     ],
     "exact": [
       22
@@ -2379,7 +2407,8 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "exponent": [
       43
@@ -2527,7 +2556,8 @@
       110,
       114,
       116,
-      118
+      118,
+      121
     ],
     "flexible": [
       6
@@ -2623,7 +2653,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "forest": [
       19,
@@ -2782,7 +2813,8 @@
       63,
       66,
       101,
-      107
+      107,
+      121
     ],
     "gamification": [
       66
@@ -2850,7 +2882,8 @@
       49,
       105,
       106,
-      120
+      120,
+      121
     ],
     "grammatically": [
       25
@@ -2945,7 +2978,8 @@
       22,
       29,
       103,
-      112
+      112,
+      121
     ],
     "hand": [
       3,
@@ -2978,13 +3012,15 @@
     ],
     "health": [
       1,
-      112
+      112,
+      121
     ],
     "healthy": [
       0,
       31,
       112,
-      116
+      116,
+      121
     ],
     "heli": [
       19
@@ -3061,7 +3097,8 @@
       81,
       108,
       109,
-      110
+      110,
+      121
     ],
     "huruf": [
       21,
@@ -3093,7 +3130,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "ifp": [
       4,
@@ -3224,7 +3262,8 @@
       114,
       117,
       118,
-      119
+      119,
+      121
     ],
     "including": [
       8,
@@ -3249,7 +3288,8 @@
     ],
     "independent": [
       5,
-      120
+      120,
+      121
     ],
     "individual": [
       6
@@ -3273,7 +3313,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "indonesias": [
       17,
@@ -3409,7 +3450,8 @@
       116,
       117,
       118,
-      119
+      119,
+      121
     ],
     "interactively.": [
       27,
@@ -3493,7 +3535,8 @@
       27,
       45,
       115,
-      117
+      117,
+      121
     ],
     "ips": [
       45
@@ -3556,7 +3599,8 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "islamic": [
       8,
@@ -3571,7 +3615,8 @@
       103,
       104,
       117,
-      119
+      119,
+      121
     ],
     "its": [
       7
@@ -3766,7 +3811,8 @@
       106,
       109,
       117,
-      118
+      118,
+      121
     ],
     "lagoon": [
       5
@@ -3799,7 +3845,8 @@
     ],
     "large": [
       37,
-      98
+      98,
+      121
     ],
     "larger": [
       15
@@ -3815,7 +3862,8 @@
       18,
       55,
       66,
-      81
+      81,
+      121
     ],
     "learners": [
       5,
@@ -3872,7 +3920,8 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "learningresource": [
       38
@@ -4096,7 +4145,8 @@
       106,
       107,
       108,
-      116
+      116,
+      121
     ],
     "mangosteen.": [
       3
@@ -4586,7 +4636,8 @@
       116,
       117,
       118,
-      120
+      120,
+      121
     ],
     "offer": [
       26
@@ -4611,7 +4662,8 @@
       45,
       49,
       117,
-      118
+      118,
+      121
     ],
     "on.": [
       11
@@ -4724,7 +4776,8 @@
       104,
       110,
       114,
-      116
+      116,
+      121
     ],
     "panels.": [
       0,
@@ -4746,7 +4799,8 @@
       28,
       37,
       96,
-      118
+      118,
+      121
     ],
     "participation": [
       13,
@@ -5383,7 +5437,8 @@
       112,
       113,
       114,
-      117
+      117,
+      121
     ],
     "quizzes.": [
       30,
@@ -5574,7 +5629,8 @@
       88,
       89,
       101,
-      102
+      102,
+      121
     ],
     "response": [
       41,
@@ -5661,7 +5717,8 @@
       6,
       12,
       38,
-      46
+      46,
+      121
     ],
     "scenarios.": [
       28
@@ -5740,7 +5797,8 @@
       108,
       110,
       115,
-      117
+      117,
+      121
     ],
     "science.": [
       40
@@ -5859,7 +5917,8 @@
       23
     ],
     "sequence": [
-      4
+      4,
+      121
     ],
     "sequencing": [
       4,
@@ -5993,7 +6052,8 @@
       42
     ],
     "small": [
-      6
+      6,
+      121
     ],
     "smart": [
       37
@@ -6076,7 +6136,8 @@
       111,
       112,
       113,
-      114
+      114,
+      121
     ],
     "solutions.": [
       35
@@ -6354,7 +6415,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "students.": [
       26
@@ -6425,7 +6487,8 @@
       91,
       108,
       116,
-      120
+      120,
+      121
     ],
     "support.": [
       28
@@ -6438,7 +6501,8 @@
       103,
       104,
       118,
-      119
+      119,
+      121
     ],
     "surahs": [
       8
@@ -6581,7 +6645,8 @@
       85,
       87,
       88,
-      89
+      89,
+      121
     ],
     "team": [
       45
@@ -6653,7 +6718,8 @@
       30,
       34,
       94,
-      120
+      120,
+      121
     ],
     "the": [
       1,
@@ -6700,7 +6766,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "their": [
       14,
@@ -6708,7 +6775,8 @@
       111,
       113,
       118,
-      119
+      119,
+      121
     ],
     "themed": [
       5,
@@ -6761,7 +6829,8 @@
       115,
       118,
       119,
-      120
+      120,
+      121
     ],
     "tickets": [
       33
@@ -7028,7 +7097,8 @@
       112,
       113,
       116,
-      117
+      117,
+      121
     ],
     "understanding": [
       18,
@@ -7175,7 +7245,8 @@
       109,
       110,
       117,
-      118
+      118,
+      121
     ],
     "vision": [
       1
@@ -7261,7 +7332,8 @@
     "water": [
       48,
       109,
-      113
+      113,
+      121
     ],
     "waterfall": [
       5
@@ -7383,7 +7455,8 @@
       57
     ],
     "works": [
-      40
+      40,
+      121
     ],
     "worksheet": [
       39
@@ -7677,7 +7750,8 @@
       108,
       110,
       115,
-      118
+      118,
+      121
     ],
     "thematic": [
       96,
@@ -7883,10 +7957,12 @@
       104
     ],
     "deni": [
-      104
+      104,
+      121
     ],
     "ranoptri": [
-      104
+      104,
+      121
     ],
     "this": [
       104,
@@ -7906,11 +7982,13 @@
       113
     ],
     "computers": [
-      104
+      104,
+      121
     ],
     "tablets": [
       104,
-      116
+      116,
+      121
     ],
     "enabled": [
       104
@@ -8053,7 +8131,8 @@
     "includes": [
       107,
       109,
-      118
+      118,
+      121
     ],
     "passport": [
       107
@@ -8156,7 +8235,8 @@
       109,
       110,
       117,
-      120
+      120,
+      121
     ],
     "affects": [
       109
@@ -8181,23 +8261,27 @@
     ],
     "relationship": [
       109,
-      120
+      120,
+      121
     ],
     "between": [
       109,
       110,
       114,
-      120
+      120,
+      121
     ],
     "food": [
       110,
-      111
+      111,
+      121
     ],
     "chain": [
       110
     ],
     "ecosystem": [
-      110
+      110,
+      121
     ],
     "wetland": [
       110
@@ -8307,7 +8391,8 @@
       116
     ],
     "balanced": [
-      112
+      112,
+      121
     ],
     "meals": [
       112
@@ -8337,7 +8422,8 @@
       112
     ],
     "importance": [
-      112
+      112,
+      121
     ],
     "sufficient": [
       112
@@ -8384,7 +8470,8 @@
     "functions": [
       113,
       117,
-      118
+      118,
+      121
     ],
     "purposes": [
       113
@@ -8419,7 +8506,8 @@
     ],
     "system": [
       114,
-      117
+      117,
+      121
     ],
     "planets": [
       114
@@ -8687,7 +8775,8 @@
       116
     ],
     "human": [
-      117
+      117,
+      121
     ],
     "circulatory": [
       117
@@ -8759,7 +8848,8 @@
       117
     ],
     "worksheets": [
-      117
+      117,
+      121
     ],
     "lkpd": [
       117
@@ -8947,6 +9037,96 @@
     ],
     "poems": [
       120
+    ],
+    "digestive": [
+      121
+    ],
+    "5d": [
+      121
+    ],
+    "particularly": [
+      121
+    ],
+    "organs": [
+      121
+    ],
+    "anatomy": [
+      121
+    ],
+    "body": [
+      121
+    ],
+    "organ": [
+      121
+    ],
+    "journey": [
+      121
+    ],
+    "tract": [
+      121
+    ],
+    "mechanical": [
+      121
+    ],
+    "chemical": [
+      121
+    ],
+    "digestion": [
+      121
+    ],
+    "nutrient": [
+      121
+    ],
+    "absorption": [
+      121
+    ],
+    "intestine": [
+      121
+    ],
+    "nutrition": [
+      121
+    ],
+    "dietary": [
+      121
+    ],
+    "fiber": [
+      121
+    ],
+    "platform": [
+      121
+    ],
+    "plate": [
+      121
+    ],
+    "reflection": [
+      121
+    ],
+    "smartphones": [
+      121
+    ],
+    "created": [
+      121
+    ],
+    "main": [
+      121
+    ],
+    "describe": [
+      121
+    ],
+    "analyse": [
+      121
+    ],
+    "communicate": [
+      121
+    ],
+    "observations": [
+      121
+    ],
+    "reflections": [
+      121
+    ],
+    "propose": [
+      121
     ]
   },
   "locale": "en",
@@ -11065,6 +11245,27 @@
       "gradeDisplay": "",
       "subjectDisplay": "Indonesian Language",
       "isAlternateLocaleFallback": false
+    },
+    "a90744a3-5cc8-4858-93f1-2f8e5ea6da16": {
+      "locale": "en",
+      "title": "Human Digestive System – Interactive 3D & 2.5D Virtual Lab",
+      "description": "MANDAI LEARNING #18 is an interactive human digestive system virtual lab designed for elementary science education, particularly Grades 5 and 6. Explore digestive organs through interactive 3D anatomy, 2.5D simulations, body scanning, organ assembly, and an engaging journey through the digestive tract.\n\nStudents discover how the digestive system works, learn about mechanical and chemical digestion, explore nutrient absorption in the small intestine, and understand the importance of balanced nutrition, water, and dietary fiber.\n\nThe platform includes a Healthy Plate Lab, SOLO and DUEL educational games, interactive quizzes, teaching resources, reflection activities, and digestive system worksheets. Available in Indonesian and English, it supports classroom teaching and independent learning on computers, tablets, smartphones, and interactive flat panels.\n\nCreated by Deni Ranoptri as part of the MANDAI educational ecosystem.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Identify the main digestive organs and describe their functions.",
+        "Sequence and explain the journey of food through the digestive tract.",
+        "Distinguish between mechanical and chemical digestion.",
+        "Explain nutrient absorption in the small intestine and water absorption in the large intestine.",
+        "Analyse the relationship between balanced nutrition, water, dietary fiber, and digestive health.",
+        "Communicate observations and reflections through discussions, quizzes, and worksheets.",
+        "Propose everyday habits that support a healthy digestive system."
+      ],
+      "routePath": "/en/virtual-labs/human-digestive-system",
+      "observedUrl": "https://papaninteraktif.com/en/virtual-labs/human-digestive-system",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPAS Science",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11078,7 +11279,8 @@
       "c",
       "7",
       "x",
-      "1"
+      "1",
+      "2"
     ],
     "2": [
       "10",
@@ -11105,7 +11307,9 @@
       "on",
       "o2",
       "a4",
-      "as"
+      "as",
+      "5d",
+      "18"
     ],
     "3": [
       "and",
@@ -11303,7 +11507,9 @@
       "read",
       "town",
       "star",
-      "abab"
+      "abab",
+      "body",
+      "main"
     ],
     "5": [
       "about",
@@ -11524,7 +11730,11 @@
       "serve",
       "rhyme",
       "malay",
-      "poems"
+      "poems",
+      "organ",
+      "tract",
+      "fiber",
+      "plate"
     ],
     "6": [
       "20satu",
@@ -11741,7 +11951,8 @@
       "castle",
       "pantun",
       "hunter",
-      "poetry"
+      "poetry",
+      "organs"
     ],
     "7": [
       "20garis",
@@ -11968,7 +12179,13 @@
       "reflect",
       "artwork",
       "meaning",
-      "compose"
+      "compose",
+      "anatomy",
+      "journey",
+      "dietary",
+      "created",
+      "analyse",
+      "propose"
     ],
     "8": [
       "abstract",
@@ -12189,7 +12406,11 @@
       "patterns",
       "sampiran",
       "messages",
-      "conveyed"
+      "conveyed",
+      "chemical",
+      "nutrient",
+      "platform",
+      "describe"
     ],
     "9": [
       "accuracy.",
@@ -12347,7 +12568,11 @@
       "aesthetic",
       "currently",
       "determine",
-      "interpret"
+      "interpret",
+      "digestive",
+      "digestion",
+      "intestine",
+      "nutrition"
     ],
     "10": [
       "abilities.",
@@ -12473,7 +12698,10 @@
       "worksheets",
       "particular",
       "techniques",
-      "foundation"
+      "foundation",
+      "mechanical",
+      "absorption",
+      "reflection"
     ],
     "11": [
       "activities.",
@@ -12566,7 +12794,10 @@
       "circulatory",
       "circulation",
       "dimensional",
-      "imagination"
+      "imagination",
+      "smartphones",
+      "communicate",
+      "reflections"
     ],
     "12": [
       "appreciation",
@@ -12611,7 +12842,9 @@
       "condensation",
       "relationship",
       "conservation",
-      "construction"
+      "construction",
+      "particularly",
+      "observations"
     ],
     "13": [
       "brainstorming",

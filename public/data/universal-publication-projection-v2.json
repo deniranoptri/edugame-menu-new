@@ -972,6 +972,75 @@
         "state": "published",
         "publishedAt": "2026-12-31T01:31:20.501Z"
       }
+    },
+    {
+      "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_ipas"
+          ],
+          "phases": [
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_ipas"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Sistem Pencernaan Manusia – Laboratorium Maya Interaktif 3D & 2.5D",
+          "description": "MANDAI LEARNING #18 – Sistem Pencernaan Manusia merupakan laboratorium maya dan media pembelajaran interaktif IPAS untuk siswa SD/MI kelas 5 dan 6 Fase C. Jelajahi organ pencernaan manusia melalui visualisasi 3D, simulasi 2.5D, pemindai tubuh, perakitan organ, dan perjalanan makanan dari mulut hingga proses pengeluaran sisa pencernaan.\n\nPeserta didik dapat mempelajari fungsi organ pencernaan, pencernaan mekanis dan kimiawi, penyerapan zat gizi oleh vili usus halus, serta pentingnya makanan bergizi seimbang, air, dan serat bagi kesehatan tubuh.\n\nDilengkapi Laboratorium Piring Sehat, game edukasi SOLO dan DUEL, kuis interaktif, materi ajar, refleksi, serta LKPD sistem pencernaan manusia. Tersedia dalam bahasa Indonesia dan Inggris serta mendukung pembelajaran melalui komputer, tablet, smartphone, dan papan interaktif digital (IFP).\n\nDikembangkan oleh Deni Ranoptri melalui ekosistem MANDAI untuk mendukung pembelajaran IPAS yang visual, eksploratif, bermakna, dan menyenangkan.",
+          "routePath": "/laboratorium-maya/sistem-pencernaan-manusia",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/sistem-pencernaan-manusia",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Human Digestive System – Interactive 3D & 2.5D Virtual Lab",
+          "description": "MANDAI LEARNING #18 is an interactive human digestive system virtual lab designed for elementary science education, particularly Grades 5 and 6. Explore digestive organs through interactive 3D anatomy, 2.5D simulations, body scanning, organ assembly, and an engaging journey through the digestive tract.\n\nStudents discover how the digestive system works, learn about mechanical and chemical digestion, explore nutrient absorption in the small intestine, and understand the importance of balanced nutrition, water, and dietary fiber.\n\nThe platform includes a Healthy Plate Lab, SOLO and DUEL educational games, interactive quizzes, teaching resources, reflection activities, and digestive system worksheets. Available in Indonesian and English, it supports classroom teaching and independent learning on computers, tablets, smartphones, and interactive flat panels.\n\nCreated by Deni Ranoptri as part of the MANDAI educational ecosystem.",
+          "routePath": "/en/virtual-labs/human-digestive-system",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/human-digestive-system",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/a90744a3-5cc8-4858-93f1-2f8e5ea6da16.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2026-12-31T09:16:16.203Z"
+      }
     }
   ],
   "articles": [

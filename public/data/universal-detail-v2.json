@@ -456,6 +456,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "a90744a3-5cc8-4858-93f1-2f8e5ea6da16": {
+      "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+      "url": "https://sistem-pencernaan.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2400,6 +2410,113 @@
       },
       "academic": {
         "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "a90744a3-5cc8-4858-93f1-2f8e5ea6da16": {
+      "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/creator-publications/a90744a3-5cc8-4858-93f1-2f8e5ea6da16.avif",
+      "phase": "C",
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_ipas"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI",
+          "phase": "C",
+          "classroom": "5, 6",
+          "subject": "IPAS"
+        },
+        "en": {
+          "level": "Elementary",
+          "phase": "C",
+          "classroom": "5, 6",
+          "subject": "IPAS Science"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD / MI",
+        "classroom": "5, 6",
+        "subject": "IPAS",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "MANDAI LEARNING #18 – Sistem Pencernaan Manusia merupakan laboratorium maya dan media pembelajaran interaktif IPAS untuk siswa SD/MI kelas 5 dan 6 Fase C. Jelajahi organ pencernaan manusia melalui visualisasi 3D, simulasi 2.5D, pemindai tubuh, perakitan organ, dan perjalanan makanan dari mulut hingga proses pengeluaran sisa pencernaan.\n\nPeserta didik dapat mempelajari fungsi organ pencernaan, pencernaan mekanis dan kimiawi, penyerapan zat gizi oleh vili usus halus, serta pentingnya makanan bergizi seimbang, air, dan serat bagi kesehatan tubuh.\n\nDilengkapi Laboratorium Piring Sehat, game edukasi SOLO dan DUEL, kuis interaktif, materi ajar, refleksi, serta LKPD sistem pencernaan manusia. Tersedia dalam bahasa Indonesia dan Inggris serta mendukung pembelajaran melalui komputer, tablet, smartphone, dan papan interaktif digital (IFP).\n\nDikembangkan oleh Deni Ranoptri melalui ekosistem MANDAI untuk mendukung pembelajaran IPAS yang visual, eksploratif, bermakna, dan menyenangkan.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "IPAS",
+          "body": "",
+          "objectives": [
+            "Mengidentifikasi organ-organ sistem pencernaan manusia beserta fungsinya.",
+            "Mengurutkan dan menjelaskan perjalanan makanan melalui saluran pencernaan.",
+            "Membedakan proses pencernaan mekanis dan kimiawi.",
+            "Menjelaskan proses penyerapan zat gizi di usus halus serta peran usus besar dalam penyerapan air.",
+            "Menganalisis hubungan makanan bergizi seimbang, air, dan serat dengan kesehatan sistem pencernaan.",
+            "Menyajikan hasil pengamatan dan refleksi melalui diskusi, kuis, serta LKPD.",
+            "Merumuskan kebiasaan sehari-hari untuk menjaga kesehatan sistem pencernaan."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka laboratorium maya dan pilih bahasa Indonesia atau Inggris.",
+            "Pilih Mulai Belajar untuk menjelajahi organ tubuh 3D, merakit organ, menggunakan pemindai tubuh, dan mengamati perjalanan makanan.",
+            "Gunakan Lab Pencernaan 2.5D untuk mengamati proses pencernaan dan fungsi setiap organ.",
+            "Eksplorasi Laboratorium Piring Sehat untuk memahami hubungan makanan, zat gizi, dan kesehatan pencernaan.",
+            "Pilih Bermain & Kuis untuk menguji pemahaman melalui permainan SOLO atau DUEL.",
+            "Gunakan Ruang Guru untuk mengakses materi ajar, refleksi, dan LKPD sebagai pendukung pembelajaran dan asesmen."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "MANDAI LEARNING #18 is an interactive human digestive system virtual lab designed for elementary science education, particularly Grades 5 and 6. Explore digestive organs through interactive 3D anatomy, 2.5D simulations, body scanning, organ assembly, and an engaging journey through the digestive tract.\n\nStudents discover how the digestive system works, learn about mechanical and chemical digestion, explore nutrient absorption in the small intestine, and understand the importance of balanced nutrition, water, and dietary fiber.\n\nThe platform includes a Healthy Plate Lab, SOLO and DUEL educational games, interactive quizzes, teaching resources, reflection activities, and digestive system worksheets. Available in Indonesian and English, it supports classroom teaching and independent learning on computers, tablets, smartphones, and interactive flat panels.\n\nCreated by Deni Ranoptri as part of the MANDAI educational ecosystem.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "IPAS Science",
+          "body": "",
+          "objectives": [
+            "Identify the main digestive organs and describe their functions.",
+            "Sequence and explain the journey of food through the digestive tract.",
+            "Distinguish between mechanical and chemical digestion.",
+            "Explain nutrient absorption in the small intestine and water absorption in the large intestine.",
+            "Analyse the relationship between balanced nutrition, water, dietary fiber, and digestive health.",
+            "Communicate observations and reflections through discussions, quizzes, and worksheets.",
+            "Propose everyday habits that support a healthy digestive system."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open the virtual lab and select your preferred language.",
+            "Select Start Learning to explore 3D digestive organs, assemble organs, scan the body, and follow the journey of food.",
+            "Use the 2.5D Digestion Lab to investigate digestive processes and organ functions.",
+            "Explore the Healthy Plate Lab to understand nutrition and digestive health.",
+            "Select Play & Quiz to practise your knowledge through SOLO or DUEL challenges.",
+            "Access Teacher Resources for learning materials, reflection activities, and printable worksheets."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
         "connections": [],
         "officialCertification": false
       }

@@ -1411,6 +1411,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "b345b19c-33d3-4368-a84a-8abcd0ff1e8e",
       "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/sistem-pencernaan-manusia": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/sistem-pencernaan-manusia",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/human-digestive-system": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/human-digestive-system",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

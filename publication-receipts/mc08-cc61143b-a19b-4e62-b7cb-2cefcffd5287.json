@@ -1,0 +1,99 @@
+{
+  "contentId": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+  "revisionId": "752de5cd-ec93-475b-b86b-9e0b4cd254cc",
+  "reviewId": "22fbf13f-dff9-4cb5-9ab4-7c9408b65e06",
+  "kind": "virtual_lab",
+  "releaseCandidateTimestamp": "2026-12-31T09:16:16.203Z",
+  "oldCanonicalCount": 223,
+  "newCanonicalCount": 225,
+  "routes": {
+    "id": "https://papaninteraktif.com/laboratorium-maya/sistem-pencernaan-manusia",
+    "en": "https://papaninteraktif.com/en/virtual-labs/human-digestive-system"
+  },
+  "assetPath": "/assets/creator-publications/a90744a3-5cc8-4858-93f1-2f8e5ea6da16.avif",
+  "destination": "https://sistem-pencernaan.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "cdd22a8824984404d576b6fe7088bb391f8eaa45dbbdd2fb832d60fa0272859b",
+      "bytes": 183478
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "45b5857081df1320fa55a42b8bc8e5cad7f3986cb4e53b1e641ec0904a77c72e",
+      "bytes": 206999
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "b4b52c13a2fe852f6ef39c94d9d04296b55b673c1c35dd24fafe091a92b49e52",
+      "bytes": 256032
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "2f3b9bee539b36693940825d8cd82d22d37486be3962eb319b05a0dcc177073c",
+      "bytes": 239402
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "1abe286e0d1ded2d815388e283c753e4e11a3bc0aaa28ab9a72d4e7ae064286b",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "ef199db53f7fbec59b314425033b8ba4304f22221018e40a76933c2fefc78a02",
+      "bytes": 54119
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "246f202c2b2aa7a2d15f571a05737334a18311fd3c9091dbd99db3540e145486",
+      "bytes": 37449
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "8d38013aef116fca1d5060e7f3a6d0cf0e4fbb7ad78e34fc0bcb13eae324924b",
+      "bytes": 129714
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "5cfeb773ccd1612d8d27a61fbffdd5c12efad862e6bba26c08641128b69dd192",
+      "bytes": 14650
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "cf81a612cc7d38a73433374d91c0706dd89c79611e8ccc6d7fc14c8fa6c879b0",
+      "bytes": 57514
+    },
+    {
+      "path": "public/assets/creator-publications/a90744a3-5cc8-4858-93f1-2f8e5ea6da16.avif",
+      "sha256": "becf2b6170436cc07335d436b3e74bbf371bec2bda6c4bb803976bd50fc72f87",
+      "bytes": 232380
+    },
+    {
+      "path": "public/_mandai-pages/creator-a90744a3-5cc8-4858-93f1-2f8e5ea6da16-id.html",
+      "sha256": "f716628d719c7afba5894efc06efc29f3922d4d35fe290cacbb8489a281b9446",
+      "bytes": 8207
+    },
+    {
+      "path": "public/_mandai-pages/creator-a90744a3-5cc8-4858-93f1-2f8e5ea6da16-en.html",
+      "sha256": "cee073af63f29806c7d701603e161db9f3be9bac555cbf08c7589891c7ff16a9",
+      "bytes": 8255
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "7f0f0e6eb25fd16aab602caeb1d6fa4d21073b843246acedc5e26211c93df77e",
+      "bytes": 23357
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "60f31f32152cfb1b01d24615b5ed5f432cb015eb7e22dd2fd3791bc37037fdc7",
+      "bytes": 98713
+    }
+  ],
+  "jobId": "cc61143b-a19b-4e62-b7cb-2cefcffd5287",
+  "releaseDigest": "9c582abd791c1c1af1fe0b162f3089cc070239b18b899e550a052beaa2b528e2"
+}

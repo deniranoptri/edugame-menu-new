@@ -380,6 +380,21 @@
       "thumbnail": "/assets/creator-publications/b345b19c-33d3-4368-a84a-8abcd0ff1e8e.avif",
       "publishedAt": "2026-12-31T01:31:20.501Z",
       "visibility": "published"
+    },
+    {
+      "id": "a90744a3-5cc8-4858-93f1-2f8e5ea6da16",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Sistem Pencernaan Manusia – Laboratorium Maya Interaktif 3D & 2.5D",
+        "en": "Human Digestive System – Interactive 3D & 2.5D Virtual Lab"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/sistem-pencernaan-manusia",
+        "en": "/en/virtual-labs/human-digestive-system"
+      },
+      "thumbnail": "/assets/creator-publications/a90744a3-5cc8-4858-93f1-2f8e5ea6da16.avif",
+      "publishedAt": "2026-12-31T09:16:16.203Z",
+      "visibility": "published"
     }
   ]
 }

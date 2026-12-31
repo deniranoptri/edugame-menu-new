@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-b345b19c",
+  "indexVersion": "2.0.0-local-preview+mc08-a90744a3",
   "invertedIndex": {
     "1": [
       4,
@@ -24,7 +24,8 @@
       41,
       43,
       45,
-      56
+      56,
+      121
     ],
     "3": [
       4,
@@ -61,7 +62,8 @@
       105,
       106,
       117,
-      120
+      120,
+      121
     ],
     "6": [
       17,
@@ -73,7 +75,8 @@
       48,
       49,
       105,
-      120
+      120,
+      121
     ],
     "7": [
       5,
@@ -123,6 +126,9 @@
       45,
       47,
       49
+    ],
+    "18": [
+      121
     ],
     "20": [
       5,
@@ -261,7 +267,8 @@
       93,
       101,
       116,
-      118
+      118,
+      121
     ],
     "3d.": [
       39
@@ -376,7 +383,8 @@
       48,
       107,
       109,
-      113
+      113,
+      121
     ],
     "air.": [
       27
@@ -388,7 +396,8 @@
     "ajar": [
       30,
       34,
-      78
+      78,
+      121
     ],
     "akademik": [
       26
@@ -764,7 +773,8 @@
       26,
       48,
       116,
-      118
+      118,
+      121
     ],
     "bahasa": [
       5,
@@ -786,7 +796,8 @@
       116,
       117,
       119,
-      120
+      120,
+      121
     ],
     "bahasa.": [
       9,
@@ -1063,7 +1074,8 @@
       94,
       100,
       119,
-      120
+      120,
+      121
     ],
     "bermakna.": [
       76
@@ -1119,10 +1131,12 @@
       0,
       15,
       98,
-      117
+      117,
+      121
     ],
     "beserta": [
-      39
+      39,
+      121
     ],
     "bilangan": [
       4,
@@ -1211,7 +1225,8 @@
       110,
       115,
       118,
-      120
+      120,
+      121
     ],
     "cakupan": [
       45
@@ -1418,7 +1433,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "damkar": [
       16
@@ -1533,7 +1549,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "dapat": [
       29,
@@ -1543,7 +1560,8 @@
       109,
       110,
       118,
-      120
+      120,
+      121
     ],
     "dari": [
       8,
@@ -1566,7 +1584,8 @@
       103,
       104,
       109,
-      118
+      118,
+      121
     ],
     "dasar": [
       0,
@@ -1651,7 +1670,8 @@
       116,
       117,
       119,
-      120
+      120,
+      121
     ],
     "desa": [
       17
@@ -1767,7 +1787,8 @@
       114,
       116,
       119,
-      120
+      120,
+      121
     ],
     "diagnostic": [
       51,
@@ -1821,7 +1842,8 @@
       114,
       115,
       116,
-      118
+      118,
+      121
     ],
     "digitalliteracyifp": [
       61
@@ -1850,7 +1872,8 @@
       111,
       112,
       113,
-      114
+      114,
+      121
     ],
     "dimainkan": [
       29
@@ -1898,7 +1921,8 @@
     "diskusi": [
       64,
       65,
-      98
+      98,
+      121
     ],
     "ditentukan": [
       22
@@ -1959,7 +1983,8 @@
       111,
       112,
       113,
-      114
+      114,
+      121
     ],
     "duel.": [
       13
@@ -2031,7 +2056,8 @@
       104,
       116,
       119,
-      120
+      120,
+      121
     ],
     "edukatif": [
       9,
@@ -2146,7 +2172,8 @@
       115,
       118,
       119,
-      120
+      120,
+      121
     ],
     "fasilitasi": [
       72,
@@ -2328,7 +2355,8 @@
       116,
       117,
       119,
-      120
+      120,
+      121
     ],
     "game.": [
       45
@@ -2486,7 +2514,8 @@
       11,
       13,
       16,
-      46
+      46,
+      121
     ],
     "hap": [
       46
@@ -2501,7 +2530,8 @@
     "hasil": [
       17,
       109,
-      118
+      118,
+      121
     ],
     "hayati": [
       38
@@ -2555,7 +2585,8 @@
       77,
       81,
       109,
-      116
+      116,
+      121
     ],
     "hipotesis": [
       72,
@@ -2684,7 +2715,8 @@
       113,
       114,
       116,
-      118
+      118,
+      121
     ],
     "ifp.": [
       21,
@@ -2763,7 +2795,8 @@
       116,
       117,
       119,
-      120
+      120,
+      121
     ],
     "indonesia.": [
       20,
@@ -2794,7 +2827,8 @@
       40,
       45,
       62,
-      116
+      116,
+      121
     ],
     "inggris.": [
       5,
@@ -2956,7 +2990,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "interaktif.": [
       1,
@@ -3007,7 +3042,8 @@
       109,
       110,
       115,
-      117
+      117,
+      121
     ],
     "ips": [
       19,
@@ -3377,7 +3413,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "kelas.": [
       1,
@@ -3501,7 +3538,8 @@
     ],
     "kesehatan": [
       1,
-      112
+      112,
+      121
     ],
     "keselamatan": [
       16,
@@ -3657,7 +3695,8 @@
     "komputer": [
       1,
       45,
-      104
+      104,
+      121
     ],
     "komunikatif": [
       62
@@ -3789,7 +3828,8 @@
       112,
       113,
       114,
-      117
+      117,
+      121
     ],
     "kumpulan": [
       68
@@ -3892,7 +3932,8 @@
       112,
       113,
       114,
-      116
+      116,
+      121
     ],
     "lebih": [
       0,
@@ -4120,7 +4161,8 @@
       112,
       113,
       114,
-      116
+      116,
+      121
     ],
     "mandiri": [
       6
@@ -4229,7 +4271,8 @@
       45,
       49,
       99,
-      120
+      120,
+      121
     ],
     "math": [
       3,
@@ -4290,7 +4333,8 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "mediapipe": [
       1
@@ -4341,7 +4385,8 @@
       115,
       118,
       119,
-      120
+      120,
+      121
     ],
     "melatih": [
       0,
@@ -4622,7 +4667,8 @@
       111,
       118,
       119,
-      120
+      120,
+      121
     ],
     "menebak": [
       13
@@ -4937,7 +4983,8 @@
       13,
       103,
       119,
-      120
+      120,
+      121
     ],
     "menyenangkan.": [
       15,
@@ -5220,7 +5267,8 @@
     "oleh": [
       27,
       37,
-      104
+      104,
+      121
     ],
     "one": [
       35
@@ -5383,7 +5431,8 @@
       113,
       114,
       116,
-      118
+      118,
+      121
     ],
     "partisipasi": [
       9,
@@ -5634,7 +5683,8 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "pembelajaran.": [
       59,
@@ -5745,7 +5795,8 @@
       120
     ],
     "pengamatan": [
-      12
+      12,
+      121
     ],
     "pengambilan": [
       22,
@@ -5839,7 +5890,8 @@
     "pentingnya": [
       48,
       103,
-      112
+      112,
+      121
     ],
     "penulisan": [
       24
@@ -5870,7 +5922,8 @@
       57,
       110,
       115,
-      117
+      117,
+      121
     ],
     "perang": [
       43
@@ -6186,7 +6239,8 @@
     ],
     "proses": [
       60,
-      109
+      109,
+      121
     ],
     "proyek": [
       82
@@ -6260,7 +6314,8 @@
     "refleksi": [
       65,
       78,
-      85
+      85,
+      121
     ],
     "relasi": [
       10
@@ -6497,7 +6552,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "sebab": [
       30
@@ -6571,13 +6627,15 @@
     "sehari": [
       12,
       28,
-      112
+      112,
+      121
     ],
     "sehat": [
       8,
       31,
       112,
-      116
+      116,
+      121
     ],
     "sehat.": [
       0
@@ -6700,7 +6758,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "seru.": [
       49
@@ -6752,7 +6811,8 @@
       109,
       110,
       115,
-      118
+      118,
+      121
     ],
     "simulator": [
       16,
@@ -6807,7 +6867,8 @@
       115,
       117,
       118,
-      120
+      120,
+      121
     ],
     "siswa.": [
       6,
@@ -6934,7 +6995,8 @@
       111,
       112,
       113,
-      114
+      114,
+      121
     ],
     "solusi": [
       87
@@ -7116,7 +7178,8 @@
     "tablet": [
       45,
       104,
-      116
+      116,
+      121
     ],
     "tabung": [
       39
@@ -7333,7 +7396,8 @@
       23
     ],
     "tersedia": [
-      41
+      41,
+      121
     ],
     "tersedia.": [
       26
@@ -7477,7 +7541,8 @@
     "tubuh": [
       1,
       112,
-      116
+      116,
+      121
     ],
     "tubuh.": [
       1
@@ -7594,7 +7659,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "upload": [
       37
@@ -7672,7 +7738,8 @@
       112,
       114,
       116,
-      118
+      118,
+      121
     ],
     "visual.": [
       11,
@@ -7686,7 +7753,8 @@
     "visualisasi": [
       39,
       76,
-      106
+      106,
+      121
     ],
     "vocabulary": [
       62
@@ -7801,7 +7869,8 @@
       116,
       118,
       119,
-      120
+      120,
+      121
     ],
     "z": [
       5
@@ -7873,7 +7942,8 @@
     "hubungan": [
       91,
       109,
-      110
+      110,
+      121
     ],
     "perkembangan": [
       91
@@ -7893,7 +7963,8 @@
       109,
       110,
       117,
-      118
+      118,
+      121
     ],
     "maya": [
       93,
@@ -7903,7 +7974,8 @@
       109,
       110,
       117,
-      118
+      118,
+      121
     ],
     "memungkinkan": [
       93,
@@ -7977,7 +8049,8 @@
       95,
       113,
       117,
-      118
+      118,
+      121
     ],
     "pengguna": [
       95
@@ -8094,7 +8167,8 @@
     ],
     "kebiasaan": [
       103,
-      112
+      112,
+      121
     ],
     "fondasi": [
       103
@@ -8167,13 +8241,16 @@
       104
     ],
     "dikembangkan": [
-      104
+      104,
+      121
     ],
     "deni": [
-      104
+      104,
+      121
     ],
     "ranoptri": [
-      104
+      104,
+      121
     ],
     "madrasah": [
       104
@@ -8253,7 +8330,8 @@
       106,
       117,
       118,
-      119
+      119,
+      121
     ],
     "pizza": [
       106
@@ -8275,7 +8353,8 @@
       112,
       113,
       114,
-      118
+      118,
+      121
     ],
     "bilingual": [
       107,
@@ -8369,7 +8448,8 @@
       109
     ],
     "zat": [
-      109
+      109,
+      121
     ],
     "siklus": [
       109,
@@ -8380,7 +8460,8 @@
       117
     ],
     "mempelajari": [
-      109
+      109,
+      121
     ],
     "perubahan": [
       109,
@@ -8435,7 +8516,8 @@
       117,
       118,
       119,
-      120
+      120,
+      121
     ],
     "karakteristik": [
       109,
@@ -8455,7 +8537,8 @@
       109,
       110,
       117,
-      120
+      120,
+      121
     ],
     "pengaruh": [
       109
@@ -8463,7 +8546,8 @@
     "membedakan": [
       109,
       114,
-      119
+      119,
+      121
     ],
     "mencair": [
       109
@@ -8501,10 +8585,12 @@
     "makanan": [
       110,
       111,
-      112
+      112,
+      121
     ],
     "ekosistem": [
-      110
+      110,
+      121
     ],
     "tiga": [
       110,
@@ -8549,7 +8635,8 @@
       110
     ],
     "menganalisis": [
-      110
+      110,
+      121
     ],
     "antarmakhluk": [
       110
@@ -8661,10 +8748,12 @@
       116
     ],
     "bergizi": [
-      112
+      112,
+      121
     ],
     "seimbang": [
-      112
+      112,
+      121
     ],
     "kebersihan": [
       112
@@ -8682,14 +8771,16 @@
       112
     ],
     "hari": [
-      112
+      112,
+      121
     ],
     "membiasakan": [
       112
     ],
     "menjaga": [
       112,
-      115
+      115,
+      121
     ],
     "tidur": [
       112
@@ -8984,7 +9075,8 @@
       116
     ],
     "sistem": [
-      117
+      117,
+      121
     ],
     "peredaran": [
       117
@@ -8993,7 +9085,8 @@
       117
     ],
     "manusia": [
-      117
+      117,
+      121
     ],
     "kecil": [
       117,
@@ -9033,7 +9126,8 @@
       117
     ],
     "lkpd": [
-      117
+      117,
+      121
     ],
     "a4": [
       117
@@ -9047,12 +9141,14 @@
     "peserta": [
       117,
       118,
-      119
+      119,
+      121
     ],
     "didik": [
       117,
       118,
-      119
+      119,
+      121
     ],
     "pertukaran": [
       117
@@ -9230,6 +9326,81 @@
     ],
     "memperhatikan": [
       120
+    ],
+    "pencernaan": [
+      121
+    ],
+    "5d": [
+      121
+    ],
+    "jelajahi": [
+      121
+    ],
+    "organ": [
+      121
+    ],
+    "pemindai": [
+      121
+    ],
+    "perakitan": [
+      121
+    ],
+    "perjalanan": [
+      121
+    ],
+    "mulut": [
+      121
+    ],
+    "pengeluaran": [
+      121
+    ],
+    "sisa": [
+      121
+    ],
+    "mekanis": [
+      121
+    ],
+    "kimiawi": [
+      121
+    ],
+    "penyerapan": [
+      121
+    ],
+    "gizi": [
+      121
+    ],
+    "vili": [
+      121
+    ],
+    "usus": [
+      121
+    ],
+    "serat": [
+      121
+    ],
+    "piring": [
+      121
+    ],
+    "smartphone": [
+      121
+    ],
+    "eksploratif": [
+      121
+    ],
+    "fungsinya": [
+      121
+    ],
+    "mengurutkan": [
+      121
+    ],
+    "saluran": [
+      121
+    ],
+    "menyajikan": [
+      121
+    ],
+    "merumuskan": [
+      121
     ]
   },
   "locale": "id",
@@ -11573,6 +11744,27 @@
       "gradeDisplay": "",
       "subjectDisplay": "Bahasa Indonesia",
       "isAlternateLocaleFallback": false
+    },
+    "a90744a3-5cc8-4858-93f1-2f8e5ea6da16": {
+      "locale": "id",
+      "title": "Sistem Pencernaan Manusia – Laboratorium Maya Interaktif 3D & 2.5D",
+      "description": "MANDAI LEARNING #18 – Sistem Pencernaan Manusia merupakan laboratorium maya dan media pembelajaran interaktif IPAS untuk siswa SD/MI kelas 5 dan 6 Fase C. Jelajahi organ pencernaan manusia melalui visualisasi 3D, simulasi 2.5D, pemindai tubuh, perakitan organ, dan perjalanan makanan dari mulut hingga proses pengeluaran sisa pencernaan.\n\nPeserta didik dapat mempelajari fungsi organ pencernaan, pencernaan mekanis dan kimiawi, penyerapan zat gizi oleh vili usus halus, serta pentingnya makanan bergizi seimbang, air, dan serat bagi kesehatan tubuh.\n\nDilengkapi Laboratorium Piring Sehat, game edukasi SOLO dan DUEL, kuis interaktif, materi ajar, refleksi, serta LKPD sistem pencernaan manusia. Tersedia dalam bahasa Indonesia dan Inggris serta mendukung pembelajaran melalui komputer, tablet, smartphone, dan papan interaktif digital (IFP).\n\nDikembangkan oleh Deni Ranoptri melalui ekosistem MANDAI untuk mendukung pembelajaran IPAS yang visual, eksploratif, bermakna, dan menyenangkan.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Mengidentifikasi organ-organ sistem pencernaan manusia beserta fungsinya.",
+        "Mengurutkan dan menjelaskan perjalanan makanan melalui saluran pencernaan.",
+        "Membedakan proses pencernaan mekanis dan kimiawi.",
+        "Menjelaskan proses penyerapan zat gizi di usus halus serta peran usus besar dalam penyerapan air.",
+        "Menganalisis hubungan makanan bergizi seimbang, air, dan serat dengan kesehatan sistem pencernaan.",
+        "Menyajikan hasil pengamatan dan refleksi melalui diskusi, kuis, serta LKPD.",
+        "Merumuskan kebiasaan sehari-hari untuk menjaga kesehatan sistem pencernaan."
+      ],
+      "routePath": "/laboratorium-maya/sistem-pencernaan-manusia",
+      "observedUrl": "https://papaninteraktif.com/laboratorium-maya/sistem-pencernaan-manusia",
+      "gradeDisplay": "",
+      "subjectDisplay": "IPAS",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11587,7 +11779,8 @@
       "x",
       "v",
       "1",
-      "a"
+      "a",
+      "2"
     ],
     "2": [
       "10",
@@ -11613,7 +11806,9 @@
       "si",
       "o2",
       "a4",
-      "vi"
+      "vi",
+      "5d",
+      "18"
     ],
     "3": [
       "dan",
@@ -11803,7 +11998,11 @@
       "tari",
       "lima",
       "kota",
-      "rima"
+      "rima",
+      "sisa",
+      "gizi",
+      "vili",
+      "usus"
     ],
     "5": [
       ".xlsx",
@@ -12051,7 +12250,10 @@
       "bekas",
       "unsur",
       "bunyi",
-      "pesan"
+      "pesan",
+      "organ",
+      "mulut",
+      "serat"
     ],
     "6": [
       "20satu",
@@ -12292,7 +12494,8 @@
       "kastil",
       "pantun",
       "sastra",
-      "diajak"
+      "diajak",
+      "piring"
     ],
     "7": [
       "20garis",
@@ -12521,7 +12724,10 @@
       "praktik",
       "kapital",
       "pemburu",
-      "warisan"
+      "warisan",
+      "mekanis",
+      "kimiawi",
+      "saluran"
     ],
     "8": [
       "academy.",
@@ -12698,7 +12904,9 @@
       "artistik",
       "jembatan",
       "bertahap",
-      "sampiran"
+      "sampiran",
+      "jelajahi",
+      "pemindai"
     ],
     "9": [
       "abstraksi",
@@ -12848,7 +13056,9 @@
       "pembuatan",
       "imajinasi",
       "apresiasi",
-      "permulaan"
+      "permulaan",
+      "perakitan",
+      "fungsinya"
     ],
     "10": [
       "alternatif",
@@ -12959,7 +13169,13 @@
       "pertukaran",
       "terkandung",
       "melengkapi",
-      "pengertian"
+      "pengertian",
+      "pencernaan",
+      "perjalanan",
+      "penyerapan",
+      "smartphone",
+      "menyajikan",
+      "merumuskan"
     ],
     "11": [
       "berdasarkan",
@@ -13049,7 +13265,10 @@
       "menunjukkan",
       "bertanggung",
       "perancangan",
-      "penghargaan"
+      "penghargaan",
+      "pengeluaran",
+      "eksploratif",
+      "mengurutkan"
     ],
     "12": [
       "berinteraksi",
