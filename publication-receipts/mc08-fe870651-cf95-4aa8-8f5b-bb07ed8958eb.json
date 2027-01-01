@@ -1,0 +1,99 @@
+{
+  "contentId": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
+  "revisionId": "3de6190f-bdff-44fa-8b82-1e8623dd002e",
+  "reviewId": "20243a38-ba7b-498a-ac79-a52ce2dd013e",
+  "kind": "virtual_lab",
+  "releaseCandidateTimestamp": "2027-01-01T12:20:37.385Z",
+  "oldCanonicalCount": 231,
+  "newCanonicalCount": 233,
+  "routes": {
+    "id": "https://papaninteraktif.com/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+    "en": "https://papaninteraktif.com/en/virtual-labs/metric-conversion-virtual-lab-length-mass-volume"
+  },
+  "assetPath": "/assets/creator-publications/f6764f45-8cd9-4ff1-aca5-f2a72ad2210e.avif",
+  "destination": "https://satuan.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "c7e7b86103559b604737d232fe6ca6d48e00936c69be08a2d2ef6c5faba8c5b8",
+      "bytes": 183986
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "59bed14a9c3c4bf5befafa8b9516b0ca7fdf3ee737b7941ca6fbedd7c9026712",
+      "bytes": 217476
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "8d2185ff91d8eab5bd354b019f52e9bf116b5a8d512e41dff75b375ce912f93e",
+      "bytes": 271473
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "fdda753ff1f2eebef6b263775fd630d5d33ccaa8a90aaa856d61ffdf60c0061e",
+      "bytes": 254337
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "23f9523b629f95f226411d33ec0a9becffde53470879d5f1329dd599993810ee",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "c6e065d83fdd45bab919ce3c7206ddc5c60c9ff299b6fffb08c102d0d204bc41",
+      "bytes": 71062
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "925c87dbc583c03517a8b6994d96f9e88b79fe214202fb57eaf2619e34ed97af",
+      "bytes": 38754
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "65530c576c523e8d74fab65c1b0d11c79b39d206c6a67e5bdd275f41642db8fa",
+      "bytes": 155180
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "1b935d9785dffa947e87627aef646a212655d651d8bfe90e8e2aa912996a372d",
+      "bytes": 17159
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "7457592c775074eb5a5338efa6fbca09fd815d6f5eed68ea0b388455ca54c11f",
+      "bytes": 61010
+    },
+    {
+      "path": "public/assets/creator-publications/f6764f45-8cd9-4ff1-aca5-f2a72ad2210e.avif",
+      "sha256": "5a9720004a9511fc4f0180dfb23976cd15eb4c5dcc9bcbf3859ba6a9bb1d5e15",
+      "bytes": 116170
+    },
+    {
+      "path": "public/_mandai-pages/creator-f6764f45-8cd9-4ff1-aca5-f2a72ad2210e-id.html",
+      "sha256": "7b3c62c11cc7477ce1c1d2627854041ca7378d2f63680e4d8c4c6116153da181",
+      "bytes": 7184
+    },
+    {
+      "path": "public/_mandai-pages/creator-f6764f45-8cd9-4ff1-aca5-f2a72ad2210e-en.html",
+      "sha256": "788a9c4ef2a86196e405576597b4c8e5de835e13d415981d4138444beed31288",
+      "bytes": 7196
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "31ca91d669edd3d43a5cb4c396ae44a5303b6319e5a11bd619906091a5bd36b5",
+      "bytes": 24381
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "6728c5c4441b3d0a3206d469d0caa20caf6756ee6647dfaaf6ac2c9cbd9d6c82",
+      "bytes": 102749
+    }
+  ],
+  "jobId": "fe870651-cf95-4aa8-8f5b-bb07ed8958eb",
+  "releaseDigest": "327f439edff6802f1ee656c04964fd89a379cd2d7107928826c3f0de36568efc"
+}

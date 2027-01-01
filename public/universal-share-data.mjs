@@ -1491,6 +1491,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
       "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/metric-conversion-virtual-lab-length-mass-volume": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/metric-conversion-virtual-lab-length-mass-volume",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

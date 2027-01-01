@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0-r2",
-  "indexVersion": "2.0.0-local-preview+mc08-71a18024",
+  "indexVersion": "2.0.0-local-preview+mc08-f6764f45",
   "productionCutoverAuthorized": false,
   "upstreamHashLocks": {
     "baseShadowRegistrySha256": "39764e6095aafd7cf752d373e9caee26432bc6602d09d7871e73b0f981dc516f",
@@ -10,20 +10,20 @@
     "publicationOverlaySha256": "e7d1d1c984dda6b7fb5d6c5ba0aa714dc35d876c9e589769db00aa6af696a898"
   },
   "corpusCounts": {
-    "totalIndexedEntities": 125,
-    "productsIndexed": 71,
+    "totalIndexedEntities": 126,
+    "productsIndexed": 72,
     "articlesIndexed": 54,
     "discoveryHubsIndexed": 0,
     "curatedDiscoveryHubRoutesReconciled": 12,
     "excludedUtilityAnd404Routes": 9,
-    "totalLocalizedProductArticleRoutes": 229,
+    "totalLocalizedProductArticleRoutes": 231,
     "totalManifestsReconciled": 111,
     "categoryCounts": {
       "educational_games": 49,
       "interactive_learning_media": 13,
       "teaching_tools": 2,
       "teacher_journal": 54,
-      "virtual_laboratories": 7
+      "virtual_laboratories": 8
     }
   },
   "files": {
@@ -31,9 +31,9 @@
     "localeIdFile": "locale-id.json",
     "localeEnFile": "locale-en.json",
     "fileSha256": {
-      "shared-core.json": "15e10e0bd8cdf1f8c852a916f9551ced1f21177fe4ec256ecc9e83383c3c8214",
-      "locale-id.json": "6c2ee9eb206e56fb963bcf716b8f3cfead4cae3017c6f67f969dd32deb701948",
-      "locale-en.json": "dd9feb8193e843f95de14059a43b96b45f1896312fe2b09ad4c5543299a12fd5"
+      "shared-core.json": "59bed14a9c3c4bf5befafa8b9516b0ca7fdf3ee737b7941ca6fbedd7c9026712",
+      "locale-id.json": "8d2185ff91d8eab5bd354b019f52e9bf116b5a8d512e41dff75b375ce912f93e",
+      "locale-en.json": "fdda753ff1f2eebef6b263775fd630d5d33ccaa8a90aaa856d61ffdf60c0061e"
     }
   },
   "baseR1CombinedIndexSha256": "1c0fdcaa2f07ae52720fd3dae6e70427047a761c11760ddad083e55a07d411f4",
@@ -50,6 +50,6 @@
     "publicationStatus": "OWNER_STATIC_RELEASE_CANDIDATE"
   },
   "deploymentAuthorized": false,
-  "baseCombinedIndexSha256": "3ca63fc7169445587ac92df0cfdf56f059aa2f867d7485520b998a8e500596bc",
-  "combinedIndexSha256": "cfeab187309c8b75c0dc4606ddafbf994b86e02d94ef20bd226d7566f7010122"
+  "baseCombinedIndexSha256": "cfeab187309c8b75c0dc4606ddafbf994b86e02d94ef20bd226d7566f7010122",
+  "combinedIndexSha256": "2f8810b251a1c6bc4e808dac46bbbc854fd403607973926163debdacf7379463"
 }

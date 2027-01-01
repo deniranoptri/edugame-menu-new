@@ -440,6 +440,21 @@
       "thumbnail": "/assets/creator-publications/71a18024-4007-4459-8956-fe6a5161bce5.avif",
       "publishedAt": "2027-01-01T05:09:50.487Z",
       "visibility": "published"
+    },
+    {
+      "id": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Elevator Satuan: Lab Maya Tangga Konversi Panjang, Berat & Liter",
+        "en": "Unit Elevator: Metric Conversion Virtual Lab (Length, Mass & Volume)"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+        "en": "/en/virtual-labs/metric-conversion-virtual-lab-length-mass-volume"
+      },
+      "thumbnail": "/assets/creator-publications/f6764f45-8cd9-4ff1-aca5-f2a72ad2210e.avif",
+      "publishedAt": "2027-01-01T12:20:37.385Z",
+      "visibility": "published"
     }
   ]
 }

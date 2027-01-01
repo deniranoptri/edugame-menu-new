@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-71a18024",
+  "indexVersion": "2.0.0-local-preview+mc08-f6764f45",
   "invertedIndex": {
     "1": [
       4,
@@ -25,7 +25,8 @@
       43,
       45,
       56,
-      121
+      121,
+      125
     ],
     "3": [
       4,
@@ -38,7 +39,8 @@
       43,
       48,
       49,
-      106
+      106,
+      125
     ],
     "4": [
       5,
@@ -85,7 +87,8 @@
       39,
       45,
       116,
-      124
+      124,
+      125
     ],
     "8": [
       5
@@ -101,7 +104,8 @@
       62,
       74,
       101,
-      107
+      107,
+      125
     ],
     "11": [
       8,
@@ -141,7 +145,8 @@
     ],
     "30": [
       8,
-      87
+      87,
+      125
     ],
     "120": [
       109
@@ -275,7 +280,8 @@
       101,
       116,
       118,
-      121
+      121,
+      125
     ],
     "3d.": [
       39
@@ -942,7 +948,8 @@
     "benda": [
       5,
       12,
-      114
+      114,
+      125
     ],
     "bentuk": [
       5,
@@ -998,7 +1005,8 @@
       116,
       118,
       120,
-      123
+      123,
+      125
     ],
     "berbeda": [
       28,
@@ -1024,7 +1032,8 @@
     ],
     "bergaya": [
       15,
-      30
+      30,
+      125
     ],
     "bergizi.": [
       31
@@ -1321,7 +1330,8 @@
     ],
     "cerita": [
       39,
-      101
+      101,
+      125
     ],
     "chicken": [
       9,
@@ -1332,7 +1342,8 @@
     ],
     "chromebook": [
       49,
-      124
+      124,
+      125
     ],
     "cilik": [
       12
@@ -1588,7 +1599,8 @@
       121,
       122,
       123,
-      124
+      124,
+      125
     ],
     "dapat": [
       29,
@@ -1713,7 +1725,8 @@
       119,
       120,
       121,
-      122
+      122,
+      125
     ],
     "desa": [
       17
@@ -1833,7 +1846,8 @@
       121,
       122,
       123,
-      124
+      124,
+      125
     ],
     "diagnostic": [
       51,
@@ -1847,7 +1861,8 @@
       59
     ],
     "diagnostik": [
-      59
+      59,
+      125
     ],
     "diakses": [
       7,
@@ -1920,7 +1935,8 @@
       114,
       121,
       123,
-      124
+      124,
+      125
     ],
     "dimainkan": [
       29,
@@ -2035,7 +2051,8 @@
       114,
       121,
       122,
-      123
+      123,
+      125
     ],
     "duel.": [
       13
@@ -2608,7 +2625,8 @@
       19
     ],
     "hero": [
-      48
+      48,
+      125
     ],
     "hewan": [
       14,
@@ -2659,7 +2677,8 @@
       29,
       32,
       41,
-      43
+      43,
+      125
     ],
     "hubungkan": [
       11
@@ -2780,7 +2799,8 @@
       118,
       121,
       122,
-      124
+      124,
+      125
     ],
     "ifp.": [
       21,
@@ -3935,7 +3955,8 @@
       106,
       109,
       117,
-      118
+      118,
+      125
     ],
     "laguna": [
       5
@@ -3958,7 +3979,8 @@
     ],
     "langsung": [
       13,
-      40
+      40,
+      125
     ],
     "langsung.": [
       44
@@ -4338,7 +4360,8 @@
       77,
       106,
       108,
-      115
+      115,
+      125
     ],
     "matematika.": [
       0,
@@ -4485,7 +4508,8 @@
       121,
       122,
       123,
-      124
+      124,
+      125
     ],
     "melatih": [
       0,
@@ -4567,7 +4591,8 @@
       119,
       120,
       123,
-      124
+      124,
+      125
     ],
     "memaksimalkan": [
       70
@@ -5099,7 +5124,8 @@
     "menyelesaikan": [
       32,
       43,
-      99
+      99,
+      125
     ],
     "menyenangkan": [
       13,
@@ -5176,7 +5202,8 @@
     ],
     "misi": [
       19,
-      106
+      106,
+      125
     ],
     "miskonsepsi": [
       59
@@ -5218,7 +5245,8 @@
       113,
       114,
       122,
-      123
+      123,
+      125
     ],
     "model": [
       64,
@@ -5303,7 +5331,8 @@
     ],
     "nalar": [
       40,
-      73
+      73,
+      125
     ],
     "nas": [
       8
@@ -5405,7 +5434,8 @@
       29,
       32,
       42,
-      43
+      43,
+      125
     ],
     "optimal": [
       45,
@@ -5452,7 +5482,8 @@
       109,
       117,
       118,
-      119
+      119,
+      125
     ],
     "pahlawan": [
       2,
@@ -5733,7 +5764,8 @@
       44,
       45,
       48,
-      123
+      123,
+      125
     ],
     "pemain.": [
       18
@@ -6592,7 +6624,8 @@
       113
     ],
     "sambil": [
-      4
+      4,
+      125
     ],
     "sampai": [
       42,
@@ -6617,7 +6650,8 @@
       123
     ],
     "satuan": [
-      32
+      32,
+      125
     ],
     "satwa": [
       14,
@@ -6642,7 +6676,8 @@
     ],
     "screen": [
       0,
-      69
+      69,
+      125
     ],
     "sd": [
       0,
@@ -6707,7 +6742,8 @@
       119,
       120,
       121,
-      124
+      124,
+      125
     ],
     "sebab": [
       30
@@ -6760,7 +6796,8 @@
       86,
       104,
       108,
-      124
+      124,
+      125
     ],
     "sedang": [
       41,
@@ -6924,7 +6961,8 @@
       121,
       122,
       123,
-      124
+      124,
+      125
     ],
     "seru.": [
       49
@@ -6978,7 +7016,8 @@
       110,
       115,
       118,
-      121
+      121,
+      125
     ],
     "simulator": [
       16,
@@ -7035,7 +7074,8 @@
       118,
       120,
       121,
-      124
+      124,
+      125
     ],
     "siswa.": [
       6,
@@ -7128,7 +7168,8 @@
       41,
       43,
       45,
-      123
+      123,
+      125
     ],
     "soal.": [
       9
@@ -7209,7 +7250,8 @@
     ],
     "split": [
       0,
-      117
+      117,
+      125
     ],
     "spok": [
       25
@@ -7414,7 +7456,8 @@
       18,
       119,
       122,
-      123
+      123,
+      125
     ],
     "tanzib": [
       44,
@@ -7532,7 +7575,8 @@
     ],
     "tepat": [
       27,
-      54
+      54,
+      125
     ],
     "terbagi": [
       0
@@ -7571,7 +7615,8 @@
     "termasuk": [
       19,
       85,
-      120
+      120,
+      125
     ],
     "terpadu": [
       88
@@ -7853,7 +7898,8 @@
       121,
       122,
       123,
-      124
+      124,
+      125
     ],
     "upload": [
       37
@@ -7934,7 +7980,8 @@
       116,
       118,
       121,
-      124
+      124,
+      125
     ],
     "visual.": [
       11,
@@ -8142,7 +8189,8 @@
       91,
       109,
       110,
-      121
+      121,
+      125
     ],
     "perkembangan": [
       91
@@ -8163,7 +8211,8 @@
       110,
       117,
       118,
-      121
+      121,
+      125
     ],
     "maya": [
       93,
@@ -8174,7 +8223,8 @@
       110,
       117,
       118,
-      121
+      121,
+      125
     ],
     "memungkinkan": [
       93,
@@ -8268,7 +8318,8 @@
       111,
       114,
       119,
-      124
+      124,
+      125
     ],
     "tematik": [
       96,
@@ -8942,7 +8993,8 @@
     ],
     "bekerja": [
       111,
-      113
+      113,
+      125
     ],
     "kasih": [
       111
@@ -9151,7 +9203,8 @@
       115
     ],
     "kesalahan": [
-      115
+      115,
+      125
     ],
     "then": [
       115
@@ -9171,7 +9224,8 @@
       117,
       118,
       119,
-      124
+      124,
+      125
     ],
     "batasan": [
       115
@@ -9367,7 +9421,8 @@
       119,
       121,
       123,
-      124
+      124,
+      125
     ],
     "didik": [
       117,
@@ -9375,7 +9430,8 @@
       119,
       121,
       123,
-      124
+      124,
+      125
     ],
     "pertukaran": [
       117
@@ -9735,7 +9791,8 @@
       123
     ],
     "menara": [
-      123
+      123,
+      125
     ],
     "lentera": [
       123
@@ -9869,6 +9926,135 @@
     ],
     "baik": [
       124
+    ],
+    "elevator": [
+      125
+    ],
+    "tangga": [
+      125
+    ],
+    "konversi": [
+      125
+    ],
+    "panjang": [
+      125
+    ],
+    "berat": [
+      125
+    ],
+    "liter": [
+      125
+    ],
+    "menguasai": [
+      125
+    ],
+    "km": [
+      125
+    ],
+    "mm": [
+      125
+    ],
+    "kg": [
+      125
+    ],
+    "mg": [
+      125
+    ],
+    "ons": [
+      125
+    ],
+    "hg": [
+      125
+    ],
+    "volume": [
+      125
+    ],
+    "kl": [
+      125
+    ],
+    "ml": [
+      125
+    ],
+    "menggeser": [
+      125
+    ],
+    "lift": [
+      125
+    ],
+    "bibo": [
+      125
+    ],
+    "naik": [
+      125
+    ],
+    "turun": [
+      125
+    ],
+    "lantai": [
+      125
+    ],
+    "melihat": [
+      125
+    ],
+    "pergeseran": [
+      125
+    ],
+    "koma": [
+      125
+    ],
+    "penambahan": [
+      125
+    ],
+    "nol": [
+      125
+    ],
+    "emas": [
+      125
+    ],
+    "roda": [
+      125
+    ],
+    "gigi": [
+      125
+    ],
+    "counterweight": [
+      125
+    ],
+    "pixar": [
+      125
+    ],
+    "pro": [
+      125
+    ],
+    "keypad": [
+      125
+    ],
+    "nyawa": [
+      125
+    ],
+    "boss": [
+      125
+    ],
+    "beda": [
+      125
+    ],
+    "nyata": [
+      125
+    ],
+    "antar": [
+      125
+    ],
+    "metrik": [
+      125
+    ],
+    "kenaikan": [
+      125
+    ],
+    "penurunan": [
+      125
+    ],
+    "mendiagnosis": [
+      125
     ]
   },
   "locale": "id",
@@ -12280,6 +12466,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "PAI & Budi Pekerti",
       "isAlternateLocaleFallback": false
+    },
+    "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e": {
+      "locale": "id",
+      "title": "Elevator Satuan: Lab Maya Tangga Konversi Panjang, Berat & Liter",
+      "description": "Laboratorium maya matematika SD untuk menguasai tangga konversi satuan panjang (km–mm), berat (kg–mg, termasuk ons/hg), dan volume liter (kl–ml) secara visual. Siswa menggeser lift Bibo naik-turun di menara 7 lantai sambil melihat pergeseran koma, penambahan nol emas, serta simulasi roda gigi dan counterweight bekerja langsung (dengan ilustrasi hero bergaya 3D Pixar). Dilengkapi 30 misi cerita diagnostik, mode pro keypad + 3 nyawa, 30 tantangan boss operasi beda satuan, 30 soal nalar satuan benda nyata, dan duel 2 pemain split-screen untuk IFP dan Chromebook.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Peserta didik mampu memahami hubungan antar-satuan metrik pada panjang (km–mm), berat (kg–mg), dan volume (kl–ml) melalui simulasi kenaikan/penurunan tangga berbasis 10, mendiagnosis kesalahan pergeseran koma/nol, serta menyelesaikan soal cerita dan operasi hitung beda satuan secara tepat."
+      ],
+      "routePath": "/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+      "observedUrl": "https://papaninteraktif.com/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+      "gradeDisplay": "",
+      "subjectDisplay": "Matematika",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -12325,7 +12526,15 @@
       "5d",
       "18",
       "al",
-      "an"
+      "an",
+      "km",
+      "mm",
+      "kg",
+      "mg",
+      "hg",
+      "kl",
+      "ml",
+      "30"
     ],
     "3": [
       "dan",
@@ -12359,7 +12568,10 @@
       "ice",
       "qur",
       "doa",
-      "tua"
+      "tua",
+      "ons",
+      "nol",
+      "pro"
     ],
     "4": [
       "17an",
@@ -12532,7 +12744,16 @@
       "lain",
       "adab",
       "wudu",
-      "baik"
+      "baik",
+      "lift",
+      "bibo",
+      "naik",
+      "koma",
+      "emas",
+      "roda",
+      "gigi",
+      "boss",
+      "beda"
     ],
     "5": [
       ".xlsx",
@@ -12799,7 +13020,14 @@
       "qadar",
       "penuh",
       "ideal",
-      "orang"
+      "orang",
+      "berat",
+      "liter",
+      "turun",
+      "pixar",
+      "nyawa",
+      "nyata",
+      "antar"
     ],
     "6": [
       "20satu",
@@ -13057,7 +13285,12 @@
       "berisi",
       "sangat",
       "sanlat",
-      "fitrah"
+      "fitrah",
+      "tangga",
+      "volume",
+      "lantai",
+      "keypad",
+      "metrik"
     ],
     "7": [
       "20garis",
@@ -13304,7 +13537,9 @@
       "tarawih",
       "sedekah",
       "stempel",
-      "berbagi"
+      "berbagi",
+      "panjang",
+      "melihat"
     ],
     "8": [
       "academy.",
@@ -13488,7 +13723,10 @@
       "keseruan",
       "menunggu",
       "lailatul",
-      "perasaan"
+      "perasaan",
+      "elevator",
+      "konversi",
+      "kenaikan"
     ],
     "9": [
       "abstraksi",
@@ -13647,7 +13885,10 @@
       "pengayaan",
       "keislaman",
       "kejujuran",
-      "petualang"
+      "petualang",
+      "menguasai",
+      "menggeser",
+      "penurunan"
     ],
     "10": [
       "alternatif",
@@ -13769,7 +14010,9 @@
       "menyalakan",
       "menghargai",
       "pencapaian",
-      "melafalkan"
+      "melafalkan",
+      "pergeseran",
+      "penambahan"
     ],
     "11": [
       "berdasarkan",
@@ -13924,7 +14167,8 @@
       "transportasi",
       "perlengkapan",
       "dimanfaatkan",
-      "championship"
+      "championship",
+      "mendiagnosis"
     ],
     "13": [
       "aksesibilitas",
@@ -13951,7 +14195,8 @@
       "beroperasinya",
       "berkomunikasi",
       "mengapresiasi",
-      "memperhatikan"
+      "memperhatikan",
+      "counterweight"
     ],
     "14": [
       "differentiated",

@@ -1431,6 +1431,80 @@
         "state": "published",
         "publishedAt": "2027-01-01T05:09:50.487Z"
       }
+    },
+    {
+      "entityId": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_3",
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_matematika"
+          ],
+          "phases": [
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_matematika"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Elevator Satuan: Lab Maya Tangga Konversi Panjang, Berat & Liter",
+          "description": "Laboratorium maya matematika SD untuk menguasai tangga konversi satuan panjang (km–mm), berat (kg–mg, termasuk ons/hg), dan volume liter (kl–ml) secara visual. Siswa menggeser lift Bibo naik-turun di menara 7 lantai sambil melihat pergeseran koma, penambahan nol emas, serta simulasi roda gigi dan counterweight bekerja langsung (dengan ilustrasi hero bergaya 3D Pixar). Dilengkapi 30 misi cerita diagnostik, mode pro keypad + 3 nyawa, 30 tantangan boss operasi beda satuan, 30 soal nalar satuan benda nyata, dan duel 2 pemain split-screen untuk IFP dan Chromebook.",
+          "routePath": "/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/tangga-konversi-satuan-sd-panjang-berat-volume",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Unit Elevator: Metric Conversion Virtual Lab (Length, Mass & Volume)",
+          "description": "An interactive elementary math virtual lab for mastering metric unit conversions across length (km–mm), mass (kg–mg, including hg/ons), and volume/liters (kl–ml). Students ride the Bibo elevator up and down a 7-level tower while observing live decimal shifts, gold zero-padding tiles, gear mechanics, and counterweight balance in real time (paired with a Pixar-inspired 3D hero banner). Includes 30 diagnostic story missions, a Pro Keypad mode with 3 lives, 30 multi-step boss challenges with mixed units, 30 real-world estimation prompts, and a split-screen 2-player duel mode built for Interactive Flat Panels (IFP) and Chromebooks.",
+          "routePath": "/en/virtual-labs/metric-conversion-virtual-lab-length-mass-volume",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/metric-conversion-virtual-lab-length-mass-volume",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/f6764f45-8cd9-4ff1-aca5-f2a72ad2210e.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2027-01-01T12:20:37.385Z"
+      }
     }
   ],
   "articles": [
