@@ -410,6 +410,21 @@
       "thumbnail": "/assets/creator-publications/7a058090-80f9-425f-9c83-31f9fc86124f.avif",
       "publishedAt": "2026-12-31T11:24:30.900Z",
       "visibility": "published"
+    },
+    {
+      "id": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+      "categoryId": "educational_games",
+      "title": {
+        "id": "Ramadan Championship – Game Kuis PAI & Pesantren Kilat",
+        "en": "Ramadan Championship – Islamic Education Quiz Game"
+      },
+      "routes": {
+        "id": "/game/game-ramadhan-ramadan-championship-kuis-pai",
+        "en": "/en/game/ramadan-championship-islamic-quiz-game"
+      },
+      "thumbnail": "/assets/creator-publications/44e99d08-f6b2-48b2-bb6d-63e904cee52c.avif",
+      "publishedAt": "2027-01-01T02:35:20.677Z",
+      "visibility": "published"
     }
   ]
 }

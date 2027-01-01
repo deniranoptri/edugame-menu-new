@@ -1451,6 +1451,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
       "ownerStaticReleaseApproved": true
+    },
+    "/game/game-ramadhan-ramadan-championship-kuis-pai": {
+      "canonical": "https://papaninteraktif.com/game/game-ramadhan-ramadan-championship-kuis-pai",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/game/ramadan-championship-islamic-quiz-game": {
+      "canonical": "https://papaninteraktif.com/en/game/ramadan-championship-islamic-quiz-game",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

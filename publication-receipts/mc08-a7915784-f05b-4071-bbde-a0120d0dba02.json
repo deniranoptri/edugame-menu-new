@@ -1,0 +1,99 @@
+{
+  "contentId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+  "revisionId": "cf7ca0fb-0d91-47de-b025-facccbebe2b5",
+  "reviewId": "923b18c5-fa45-44ba-b5df-75a465c24cdd",
+  "kind": "game",
+  "releaseCandidateTimestamp": "2027-01-01T02:35:20.677Z",
+  "oldCanonicalCount": 227,
+  "newCanonicalCount": 229,
+  "routes": {
+    "id": "https://papaninteraktif.com/game/game-ramadhan-ramadan-championship-kuis-pai",
+    "en": "https://papaninteraktif.com/en/game/ramadan-championship-islamic-quiz-game"
+  },
+  "assetPath": "/assets/creator-publications/44e99d08-f6b2-48b2-bb6d-63e904cee52c.avif",
+  "destination": "https://ramadan-championship.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "231d6006c73a702451a975067929eedd23bcb510703273a8f791062c83bc539d",
+      "bytes": 183738
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "702e8dd67395d3ebfde9f70ce755029aaa5b76a4e9a02950b1c4764552973232",
+      "bytes": 213603
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "07d58fc455b73e0a131ac8d2eb907e56320a35dc2413cd4024360bb0c286f350",
+      "bytes": 263245
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "e379fb1c7185cc35f9ff9286f6cd5d30eac58cc6f43239d537236cce0556e1c4",
+      "bytes": 246317
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "8e7f74c0a9dcecf170fbd5e5842e555be1294ca2a5317b3f1ad03d6ab1b7886c",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "e38b9692cd6bd92e8afeb9524f46290c9cd8aee67a8fdabe01e511f944f72d16",
+      "bytes": 63736
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "bad39c834c09e882b58b85bcbaa288376b9d54a3ed3e1d60d2d7f871e288d145",
+      "bytes": 38101
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "bf3961109b9ca9fb031cda758cf336fb704e1e473ceb2fb33f4c3da6d7509383",
+      "bytes": 143061
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "aa27df48ea09e10fab0c98eb181daa4f0faa67653679b691652ff5239011f61b",
+      "bytes": 15820
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "dac602c719914ee4fef530c697a27ada8f71d1dadb4db72f10def05acd17e1cf",
+      "bytes": 59182
+    },
+    {
+      "path": "public/assets/creator-publications/44e99d08-f6b2-48b2-bb6d-63e904cee52c.avif",
+      "sha256": "a868837a2ddf98869c690123c7ff803ad8f525c0bd92fef0e6af214bdccda7a8",
+      "bytes": 181743
+    },
+    {
+      "path": "public/_mandai-pages/creator-44e99d08-f6b2-48b2-bb6d-63e904cee52c-id.html",
+      "sha256": "9744ba21294c066f6cd2f4d6cb1184b1cfdcffae8238a89ba5387fa30bf4c398",
+      "bytes": 7582
+    },
+    {
+      "path": "public/_mandai-pages/creator-44e99d08-f6b2-48b2-bb6d-63e904cee52c-en.html",
+      "sha256": "214eef5cc4fd2e6cceaddf60b89587d86d257686990ba9730305718c42d3064f",
+      "bytes": 7972
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "31540abd7270f415f9a01f2f636eb1a810fc515ab39572733a0909775223c4f4",
+      "bytes": 23829
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "16c04f27f1a93e5aec9274366c7084f79c263f333f0f6d0fc5e08fe3b1169db0",
+      "bytes": 100565
+    }
+  ],
+  "jobId": "a7915784-f05b-4071-bbde-a0120d0dba02",
+  "releaseDigest": "9d051ee7962ec9d9549d6915400493635d1ccac0b4463717cda49ef9ed94628d"
+}

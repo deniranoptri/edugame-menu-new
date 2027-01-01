@@ -476,6 +476,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "44e99d08-f6b2-48b2-bb6d-63e904cee52c": {
+      "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+      "url": "https://ramadan-championship.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2668,6 +2678,152 @@
       },
       "academic": {
         "entityId": "7a058090-80f9-425f-9c83-31f9fc86124f",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "44e99d08-f6b2-48b2-bb6d-63e904cee52c": {
+      "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+      "categoryId": "educational_games",
+      "thumbnail": "/assets/creator-publications/44e99d08-f6b2-48b2-bb6d-63e904cee52c.avif",
+      "phase": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti"
+          ]
+        },
+        {
+          "level": "smp",
+          "grades": [
+            7,
+            8,
+            9
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti"
+          ]
+        },
+        {
+          "level": "sma",
+          "grades": [
+            10,
+            11,
+            12
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti"
+          ]
+        },
+        {
+          "level": "smk",
+          "grades": [
+            10,
+            11,
+            12
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI · SMP / MTs · SMA / MA · SMK",
+          "phase": "A, B, C, D, E, F",
+          "classroom": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 10, 11, 12",
+          "subject": "PAI & Budi Pekerti"
+        },
+        "en": {
+          "level": "Elementary · Middle School · High School · Vocational School",
+          "phase": "A, B, C, D, E, F",
+          "classroom": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 10, 11, 12",
+          "subject": "Islamic Education"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD / MI · SMP / MTs · SMA / MA · SMK",
+        "classroom": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 10, 11, 12",
+        "subject": "PAI & Budi Pekerti",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Ramadan Championship adalah game edukasi PAI interaktif bertema Ramadan (Ramadhan) yang menghadirkan kompetisi menyalakan menara lentera melalui tantangan kuis Islami selama tiga menit.\n\nTersedia mode SOLO, DUEL, TRIO dan SQUAD untuk satu hingga empat pemain dalam satu layar. Dilengkapi 855 soal PAI dan 216 soal festival Ramadan, pilihan fase pembelajaran, efek audio, animasi lentera, serta sistem kompetisi mandiri tanpa menunggu jawaban pemain lain.\n\nCocok sebagai media pengayaan pembelajaran PAI, kegiatan pesantren kilat, pondok Ramadan, lomba cerdas cermat Islam dan ice breaking Islami di sekolah.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "PAI & Budi Pekerti",
+          "body": "",
+          "objectives": [
+            "- Memperkuat pemahaman peserta didik terhadap materi Pendidikan Agama Islam dan Budi Pekerti sesuai fase pembelajaran.\n- Mengenal dan memahami makna Ramadan, puasa, ibadah, akhlak mulia serta nilai-nilai kepedulian sosial.\n- Menerapkan pengetahuan keislaman dalam konteks kehidupan sehari-hari.\n- Melatih konsentrasi, ketepatan, dan kemampuan mengambil keputusan melalui kuis interaktif.\n- Mengembangkan sportivitas, kejujuran, dan sikap saling menghargai melalui kompetisi yang menyenangkan.\n- Mendukung kegiatan pesantren kilat, pondok Ramadan, cerdas cermat Islam, dan pengayaan pembelajaran PAI berbasis teknologi."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka Ramadan Championship.",
+            "Pilih mode SOLO, DUEL, TRIO atau SQUAD.",
+            "Pilih fase, kelas atau paket soal festival Ramadan.",
+            "Masukkan nama panggilan pemain.",
+            "Jawab pertanyaan dengan tepat untuk menyalakan lentera dan memperoleh skor.",
+            "Raih skor terbaik dalam waktu 180 detik.",
+            "Lakukan refleksi bersama guru setelah pertandingan."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Ramadan Championship is an interactive Islamic education quiz game that celebrates the spirit of Ramadan through an exciting three-minute lantern-lighting competition.\n\nFeaturing SOLO, DUEL, TRIO, and SQUAD modes, the game allows one to four players to compete independently on a shared screen without waiting for other players to answer.\n\nWith 855 Islamic education questions and 216 Ramadan-themed festival questions, the game offers multiple learning levels, animated lantern towers, immersive sound effects, original background audio, and dynamic scoring.\n\nDesigned for interactive flat panels, touchscreen devices, tablets, and computers, Ramadan Championship is suitable for Ramadan school programs, Islamic studies lessons, Islamic quiz competitions, classroom icebreakers, and enrichment activities.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Islamic Education",
+          "body": "",
+          "objectives": [
+            "Strengthen students’ understanding of Islamic Education and Character Development according to their learning phase.",
+            "Develop an understanding of Ramadan, fasting, worship, moral values, and social compassion.",
+            "Apply Islamic knowledge to everyday situations.",
+            "Improve concentration, accuracy, and decision-making through interactive quizzes.",
+            "Encourage sportsmanship, honesty, and mutual respect through enjoyable competition.",
+            "Support Ramadan school programs, Islamic quiz competitions, and technology-enhanced Islamic education."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open Ramadan Championship using a compatible web browser.",
+            "Select SOLO, DUEL, TRIO, or SQUAD mode.",
+            "Choose the appropriate learning phase, grade level, or Ramadan festival question set.",
+            "Enter each player's nickname.",
+            "Answer questions correctly to illuminate lantern towers and earn points.",
+            "Compete for the highest score within 180 seconds.",
+            "Review the results and discuss key learning concepts with the teacher after the competition."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
         "connections": [],
         "officialCertification": false
       }

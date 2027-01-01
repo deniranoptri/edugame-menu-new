@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-7a058090",
+  "indexVersion": "2.0.0-local-preview+mc08-44e99d08",
   "invertedIndex": {
     "1": [
       4,
@@ -147,6 +147,12 @@
     ],
     "180": [
       9
+    ],
+    "216": [
+      123
+    ],
+    "855": [
+      123
     ],
     "8746": [
       103
@@ -344,7 +350,8 @@
       116,
       119,
       120,
-      122
+      122,
+      123
     ],
     "adaptif": [
       5,
@@ -359,7 +366,8 @@
     "agama": [
       8,
       44,
-      79
+      79,
+      123
     ],
     "agar": [
       15,
@@ -716,7 +724,8 @@
       46
     ],
     "audio": [
-      44
+      44,
+      123
     ],
     "audio.": [
       8
@@ -981,7 +990,8 @@
       115,
       116,
       118,
-      120
+      120,
+      123
     ],
     "berbeda": [
       28,
@@ -1124,7 +1134,8 @@
       103,
       104,
       107,
-      122
+      122,
+      123
     ],
     "bertingkat.": [
       36
@@ -1172,7 +1183,8 @@
     "breaking": [
       23,
       45,
-      47
+      47,
+      123
     ],
     "browser": [
       33,
@@ -1364,7 +1376,8 @@
       104,
       118,
       119,
-      122
+      122,
+      123
     ],
     "coding": [
       24
@@ -1443,7 +1456,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "damkar": [
       16
@@ -1560,7 +1574,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "dapat": [
       29,
@@ -1802,7 +1817,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "diagnostic": [
       51,
@@ -1887,7 +1903,8 @@
       112,
       113,
       114,
-      121
+      121,
+      123
     ],
     "dimainkan": [
       29,
@@ -2000,7 +2017,8 @@
       113,
       114,
       121,
-      122
+      122,
+      123
     ],
     "duel.": [
       13
@@ -2074,7 +2092,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "edukatif": [
       9,
@@ -2130,7 +2149,8 @@
       84
     ],
     "empat": [
-      4
+      4,
+      123
     ],
     "empati": [
       14,
@@ -2190,14 +2210,16 @@
       118,
       119,
       120,
-      121
+      121,
+      123
     ],
     "fasilitasi": [
       72,
       84
     ],
     "festival": [
-      9
+      9,
+      123
     ],
     "file": [
       33
@@ -2374,7 +2396,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "game.": [
       45
@@ -2604,7 +2627,8 @@
       81,
       109,
       116,
-      121
+      121,
+      123
     ],
     "hipotesis": [
       72,
@@ -2642,7 +2666,8 @@
     "ice": [
       23,
       45,
-      47
+      47,
+      123
     ],
     "id": [
       13,
@@ -3012,7 +3037,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "interaktif.": [
       1,
@@ -3078,7 +3104,8 @@
     "islam": [
       8,
       44,
-      79
+      79,
+      123
     ],
     "jagoan": [
       20
@@ -3117,7 +3144,8 @@
     "jawaban": [
       5,
       26,
-      27
+      27,
+      123
     ],
     "jawaban.": [
       26
@@ -3350,7 +3378,8 @@
       17
     ],
     "kehidupan": [
-      28
+      28,
+      123
     ],
     "kejutan": [
       30
@@ -3493,7 +3522,8 @@
       113,
       114,
       116,
-      120
+      120,
+      123
     ],
     "kemandirian": [
       5,
@@ -3516,7 +3546,8 @@
     "keputusan": [
       19,
       22,
-      115
+      115,
+      123
     ],
     "keputusan.": [
       22,
@@ -3612,7 +3643,8 @@
       1,
       16,
       25,
-      41
+      41,
+      123
     ],
     "keterampilan": [
       25,
@@ -3697,7 +3729,8 @@
     "kompetisi": [
       0,
       8,
-      122
+      122,
+      123
     ],
     "kompetitif": [
       23,
@@ -3741,7 +3774,8 @@
       32,
       35,
       46,
-      122
+      122,
+      123
     ],
     "konsep": [
       0,
@@ -3853,7 +3887,8 @@
       113,
       114,
       117,
-      121
+      121,
+      123
     ],
     "kumpulan": [
       68
@@ -3931,7 +3966,8 @@
       67,
       87,
       98,
-      104
+      104,
+      123
     ],
     "layar.": [
       16,
@@ -4114,7 +4150,8 @@
       17,
       47,
       80,
-      83
+      83,
+      123
     ],
     "lompatan": [
       42
@@ -4157,7 +4194,8 @@
       6,
       8,
       44,
-      120
+      120,
+      123
     ],
     "management": [
       55,
@@ -4189,7 +4227,8 @@
       121
     ],
     "mandiri": [
-      6
+      6,
+      123
     ],
     "manggis.": [
       3
@@ -4297,7 +4336,8 @@
       49,
       99,
       120,
-      121
+      121,
+      123
     ],
     "math": [
       3,
@@ -4359,7 +4399,8 @@
       118,
       119,
       120,
-      121
+      121,
+      123
     ],
     "mediapipe": [
       1
@@ -4412,7 +4453,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "melatih": [
       0,
@@ -4461,7 +4503,8 @@
       46,
       48,
       73,
-      122
+      122,
+      123
     ],
     "melewati": [
       15
@@ -4491,7 +4534,8 @@
       116,
       117,
       119,
-      120
+      120,
+      123
     ],
     "memaksimalkan": [
       70
@@ -4607,7 +4651,8 @@
       9,
       32,
       36,
-      40
+      40,
+      123
     ],
     "mempermudah": [
       39
@@ -4696,7 +4741,8 @@
       118,
       119,
       120,
-      121
+      121,
+      123
     ],
     "menebak": [
       13
@@ -4714,7 +4760,8 @@
       71,
       82,
       115,
-      118
+      118,
+      123
     ],
     "mengaitkan": [
       28,
@@ -4729,7 +4776,8 @@
       40
     ],
     "mengambil": [
-      19
+      19,
+      123
     ],
     "mengangkat": [
       17,
@@ -4771,7 +4819,8 @@
       118,
       119,
       120,
-      122
+      122,
+      123
     ],
     "mengenal": [
       14,
@@ -4788,7 +4837,8 @@
       116,
       118,
       119,
-      120
+      120,
+      123
     ],
     "mengenali": [
       13,
@@ -4895,7 +4945,8 @@
       18,
       47,
       119,
-      122
+      122,
+      123
     ],
     "menghidupkan": [
       47
@@ -5018,7 +5069,8 @@
       103,
       119,
       120,
-      121
+      121,
+      123
     ],
     "menyenangkan.": [
       15,
@@ -5128,7 +5180,8 @@
       112,
       113,
       114,
-      122
+      122,
+      123
     ],
     "model": [
       64,
@@ -5228,7 +5281,8 @@
       32,
       42,
       47,
-      118
+      118,
+      123
     ],
     "node": [
       33
@@ -5373,7 +5427,8 @@
       44,
       45,
       79,
-      122
+      122,
+      123
     ],
     "paiifp": [
       79
@@ -5620,7 +5675,8 @@
       94,
       98,
       100,
-      120
+      120,
+      123
     ],
     "pemahaman.": [
       85
@@ -5635,7 +5691,8 @@
       43,
       44,
       45,
-      48
+      48,
+      123
     ],
     "pemain.": [
       18
@@ -5723,7 +5780,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "pembelajaran.": [
       59,
@@ -5819,7 +5877,8 @@
       80,
       93,
       116,
-      118
+      118,
+      123
     ],
     "penentuan": [
       32
@@ -5873,7 +5932,8 @@
     "pengetahuan": [
       14,
       38,
-      59
+      59,
+      123
     ],
     "penggabungan": [
       5,
@@ -6090,7 +6150,8 @@
       44,
       48,
       90,
-      112
+      112,
+      123
     ],
     "pintar": [
       24,
@@ -6467,7 +6528,8 @@
       26
     ],
     "saling": [
-      11
+      11,
+      123
     ],
     "sama": [
       0,
@@ -6503,7 +6565,8 @@
       35,
       45,
       86,
-      98
+      98,
+      123
     ],
     "satuan": [
       32
@@ -6609,7 +6672,8 @@
       118,
       119,
       120,
-      122
+      122,
+      123
     ],
     "sebelum": [
       59,
@@ -6671,7 +6735,8 @@
       12,
       28,
       112,
-      121
+      121,
+      123
     ],
     "sehat": [
       8,
@@ -6706,7 +6771,8 @@
       104,
       108,
       120,
-      122
+      122,
+      123
     ],
     "selektif.": [
       34
@@ -6805,7 +6871,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "seru.": [
       49
@@ -6822,7 +6889,8 @@
       48,
       49,
       91,
-      95
+      95,
+      123
     ],
     "setiap": [
       49,
@@ -7006,7 +7074,8 @@
       36,
       41,
       43,
-      45
+      45,
+      123
     ],
     "soal.": [
       9
@@ -7043,7 +7112,8 @@
       113,
       114,
       121,
-      122
+      122,
+      123
     ],
     "solusi": [
       87
@@ -7059,7 +7129,8 @@
     "sosial": [
       74,
       84,
-      91
+      91,
+      123
     ],
     "space": [
       43,
@@ -7103,7 +7174,8 @@
       45,
       47,
       49,
-      122
+      122,
+      123
     ],
     "squad": [
       4,
@@ -7125,7 +7197,8 @@
       112,
       113,
       114,
-      122
+      122,
+      123
     ],
     "squad.": [
       5,
@@ -7279,13 +7352,15 @@
       83,
       102,
       108,
-      122
+      122,
+      123
     ],
     "tantangan": [
       2,
       18,
       119,
-      122
+      122,
+      123
     ],
     "tanzib": [
       44,
@@ -7367,7 +7442,8 @@
     ],
     "teknologi": [
       78,
-      108
+      108,
+      123
     ],
     "teks": [
       52
@@ -7419,7 +7495,8 @@
       114,
       118,
       120,
-      122
+      122,
+      123
     ],
     "terisi": [
       11
@@ -7450,7 +7527,8 @@
     ],
     "tersedia": [
       41,
-      121
+      121,
+      123
     ],
     "tersedia.": [
       26
@@ -7584,7 +7662,8 @@
       112,
       113,
       114,
-      122
+      122,
+      123
     ],
     "trio.": [
       36
@@ -7715,7 +7794,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "upload": [
       37
@@ -7927,7 +8007,8 @@
       119,
       120,
       121,
-      122
+      122,
+      123
     ],
     "z": [
       5
@@ -8168,7 +8249,8 @@
     ],
     "efek": [
       100,
-      122
+      122,
+      123
     ],
     "menjamin": [
       100
@@ -8503,7 +8585,8 @@
       108,
       119,
       120,
-      122
+      122,
+      123
     ],
     "wujud": [
       109
@@ -8656,7 +8739,8 @@
     "tiga": [
       110,
       118,
-      122
+      122,
+      123
     ],
     "yaitu": [
       110,
@@ -8734,7 +8818,8 @@
       111,
       112,
       113,
-      114
+      114,
+      123
     ],
     "pelestarian": [
       110
@@ -8834,7 +8919,8 @@
     ],
     "hari": [
       112,
-      121
+      121,
+      123
     ],
     "membiasakan": [
       112
@@ -9007,7 +9093,8 @@
       115
     ],
     "konteks": [
-      115
+      115,
+      123
     ],
     "mampu": [
       115,
@@ -9132,14 +9219,16 @@
       116
     ],
     "sikap": [
-      116
+      116,
+      123
     ],
     "peduli": [
       116
     ],
     "sistem": [
       117,
-      121
+      121,
+      123
     ],
     "peredaran": [
       117
@@ -9205,13 +9294,15 @@
       117,
       118,
       119,
-      121
+      121,
+      123
     ],
     "didik": [
       117,
       118,
       119,
-      121
+      121,
+      123
     ],
     "pertukaran": [
       117
@@ -9473,10 +9564,12 @@
       122
     ],
     "ramadhan": [
-      122
+      122,
+      123
     ],
     "ramadan": [
-      122
+      122,
+      123
     ],
     "menabuh": [
       122
@@ -9497,7 +9590,8 @@
       122
     ],
     "animasi": [
-      122
+      122,
+      123
     ],
     "penabuh": [
       122
@@ -9512,10 +9606,12 @@
       122
     ],
     "selama": [
-      122
+      122,
+      123
     ],
     "menit": [
-      122
+      122,
+      123
     ],
     "menyambut": [
       122
@@ -9524,10 +9620,12 @@
       122
     ],
     "pesantren": [
-      122
+      122,
+      123
     ],
     "kilat": [
-      122
+      122,
+      123
     ],
     "ngabuburit": [
       122
@@ -9536,16 +9634,72 @@
       122
     ],
     "budi": [
-      122
+      122,
+      123
     ],
     "pekerti": [
-      122
+      122,
+      123
     ],
     "tempo": [
       122
     ],
     "tradisi": [
       122
+    ],
+    "championship": [
+      123
+    ],
+    "menyalakan": [
+      123
+    ],
+    "menara": [
+      123
+    ],
+    "lentera": [
+      123
+    ],
+    "islami": [
+      123
+    ],
+    "menunggu": [
+      123
+    ],
+    "lain": [
+      123
+    ],
+    "pengayaan": [
+      123
+    ],
+    "pondok": [
+      123
+    ],
+    "cerdas": [
+      123
+    ],
+    "cermat": [
+      123
+    ],
+    "puasa": [
+      123
+    ],
+    "ibadah": [
+      123
+    ],
+    "akhlak": [
+      123
+    ],
+    "mulia": [
+      123
+    ],
+    "keislaman": [
+      123
+    ],
+    "kejujuran": [
+      123
+    ],
+    "menghargai": [
+      123
     ]
   },
   "locale": "id",
@@ -11925,6 +12079,21 @@
       "gradeDisplay": "",
       "subjectDisplay": "PAI & Budi Pekerti, Seni Budaya",
       "isAlternateLocaleFallback": false
+    },
+    "44e99d08-f6b2-48b2-bb6d-63e904cee52c": {
+      "locale": "id",
+      "title": "Ramadan Championship – Game Kuis PAI & Pesantren Kilat",
+      "description": "Ramadan Championship adalah game edukasi PAI interaktif bertema Ramadan (Ramadhan) yang menghadirkan kompetisi menyalakan menara lentera melalui tantangan kuis Islami selama tiga menit.\n\nTersedia mode SOLO, DUEL, TRIO dan SQUAD untuk satu hingga empat pemain dalam satu layar. Dilengkapi 855 soal PAI dan 216 soal festival Ramadan, pilihan fase pembelajaran, efek audio, animasi lentera, serta sistem kompetisi mandiri tanpa menunggu jawaban pemain lain.\n\nCocok sebagai media pengayaan pembelajaran PAI, kegiatan pesantren kilat, pondok Ramadan, lomba cerdas cermat Islam dan ice breaking Islami di sekolah.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "- Memperkuat pemahaman peserta didik terhadap materi Pendidikan Agama Islam dan Budi Pekerti sesuai fase pembelajaran.\n- Mengenal dan memahami makna Ramadan, puasa, ibadah, akhlak mulia serta nilai-nilai kepedulian sosial.\n- Menerapkan pengetahuan keislaman dalam konteks kehidupan sehari-hari.\n- Melatih konsentrasi, ketepatan, dan kemampuan mengambil keputusan melalui kuis interaktif.\n- Mengembangkan sportivitas, kejujuran, dan sikap saling menghargai melalui kompetisi yang menyenangkan.\n- Mendukung kegiatan pesantren kilat, pondok Ramadan, cerdas cermat Islam, dan pengayaan pembelajaran PAI berbasis teknologi."
+      ],
+      "routePath": "/game/game-ramadhan-ramadan-championship-kuis-pai",
+      "observedUrl": "https://papaninteraktif.com/game/game-ramadhan-ramadan-championship-kuis-pai",
+      "gradeDisplay": "",
+      "subjectDisplay": "PAI & Budi Pekerti",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11996,7 +12165,10 @@
       "bpm",
       "vas",
       "isi",
-      "pai"
+      "pai",
+      "855",
+      "216",
+      "ice"
     ],
     "4": [
       "17an",
@@ -12165,7 +12337,8 @@
       "vili",
       "usus",
       "suci",
-      "budi"
+      "budi",
+      "lain"
     ],
     "5": [
       ".xlsx",
@@ -12424,7 +12597,9 @@
       "combo",
       "menit",
       "kilat",
-      "tempo"
+      "tempo",
+      "puasa",
+      "mulia"
     ],
     "6": [
       "20satu",
@@ -12668,7 +12843,14 @@
       "diajak",
       "piring",
       "battle",
-      "selama"
+      "selama",
+      "menara",
+      "islami",
+      "pondok",
+      "cerdas",
+      "cermat",
+      "ibadah",
+      "akhlak"
     ],
     "7": [
       "20garis",
@@ -12909,7 +13091,8 @@
       "penabuh",
       "membran",
       "pekerti",
-      "tradisi"
+      "tradisi",
+      "lentera"
     ],
     "8": [
       "academy.",
@@ -13090,7 +13273,8 @@
       "jelajahi",
       "pemindai",
       "ramadhan",
-      "keseruan"
+      "keseruan",
+      "menunggu"
     ],
     "9": [
       "abstraksi",
@@ -13245,7 +13429,10 @@
       "fungsinya",
       "menyambut",
       "pesantren",
-      "instalasi"
+      "instalasi",
+      "pengayaan",
+      "keislaman",
+      "kejujuran"
     ],
     "10": [
       "alternatif",
@@ -13363,7 +13550,9 @@
       "smartphone",
       "menyajikan",
       "merumuskan",
-      "ngabuburit"
+      "ngabuburit",
+      "menyalakan",
+      "menghargai"
     ],
     "11": [
       "berdasarkan",
@@ -13517,7 +13706,8 @@
       "keseimbangan",
       "transportasi",
       "perlengkapan",
-      "dimanfaatkan"
+      "dimanfaatkan",
+      "championship"
     ],
     "13": [
       "aksesibilitas",

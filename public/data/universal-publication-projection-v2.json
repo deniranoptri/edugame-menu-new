@@ -1197,6 +1197,147 @@
         "state": "published",
         "publishedAt": "2026-12-31T11:24:30.900Z"
       }
+    },
+    {
+      "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+      "entityKind": "product_resource",
+      "primaryCategory": "educational_games",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_1",
+            "grade_2",
+            "grade_3",
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti"
+          ],
+          "phases": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "level": "smp",
+          "stageIds": [
+            "stage_smp"
+          ],
+          "gradeIds": [
+            "grade_7",
+            "grade_8",
+            "grade_9"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti"
+          ],
+          "phases": [
+            "D"
+          ]
+        },
+        {
+          "level": "sma",
+          "stageIds": [
+            "stage_sma"
+          ],
+          "gradeIds": [
+            "grade_10",
+            "grade_11",
+            "grade_12"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti"
+          ],
+          "phases": [
+            "E",
+            "F"
+          ]
+        },
+        {
+          "level": "smk",
+          "stageIds": [
+            "stage_smk"
+          ],
+          "gradeIds": [
+            "grade_10",
+            "grade_11",
+            "grade_12"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti"
+          ],
+          "phases": [
+            "E",
+            "F"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd",
+        "stage_smp",
+        "stage_sma",
+        "stage_smk"
+      ],
+      "gradeIds": [
+        "grade_1",
+        "grade_2",
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6",
+        "grade_7",
+        "grade_8",
+        "grade_9",
+        "grade_10",
+        "grade_11",
+        "grade_12"
+      ],
+      "subjectIds": [
+        "subject_pai_budi_pekerti"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Ramadan Championship – Game Kuis PAI & Pesantren Kilat",
+          "description": "Ramadan Championship adalah game edukasi PAI interaktif bertema Ramadan (Ramadhan) yang menghadirkan kompetisi menyalakan menara lentera melalui tantangan kuis Islami selama tiga menit.\n\nTersedia mode SOLO, DUEL, TRIO dan SQUAD untuk satu hingga empat pemain dalam satu layar. Dilengkapi 855 soal PAI dan 216 soal festival Ramadan, pilihan fase pembelajaran, efek audio, animasi lentera, serta sistem kompetisi mandiri tanpa menunggu jawaban pemain lain.\n\nCocok sebagai media pengayaan pembelajaran PAI, kegiatan pesantren kilat, pondok Ramadan, lomba cerdas cermat Islam dan ice breaking Islami di sekolah.",
+          "routePath": "/game/game-ramadhan-ramadan-championship-kuis-pai",
+          "observedUrl": "https://papaninteraktif.com/game/game-ramadhan-ramadan-championship-kuis-pai",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Ramadan Championship – Islamic Education Quiz Game",
+          "description": "Ramadan Championship is an interactive Islamic education quiz game that celebrates the spirit of Ramadan through an exciting three-minute lantern-lighting competition.\n\nFeaturing SOLO, DUEL, TRIO, and SQUAD modes, the game allows one to four players to compete independently on a shared screen without waiting for other players to answer.\n\nWith 855 Islamic education questions and 216 Ramadan-themed festival questions, the game offers multiple learning levels, animated lantern towers, immersive sound effects, original background audio, and dynamic scoring.\n\nDesigned for interactive flat panels, touchscreen devices, tablets, and computers, Ramadan Championship is suitable for Ramadan school programs, Islamic studies lessons, Islamic quiz competitions, classroom icebreakers, and enrichment activities.",
+          "routePath": "/en/game/ramadan-championship-islamic-quiz-game",
+          "observedUrl": "https://papaninteraktif.com/en/game/ramadan-championship-islamic-quiz-game",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/44e99d08-f6b2-48b2-bb6d-63e904cee52c.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2027-01-01T02:35:20.677Z"
+      }
     }
   ],
   "articles": [
