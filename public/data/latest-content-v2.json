@@ -425,6 +425,21 @@
       "thumbnail": "/assets/creator-publications/44e99d08-f6b2-48b2-bb6d-63e904cee52c.avif",
       "publishedAt": "2027-01-01T02:35:20.677Z",
       "visibility": "published"
+    },
+    {
+      "id": "71a18024-4007-4459-8956-fe6a5161bce5",
+      "categoryId": "interactive_learning_media",
+      "title": {
+        "id": "My Ramadan Worship: Petualangan 7 Dunia Ibadah & Adab Ramadan Anak",
+        "en": "My Ramadan Worship: 7 Interactive Worlds of Ramadan Habits for Kids"
+      },
+      "routes": {
+        "id": "/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+        "en": "/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids"
+      },
+      "thumbnail": "/assets/creator-publications/71a18024-4007-4459-8956-fe6a5161bce5.avif",
+      "publishedAt": "2027-01-01T05:09:50.487Z",
+      "visibility": "published"
     }
   ]
 }

@@ -486,6 +486,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "71a18024-4007-4459-8956-fe6a5161bce5": {
+      "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
+      "url": "https://ibadah-ramadan.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -2824,6 +2834,120 @@
       },
       "academic": {
         "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "71a18024-4007-4459-8956-fe6a5161bce5": {
+      "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/71a18024-4007-4459-8956-fe6a5161bce5.avif",
+      "phase": [
+        "FONDASI",
+        "A",
+        "B",
+        "C"
+      ],
+      "pedagogicalProfile": "mixed",
+      "academicTargets": [
+        {
+          "level": "foundation",
+          "grades": [],
+          "subjects": []
+        },
+        {
+          "level": "sd",
+          "grades": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_pai_budi_pekerti"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "PAUD / TK · SD / MI",
+          "phase": "Fondasi, A, B, C",
+          "classroom": "PAUD/TK, 1, 2, 3, 4, 5, 6",
+          "subject": "PAI & Budi Pekerti"
+        },
+        "en": {
+          "level": "Preschool / Kindergarten · Elementary",
+          "phase": "Foundation, A, B, C",
+          "classroom": "PAUD/TK, 1, 2, 3, 4, 5, 6",
+          "subject": "Islamic Education"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "PAUD / TK · SD / MI",
+        "classroom": "PAUD/TK, 1, 2, 3, 4, 5, 6",
+        "subject": "PAI & Budi Pekerti",
+        "profile": "mixed"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "My Ramadan Worship adalah media pembelajaran interaktif bilingual (Indonesia–Inggris) yang dirancang khusus untuk siswa PAUD, TK, dan SD/MI kelas rendah. Melalui 7 Dunia Petualangan—Belajar Wudu, Salat Tarawih, Al-Qur'an, Doa Harian, Sedekah & Zakat, Adab di Masjid, hingga Lailatul Qadar—anak-anak diajak mengenal ibadah Ramadan secara visual, ceria, dan bermakna.\n\nDilengkapi ilustrasi penuh warna, panduan suara interaktif, kuis permainan, refleksi perasaan, serta Paspor Petualang berisi stempel pencapaian, media ini sangat ideal untuk kegiatan Pesantren Kilat (Sanlat), pembelajaran PAI di kelas menggunakan Papan Tulis Interaktif (IFP) atau Chromebook, maupun belajar mandiri bersama orang tua di rumah.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "PAI & Budi Pekerti",
+          "body": "",
+          "objectives": [
+            "Peserta didik mampu mengenal dan mengurutkan tata cara ibadah dasar Ramadan (wudu, salat tarawih, dan adab membaca Al-Qur'an) secara interaktif.",
+            "Peserta didik mampu melafalkan doa-doa harian Ramadan serta memahami makna berbagi melalui sedekah dan zakat fitrah.",
+            "Peserta didik mampu menerapkan adab yang baik di masjid serta menumbuhkan rasa cinta, semangat, dan refleksi positif selama bulan Ramadan."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka media di Papan Tulis Interaktif (IFP), proyektor, atau Chromebook siswa.",
+            "Pilih bahasa (ID/EN) di pojok kanan atas dan klik \"Ruang Guru\" untuk melihat panduan materi.",
+            "Klik \"Jelajah 7 Dunia\", pilih topik ibadah hari ini (W01–W07), lalu ajak siswa bergantian menyentuh layar pada 4 tahap: Kenali, Berinteraksi, Bermain, dan Refleksi.",
+            "Setelah selesai, buka \"Paspor Petualang\" untuk mengumpulkan stempel kelas bersama-sama.",
+            "Klik \"Mulai Belajar\" atau pilih salah satu dari 7 Dunia Ibadah.",
+            "Ketuk setiap kartu bergambar untuk mendengarkan pelafalan nama dan penjelasannya.",
+            "Selesaikan mini-game interaktif dan pilih emoji perasaan pada tahap Refleksi untuk membuka stempel di Paspor Petualang."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "My Ramadan Worship is a bilingual (Indonesian–English) interactive learning media designed for preschool and early elementary students. Across 7 colorful worlds—Wudu, Tarawih Prayer, Al-Qur'an, Daily Duas, Charity & Zakat, Mosque Etiquette, and Lailatul Qadar—children explore Ramadan worship through engaging visuals, voice narration, mini-games, and reflection activities.\n\nBuilt for Interactive Flat Panels (IFP), Chromebooks, tablets, and smartphones, it features a Teacher Workspace and an Explorer Passport with collectible stamps to make Ramadan lessons fun at school and at home.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Islamic Education",
+          "body": "",
+          "objectives": [
+            "Students can identify and sequence foundational Ramadan worship practices (wudu, Tarawih prayer, and Qur'an etiquette) interactively.",
+            "Students can recite daily Ramadan duas and understand the value of generosity through charity (sadaqah) and zakat.",
+            "Students can demonstrate good mosque etiquette and express positive reflection toward Ramadan habits in daily life."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Launch the media on an Interactive Flat Panel (IFP), projector, or student Chromebooks.",
+            "Switch language (ID/EN) at the top bar and use the Teacher Workspace for quick lesson guidance.",
+            "Open \"Explore 7 Worlds\" (W01–W07) and guide students through all 4 stages: Discover, Interact, Play, and Reflect.",
+            "Tap \"Start Learning\" or pick any of the 7 Ramadan Worlds.",
+            "Tap each illustrated item to hear its audio pronunciation and learn its meaning.",
+            "Complete the mini-game and reflection check-in to unlock stamps in the Explorer Passport."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
         "connections": [],
         "officialCertification": false
       }

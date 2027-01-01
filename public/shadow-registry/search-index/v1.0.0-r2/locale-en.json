@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-44e99d08",
+  "indexVersion": "2.0.0-local-preview+mc08-71a18024",
   "invertedIndex": {
     "1": [
       4,
@@ -80,7 +80,8 @@
       25,
       39,
       45,
-      116
+      116,
+      124
     ],
     "9": [
       20,
@@ -300,7 +301,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "abilities.": [
       24
@@ -376,7 +378,8 @@
       45,
       49,
       104,
-      118
+      118,
+      124
     ],
     "action": [
       39
@@ -408,7 +411,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "activities.": [
       37,
@@ -470,7 +474,8 @@
       2
     ],
     "al": [
-      8
+      8,
+      124
     ],
     "algorithm": [
       36
@@ -586,7 +591,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "anagram": [
       20
@@ -699,7 +705,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "angka": [
       4,
@@ -1021,7 +1028,8 @@
       112,
       113,
       114,
-      116
+      116,
+      124
     ],
     "biodiversity": [
       38,
@@ -1120,7 +1128,8 @@
       20,
       26,
       40,
-      116
+      116,
+      124
     ],
     "bungas": [
       42
@@ -1158,7 +1167,8 @@
       109,
       118,
       119,
-      120
+      120,
+      124
     ],
     "capacity.": [
       15
@@ -1263,10 +1273,12 @@
       113,
       114,
       119,
-      122
+      122,
+      124
     ],
     "chromebooks": [
-      49
+      49,
+      124
     ],
     "cilik": [
       12
@@ -1716,7 +1728,8 @@
       40
     ],
     "daily": [
-      2
+      2,
+      124
     ],
     "damkar": [
       16
@@ -1769,7 +1782,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "desktop": [
       13
@@ -2070,7 +2084,8 @@
       63,
       91,
       103,
-      119
+      119,
+      124
     ],
     "easy": [
       41,
@@ -2141,7 +2156,8 @@
       118,
       121,
       122,
-      123
+      123,
+      124
     ],
     "educational": [
       1,
@@ -2259,7 +2275,8 @@
       118,
       119,
       120,
-      121
+      121,
+      124
     ],
     "emergency": [
       2,
@@ -2321,7 +2338,8 @@
       26,
       43,
       120,
-      121
+      121,
+      124
     ],
     "engineering": [
       88
@@ -2338,7 +2356,8 @@
       44,
       45,
       116,
-      121
+      121,
+      124
     ],
     "enhance": [
       10,
@@ -2447,7 +2466,8 @@
       118,
       119,
       120,
-      121
+      121,
+      124
     ],
     "exponent": [
       43
@@ -2601,7 +2621,8 @@
       118,
       121,
       122,
-      123
+      123,
+      124
     ],
     "flexible": [
       6
@@ -2700,7 +2721,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "forest": [
       19,
@@ -2750,7 +2772,8 @@
       24,
       40,
       44,
-      119
+      119,
+      124
     ],
     "four": [
       17,
@@ -2864,7 +2887,8 @@
       66,
       101,
       107,
-      121
+      121,
+      124
     ],
     "gamification": [
       66
@@ -3029,7 +3053,8 @@
       29,
       103,
       112,
-      121
+      121,
+      124
     ],
     "hand": [
       3,
@@ -3182,7 +3207,8 @@
       118,
       119,
       120,
-      121
+      121,
+      124
     ],
     "ifp": [
       4,
@@ -3214,7 +3240,8 @@
       88,
       89,
       116,
-      118
+      118,
+      124
     ],
     "ifp.": [
       51,
@@ -3316,7 +3343,8 @@
       118,
       119,
       121,
-      122
+      122,
+      124
     ],
     "including": [
       8,
@@ -3368,7 +3396,8 @@
       119,
       120,
       121,
-      122
+      122,
+      124
     ],
     "indonesias": [
       17,
@@ -3508,7 +3537,8 @@
       119,
       121,
       122,
-      123
+      123,
+      124
     ],
     "interactively.": [
       27,
@@ -3658,7 +3688,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "islamic": [
       8,
@@ -3667,7 +3698,8 @@
       45,
       104,
       122,
-      123
+      123,
+      124
     ],
     "it": [
       27,
@@ -3676,7 +3708,8 @@
       104,
       117,
       119,
-      121
+      121,
+      124
     ],
     "its": [
       7
@@ -3811,7 +3844,8 @@
     ],
     "kids": [
       16,
-      104
+      104,
+      124
     ],
     "kindergarten": [
       0,
@@ -3982,7 +4016,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "learningresource": [
       38
@@ -4002,7 +4037,8 @@
       28,
       118,
       120,
-      123
+      123,
+      124
     ],
     "lessons.": [
       44
@@ -4333,7 +4369,8 @@
     "media": [
       63,
       66,
-      96
+      96,
+      124
     ],
     "mediapipe": [
       1
@@ -4572,7 +4609,8 @@
     "narration": [
       5,
       107,
-      117
+      117,
+      124
     ],
     "nas": [
       8
@@ -4704,7 +4742,8 @@
       118,
       120,
       121,
-      123
+      123,
+      124
     ],
     "offer": [
       26
@@ -4848,7 +4887,8 @@
       116,
       121,
       122,
-      123
+      123,
+      124
     ],
     "panels.": [
       0,
@@ -5158,7 +5198,8 @@
       45,
       49,
       57,
-      103
+      103,
+      124
     ],
     "powers": [
       43
@@ -5276,7 +5317,8 @@
       112,
       113,
       114,
-      116
+      116,
+      124
     ],
     "presentations": [
       33
@@ -5859,7 +5901,8 @@
       118,
       119,
       120,
-      123
+      123,
+      124
     ],
     "science": [
       7,
@@ -5997,7 +6040,8 @@
     ],
     "sequence": [
       4,
-      121
+      121,
+      124
     ],
     "sequencing": [
       4,
@@ -6505,7 +6549,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "students.": [
       26
@@ -6703,7 +6748,8 @@
       94,
       103,
       106,
-      109
+      109,
+      124
     ],
     "teachers": [
       33,
@@ -6861,7 +6907,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "their": [
       14,
@@ -6929,7 +6976,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "tickets": [
       33
@@ -7043,7 +7091,8 @@
       119,
       120,
       122,
-      123
+      123,
+      124
     ],
     "toggle.": [
       41
@@ -7203,7 +7252,8 @@
       113,
       116,
       117,
-      121
+      121,
+      124
     ],
     "understanding": [
       18,
@@ -7293,7 +7343,8 @@
       115
     ],
     "value": [
-      32
+      32,
+      124
     ],
     "values": [
       32,
@@ -7426,7 +7477,8 @@
     "voice": [
       5,
       9,
-      117
+      117,
+      124
     ],
     "war": [
       0,
@@ -7526,7 +7578,8 @@
       116,
       118,
       122,
-      123
+      123,
+      124
     ],
     "within": [
       13,
@@ -7575,7 +7628,8 @@
     "workspace": [
       33,
       106,
-      109
+      109,
+      124
     ],
     "workspace.": [
       56
@@ -7598,7 +7652,8 @@
       113,
       114,
       116,
-      119
+      119,
+      124
     ],
     "writing": [
       21
@@ -7980,7 +8035,8 @@
       103
     ],
     "my": [
-      103
+      103,
+      124
     ],
     "wonderful": [
       103
@@ -8089,7 +8145,8 @@
       108
     ],
     "home": [
-      104
+      104,
+      124
     ],
     "environments": [
       104,
@@ -8104,7 +8161,8 @@
       104,
       116,
       121,
-      123
+      123,
+      124
     ],
     "enabled": [
       104
@@ -8218,7 +8276,8 @@
     ],
     "explorer": [
       107,
-      114
+      114,
+      124
     ],
     "indonesia": [
       107,
@@ -8252,7 +8311,8 @@
       121
     ],
     "passport": [
-      107
+      107,
+      124
     ],
     "symbols": [
       107
@@ -8297,7 +8357,8 @@
     ],
     "mini": [
       109,
-      117
+      117,
+      124
     ],
     "cycle": [
       109
@@ -8471,7 +8532,8 @@
       111,
       112,
       113,
-      114
+      114,
+      124
     ],
     "characteristics": [
       111,
@@ -8768,7 +8830,8 @@
     ],
     "demonstrate": [
       115,
-      119
+      119,
+      124
     ],
     "responsible": [
       115
@@ -8820,7 +8883,8 @@
       116
     ],
     "visuals": [
-      116
+      116,
+      124
     ],
     "tailored": [
       116
@@ -9099,7 +9163,8 @@
       119
     ],
     "colorful": [
-      119
+      119,
+      124
     ],
     "feedback": [
       119
@@ -9222,10 +9287,12 @@
       121
     ],
     "reflection": [
-      121
+      121,
+      124
     ],
     "smartphones": [
-      121
+      121,
+      124
     ],
     "created": [
       121
@@ -9259,7 +9326,8 @@
     ],
     "ramadan": [
       122,
-      123
+      123,
+      124
     ],
     "rhythm": [
       122
@@ -9373,7 +9441,8 @@
       123
     ],
     "worship": [
-      123
+      123,
+      124
     ],
     "moral": [
       123
@@ -9398,6 +9467,81 @@
     ],
     "enhanced": [
       123
+    ],
+    "wudu": [
+      124
+    ],
+    "tarawih": [
+      124
+    ],
+    "prayer": [
+      124
+    ],
+    "qur": [
+      124
+    ],
+    "duas": [
+      124
+    ],
+    "charity": [
+      124
+    ],
+    "zakat": [
+      124
+    ],
+    "mosque": [
+      124
+    ],
+    "etiquette": [
+      124
+    ],
+    "lailatul": [
+      124
+    ],
+    "qadar": [
+      124
+    ],
+    "collectible": [
+      124
+    ],
+    "stamps": [
+      124
+    ],
+    "make": [
+      124
+    ],
+    "fun": [
+      124
+    ],
+    "at": [
+      124
+    ],
+    "practices": [
+      124
+    ],
+    "interactively": [
+      124
+    ],
+    "recite": [
+      124
+    ],
+    "generosity": [
+      124
+    ],
+    "sadaqah": [
+      124
+    ],
+    "good": [
+      124
+    ],
+    "express": [
+      124
+    ],
+    "toward": [
+      124
+    ],
+    "life": [
+      124
     ]
   },
   "locale": "en",
@@ -11572,6 +11716,23 @@
       "gradeDisplay": "",
       "subjectDisplay": "Islamic Education",
       "isAlternateLocaleFallback": false
+    },
+    "71a18024-4007-4459-8956-fe6a5161bce5": {
+      "locale": "en",
+      "title": "My Ramadan Worship: 7 Interactive Worlds of Ramadan Habits for Kids",
+      "description": "My Ramadan Worship is a bilingual (Indonesian–English) interactive learning media designed for preschool and early elementary students. Across 7 colorful worlds—Wudu, Tarawih Prayer, Al-Qur'an, Daily Duas, Charity & Zakat, Mosque Etiquette, and Lailatul Qadar—children explore Ramadan worship through engaging visuals, voice narration, mini-games, and reflection activities.\n\nBuilt for Interactive Flat Panels (IFP), Chromebooks, tablets, and smartphones, it features a Teacher Workspace and an Explorer Passport with collectible stamps to make Ramadan lessons fun at school and at home.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Students can identify and sequence foundational Ramadan worship practices (wudu, Tarawih prayer, and Qur'an etiquette) interactively.",
+        "Students can recite daily Ramadan duas and understand the value of generosity through charity (sadaqah) and zakat.",
+        "Students can demonstrate good mosque etiquette and express positive reflection toward Ramadan habits in daily life."
+      ],
+      "routePath": "/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids",
+      "observedUrl": "https://papaninteraktif.com/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids",
+      "gradeDisplay": "",
+      "subjectDisplay": "Islamic Education",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -11616,7 +11777,9 @@
       "as",
       "5d",
       "18",
-      "up"
+      "up",
+      "al",
+      "at"
     ],
     "3": [
       "and",
@@ -11654,7 +11817,9 @@
       "isi",
       "eye",
       "855",
-      "216"
+      "216",
+      "qur",
+      "fun"
     ],
     "4": [
       "17an",
@@ -11819,7 +11984,12 @@
       "star",
       "abab",
       "body",
-      "main"
+      "main",
+      "wudu",
+      "duas",
+      "make",
+      "good",
+      "life"
     ],
     "5": [
       "about",
@@ -12049,7 +12219,9 @@
       "drums",
       "notes",
       "other",
-      "moral"
+      "moral",
+      "zakat",
+      "qadar"
     ],
     "6": [
       "20satu",
@@ -12277,7 +12449,12 @@
       "allows",
       "offers",
       "towers",
-      "mutual"
+      "mutual",
+      "prayer",
+      "mosque",
+      "stamps",
+      "recite",
+      "toward"
     ],
     "7": [
       "20garis",
@@ -12520,7 +12697,11 @@
       "fasting",
       "worship",
       "honesty",
-      "respect"
+      "respect",
+      "tarawih",
+      "charity",
+      "sadaqah",
+      "express"
     ],
     "8": [
       "abstract",
@@ -12754,7 +12935,8 @@
       "original",
       "suitable",
       "programs",
-      "enhanced"
+      "enhanced",
+      "lailatul"
     ],
     "9": [
       "accuracy.",
@@ -12920,7 +13102,9 @@
       "celebrate",
       "character",
       "knowledge",
-      "enjoyable"
+      "enjoyable",
+      "etiquette",
+      "practices"
     ],
     "10": [
       "abilities.",
@@ -13054,7 +13238,8 @@
       "celebrates",
       "background",
       "enrichment",
-      "situations"
+      "situations",
+      "generosity"
     ],
     "11": [
       "activities.",
@@ -13151,7 +13336,8 @@
       "smartphones",
       "communicate",
       "reflections",
-      "icebreakers"
+      "icebreakers",
+      "collectible"
     ],
     "12": [
       "appreciation",
@@ -13229,7 +13415,8 @@
       "investigating",
       "hallucination",
       "supplementary",
-      "independently"
+      "independently",
+      "interactively"
     ],
     "14": [
       "classification",

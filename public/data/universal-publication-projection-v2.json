@@ -1338,6 +1338,99 @@
         "state": "published",
         "publishedAt": "2027-01-01T02:35:20.677Z"
       }
+    },
+    {
+      "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "foundation",
+          "stageIds": [
+            "stage_paud",
+            "stage_tk"
+          ],
+          "gradeIds": [],
+          "subjectIds": [],
+          "phases": [
+            "FONDASI"
+          ]
+        },
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_1",
+            "grade_2",
+            "grade_3",
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_pai_budi_pekerti"
+          ],
+          "phases": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_paud",
+        "stage_tk",
+        "stage_sd"
+      ],
+      "gradeIds": [
+        "grade_1",
+        "grade_2",
+        "grade_3",
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_pai_budi_pekerti"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "My Ramadan Worship: Petualangan 7 Dunia Ibadah & Adab Ramadan Anak",
+          "description": "My Ramadan Worship adalah media pembelajaran interaktif bilingual (Indonesia–Inggris) yang dirancang khusus untuk siswa PAUD, TK, dan SD/MI kelas rendah. Melalui 7 Dunia Petualangan—Belajar Wudu, Salat Tarawih, Al-Qur'an, Doa Harian, Sedekah & Zakat, Adab di Masjid, hingga Lailatul Qadar—anak-anak diajak mengenal ibadah Ramadan secara visual, ceria, dan bermakna.\n\nDilengkapi ilustrasi penuh warna, panduan suara interaktif, kuis permainan, refleksi perasaan, serta Paspor Petualang berisi stempel pencapaian, media ini sangat ideal untuk kegiatan Pesantren Kilat (Sanlat), pembelajaran PAI di kelas menggunakan Papan Tulis Interaktif (IFP) atau Chromebook, maupun belajar mandiri bersama orang tua di rumah.",
+          "routePath": "/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+          "observedUrl": "https://papaninteraktif.com/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "My Ramadan Worship: 7 Interactive Worlds of Ramadan Habits for Kids",
+          "description": "My Ramadan Worship is a bilingual (Indonesian–English) interactive learning media designed for preschool and early elementary students. Across 7 colorful worlds—Wudu, Tarawih Prayer, Al-Qur'an, Daily Duas, Charity & Zakat, Mosque Etiquette, and Lailatul Qadar—children explore Ramadan worship through engaging visuals, voice narration, mini-games, and reflection activities.\n\nBuilt for Interactive Flat Panels (IFP), Chromebooks, tablets, and smartphones, it features a Teacher Workspace and an Explorer Passport with collectible stamps to make Ramadan lessons fun at school and at home.",
+          "routePath": "/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids",
+          "observedUrl": "https://papaninteraktif.com/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/71a18024-4007-4459-8956-fe6a5161bce5.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2027-01-01T05:09:50.487Z"
+      }
     }
   ],
   "articles": [

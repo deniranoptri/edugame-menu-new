@@ -1,0 +1,99 @@
+{
+  "contentId": "71a18024-4007-4459-8956-fe6a5161bce5",
+  "revisionId": "d31656e7-65b2-4819-8807-e81639bb53b6",
+  "reviewId": "a21afcee-2359-43ad-9025-299a4fa81411",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2027-01-01T05:09:50.487Z",
+  "oldCanonicalCount": 229,
+  "newCanonicalCount": 231,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+    "en": "https://papaninteraktif.com/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids"
+  },
+  "assetPath": "/assets/creator-publications/71a18024-4007-4459-8956-fe6a5161bce5.avif",
+  "destination": "https://ibadah-ramadan.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "9fd773c84fb270af5f9c6de1f8a41406e107ac6fd8c72ecc7c028cba8ba2e0c5",
+      "bytes": 183866
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "15e10e0bd8cdf1f8c852a916f9551ced1f21177fe4ec256ecc9e83383c3c8214",
+      "bytes": 215749
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "6c2ee9eb206e56fb963bcf716b8f3cfead4cae3017c6f67f969dd32deb701948",
+      "bytes": 267320
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "dd9feb8193e843f95de14059a43b96b45f1896312fe2b09ad4c5543299a12fd5",
+      "bytes": 249904
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "6ee220654b6aeeb0f2409ee247a9622028eb1795c1e5a90e318264d2d157e82c",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "30b7454ddb9b05a6a432a2f38f9e71be8e8929aff2a7e748fbea4f6e12ae9ac2",
+      "bytes": 67652
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "d71b86f7cb97147ac09900c05a16b7c7d7fe87fd9321f710de196c2ca48d71e9",
+      "bytes": 38428
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "59cee7884611efe0edf494a27be83823677a4fd510babd27385096d6033fc344",
+      "bytes": 149727
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "b182670168a3b2e1c293ace1224603667749915a46dc5a147306461b64f14ffc",
+      "bytes": 16491
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "72051a64062d4ca34187b342e656ed64fd33b68c3589dd92df627e2ce50f4489",
+      "bytes": 60092
+    },
+    {
+      "path": "public/assets/creator-publications/71a18024-4007-4459-8956-fe6a5161bce5.avif",
+      "sha256": "8bb9a9a0c543f83e24eea6cd33cb0e8ccf3e671936d7f8dde28ebd0895bf6d42",
+      "bytes": 221825
+    },
+    {
+      "path": "public/_mandai-pages/creator-71a18024-4007-4459-8956-fe6a5161bce5-id.html",
+      "sha256": "f01f43339f29db7ec6b176e7ec61cc4abfda67f583b5e98215ff9805226f5b0e",
+      "bytes": 8019
+    },
+    {
+      "path": "public/_mandai-pages/creator-71a18024-4007-4459-8956-fe6a5161bce5-en.html",
+      "sha256": "3997feffb58957822af3a2a19fe0d527ce6b60b232f6b28adb5bdc9ac4044fe4",
+      "bytes": 7813
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "098f65d23bd57795a29ada0afa0e7a987ee222a8bf669f11e473e8ae8452b3d4",
+      "bytes": 24103
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "de31087ccf102c172d034234f3a00337a3fb08292447b0072157d131e81386de",
+      "bytes": 101647
+    }
+  ],
+  "jobId": "cc4fc31b-b45e-4323-940f-97ebde86a1cf",
+  "releaseDigest": "79516cc85b521dee7c936e3e619ff419bbf5dbe75f39dce5da5b7a4fd854c65f"
+}

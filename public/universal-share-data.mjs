@@ -1471,6 +1471,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "44e99d08-f6b2-48b2-bb6d-63e904cee52c",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak": {
+      "canonical": "https://papaninteraktif.com/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids": {
+      "canonical": "https://papaninteraktif.com/en/learning/my-ramadan-worship-interactive-ramadan-game-for-kids",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "71a18024-4007-4459-8956-fe6a5161bce5",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

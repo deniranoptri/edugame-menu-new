@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-44e99d08",
+  "indexVersion": "2.0.0-local-preview+mc08-71a18024",
   "invertedIndex": {
     "1": [
       4,
@@ -84,7 +84,8 @@
       25,
       39,
       45,
-      116
+      116,
+      124
     ],
     "8": [
       5
@@ -351,7 +352,8 @@
       119,
       120,
       122,
-      123
+      123,
+      124
     ],
     "adaptif": [
       5,
@@ -473,7 +475,8 @@
       41
     ],
     "al": [
-      8
+      8,
+      124
     ],
     "alam": [
       38,
@@ -512,7 +515,8 @@
       2
     ],
     "an": [
-      8
+      8,
+      124
     ],
     "anagram": [
       20
@@ -552,7 +556,8 @@
       114,
       116,
       119,
-      122
+      122,
+      124
     ],
     "anak.": [
       5,
@@ -718,7 +723,8 @@
       27,
       37,
       102,
-      122
+      122,
+      124
     ],
     "attention": [
       46
@@ -927,7 +933,8 @@
       115,
       116,
       119,
-      120
+      120,
+      124
     ],
     "benar.": [
       20
@@ -1089,7 +1096,8 @@
       100,
       119,
       120,
-      121
+      121,
+      124
     ],
     "bermakna.": [
       76
@@ -1112,7 +1120,8 @@
       96,
       98,
       103,
-      115
+      115,
+      124
     ],
     "bersih": [
       48
@@ -1275,7 +1284,8 @@
       67,
       70,
       76,
-      120
+      120,
+      124
     ],
     "cari": [
       12,
@@ -1303,7 +1313,8 @@
     ],
     "ceria": [
       15,
-      116
+      116,
+      124
     ],
     "ceria.": [
       9
@@ -1320,7 +1331,8 @@
       54
     ],
     "chromebook": [
-      49
+      49,
+      124
     ],
     "cilik": [
       12
@@ -1575,7 +1587,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "dapat": [
       29,
@@ -1638,7 +1651,8 @@
       113,
       118,
       119,
-      120
+      120,
+      124
     ],
     "dasar.": [
       16,
@@ -1818,7 +1832,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "diagnostic": [
       51,
@@ -1904,7 +1919,8 @@
       113,
       114,
       121,
-      123
+      123,
+      124
     ],
     "dimainkan": [
       29,
@@ -1937,7 +1953,8 @@
       103,
       116,
       119,
-      120
+      120,
+      124
     ],
     "diri": [
       32,
@@ -2039,7 +2056,8 @@
       113,
       114,
       116,
-      119
+      119,
+      124
     ],
     "dwibahasa": [
       13
@@ -2628,7 +2646,8 @@
       109,
       116,
       121,
-      123
+      123,
+      124
     ],
     "hipotesis": [
       72,
@@ -2760,7 +2779,8 @@
       116,
       118,
       121,
-      122
+      122,
+      124
     ],
     "ifp.": [
       21,
@@ -2841,7 +2861,8 @@
       119,
       120,
       121,
-      122
+      122,
+      124
     ],
     "indonesia.": [
       20,
@@ -2873,7 +2894,8 @@
       45,
       62,
       116,
-      121
+      121,
+      124
     ],
     "inggris.": [
       5,
@@ -2891,7 +2913,8 @@
       104,
       118,
       119,
-      120
+      120,
+      124
     ],
     "inklusif": [
       71
@@ -3038,7 +3061,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "interaktif.": [
       1,
@@ -3464,7 +3488,8 @@
       118,
       119,
       120,
-      121
+      121,
+      124
     ],
     "kelas.": [
       1,
@@ -3888,7 +3913,8 @@
       114,
       117,
       121,
-      123
+      123,
+      124
     ],
     "kumpulan": [
       68
@@ -4195,7 +4221,8 @@
       8,
       44,
       120,
-      123
+      123,
+      124
     ],
     "management": [
       55,
@@ -4228,7 +4255,8 @@
     ],
     "mandiri": [
       6,
-      123
+      123,
+      124
     ],
     "manggis.": [
       3
@@ -4363,7 +4391,8 @@
       104,
       116,
       119,
-      120
+      120,
+      124
     ],
     "media": [
       21,
@@ -4400,7 +4429,8 @@
       119,
       120,
       121,
-      123
+      123,
+      124
     ],
     "mediapipe": [
       1
@@ -4454,7 +4484,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "melatih": [
       0,
@@ -4535,7 +4566,8 @@
       117,
       119,
       120,
-      123
+      123,
+      124
     ],
     "memaksimalkan": [
       70
@@ -4556,7 +4588,8 @@
       38,
       52,
       53,
-      119
+      119,
+      124
     ],
     "membangun": [
       0,
@@ -4761,7 +4794,8 @@
       82,
       115,
       118,
-      123
+      123,
+      124
     ],
     "mengaitkan": [
       28,
@@ -4838,7 +4872,8 @@
       118,
       119,
       120,
-      123
+      123,
+      124
     ],
     "mengenali": [
       13,
@@ -4939,7 +4974,8 @@
       113,
       114,
       118,
-      122
+      122,
+      124
     ],
     "menghadirkan": [
       18,
@@ -5048,7 +5084,8 @@
       111,
       112,
       113,
-      116
+      116,
+      124
     ],
     "menuntut": [
       24
@@ -5428,7 +5465,8 @@
       45,
       79,
       122,
-      123
+      123,
+      124
     ],
     "paiifp": [
       79
@@ -5480,7 +5518,8 @@
       88,
       89,
       94,
-      98
+      98,
+      124
     ],
     "panel": [
       4,
@@ -5525,7 +5564,8 @@
       116,
       118,
       121,
-      122
+      122,
+      124
     ],
     "partisipasi": [
       9,
@@ -5575,7 +5615,8 @@
       112,
       113,
       114,
-      116
+      116,
+      124
     ],
     "paud.": [
       10
@@ -5781,7 +5822,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "pembelajaran.": [
       59,
@@ -6107,7 +6149,8 @@
       107,
       119,
       120,
-      122
+      122,
+      124
     ],
     "persiapan": [
       21
@@ -6131,7 +6174,8 @@
       49,
       103,
       119,
-      120
+      120,
+      124
     ],
     "petugas": [
       16
@@ -6205,7 +6249,8 @@
       23,
       42,
       57,
-      103
+      103,
+      124
     ],
     "potongan": [
       8
@@ -6393,7 +6438,8 @@
       32,
       36,
       107,
-      114
+      114,
+      124
     ],
     "rating": [
       85
@@ -6418,14 +6464,16 @@
       65,
       78,
       85,
-      121
+      121,
+      124
     ],
     "relasi": [
       10
     ],
     "rendah": [
       21,
-      23
+      23,
+      124
     ],
     "rentang": [
       46
@@ -6658,7 +6706,8 @@
       118,
       119,
       120,
-      121
+      121,
+      124
     ],
     "sebab": [
       30
@@ -6710,7 +6759,8 @@
       85,
       86,
       104,
-      108
+      108,
+      124
     ],
     "sedang": [
       41,
@@ -6783,7 +6833,8 @@
       99
     ],
     "semangat": [
-      47
+      47,
+      124
     ],
     "sembilan": [
       45
@@ -6872,7 +6923,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "seru.": [
       49
@@ -6982,7 +7034,8 @@
       117,
       118,
       120,
-      121
+      121,
+      124
     ],
     "siswa.": [
       6,
@@ -7254,7 +7307,8 @@
       5,
       9,
       20,
-      107
+      107,
+      124
     ],
     "suasana": [
       47
@@ -7379,7 +7433,8 @@
     ],
     "tata": [
       25,
-      114
+      114,
+      124
     ],
     "tatap": [
       17,
@@ -7619,7 +7674,8 @@
       112,
       113,
       114,
-      116
+      116,
+      124
     ],
     "tka": [
       26
@@ -7686,7 +7742,8 @@
       111
     ],
     "tulis": [
-      33
+      33,
+      124
     ],
     "tumpukan": [
       15
@@ -7795,7 +7852,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "upload": [
       37
@@ -7875,7 +7933,8 @@
       114,
       116,
       118,
-      121
+      121,
+      124
     ],
     "visual.": [
       11,
@@ -7909,7 +7968,8 @@
       31,
       48,
       86,
-      118
+      118,
+      124
     ],
     "warna.": [
       7
@@ -8008,7 +8068,8 @@
       120,
       121,
       122,
-      123
+      123,
+      124
     ],
     "z": [
       5
@@ -8206,7 +8267,8 @@
       96,
       111,
       114,
-      119
+      119,
+      124
     ],
     "tematik": [
       96,
@@ -8292,7 +8354,8 @@
       103
     ],
     "my": [
-      103
+      103,
+      124
     ],
     "wonderful": [
       103
@@ -8406,7 +8469,8 @@
       104,
       107,
       119,
-      120
+      120,
+      124
     ],
     "listrik": [
       105,
@@ -8472,7 +8536,8 @@
       117,
       118,
       119,
-      121
+      121,
+      124
     ],
     "pizza": [
       106
@@ -8503,7 +8568,8 @@
       112,
       113,
       114,
-      116
+      116,
+      124
     ],
     "negaraku": [
       107
@@ -8523,7 +8589,8 @@
       107
     ],
     "paspor": [
-      107
+      107,
+      124
     ],
     "negara": [
       107
@@ -8563,7 +8630,8 @@
       113
     ],
     "cinta": [
-      107
+      107,
+      124
     ],
     "tanah": [
       107
@@ -8586,7 +8654,8 @@
       119,
       120,
       122,
-      123
+      123,
+      124
     ],
     "wujud": [
       109
@@ -9041,7 +9110,8 @@
     ],
     "bulan": [
       114,
-      122
+      122,
+      124
     ],
     "bintang": [
       114,
@@ -9100,7 +9170,8 @@
       115,
       117,
       118,
-      119
+      119,
+      124
     ],
     "batasan": [
       115
@@ -9295,14 +9366,16 @@
       118,
       119,
       121,
-      123
+      123,
+      124
     ],
     "didik": [
       117,
       118,
       119,
       121,
-      123
+      123,
+      124
     ],
     "pertukaran": [
       117
@@ -9456,7 +9529,8 @@
       120
     ],
     "diajak": [
-      120
+      120,
+      124
     ],
     "sampiran": [
       120
@@ -9546,7 +9620,8 @@
       121
     ],
     "mengurutkan": [
-      121
+      121,
+      124
     ],
     "saluran": [
       121
@@ -9569,7 +9644,8 @@
     ],
     "ramadan": [
       122,
-      123
+      123,
+      124
     ],
     "menabuh": [
       122
@@ -9607,7 +9683,8 @@
     ],
     "selama": [
       122,
-      123
+      123,
+      124
     ],
     "menit": [
       122,
@@ -9621,11 +9698,13 @@
     ],
     "pesantren": [
       122,
-      123
+      123,
+      124
     ],
     "kilat": [
       122,
-      123
+      123,
+      124
     ],
     "ngabuburit": [
       122
@@ -9635,11 +9714,13 @@
     ],
     "budi": [
       122,
-      123
+      123,
+      124
     ],
     "pekerti": [
       122,
-      123
+      123,
+      124
     ],
     "tempo": [
       122
@@ -9684,7 +9765,8 @@
       123
     ],
     "ibadah": [
-      123
+      123,
+      124
     ],
     "akhlak": [
       123
@@ -9700,6 +9782,93 @@
     ],
     "menghargai": [
       123
+    ],
+    "worship": [
+      124
+    ],
+    "adab": [
+      124
+    ],
+    "khusus": [
+      124
+    ],
+    "wudu": [
+      124
+    ],
+    "salat": [
+      124
+    ],
+    "tarawih": [
+      124
+    ],
+    "qur": [
+      124
+    ],
+    "doa": [
+      124
+    ],
+    "harian": [
+      124
+    ],
+    "sedekah": [
+      124
+    ],
+    "zakat": [
+      124
+    ],
+    "masjid": [
+      124
+    ],
+    "lailatul": [
+      124
+    ],
+    "qadar": [
+      124
+    ],
+    "penuh": [
+      124
+    ],
+    "perasaan": [
+      124
+    ],
+    "petualang": [
+      124
+    ],
+    "berisi": [
+      124
+    ],
+    "stempel": [
+      124
+    ],
+    "pencapaian": [
+      124
+    ],
+    "sangat": [
+      124
+    ],
+    "ideal": [
+      124
+    ],
+    "sanlat": [
+      124
+    ],
+    "orang": [
+      124
+    ],
+    "tua": [
+      124
+    ],
+    "melafalkan": [
+      124
+    ],
+    "berbagi": [
+      124
+    ],
+    "fitrah": [
+      124
+    ],
+    "baik": [
+      124
     ]
   },
   "locale": "id",
@@ -12094,6 +12263,23 @@
       "gradeDisplay": "",
       "subjectDisplay": "PAI & Budi Pekerti",
       "isAlternateLocaleFallback": false
+    },
+    "71a18024-4007-4459-8956-fe6a5161bce5": {
+      "locale": "id",
+      "title": "My Ramadan Worship: Petualangan 7 Dunia Ibadah & Adab Ramadan Anak",
+      "description": "My Ramadan Worship adalah media pembelajaran interaktif bilingual (Indonesia–Inggris) yang dirancang khusus untuk siswa PAUD, TK, dan SD/MI kelas rendah. Melalui 7 Dunia Petualangan—Belajar Wudu, Salat Tarawih, Al-Qur'an, Doa Harian, Sedekah & Zakat, Adab di Masjid, hingga Lailatul Qadar—anak-anak diajak mengenal ibadah Ramadan secara visual, ceria, dan bermakna.\n\nDilengkapi ilustrasi penuh warna, panduan suara interaktif, kuis permainan, refleksi perasaan, serta Paspor Petualang berisi stempel pencapaian, media ini sangat ideal untuk kegiatan Pesantren Kilat (Sanlat), pembelajaran PAI di kelas menggunakan Papan Tulis Interaktif (IFP) atau Chromebook, maupun belajar mandiri bersama orang tua di rumah.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Peserta didik mampu mengenal dan mengurutkan tata cara ibadah dasar Ramadan (wudu, salat tarawih, dan adab membaca Al-Qur'an) secara interaktif.",
+        "Peserta didik mampu melafalkan doa-doa harian Ramadan serta memahami makna berbagi melalui sedekah dan zakat fitrah.",
+        "Peserta didik mampu menerapkan adab yang baik di masjid serta menumbuhkan rasa cinta, semangat, dan refleksi positif selama bulan Ramadan."
+      ],
+      "routePath": "/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+      "observedUrl": "https://papaninteraktif.com/learning/my-ramadan-worship-belajar-ibadah-adab-ramadan-anak",
+      "gradeDisplay": "",
+      "subjectDisplay": "PAI & Budi Pekerti",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -12137,7 +12323,9 @@
       "a4",
       "vi",
       "5d",
-      "18"
+      "18",
+      "al",
+      "an"
     ],
     "3": [
       "dan",
@@ -12168,7 +12356,10 @@
       "pai",
       "855",
       "216",
-      "ice"
+      "ice",
+      "qur",
+      "doa",
+      "tua"
     ],
     "4": [
       "17an",
@@ -12338,7 +12529,10 @@
       "usus",
       "suci",
       "budi",
-      "lain"
+      "lain",
+      "adab",
+      "wudu",
+      "baik"
     ],
     "5": [
       ".xlsx",
@@ -12599,7 +12793,13 @@
       "kilat",
       "tempo",
       "puasa",
-      "mulia"
+      "mulia",
+      "salat",
+      "zakat",
+      "qadar",
+      "penuh",
+      "ideal",
+      "orang"
     ],
     "6": [
       "20satu",
@@ -12850,7 +13050,14 @@
       "cerdas",
       "cermat",
       "ibadah",
-      "akhlak"
+      "akhlak",
+      "khusus",
+      "harian",
+      "masjid",
+      "berisi",
+      "sangat",
+      "sanlat",
+      "fitrah"
     ],
     "7": [
       "20garis",
@@ -13092,7 +13299,12 @@
       "membran",
       "pekerti",
       "tradisi",
-      "lentera"
+      "lentera",
+      "worship",
+      "tarawih",
+      "sedekah",
+      "stempel",
+      "berbagi"
     ],
     "8": [
       "academy.",
@@ -13274,7 +13486,9 @@
       "pemindai",
       "ramadhan",
       "keseruan",
-      "menunggu"
+      "menunggu",
+      "lailatul",
+      "perasaan"
     ],
     "9": [
       "abstraksi",
@@ -13432,7 +13646,8 @@
       "instalasi",
       "pengayaan",
       "keislaman",
-      "kejujuran"
+      "kejujuran",
+      "petualang"
     ],
     "10": [
       "alternatif",
@@ -13552,7 +13767,9 @@
       "merumuskan",
       "ngabuburit",
       "menyalakan",
-      "menghargai"
+      "menghargai",
+      "pencapaian",
+      "melafalkan"
     ],
     "11": [
       "berdasarkan",
