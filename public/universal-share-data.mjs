@@ -1511,6 +1511,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
       "ownerStaticReleaseApproved": true
+    },
+    "/laboratorium-maya/navigator-skala-lab-maya-peta-denah-sekolah": {
+      "canonical": "https://papaninteraktif.com/laboratorium-maya/navigator-skala-lab-maya-peta-denah-sekolah",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/virtual-labs/scale-navigator-4-level-interactive-map-scale-school-floor-plan-lab": {
+      "canonical": "https://papaninteraktif.com/en/virtual-labs/scale-navigator-4-level-interactive-map-scale-school-floor-plan-lab",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

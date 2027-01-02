@@ -455,6 +455,21 @@
       "thumbnail": "/assets/creator-publications/f6764f45-8cd9-4ff1-aca5-f2a72ad2210e.avif",
       "publishedAt": "2027-01-01T12:20:37.385Z",
       "visibility": "published"
+    },
+    {
+      "id": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "categoryId": "virtual_laboratories",
+      "title": {
+        "id": "Navigator Skala: Lab Maya Peta & Denah Sekolah (38 Provinsi)",
+        "en": "Scale Navigator: 4-Level Interactive Map Scale & School Floor Plan Lab"
+      },
+      "routes": {
+        "id": "/laboratorium-maya/navigator-skala-lab-maya-peta-denah-sekolah",
+        "en": "/en/virtual-labs/scale-navigator-4-level-interactive-map-scale-school-floor-plan-lab"
+      },
+      "thumbnail": "/assets/creator-publications/8d6c524e-5d0f-4e1a-b154-94a85617ebcd.avif",
+      "publishedAt": "2027-01-02T01:04:14.898Z",
+      "visibility": "published"
     }
   ]
 }

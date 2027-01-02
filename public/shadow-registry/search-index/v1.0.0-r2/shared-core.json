@@ -7800,8 +7800,89 @@
       "provenanceSources": [],
       "overlayCorrectionsApplied": [],
       "runtimeLanguageEvidence": "UNVERIFIED"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "primaryType": "virtual_laboratory",
+      "secondaryCategories": [],
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_matematika",
+            "subject_ipas"
+          ],
+          "phases": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "level": "general",
+          "stageIds": [
+            "stage_umum"
+          ],
+          "gradeIds": [],
+          "subjectIds": [
+            "subject_matematika",
+            "subject_ipas",
+            "subject_ips"
+          ],
+          "phases": []
+        }
+      ],
+      "stageIds": [
+        "stage_sd",
+        "stage_umum"
+      ],
+      "gradeIds": [
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_matematika",
+        "subject_ipas",
+        "subject_ips"
+      ],
+      "topicIds": [],
+      "internationalTermIds": [],
+      "learningActivityIds": [],
+      "teachingUseCaseIds": [],
+      "verifiedDevices": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "fourPlayerEvidence": null,
+      "hasVerifiedStudentGrade": false,
+      "gradeDerivationType": "UNVERIFIED",
+      "audienceClassification": "UNVERIFIED",
+      "evidenceState": "UNVERIFIED",
+      "lifecycleState": "PUBLISHED_OBSERVED",
+      "searchEligible": true,
+      "hasUnverifiedOpqBlocker": false,
+      "isIndonesianOnlyArticle": false,
+      "publicationClearedForNewCutover": false,
+      "safetyClearedForProduction": false,
+      "provenanceSources": [],
+      "overlayCorrectionsApplied": [],
+      "runtimeLanguageEvidence": "UNVERIFIED"
     }
   ],
-  "indexVersion": "2.0.0-local-preview+mc08-f6764f45",
+  "indexVersion": "2.0.0-local-preview+mc08-8d6c524e",
   "schemaVersion": "1.0.0-r2"
 }

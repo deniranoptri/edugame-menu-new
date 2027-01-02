@@ -1,0 +1,99 @@
+{
+  "contentId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+  "revisionId": "2f796a17-dad9-457d-9718-822d624c09f1",
+  "reviewId": "c75450c1-ec0d-46ab-9f96-5b84cddd833b",
+  "kind": "virtual_lab",
+  "releaseCandidateTimestamp": "2027-01-02T01:04:14.898Z",
+  "oldCanonicalCount": 233,
+  "newCanonicalCount": 235,
+  "routes": {
+    "id": "https://papaninteraktif.com/laboratorium-maya/navigator-skala-lab-maya-peta-denah-sekolah",
+    "en": "https://papaninteraktif.com/en/virtual-labs/scale-navigator-4-level-interactive-map-scale-school-floor-plan-lab"
+  },
+  "assetPath": "/assets/creator-publications/8d6c524e-5d0f-4e1a-b154-94a85617ebcd.avif",
+  "destination": "https://peta.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "ffd89d3415ffa5b6f0fb70b9365a14b249e3ac97fc56970260b72f1ba2510e24",
+      "bytes": 184104
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "0223815766175f7af4f39280f469f5ef0e0d05f29499ce10f50ba4b87be6fdcc",
+      "bytes": 219547
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "e4e4365d8baca2347816aca786ad3610f1d3a995ba0d349fc0e583e1277a2b64",
+      "bytes": 274730
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "d456e8c6cad160de191f9e5592fffb31499de37d221733f5deaffaea9e6b9b53",
+      "bytes": 257254
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "1102efc2be2c7ed3261ee22758a988acd83fe426e7031082e6ecf66be341d5a2",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "f2f132cf22e276c6c71c208f96d741a6f54bd523ca1858a0f601bbd1cbb63caf",
+      "bytes": 74380
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "834b56de3351630dc5e96f8da70d9884fb73310448f5509a3266e4a04e854c18",
+      "bytes": 39081
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "3da48e728366bab5e257d8fddcac940c146411610fa9699a35ba063fa575d32d",
+      "bytes": 160397
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "69c24dfb6479a270b5bf65153bb7253c15c96ca1962ba939199fcdd080431b10",
+      "bytes": 17841
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "130bba91e21a9067740afaf65846a397ec4756ee5ac2bad770ec2e212b4be6ab",
+      "bytes": 61960
+    },
+    {
+      "path": "public/assets/creator-publications/8d6c524e-5d0f-4e1a-b154-94a85617ebcd.avif",
+      "sha256": "c345c3c375500e4349e177549981f61f6eab2c3b97dd3b2d9dbc5929ae6b7b41",
+      "bytes": 221293
+    },
+    {
+      "path": "public/_mandai-pages/creator-8d6c524e-5d0f-4e1a-b154-94a85617ebcd-id.html",
+      "sha256": "2313a289e879f9ef8ff994ed8e6df8d20716f3ac7c7965ce1e6cb7b18ac60890",
+      "bytes": 7102
+    },
+    {
+      "path": "public/_mandai-pages/creator-8d6c524e-5d0f-4e1a-b154-94a85617ebcd-en.html",
+      "sha256": "18553cd900d07fc55b105c8ca2016e6745e0838fd783f674bdf842fbd8fbd426",
+      "bytes": 6579
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "250760ae40fe2bc02061bd3e18a358ed4d8ba7b207130a39c4c4fcf5bf63abf8",
+      "bytes": 24675
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "22efe9325b19c3b44509fe03200bc418a832c6b35bfd42382a0eb16cead647a5",
+      "bytes": 103893
+    }
+  ],
+  "jobId": "95b7b3b4-7026-4f5f-8dd4-85e4e3ce0de5",
+  "releaseDigest": "38ddfb44bff1421b16653cd6cd1e69774a4f3637b1193c6cdd353f8f6280faf4"
+}

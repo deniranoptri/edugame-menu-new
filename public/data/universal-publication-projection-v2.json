@@ -1505,6 +1505,95 @@
         "state": "published",
         "publishedAt": "2027-01-01T12:20:37.385Z"
       }
+    },
+    {
+      "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "entityKind": "product_resource",
+      "primaryCategory": "virtual_laboratories",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_4",
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_matematika",
+            "subject_ipas"
+          ],
+          "phases": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "level": "general",
+          "stageIds": [
+            "stage_umum"
+          ],
+          "gradeIds": [],
+          "subjectIds": [
+            "subject_matematika",
+            "subject_ipas",
+            "subject_ips"
+          ],
+          "phases": []
+        }
+      ],
+      "stageIds": [
+        "stage_sd",
+        "stage_umum"
+      ],
+      "gradeIds": [
+        "grade_4",
+        "grade_5",
+        "grade_6"
+      ],
+      "subjectIds": [
+        "subject_matematika",
+        "subject_ipas",
+        "subject_ips"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Navigator Skala: Lab Maya Peta & Denah Sekolah (38 Provinsi)",
+          "description": "Navigator Skala adalah laboratorium maya interaktif 4 lapis untuk belajar skala peta, rumus skala, jarak pada peta, dan denah sekolah secara visual di papan interaktif (IFP) maupun browser. Siswa menjelajahi Denah SDN 1 Nawin Hilir, Peta Kabupaten Tabalong (12 kecamatan), Peta Indonesia 38 Provinsi, hingga Peta Dunia dengan penggaris geser A–B, kalimat mudah 1 cm = ..., Narator Suara Bibo, Misi Kalibrasi Boss, Paspor Juara (localStorage), dan Duel 2 Pemain Split-Screen.",
+          "routePath": "/laboratorium-maya/navigator-skala-lab-maya-peta-denah-sekolah",
+          "observedUrl": "https://papaninteraktif.com/laboratorium-maya/navigator-skala-lab-maya-peta-denah-sekolah",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Scale Navigator: 4-Level Interactive Map Scale & School Floor Plan Lab",
+          "description": "Interactive 4-layer map scale virtual lab for elementary classrooms and IFPs: SDN 1 Nawin Hilir floor plan, Tabalong Regency, Indonesia 38 provinces, and World Map with A–B ruler, Bibo audio narrator, calibration boss, passport badges, and 2-player split-screen duel.",
+          "routePath": "/en/virtual-labs/scale-navigator-4-level-interactive-map-scale-school-floor-plan-lab",
+          "observedUrl": "https://papaninteraktif.com/en/virtual-labs/scale-navigator-4-level-interactive-map-scale-school-floor-plan-lab",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/8d6c524e-5d0f-4e1a-b154-94a85617ebcd.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2027-01-02T01:04:14.898Z"
+      }
     }
   ],
   "articles": [

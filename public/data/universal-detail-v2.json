@@ -506,6 +506,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "8d6c524e-5d0f-4e1a-b154-94a85617ebcd": {
+      "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "url": "https://peta.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -3048,6 +3058,105 @@
       },
       "academic": {
         "entityId": "f6764f45-8cd9-4ff1-aca5-f2a72ad2210e",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "8d6c524e-5d0f-4e1a-b154-94a85617ebcd": {
+      "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+      "categoryId": "virtual_laboratories",
+      "thumbnail": "/assets/creator-publications/8d6c524e-5d0f-4e1a-b154-94a85617ebcd.avif",
+      "phase": [
+        "B",
+        "C"
+      ],
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            4,
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_matematika",
+            "subject_ipas"
+          ]
+        },
+        {
+          "level": "general",
+          "grades": [],
+          "subjects": [
+            "subject_matematika",
+            "subject_ipas",
+            "subject_ips"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI · Umum",
+          "phase": "B, C",
+          "classroom": "4, 5, 6",
+          "subject": "Matematika, IPAS, IPS"
+        },
+        "en": {
+          "level": "Elementary · General",
+          "phase": "B, C",
+          "classroom": "4, 5, 6",
+          "subject": "Mathematics, IPAS Science, Social Studies"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD / MI · Umum",
+        "classroom": "4, 5, 6",
+        "subject": "Matematika, IPAS, IPS",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Navigator Skala adalah laboratorium maya interaktif 4 lapis untuk belajar skala peta, rumus skala, jarak pada peta, dan denah sekolah secara visual di papan interaktif (IFP) maupun browser. Siswa menjelajahi Denah SDN 1 Nawin Hilir, Peta Kabupaten Tabalong (12 kecamatan), Peta Indonesia 38 Provinsi, hingga Peta Dunia dengan penggaris geser A–B, kalimat mudah 1 cm = ..., Narator Suara Bibo, Misi Kalibrasi Boss, Paspor Juara (localStorage), dan Duel 2 Pemain Split-Screen.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Matematika, IPAS, IPS",
+          "body": "",
+          "objectives": [
+            "Peserta didik mampu membaca skala peta dan denah sekolah, menafsirkan perbandingan 1 cm pada peta terhadap jarak sebenarnya (JS = JP × Skala), serta membandingkan ketelitian peta pada 4 tingkatan wilayah (denah sekolah, kabupaten, 38 provinsi Indonesia, dan dunia) melalui simulasi interaktif."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka Dashboard Navigator Skala lalu pilih mode Lab Peta, Misi Tebak Bibo, Kalibrasi (Boss), Paspor Juara, atau Duel 2 Pemain (IFP).\nPilih salah satu dari 4 lapis peta (Denah Sekolah, Haruai–Tabalong, Indonesia 38 Provinsi, atau Peta Dunia) dan aktifkan Layar Penuh (⛶) untuk IFP.\nGeser pin A dan B menggunakan penggaris digital, atur slider skala, serta dengarkan penjelasan suara Bibo (ID/EN).\nDi kelas, guru dapat memakai Misi Kalibrasi untuk melatih intuisi skala dan Duel 2 Pemain untuk kuis cepat 1 cm = ... m/km."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Interactive 4-layer map scale virtual lab for elementary classrooms and IFPs: SDN 1 Nawin Hilir floor plan, Tabalong Regency, Indonesia 38 provinces, and World Map with A–B ruler, Bibo audio narrator, calibration boss, passport badges, and 2-player split-screen duel.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Mathematics, IPAS Science, Social Studies",
+          "body": "",
+          "objectives": [
+            "Students can read map scales and school floor plans, calculate real distances from map measurements and scale factors, and compare spatial detail across school, regency, 38-province Indonesian, and global map layers."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open the dashboard and choose Map Lab, Bibo Mission, Scale Calibration, Champion Passport, or 2-Player IFP Duel.\nSwitch across the 4 map layers and toggle Fullscreen on interactive flat panels.\nDrag pins A and B, adjust the scale slider, and follow Bibo narration.\nRun quick 1 cm = ... classroom duels or diagnostic missions."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
         "connections": [],
         "officialCertification": false
       }
