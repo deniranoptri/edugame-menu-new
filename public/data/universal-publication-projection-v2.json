@@ -1594,6 +1594,96 @@
         "state": "published",
         "publishedAt": "2027-01-02T01:04:14.898Z"
       }
+    },
+    {
+      "entityId": "6b41d495-2020-475c-af29-e2abdb09bc16",
+      "entityKind": "product_resource",
+      "primaryCategory": "interactive_learning_media",
+      "contentType": "link",
+      "secondaryCategories": [],
+      "academicTargets": [
+        {
+          "level": "sd",
+          "stageIds": [
+            "stage_sd"
+          ],
+          "gradeIds": [
+            "grade_5",
+            "grade_6"
+          ],
+          "subjectIds": [
+            "subject_kka_coding_ai"
+          ],
+          "phases": [
+            "C"
+          ]
+        },
+        {
+          "level": "smp",
+          "stageIds": [
+            "stage_smp"
+          ],
+          "gradeIds": [
+            "grade_7",
+            "grade_8",
+            "grade_9"
+          ],
+          "subjectIds": [
+            "subject_kka_coding_ai"
+          ],
+          "phases": [
+            "D"
+          ]
+        }
+      ],
+      "stageIds": [
+        "stage_sd",
+        "stage_smp"
+      ],
+      "gradeIds": [
+        "grade_5",
+        "grade_6",
+        "grade_7",
+        "grade_8",
+        "grade_9"
+      ],
+      "subjectIds": [
+        "subject_kka_coding_ai"
+      ],
+      "topicIds": [],
+      "verifiedModes": [],
+      "verifiedFourPlayer": false,
+      "hasVerifiedStudentGrade": false,
+      "availableLocales": [
+        "id",
+        "en"
+      ],
+      "localized": {
+        "id": {
+          "title": "Koding dan Kecerdasan Artifisial SD–SMP – Belajar Coding Interaktif",
+          "description": "Koding dan Kecerdasan Artifisial SD–SMP merupakan media pembelajaran interaktif untuk membantu siswa kelas 5, 6, 7, 8, dan 9 belajar coding, pemrograman visual, berpikir komputasional, serta memahami konsep kecerdasan artifisial (AI) secara menyenangkan.\n\nDikembangkan dengan mengacu pada Capaian Pembelajaran Koding dan Kecerdasan Artifisial (KKA) Kurikulum Merdeka Fase C dan Fase D, media ini menghadirkan pengalaman belajar melalui eksplorasi visual, simulasi interaktif, eksperimen digital, dan permainan edukatif.\n\nSiswa dapat belajar coding tanpa harus mengetik kode melalui pemrograman berbasis blok (block-based programming), mengendalikan robot virtual, menyusun algoritma, mengenali pola, memahami pengulangan (loop), percabangan (conditional), fungsi, variabel, dan memperbaiki kesalahan program (debugging).\n\nMateri berpikir komputasional mencakup empat pilar utama, yaitu dekomposisi, pengenalan pola, abstraksi, dan algoritma. Siswa juga dapat mengeksplorasi cara kerja kecerdasan artifisial melalui simulasi pengenalan pola, klasifikasi data, pelatihan model, prediksi, kualitas data, bias AI, literasi digital, keamanan data pribadi, dan penggunaan teknologi secara bertanggung jawab.\n\nBerbagai aktivitas pembelajaran tersedia melalui belajar visual terpandu, studio blok, simulasi robot Living Rover, laboratorium pola dan logika, AI Discovery, laboratorium AI, studio kreasi, petualangan misi, kuis interaktif, hingga Coding Battle dengan mode SOLO, DUEL, TRIO, dan SQUAD sebagai penguatan pemahaman.\n\nMedia pembelajaran KKA ini dapat dimanfaatkan secara gratis oleh guru, siswa, dan orang tua sebagai sumber belajar coding untuk anak SD dan SMP, bahan demonstrasi pembelajaran di kelas, latihan mandiri, serta aktivitas kelompok.\n\nMendukung perangkat komputer, laptop, tablet, smartphone, layar sentuh, dan papan interaktif digital (Interactive Flat Panel/IFP). Tersedia dalam Bahasa Indonesia dan Bahasa Inggris, dilengkapi drag-and-drop, animasi interaktif, efek suara, mode layar penuh, ruang guru, serta versi offline yang dapat digunakan tanpa koneksi internet setelah diunduh.",
+          "routePath": "/learning/koding-dan-kecerdasan-artifisial-sd-smp",
+          "observedUrl": "https://papaninteraktif.com/learning/koding-dan-kecerdasan-artifisial-sd-smp",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        },
+        "en": {
+          "title": "Coding and Artificial Intelligence for Kids – Interactive Learning",
+          "description": "Coding and Artificial Intelligence for Kids is a free interactive educational resource designed to introduce coding, computer programming, computational thinking, digital literacy, and artificial intelligence to elementary and middle school students in Grades 5–9.\n\nAligned with Indonesia's Coding and Artificial Intelligence learning outcomes for Phases C and D, this interactive learning platform combines visual lessons, educational games, robot programming simulations, hands-on experiments, and guided learning activities.\n\nStudents can learn coding without typing complex programming languages through block-based programming, interactive algorithms, robot navigation, pattern recognition, loops, conditionals, functions, variables, and debugging activities.\n\nThe computational thinking activities introduce decomposition, pattern recognition, abstraction, and algorithms. Interactive AI learning experiences help students explore how artificial intelligence recognizes patterns, classifies information, learns from training data, makes predictions, and can produce errors or biased results.\n\nLearning experiences include guided visual lessons, a block coding workshop, an interactive Living Rover robot simulator, logic and pattern laboratories, AI Discovery, AI experiments, creative projects, learning missions, interactive quizzes, and multiplayer Coding Battle activities.\n\nDesigned for teachers, students, and parents, this educational resource supports classroom demonstrations, independent learning, collaborative activities, beginner coding lessons, STEM education, AI literacy, and responsible technology use.\n\nThe platform supports computers, laptops, tablets, smartphones, interactive whiteboards, and Interactive Flat Panels (IFP), with bilingual Indonesian and English content, drag-and-drop interactions, interactive animations, sound effects, fullscreen learning, teacher resources, and downloadable offline learning materials.",
+          "routePath": "/en/learning/coding-and-ai-for-kids",
+          "observedUrl": "https://papaninteraktif.com/en/learning/coding-and-ai-for-kids",
+          "gradeDisplay": "",
+          "subjectDisplay": "",
+          "hasNativeLocale": true
+        }
+      },
+      "thumbnail": "/assets/creator-publications/6b41d495-2020-475c-af29-e2abdb09bc16.avif",
+      "runtimeReady": true,
+      "publication": {
+        "state": "published",
+        "publishedAt": "2027-01-02T10:55:11.558Z"
+      }
     }
   ],
   "articles": [

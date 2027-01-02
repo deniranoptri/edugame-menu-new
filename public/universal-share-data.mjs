@@ -1531,6 +1531,26 @@ export default {
       "deploymentAuthorized": false,
       "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
       "ownerStaticReleaseApproved": true
+    },
+    "/learning/koding-dan-kecerdasan-artifisial-sd-smp": {
+      "canonical": "https://papaninteraktif.com/learning/koding-dan-kecerdasan-artifisial-sd-smp",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "6b41d495-2020-475c-af29-e2abdb09bc16",
+      "ownerStaticReleaseApproved": true
+    },
+    "/en/learning/coding-and-ai-for-kids": {
+      "canonical": "https://papaninteraktif.com/en/learning/coding-and-ai-for-kids",
+      "shareEligible": true,
+      "indexEligible": true,
+      "source": "owner-static-release",
+      "previewOnly": false,
+      "deploymentAuthorized": false,
+      "entityId": "6b41d495-2020-475c-af29-e2abdb09bc16",
+      "ownerStaticReleaseApproved": true
     }
   }
 };

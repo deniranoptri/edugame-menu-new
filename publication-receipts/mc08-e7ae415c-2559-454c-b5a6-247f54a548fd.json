@@ -1,0 +1,99 @@
+{
+  "contentId": "6b41d495-2020-475c-af29-e2abdb09bc16",
+  "revisionId": "78aac471-fc5a-467e-81eb-ab47eb4e5f84",
+  "reviewId": "c96435ba-d02a-4829-b105-7c61ec38fb6b",
+  "kind": "interactive_media",
+  "releaseCandidateTimestamp": "2027-01-02T10:55:11.558Z",
+  "oldCanonicalCount": 235,
+  "newCanonicalCount": 237,
+  "routes": {
+    "id": "https://papaninteraktif.com/learning/koding-dan-kecerdasan-artifisial-sd-smp",
+    "en": "https://papaninteraktif.com/en/learning/coding-and-ai-for-kids"
+  },
+  "assetPath": "/assets/creator-publications/6b41d495-2020-475c-af29-e2abdb09bc16.avif",
+  "destination": "https://coding-world.papaninteraktif.com/",
+  "files": [
+    {
+      "path": "public/app.mjs",
+      "sha256": "b060f1ac6bfcd5ae3295a22d51939afd62ef8352920a71ff1330465b98972a38",
+      "bytes": 184230
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/shared-core.json",
+      "sha256": "8735a00651a227e1a94911f7fc746f0154024159f86c6811c27f5575fc7899d5",
+      "bytes": 221609
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-id.json",
+      "sha256": "c12b94cc5f122b8c78bb1e5b557bb87d89c8438e5a5bbc788f0ff08ae43c21f4",
+      "bytes": 283779
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/locale-en.json",
+      "sha256": "99128af14439851e06d7b5eacfe0c00cddba051772c5b33773cc9573eafbbe88",
+      "bytes": 265805
+    },
+    {
+      "path": "public/shadow-registry/search-index/v1.0.0-r2/search-index-manifest.json",
+      "sha256": "6a9364501a51654bf54b44091178c15c6d29c6729121898930de61350fd640a7",
+      "bytes": 2563
+    },
+    {
+      "path": "public/data/universal-publication-projection-v2.json",
+      "sha256": "5933299a0de973f1baed7a317654e710d0eb7b1000ad3f2baca20ecd18449a58",
+      "bytes": 80900
+    },
+    {
+      "path": "public/data/universal-assets-v2.json",
+      "sha256": "615ccf5b8d0b2a3f047db3a29ead2205ca3432f43e55b77278df8da22ad8cb2c",
+      "bytes": 39407
+    },
+    {
+      "path": "public/data/universal-academic-v2.json",
+      "sha256": "a834def79b049dc76ca030d68b74431470ba83bfbd09d24ae89a881f3a681ba1",
+      "bytes": 1682
+    },
+    {
+      "path": "public/data/universal-detail-v2.json",
+      "sha256": "519961d9cf7e498715966dbab1f15ad89090d7fc7d3c297d3732ccac603c8b68",
+      "bytes": 172328
+    },
+    {
+      "path": "public/data/latest-content-v2.json",
+      "sha256": "8ce763a4b5d3086518a442fd2387fc496a600de0002fa85b63ed6768affe2d43",
+      "bytes": 18476
+    },
+    {
+      "path": "public/universal-share-data.mjs",
+      "sha256": "0109c64b13a1ffcef06edb8f902650fc97355f1cb83e73c34db4bbc2bbecba13",
+      "bytes": 62786
+    },
+    {
+      "path": "public/assets/creator-publications/6b41d495-2020-475c-af29-e2abdb09bc16.avif",
+      "sha256": "3c8cd00b910189a4965b92b709b4bfcdcd74ee8ae922533c8ced16a54a6357a5",
+      "bytes": 206122
+    },
+    {
+      "path": "public/_mandai-pages/creator-6b41d495-2020-475c-af29-e2abdb09bc16-id.html",
+      "sha256": "983405d8ed637fcfaf6e480ba225bbbb738df553a851daf75e1695cdfe4b7cf3",
+      "bytes": 12945
+    },
+    {
+      "path": "public/_mandai-pages/creator-6b41d495-2020-475c-af29-e2abdb09bc16-en.html",
+      "sha256": "b48a211829520fb87efc6f23c658ab26a5950e9d17a88567ff19a7dffa58f15d",
+      "bytes": 12107
+    },
+    {
+      "path": "public/_redirects",
+      "sha256": "2cbb7aeceb24edb5397780b5ebef0d11b4f09e78ead80b31f907c20ee5db500b",
+      "bytes": 24907
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "b5d780c8e728514256cc826e05771c2be744ba6e4691e30a7ff327d5de530ee6",
+      "bytes": 104825
+    }
+  ],
+  "jobId": "e7ae415c-2559-454c-b5a6-247f54a548fd",
+  "releaseDigest": "1c5743d3bf2562de49930e6b807359c12a302822b53c60bce28010aa8999c265"
+}

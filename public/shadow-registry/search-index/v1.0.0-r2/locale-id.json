@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-8d6c524e",
+  "indexVersion": "2.0.0-local-preview+mc08-6b41d495",
   "invertedIndex": {
     "1": [
       4,
@@ -68,7 +68,8 @@
       106,
       117,
       120,
-      121
+      121,
+      127
     ],
     "6": [
       17,
@@ -81,7 +82,8 @@
       49,
       105,
       120,
-      121
+      121,
+      127
     ],
     "7": [
       5,
@@ -91,15 +93,18 @@
       45,
       116,
       124,
-      125
+      125,
+      127
     ],
     "8": [
-      5
+      5,
+      127
     ],
     "9": [
       20,
       25,
-      45
+      45,
+      127
     ],
     "10": [
       25,
@@ -302,7 +307,8 @@
       126
     ],
     "abstraksi": [
-      39
+      39,
+      127
     ],
     "academy": [
       23
@@ -402,7 +408,8 @@
       75,
       83,
       86,
-      115
+      115,
+      127
     ],
     "air": [
       5,
@@ -481,7 +488,8 @@
       114,
       117,
       118,
-      119
+      119,
+      127
     ],
     "aktivitasipsifp": [
       50
@@ -507,7 +515,8 @@
       21
     ],
     "algoritma": [
-      36
+      36,
+      127
     ],
     "aliran": [
       5
@@ -572,7 +581,8 @@
       116,
       119,
       122,
-      124
+      124,
+      127
     ],
     "anak.": [
       5,
@@ -593,7 +603,8 @@
     "and": [
       65,
       68,
-      77
+      77,
+      127
     ],
     "angka": [
       4,
@@ -705,7 +716,8 @@
       13,
       19,
       75,
-      115
+      115,
+      127
     ],
     "asah": [
       35
@@ -739,7 +751,8 @@
       37,
       102,
       122,
-      124
+      124,
+      127
     ],
     "attention": [
       46
@@ -832,7 +845,8 @@
       117,
       119,
       120,
-      121
+      121,
+      127
     ],
     "bahasa.": [
       9,
@@ -885,7 +899,8 @@
     "based": [
       72,
       81,
-      82
+      82,
+      127
     ],
     "basket": [
       1,
@@ -951,7 +966,8 @@
       119,
       120,
       124,
-      126
+      126,
+      127
     ],
     "benar.": [
       20
@@ -992,7 +1008,8 @@
       111,
       113,
       114,
-      118
+      118,
+      127
     ],
     "berbahasa": [
       25,
@@ -1017,7 +1034,8 @@
       118,
       120,
       123,
-      125
+      125,
+      127
     ],
     "berbeda": [
       28,
@@ -1028,7 +1046,8 @@
       54,
       111,
       113,
-      115
+      115,
+      127
     ],
     "berdiferensiasi": [
       49,
@@ -1133,7 +1152,8 @@
       48,
       61,
       75,
-      120
+      120,
+      127
     ],
     "bersama": [
       6,
@@ -1256,7 +1276,8 @@
     "bukti": [
       51,
       98,
-      115
+      115,
+      127
     ],
     "bulat": [
       42
@@ -1275,7 +1296,8 @@
       115,
       118,
       120,
-      121
+      121,
+      127
     ],
     "cakupan": [
       45
@@ -1291,7 +1313,8 @@
       17
     ],
     "capaian": [
-      17
+      17,
+      127
     ],
     "capit": [
       30
@@ -1306,7 +1329,8 @@
       70,
       76,
       120,
-      124
+      124,
+      127
     ],
     "cari": [
       12,
@@ -1415,7 +1439,8 @@
       123
     ],
     "coding": [
-      24
+      24,
+      127
     ],
     "collaborative": [
       52,
@@ -1433,7 +1458,8 @@
       56,
       73,
       91,
-      101
+      101,
+      127
     ],
     "cooperative": [
       57
@@ -1446,7 +1472,8 @@
     ],
     "d": [
       19,
-      20
+      20,
+      127
     ],
     "daftar": [
       63
@@ -1492,7 +1519,8 @@
       120,
       121,
       122,
-      123
+      123,
+      127
     ],
     "damkar": [
       16
@@ -1613,7 +1641,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "dapat": [
       29,
@@ -1625,7 +1654,8 @@
       118,
       120,
       121,
-      122
+      122,
+      127
     ],
     "dari": [
       8,
@@ -1740,7 +1770,8 @@
       121,
       122,
       125,
-      126
+      126,
+      127
     ],
     "desa": [
       17
@@ -1862,7 +1893,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "diagnostic": [
       51,
@@ -1918,7 +1950,8 @@
       115,
       116,
       118,
-      121
+      121,
+      127
     ],
     "digitalliteracyifp": [
       61
@@ -1928,7 +1961,8 @@
       97,
       104,
       118,
-      119
+      119,
+      127
     ],
     "dijalankan": [
       45,
@@ -1951,7 +1985,8 @@
       121,
       123,
       124,
-      125
+      125,
+      127
     ],
     "dimainkan": [
       29,
@@ -2024,12 +2059,14 @@
     "drag": [
       65,
       68,
-      77
+      77,
+      127
     ],
     "drop": [
       65,
       68,
-      77
+      77,
+      127
     ],
     "duel": [
       0,
@@ -2068,7 +2105,8 @@
       122,
       123,
       125,
-      126
+      126,
+      127
     ],
     "duel.": [
       13
@@ -2154,7 +2192,8 @@
       66,
       112,
       113,
-      114
+      114,
+      127
     ],
     "efektif": [
       25,
@@ -2169,7 +2208,8 @@
     "eksperimen": [
       7,
       73,
-      105
+      105,
+      127
     ],
     "eksplorasi": [
       38,
@@ -2178,7 +2218,8 @@
       91,
       108,
       114,
-      118
+      118,
+      127
     ],
     "eksplorasi.": [
       30
@@ -2202,7 +2243,8 @@
     ],
     "empat": [
       4,
-      123
+      123,
+      127
     ],
     "empati": [
       14,
@@ -2263,7 +2305,8 @@
       119,
       120,
       121,
-      123
+      123,
+      127
     ],
     "fasilitasi": [
       72,
@@ -2319,7 +2362,8 @@
       81,
       82,
       85,
-      88
+      88,
+      127
     ],
     "flipped": [
       64
@@ -2519,7 +2563,8 @@
     "gratis": [
       33,
       102,
-      108
+      108,
+      127
     ],
     "grid": [
       11
@@ -2582,7 +2627,8 @@
       106,
       108,
       109,
-      120
+      120,
+      127
     ],
     "guru.": [
       27,
@@ -2624,7 +2670,8 @@
       17,
       109,
       118,
-      121
+      121,
+      127
     ],
     "hayati": [
       38
@@ -2683,7 +2730,8 @@
       121,
       123,
       124,
-      126
+      126,
+      127
     ],
     "hipotesis": [
       72,
@@ -2819,7 +2867,8 @@
       122,
       124,
       125,
-      126
+      126,
+      127
     ],
     "ifp.": [
       21,
@@ -2902,7 +2951,8 @@
       121,
       122,
       124,
-      126
+      126,
+      127
     ],
     "indonesia.": [
       20,
@@ -2913,7 +2963,8 @@
       26,
       38,
       61,
-      115
+      115,
+      127
     ],
     "informasi.": [
       33
@@ -2935,7 +2986,8 @@
       62,
       116,
       121,
-      124
+      124,
+      127
     ],
     "inggris.": [
       5,
@@ -2954,7 +3006,8 @@
       118,
       119,
       120,
-      124
+      124,
+      127
     ],
     "inklusif": [
       71
@@ -2974,7 +3027,8 @@
       45
     ],
     "instruksi": [
-      34
+      34,
+      127
     ],
     "integration": [
       88
@@ -2994,7 +3048,8 @@
       82,
       85,
       88,
-      94
+      94,
+      127
     ],
     "interaksi": [
       13,
@@ -3103,7 +3158,8 @@
       122,
       123,
       124,
-      126
+      126,
+      127
     ],
     "interaktif.": [
       1,
@@ -3256,7 +3312,8 @@
       126
     ],
     "juga": [
-      3
+      3,
+      127
     ],
     "jumlah": [
       22
@@ -3435,7 +3492,8 @@
       13,
       19,
       75,
-      115
+      115,
+      127
     ],
     "kecil.": [
       0
@@ -3534,7 +3592,8 @@
       119,
       120,
       121,
-      124
+      124,
+      127
     ],
     "kelas.": [
       1,
@@ -3560,7 +3619,8 @@
       25,
       45,
       47,
-      56
+      56,
+      127
     ],
     "kelompok.": [
       57
@@ -3617,7 +3677,8 @@
       19,
       22,
       115,
-      123
+      123,
+      127
     ],
     "keputusan.": [
       22,
@@ -3637,7 +3698,8 @@
       45,
       47,
       51,
-      107
+      107,
+      127
     ],
     "kerjasama": [
       4
@@ -3745,7 +3807,8 @@
     "kka": [
       19,
       75,
-      115
+      115,
+      127
     ],
     "kkaifp": [
       75
@@ -3756,12 +3819,14 @@
     "klasifikasi": [
       14,
       18,
-      73
+      73,
+      127
     ],
     "koding": [
       19,
       75,
-      115
+      115,
+      127
     ],
     "kognitif": [
       49
@@ -3816,19 +3881,22 @@
     ],
     "komputasional": [
       24,
-      75
+      75,
+      127
     ],
     "komputer": [
       1,
       45,
       104,
-      121
+      121,
+      127
     ],
     "komunikatif": [
       62
     ],
     "koneksi": [
-      33
+      33,
+      127
     ],
     "konektivitas": [
       54,
@@ -3868,7 +3936,8 @@
       105,
       108,
       115,
-      117
+      117,
+      127
     ],
     "konseptual": [
       75
@@ -3932,7 +4001,8 @@
     ],
     "kritis": [
       73,
-      120
+      120,
+      127
     ],
     "kritis.": [
       61
@@ -3960,7 +4030,8 @@
       117,
       121,
       123,
-      124
+      124,
+      127
     ],
     "kumpulan": [
       68
@@ -3969,7 +4040,8 @@
       49,
       117,
       118,
-      120
+      120,
+      127
     ],
     "kustom": [
       41
@@ -4023,7 +4095,8 @@
       26,
       45,
       79,
-      120
+      120,
+      127
     ],
     "layar": [
       0,
@@ -4042,7 +4115,8 @@
       87,
       98,
       104,
-      123
+      123,
+      127
     ],
     "layar.": [
       16,
@@ -4156,7 +4230,8 @@
       92,
       101,
       119,
-      120
+      120,
+      127
     ],
     "little": [
       5
@@ -4198,13 +4273,15 @@
       40,
       42,
       48,
-      115
+      115,
+      127
     ],
     "logis": [
       2,
       11,
       36,
-      48
+      48,
+      127
     ],
     "logis.": [
       7,
@@ -4305,7 +4382,8 @@
     "mandiri": [
       6,
       123,
-      124
+      124,
+      127
     ],
     "manggis.": [
       3
@@ -4337,7 +4415,8 @@
       64,
       72,
       77,
-      81
+      81,
+      127
     ],
     "masalah.": [
       29,
@@ -4416,7 +4495,8 @@
       99,
       120,
       121,
-      123
+      123,
+      127
     ],
     "math": [
       3,
@@ -4482,7 +4562,8 @@
       120,
       121,
       123,
-      124
+      124,
+      127
     ],
     "mediapipe": [
       1
@@ -4539,7 +4620,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "melatih": [
       0,
@@ -4622,7 +4704,8 @@
       120,
       123,
       124,
-      125
+      125,
+      127
     ],
     "memaksimalkan": [
       70
@@ -4673,7 +4756,8 @@
       108,
       117,
       119,
-      120
+      120,
+      127
     ],
     "membentuk": [
       18
@@ -4773,13 +4857,15 @@
       48,
       57,
       101,
-      118
+      118,
+      127
     ],
     "mencampur": [
       7
     ],
     "mencapai": [
-      22
+      22,
+      127
     ],
     "mencari": [
       12,
@@ -4831,7 +4917,8 @@
       119,
       120,
       121,
-      123
+      123,
+      127
     ],
     "menebak": [
       13
@@ -4851,7 +4938,8 @@
       115,
       118,
       123,
-      124
+      124,
+      127
     ],
     "mengaitkan": [
       28,
@@ -4889,7 +4977,8 @@
       20
     ],
     "mengelola": [
-      55
+      55,
+      127
     ],
     "mengembangkan": [
       5,
@@ -4935,7 +5024,8 @@
       13,
       104,
       119,
-      120
+      120,
+      127
     ],
     "mengenalkan": [
       0,
@@ -4968,7 +5058,8 @@
       122
     ],
     "mengendalikan": [
-      16
+      16,
+      127
     ],
     "menggabungkan": [
       15,
@@ -5031,14 +5122,16 @@
       114,
       118,
       122,
-      124
+      124,
+      127
     ],
     "menghadirkan": [
       18,
       47,
       119,
       122,
-      123
+      123,
+      127
     ],
     "menghidupkan": [
       47
@@ -5164,7 +5257,8 @@
       119,
       120,
       121,
-      123
+      123,
+      127
     ],
     "menyenangkan.": [
       15,
@@ -5187,7 +5281,8 @@
       78,
       104,
       115,
-      120
+      120,
+      127
     ],
     "merah": [
       33
@@ -5204,7 +5299,8 @@
       49,
       117,
       118,
-      120
+      120,
+      127
     ],
     "merefleksikan": [
       58,
@@ -5217,7 +5313,8 @@
       15
     ],
     "mesin": [
-      30
+      30,
+      127
     ],
     "meter": [
       85
@@ -5235,7 +5332,8 @@
       19,
       106,
       125,
-      126
+      126,
+      127
     ],
     "miskonsepsi": [
       59
@@ -5278,14 +5376,16 @@
       114,
       122,
       123,
-      125
+      125,
+      127
     ],
     "model": [
       64,
       82,
       87,
       93,
-      101
+      101,
+      127
     ],
     "models": [
       55,
@@ -5432,7 +5532,8 @@
       16,
       25,
       76,
-      107
+      107,
+      127
     ],
     "objek.": [
       10,
@@ -5457,7 +5558,8 @@
       27,
       37,
       104,
-      121
+      121,
+      127
     ],
     "one": [
       35
@@ -5517,7 +5619,8 @@
       118,
       119,
       125,
-      126
+      126,
+      127
     ],
     "pahlawan": [
       2,
@@ -5600,7 +5703,8 @@
       81,
       82,
       85,
-      88
+      88,
+      127
     ],
     "panen": [
       3
@@ -5631,7 +5735,8 @@
       121,
       122,
       124,
-      126
+      126,
+      127
     ],
     "partisipasi": [
       9,
@@ -5783,7 +5888,8 @@
       98,
       100,
       120,
-      123
+      123,
+      127
     ],
     "pemahaman.": [
       85
@@ -5891,7 +5997,8 @@
       121,
       122,
       123,
-      124
+      124,
+      127
     ],
     "pembelajaran.": [
       59,
@@ -6001,7 +6108,8 @@
       91,
       103,
       120,
-      122
+      122,
+      127
     ],
     "pengamatan": [
       12,
@@ -6037,7 +6145,8 @@
       44,
       48,
       111,
-      119
+      119,
+      127
     ],
     "pengetahuan": [
       14,
@@ -6054,7 +6163,8 @@
     ],
     "penggunaan": [
       68,
-      108
+      108,
+      127
     ],
     "pengorganisasian": [
       33
@@ -6068,10 +6178,12 @@
     "penguatan": [
       26,
       119,
-      120
+      120,
+      127
     ],
     "pengujian": [
-      72
+      72,
+      127
     ],
     "pengurangan": [
       4,
@@ -6101,7 +6213,8 @@
       48,
       103,
       112,
-      121
+      121,
+      127
     ],
     "penulisan": [
       24
@@ -6142,7 +6255,8 @@
       25,
       45,
       63,
-      104
+      104,
+      127
     ],
     "perayaan": [
       47
@@ -6152,7 +6266,8 @@
       126
     ],
     "perbedaan": [
-      63
+      63,
+      127
     ],
     "perbendaharaan": [
       12,
@@ -6219,7 +6334,8 @@
       119,
       120,
       122,
-      124
+      124,
+      127
     ],
     "persiapan": [
       21
@@ -6245,7 +6361,8 @@
       103,
       119,
       120,
-      124
+      124,
+      127
     ],
     "petugas": [
       16
@@ -6307,7 +6424,8 @@
       35,
       37,
       46,
-      120
+      120,
+      127
     ],
     "porogapit": [
       36
@@ -6461,7 +6579,8 @@
       121
     ],
     "proyek": [
-      82
+      82,
+      127
     ],
     "pse": [
       84
@@ -6610,7 +6729,8 @@
       88,
       106,
       109,
-      118
+      118,
+      127
     ],
     "ruang.": [
       39
@@ -6782,7 +6902,8 @@
       120,
       121,
       124,
-      125
+      125,
+      127
     ],
     "sebab": [
       30
@@ -6797,7 +6918,8 @@
       119,
       120,
       122,
-      123
+      123,
+      127
     ],
     "sebelum": [
       59,
@@ -6837,7 +6959,8 @@
       108,
       124,
       125,
-      126
+      126,
+      127
     ],
     "sedang": [
       41,
@@ -6850,7 +6973,8 @@
       15,
       111,
       119,
-      120
+      120,
+      127
     ],
     "sederhana.": [
       7,
@@ -6863,7 +6987,8 @@
       28,
       112,
       121,
-      123
+      123,
+      127
     ],
     "sehat": [
       8,
@@ -6934,7 +7059,8 @@
       86
     ],
     "sensor": [
-      1
+      1,
+      127
     ],
     "sentuh": [
       1,
@@ -6945,7 +7071,8 @@
       25,
       48,
       67,
-      104
+      104,
+      127
     ],
     "sentuh.": [
       11,
@@ -7004,7 +7131,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "seru.": [
       49
@@ -7022,7 +7150,8 @@
       49,
       91,
       95,
-      123
+      123,
+      127
     ],
     "setiap": [
       49,
@@ -7041,7 +7170,8 @@
     ],
     "simbol": [
       5,
-      107
+      107,
+      127
     ],
     "simpati": [
       2
@@ -7060,7 +7190,8 @@
       118,
       121,
       125,
-      126
+      126,
+      127
     ],
     "simulator": [
       16,
@@ -7119,7 +7250,8 @@
       121,
       124,
       125,
-      126
+      126,
+      127
     ],
     "siswa.": [
       6,
@@ -7197,7 +7329,8 @@
       42,
       43,
       45,
-      47
+      47,
+      127
     ],
     "soal": [
       9,
@@ -7251,10 +7384,12 @@
       114,
       121,
       122,
-      123
+      123,
+      127
     ],
     "solusi": [
-      87
+      87,
+      127
     ],
     "solusi.": [
       35,
@@ -7338,7 +7473,8 @@
       113,
       114,
       122,
-      123
+      123,
+      127
     ],
     "squad.": [
       5,
@@ -7396,7 +7532,8 @@
       20,
       107,
       124,
-      126
+      126,
+      127
     ],
     "suasana": [
       47
@@ -7423,7 +7560,8 @@
     "sumber": [
       7,
       31,
-      38
+      38,
+      127
     ],
     "sungai": [
       5,
@@ -7443,7 +7581,8 @@
       45,
       104,
       116,
-      121
+      121,
+      127
     ],
     "tabung": [
       39
@@ -7495,7 +7634,8 @@
       102,
       108,
       122,
-      123
+      123,
+      127
     ],
     "tantangan": [
       2,
@@ -7587,7 +7727,8 @@
     "teknologi": [
       78,
       108,
-      123
+      123,
+      127
     ],
     "teks": [
       52
@@ -7675,7 +7816,8 @@
     "tersedia": [
       41,
       121,
-      123
+      123,
+      127
     ],
     "tersedia.": [
       26
@@ -7811,7 +7953,8 @@
       113,
       114,
       122,
-      123
+      123,
+      127
     ],
     "trio.": [
       36
@@ -7831,7 +7974,8 @@
     "tujuan": [
       78,
       95,
-      111
+      111,
+      127
     ],
     "tulis": [
       33,
@@ -7947,7 +8091,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "upload": [
       37
@@ -7961,7 +8106,8 @@
       8,
       24,
       42,
-      114
+      114,
+      127
     ],
     "usia": [
       4,
@@ -7992,7 +8138,8 @@
       101,
       105,
       109,
-      122
+      122,
+      127
     ],
     "visible": [
       89
@@ -8030,7 +8177,8 @@
       121,
       124,
       125,
-      126
+      126,
+      127
     ],
     "visual.": [
       11,
@@ -8165,7 +8313,8 @@
       121,
       122,
       123,
-      124
+      124,
+      127
     ],
     "z": [
       5
@@ -8239,7 +8388,8 @@
       109,
       110,
       121,
-      125
+      125,
+      127
     ],
     "perkembangan": [
       91
@@ -8262,7 +8412,8 @@
       118,
       121,
       125,
-      126
+      126,
+      127
     ],
     "maya": [
       93,
@@ -8286,7 +8437,8 @@
       105
     ],
     "variabel": [
-      93
+      93,
+      127
     ],
     "mengamati": [
       93,
@@ -8298,11 +8450,13 @@
       114
     ],
     "keluaran": [
-      93
+      93,
+      127
     ],
     "menguji": [
       93,
-      105
+      105,
+      127
     ],
     "video": [
       94,
@@ -8329,11 +8483,13 @@
       95
     ],
     "kualitas": [
-      95
+      95,
+      127
     ],
     "memeriksa": [
       95,
-      115
+      115,
+      127
     ],
     "apakah": [
       95
@@ -8350,7 +8506,8 @@
       113,
       117,
       118,
-      121
+      121,
+      127
     ],
     "pengguna": [
       95
@@ -8414,7 +8571,8 @@
     "efek": [
       100,
       122,
-      123
+      123,
+      127
     ],
     "menjamin": [
       100
@@ -8515,7 +8673,8 @@
     ],
     "studio": [
       104,
-      115
+      115,
+      127
     ],
     "kerajaan": [
       104
@@ -8549,7 +8708,8 @@
     ],
     "dikembangkan": [
       104,
-      121
+      121,
+      127
     ],
     "deni": [
       104,
@@ -8599,7 +8759,8 @@
       105,
       109,
       118,
-      126
+      126,
+      127
     ],
     "tegangan": [
       105
@@ -8612,7 +8773,8 @@
     ],
     "kondisi": [
       105,
-      114
+      114,
+      127
     ],
     "lampu": [
       105
@@ -8632,7 +8794,8 @@
     ],
     "bahan": [
       105,
-      118
+      118,
+      127
     ],
     "mi": [
       105,
@@ -8664,7 +8827,8 @@
       113,
       114,
       118,
-      121
+      121,
+      127
     ],
     "bilingual": [
       107,
@@ -8732,7 +8896,8 @@
     "mengelompokkan": [
       107,
       111,
-      113
+      113,
+      127
     ],
     "cinta": [
       107,
@@ -8749,7 +8914,8 @@
     ],
     "manfaat": [
       108,
-      112
+      112,
+      127
     ],
     "persen": [
       108
@@ -8815,7 +8981,8 @@
     "mengeksplorasi": [
       109,
       110,
-      118
+      118,
+      127
     ],
     "pengembunan": [
       109
@@ -8835,7 +9002,8 @@
       118,
       119,
       120,
-      121
+      121,
+      127
     ],
     "karakteristik": [
       109,
@@ -8856,7 +9024,8 @@
       110,
       117,
       120,
-      121
+      121,
+      127
     ],
     "pengaruh": [
       109
@@ -8918,7 +9087,8 @@
     ],
     "yaitu": [
       110,
-      119
+      119,
+      127
     ],
     "sawah": [
       110
@@ -8956,7 +9126,8 @@
     ],
     "menganalisis": [
       110,
-      121
+      121,
+      127
     ],
     "antarmakhluk": [
       110
@@ -9095,7 +9266,8 @@
     "hari": [
       112,
       121,
-      123
+      123,
+      127
     ],
     "membiasakan": [
       112
@@ -9103,7 +9275,8 @@
     "menjaga": [
       112,
       115,
-      121
+      121,
+      127
     ],
     "tidur": [
       112
@@ -9258,7 +9431,8 @@
     ],
     "kesalahan": [
       115,
-      125
+      125,
+      127
     ],
     "then": [
       115
@@ -9267,7 +9441,8 @@
       115
     ],
     "keamanan": [
-      115
+      115,
+      127
     ],
     "konteks": [
       115,
@@ -9296,10 +9471,12 @@
       119
     ],
     "bertanggung": [
-      115
+      115,
+      127
     ],
     "jawab": [
-      115
+      115,
+      127
     ],
     "privasi": [
       115
@@ -9333,7 +9510,8 @@
       116
     ],
     "laptop": [
-      116
+      116,
+      127
     ],
     "terdapat": [
       116
@@ -9408,7 +9586,8 @@
     "sistem": [
       117,
       121,
-      123
+      123,
+      127
     ],
     "peredaran": [
       117
@@ -9508,7 +9687,8 @@
     ],
     "karya": [
       118,
-      120
+      120,
+      127
     ],
     "khususnya": [
       118
@@ -9653,7 +9833,8 @@
       120
     ],
     "dimanfaatkan": [
-      120
+      120,
+      127
     ],
     "menggunakannya": [
       120
@@ -9725,7 +9906,8 @@
       121
     ],
     "smartphone": [
-      121
+      121,
+      127
     ],
     "eksploratif": [
       121
@@ -9750,7 +9932,8 @@
       122
     ],
     "battle": [
-      122
+      122,
+      127
     ],
     "ramadhan": [
       122,
@@ -9781,7 +9964,8 @@
     ],
     "animasi": [
       122,
-      123
+      123,
+      127
     ],
     "penabuh": [
       122
@@ -9871,7 +10055,8 @@
       123
     ],
     "cerdas": [
-      123
+      123,
+      127
     ],
     "cermat": [
       123
@@ -9941,7 +10126,8 @@
       124
     ],
     "penuh": [
-      124
+      124,
+      127
     ],
     "perasaan": [
       124
@@ -9968,10 +10154,12 @@
       124
     ],
     "orang": [
-      124
+      124,
+      127
     ],
     "tua": [
-      124
+      124,
+      127
     ],
     "melafalkan": [
       124
@@ -10187,6 +10375,165 @@
     ],
     "wilayah": [
       126
+    ],
+    "pemrograman": [
+      127
+    ],
+    "mengacu": [
+      127
+    ],
+    "harus": [
+      127
+    ],
+    "mengetik": [
+      127
+    ],
+    "kode": [
+      127
+    ],
+    "blok": [
+      127
+    ],
+    "block": [
+      127
+    ],
+    "programming": [
+      127
+    ],
+    "robot": [
+      127
+    ],
+    "pengulangan": [
+      127
+    ],
+    "loop": [
+      127
+    ],
+    "percabangan": [
+      127
+    ],
+    "conditional": [
+      127
+    ],
+    "memperbaiki": [
+      127
+    ],
+    "program": [
+      127
+    ],
+    "debugging": [
+      127
+    ],
+    "pilar": [
+      127
+    ],
+    "utama": [
+      127
+    ],
+    "dekomposisi": [
+      127
+    ],
+    "data": [
+      127
+    ],
+    "pelatihan": [
+      127
+    ],
+    "prediksi": [
+      127
+    ],
+    "bias": [
+      127
+    ],
+    "pribadi": [
+      127
+    ],
+    "terpandu": [
+      127
+    ],
+    "living": [
+      127
+    ],
+    "rover": [
+      127
+    ],
+    "discovery": [
+      127
+    ],
+    "kreasi": [
+      127
+    ],
+    "demonstrasi": [
+      127
+    ],
+    "versi": [
+      127
+    ],
+    "offline": [
+      127
+    ],
+    "internet": [
+      127
+    ],
+    "setelah": [
+      127
+    ],
+    "diunduh": [
+      127
+    ],
+    "permasalahan": [
+      127
+    ],
+    "sistematis": [
+      127
+    ],
+    "perintah": [
+      127
+    ],
+    "tertentu": [
+      127
+    ],
+    "noncerdas": [
+      127
+    ],
+    "menyimulasikan": [
+      127
+    ],
+    "menghasilkan": [
+      127
+    ],
+    "masukan": [
+      127
+    ],
+    "merancang": [
+      127
+    ],
+    "memengaruhi": [
+      127
+    ],
+    "suatu": [
+      127
+    ],
+    "variasi": [
+      127
+    ],
+    "latih": [
+      127
+    ],
+    "kemungkinan": [
+      127
+    ],
+    "risiko": [
+      127
+    ],
+    "mengomunikasikan": [
+      127
+    ],
+    "kreatif": [
+      127
+    ],
+    "aman": [
+      127
     ]
   },
   "locale": "id",
@@ -12628,6 +12975,32 @@
       "gradeDisplay": "",
       "subjectDisplay": "Matematika, IPAS, IPS",
       "isAlternateLocaleFallback": false
+    },
+    "6b41d495-2020-475c-af29-e2abdb09bc16": {
+      "locale": "id",
+      "title": "Koding dan Kecerdasan Artifisial SD–SMP – Belajar Coding Interaktif",
+      "description": "Koding dan Kecerdasan Artifisial SD–SMP merupakan media pembelajaran interaktif untuk membantu siswa kelas 5, 6, 7, 8, dan 9 belajar coding, pemrograman visual, berpikir komputasional, serta memahami konsep kecerdasan artifisial (AI) secara menyenangkan.\n\nDikembangkan dengan mengacu pada Capaian Pembelajaran Koding dan Kecerdasan Artifisial (KKA) Kurikulum Merdeka Fase C dan Fase D, media ini menghadirkan pengalaman belajar melalui eksplorasi visual, simulasi interaktif, eksperimen digital, dan permainan edukatif.\n\nSiswa dapat belajar coding tanpa harus mengetik kode melalui pemrograman berbasis blok (block-based programming), mengendalikan robot virtual, menyusun algoritma, mengenali pola, memahami pengulangan (loop), percabangan (conditional), fungsi, variabel, dan memperbaiki kesalahan program (debugging).\n\nMateri berpikir komputasional mencakup empat pilar utama, yaitu dekomposisi, pengenalan pola, abstraksi, dan algoritma. Siswa juga dapat mengeksplorasi cara kerja kecerdasan artifisial melalui simulasi pengenalan pola, klasifikasi data, pelatihan model, prediksi, kualitas data, bias AI, literasi digital, keamanan data pribadi, dan penggunaan teknologi secara bertanggung jawab.\n\nBerbagai aktivitas pembelajaran tersedia melalui belajar visual terpandu, studio blok, simulasi robot Living Rover, laboratorium pola dan logika, AI Discovery, laboratorium AI, studio kreasi, petualangan misi, kuis interaktif, hingga Coding Battle dengan mode SOLO, DUEL, TRIO, dan SQUAD sebagai penguatan pemahaman.\n\nMedia pembelajaran KKA ini dapat dimanfaatkan secara gratis oleh guru, siswa, dan orang tua sebagai sumber belajar coding untuk anak SD dan SMP, bahan demonstrasi pembelajaran di kelas, latihan mandiri, serta aktivitas kelompok.\n\nMendukung perangkat komputer, laptop, tablet, smartphone, layar sentuh, dan papan interaktif digital (Interactive Flat Panel/IFP). Tersedia dalam Bahasa Indonesia dan Bahasa Inggris, dilengkapi drag-and-drop, animasi interaktif, efek suara, mode layar penuh, ruang guru, serta versi offline yang dapat digunakan tanpa koneksi internet setelah diunduh.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Mengidentifikasi pola, urutan, dan hubungan logis dalam permasalahan sederhana sehari-hari.",
+        "Menyusun instruksi sistematis menggunakan simbol dan blok perintah untuk mencapai tujuan tertentu.",
+        "Menerapkan konsep algoritma, pengulangan, dan percabangan sederhana dalam simulasi robot.",
+        "Mengenali dan memperbaiki kesalahan instruksi melalui pengujian serta debugging.",
+        "Menjelaskan manfaat teknologi digital, pentingnya menjaga informasi pribadi, dan perbedaan mesin cerdas dengan mesin noncerdas.",
+        "Menyimulasikan cara kecerdasan artifisial mengenali pola, mengelompokkan objek, dan menghasilkan prediksi berdasarkan contoh masukan.",
+        "Menerapkan dekomposisi, pengenalan pola, abstraksi, dan algoritma untuk merancang solusi masalah secara sistematis.",
+        "Mengelola serta menguji instruksi pemrograman visual menggunakan pengulangan, kondisi, variabel, dan fungsi sesuai aktivitas.",
+        "Menganalisis cara sensor dan data masukan memengaruhi keputusan serta keluaran suatu sistem.",
+        "Membandingkan hasil simulasi AI berdasarkan variasi data latih, kualitas data, dan data pengujian.",
+        "Mengidentifikasi kemungkinan kesalahan, bias, serta risiko penggunaan AI dengan memeriksa hasil berdasarkan bukti.",
+        "Merancang karya atau proyek digital sederhana dan mengomunikasikan solusi secara kreatif, kritis, aman, dan bertanggung jawab."
+      ],
+      "routePath": "/learning/koding-dan-kecerdasan-artifisial-sd-smp",
+      "observedUrl": "https://papaninteraktif.com/learning/koding-dan-kecerdasan-artifisial-sd-smp",
+      "gradeDisplay": "",
+      "subjectDisplay": "Koding dan Kecerdasan Artifisial (KKA)",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -12644,7 +13017,10 @@
       "1",
       "a",
       "2",
-      "4"
+      "4",
+      "8",
+      "9",
+      "d"
     ],
     "2": [
       "10",
@@ -12725,7 +13101,9 @@
       "nol",
       "pro",
       "sdn",
-      "ips"
+      "ips",
+      "smp",
+      "and"
     ],
     "4": [
       "17an",
@@ -12907,7 +13285,13 @@
       "roda",
       "gigi",
       "boss",
-      "beda"
+      "beda",
+      "kode",
+      "blok",
+      "loop",
+      "data",
+      "bias",
+      "aman"
     ],
     "5": [
       ".xlsx",
@@ -13189,7 +13573,16 @@
       "jarak",
       "nawin",
       "hilir",
-      "geser"
+      "geser",
+      "harus",
+      "block",
+      "robot",
+      "pilar",
+      "utama",
+      "rover",
+      "versi",
+      "suatu",
+      "latih"
     ],
     "6": [
       "20satu",
@@ -13452,7 +13845,10 @@
       "volume",
       "lantai",
       "keypad",
-      "metrik"
+      "metrik",
+      "living",
+      "kreasi",
+      "risiko"
     ],
     "7": [
       "20garis",
@@ -13702,7 +14098,16 @@
       "berbagi",
       "panjang",
       "melihat",
-      "wilayah"
+      "wilayah",
+      "mengacu",
+      "program",
+      "pribadi",
+      "offline",
+      "setelah",
+      "diunduh",
+      "masukan",
+      "variasi",
+      "kreatif"
     ],
     "8": [
       "academy.",
@@ -13891,7 +14296,13 @@
       "konversi",
       "kenaikan",
       "provinsi",
-      "tabalong"
+      "tabalong",
+      "mengetik",
+      "prediksi",
+      "terpandu",
+      "internet",
+      "perintah",
+      "tertentu"
     ],
     "9": [
       "abstraksi",
@@ -14059,7 +14470,12 @@
       "kecamatan",
       "penggaris",
       "kalibrasi",
-      "tingkatan"
+      "tingkatan",
+      "debugging",
+      "pelatihan",
+      "discovery",
+      "noncerdas",
+      "merancang"
     ],
     "10": [
       "alternatif",
@@ -14184,7 +14600,8 @@
       "melafalkan",
       "pergeseran",
       "penambahan",
-      "sebenarnya"
+      "sebenarnya",
+      "sistematis"
     ],
     "11": [
       "berdasarkan",
@@ -14278,7 +14695,17 @@
       "pengeluaran",
       "eksploratif",
       "mengurutkan",
-      "menafsirkan"
+      "menafsirkan",
+      "pemrograman",
+      "programming",
+      "pengulangan",
+      "percabangan",
+      "conditional",
+      "memperbaiki",
+      "dekomposisi",
+      "demonstrasi",
+      "memengaruhi",
+      "kemungkinan"
     ],
     "12": [
       "berinteraksi",
@@ -14342,7 +14769,9 @@
       "dimanfaatkan",
       "championship",
       "mendiagnosis",
-      "localstorage"
+      "localstorage",
+      "permasalahan",
+      "menghasilkan"
     ],
     "13": [
       "aksesibilitas",
@@ -14381,7 +14810,8 @@
       "mengoperasikan",
       "mengelompokkan",
       "mengeksplorasi",
-      "menggunakannya"
+      "menggunakannya",
+      "menyimulasikan"
     ],
     "15": [
       "aktivitasipsifp",
@@ -14395,7 +14825,8 @@
     "16": [
       "differentiation.",
       "pengorganisasian",
-      "mengidentifikasi"
+      "mengidentifikasi",
+      "mengomunikasikan"
     ],
     "17": [
       "merepresentasikan"

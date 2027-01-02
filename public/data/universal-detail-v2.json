@@ -516,6 +516,16 @@
       "ownerStaticReleaseApproved": true,
       "previewAuthorized": false,
       "deploymentAuthorized": false
+    },
+    "6b41d495-2020-475c-af29-e2abdb09bc16": {
+      "entityId": "6b41d495-2020-475c-af29-e2abdb09bc16",
+      "url": "https://coding-world.papaninteraktif.com/",
+      "source": "creator-studio-revision",
+      "scope": "owner-static-release",
+      "runtimeReady": true,
+      "ownerStaticReleaseApproved": true,
+      "previewAuthorized": false,
+      "deploymentAuthorized": false
     }
   },
   "details": {
@@ -3157,6 +3167,141 @@
       },
       "academic": {
         "entityId": "8d6c524e-5d0f-4e1a-b154-94a85617ebcd",
+        "connections": [],
+        "officialCertification": false
+      }
+    },
+    "6b41d495-2020-475c-af29-e2abdb09bc16": {
+      "entityId": "6b41d495-2020-475c-af29-e2abdb09bc16",
+      "categoryId": "interactive_learning_media",
+      "thumbnail": "/assets/creator-publications/6b41d495-2020-475c-af29-e2abdb09bc16.avif",
+      "phase": [
+        "C",
+        "D"
+      ],
+      "pedagogicalProfile": "school",
+      "academicTargets": [
+        {
+          "level": "sd",
+          "grades": [
+            5,
+            6
+          ],
+          "subjects": [
+            "subject_kka_coding_ai"
+          ]
+        },
+        {
+          "level": "smp",
+          "grades": [
+            7,
+            8,
+            9
+          ],
+          "subjects": [
+            "subject_kka_coding_ai"
+          ]
+        }
+      ],
+      "displayAcademicByLocale": {
+        "id": {
+          "level": "SD / MI · SMP / MTs",
+          "phase": "C, D",
+          "classroom": "5, 6, 7, 8, 9",
+          "subject": "Koding dan Kecerdasan Artifisial (KKA)"
+        },
+        "en": {
+          "level": "Elementary · Middle School",
+          "phase": "C, D",
+          "classroom": "5, 6, 7, 8, 9",
+          "subject": "Coding and Artificial Intelligence (KKA)"
+        }
+      },
+      "creator": {
+        "name": "Deni Ranoptri, S.Pd., M.Pd.",
+        "originalCreator": "Deni Ranoptri"
+      },
+      "displayAcademic": {
+        "level": "SD / MI · SMP / MTs",
+        "classroom": "5, 6, 7, 8, 9",
+        "subject": "Koding dan Kecerdasan Artifisial (KKA)",
+        "profile": "school"
+      },
+      "mappingStatus": "REVIEW_REQUIRED",
+      "locales": {
+        "id": {
+          "summary": "Koding dan Kecerdasan Artifisial SD–SMP merupakan media pembelajaran interaktif untuk membantu siswa kelas 5, 6, 7, 8, dan 9 belajar coding, pemrograman visual, berpikir komputasional, serta memahami konsep kecerdasan artifisial (AI) secara menyenangkan.\n\nDikembangkan dengan mengacu pada Capaian Pembelajaran Koding dan Kecerdasan Artifisial (KKA) Kurikulum Merdeka Fase C dan Fase D, media ini menghadirkan pengalaman belajar melalui eksplorasi visual, simulasi interaktif, eksperimen digital, dan permainan edukatif.\n\nSiswa dapat belajar coding tanpa harus mengetik kode melalui pemrograman berbasis blok (block-based programming), mengendalikan robot virtual, menyusun algoritma, mengenali pola, memahami pengulangan (loop), percabangan (conditional), fungsi, variabel, dan memperbaiki kesalahan program (debugging).\n\nMateri berpikir komputasional mencakup empat pilar utama, yaitu dekomposisi, pengenalan pola, abstraksi, dan algoritma. Siswa juga dapat mengeksplorasi cara kerja kecerdasan artifisial melalui simulasi pengenalan pola, klasifikasi data, pelatihan model, prediksi, kualitas data, bias AI, literasi digital, keamanan data pribadi, dan penggunaan teknologi secara bertanggung jawab.\n\nBerbagai aktivitas pembelajaran tersedia melalui belajar visual terpandu, studio blok, simulasi robot Living Rover, laboratorium pola dan logika, AI Discovery, laboratorium AI, studio kreasi, petualangan misi, kuis interaktif, hingga Coding Battle dengan mode SOLO, DUEL, TRIO, dan SQUAD sebagai penguatan pemahaman.\n\nMedia pembelajaran KKA ini dapat dimanfaatkan secara gratis oleh guru, siswa, dan orang tua sebagai sumber belajar coding untuk anak SD dan SMP, bahan demonstrasi pembelajaran di kelas, latihan mandiri, serta aktivitas kelompok.\n\nMendukung perangkat komputer, laptop, tablet, smartphone, layar sentuh, dan papan interaktif digital (Interactive Flat Panel/IFP). Tersedia dalam Bahasa Indonesia dan Bahasa Inggris, dilengkapi drag-and-drop, animasi interaktif, efek suara, mode layar penuh, ruang guru, serta versi offline yang dapat digunakan tanpa koneksi internet setelah diunduh.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Metadata pedagogis kontributor; pemetaan terhadap CP resmi belum diverifikasi.",
+          "subject": "Koding dan Kecerdasan Artifisial (KKA)",
+          "body": "",
+          "objectives": [
+            "Mengidentifikasi pola, urutan, dan hubungan logis dalam permasalahan sederhana sehari-hari.",
+            "Menyusun instruksi sistematis menggunakan simbol dan blok perintah untuk mencapai tujuan tertentu.",
+            "Menerapkan konsep algoritma, pengulangan, dan percabangan sederhana dalam simulasi robot.",
+            "Mengenali dan memperbaiki kesalahan instruksi melalui pengujian serta debugging.",
+            "Menjelaskan manfaat teknologi digital, pentingnya menjaga informasi pribadi, dan perbedaan mesin cerdas dengan mesin noncerdas.",
+            "Menyimulasikan cara kecerdasan artifisial mengenali pola, mengelompokkan objek, dan menghasilkan prediksi berdasarkan contoh masukan.",
+            "Menerapkan dekomposisi, pengenalan pola, abstraksi, dan algoritma untuk merancang solusi masalah secara sistematis.",
+            "Mengelola serta menguji instruksi pemrograman visual menggunakan pengulangan, kondisi, variabel, dan fungsi sesuai aktivitas.",
+            "Menganalisis cara sensor dan data masukan memengaruhi keputusan serta keluaran suatu sistem.",
+            "Membandingkan hasil simulasi AI berdasarkan variasi data latih, kualitas data, dan data pengujian.",
+            "Mengidentifikasi kemungkinan kesalahan, bias, serta risiko penggunaan AI dengan memeriksa hasil berdasarkan bukti.",
+            "Merancang karya atau proyek digital sederhana dan mengomunikasikan solusi secara kreatif, kritis, aman, dan bertanggung jawab."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Buka MANDAI Coding World melalui browser di komputer, laptop, tablet, ponsel, atau Interactive Flat Panel (IFP).",
+            "Pilih Bahasa Indonesia atau Inggris dan sesuaikan tingkat kelas V, VI, VII, VIII, atau IX.",
+            "Masuk ke menu Belajar untuk memahami konsep koding, algoritma, berpikir komputasional, dan kecerdasan artifisial melalui contoh visual.",
+            "Gunakan menu Lab untuk menyusun blok perintah, menggerakkan robot, menguji pola, melakukan debugging, dan mengeksplorasi simulasi AI.",
+            "Ajak siswa memprediksi hasil sebelum menjalankan program, mengamati perubahan, mendiskusikan kesalahan, dan memperbaiki solusi.",
+            "Setelah siswa memahami materi, gunakan menu Bermain untuk latihan, kuis, dan penguatan pembelajaran melalui Coding Battle.",
+            "Manfaatkan Ruang Guru untuk mendukung pengelolaan aktivitas, refleksi, dan evaluasi pembelajaran.",
+            "Gunakan fitur layar penuh untuk pembelajaran di kelas atau unduh versi offline apabila akses internet terbatas."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        },
+        "en": {
+          "summary": "Coding and Artificial Intelligence for Kids is a free interactive educational resource designed to introduce coding, computer programming, computational thinking, digital literacy, and artificial intelligence to elementary and middle school students in Grades 5–9.\n\nAligned with Indonesia's Coding and Artificial Intelligence learning outcomes for Phases C and D, this interactive learning platform combines visual lessons, educational games, robot programming simulations, hands-on experiments, and guided learning activities.\n\nStudents can learn coding without typing complex programming languages through block-based programming, interactive algorithms, robot navigation, pattern recognition, loops, conditionals, functions, variables, and debugging activities.\n\nThe computational thinking activities introduce decomposition, pattern recognition, abstraction, and algorithms. Interactive AI learning experiences help students explore how artificial intelligence recognizes patterns, classifies information, learns from training data, makes predictions, and can produce errors or biased results.\n\nLearning experiences include guided visual lessons, a block coding workshop, an interactive Living Rover robot simulator, logic and pattern laboratories, AI Discovery, AI experiments, creative projects, learning missions, interactive quizzes, and multiplayer Coding Battle activities.\n\nDesigned for teachers, students, and parents, this educational resource supports classroom demonstrations, independent learning, collaborative activities, beginner coding lessons, STEM education, AI literacy, and responsible technology use.\n\nThe platform supports computers, laptops, tablets, smartphones, interactive whiteboards, and Interactive Flat Panels (IFP), with bilingual Indonesian and English content, drag-and-drop interactions, interactive animations, sound effects, fullscreen learning, teacher resources, and downloadable offline learning materials.",
+          "theme": "",
+          "approach": "",
+          "mappingNote": "Contributor-provided pedagogical metadata; alignment with official curriculum outcomes has not been verified.",
+          "subject": "Coding and Artificial Intelligence (KKA)",
+          "body": "",
+          "objectives": [
+            "Identify patterns, sequences, and logical relationships in everyday problems.",
+            "Create structured instructions using symbols and visual programming blocks.",
+            "Apply basic algorithms, loops, and conditional logic to robot simulations.",
+            "Identify and correct errors through testing and debugging.",
+            "Explain the benefits of digital technology, personal information safety, and differences between intelligent and non-intelligent machines.",
+            "Simulate how AI recognizes patterns, classifies objects, and generates predictions from input examples.",
+            "Apply decomposition, pattern recognition, abstraction, and algorithmic thinking to solve problems systematically.",
+            "Build and test visual programs using loops, conditions, variables, and functions as appropriate to each activity.",
+            "Analyze how sensors and input data influence decisions and system outputs.",
+            "Compare AI simulation results using different training examples, data quality, and test data.",
+            "Identify potential errors, bias, and risks in AI use by evaluating results against evidence.",
+            "Design simple digital projects and communicate solutions creatively, critically, safely, and responsibly."
+          ],
+          "subthemes": [],
+          "teacherGuide": [
+            "Open MANDAI Coding World in a web browser on a computer, laptop, tablet, smartphone, or Interactive Flat Panel.",
+            "Select your preferred language and choose the appropriate grade level.",
+            "Start with guided visual lessons to understand coding, algorithms, computational thinking, and AI concepts.",
+            "Visit the interactive labs to assemble coding blocks, program the rover, explore patterns, debug instructions, and experiment with AI simulations.",
+            "Predict outcomes, run experiments, observe results, and revise solutions.",
+            "Reinforce understanding through missions, quizzes, and Coding Battle activities.",
+            "Use the teacher area to support classroom activities, assessment, and reflection.",
+            "Enable fullscreen mode for classroom instruction or download the offline edition when internet access is limited."
+          ],
+          "reflection": [],
+          "curriculumRelevance": []
+        }
+      },
+      "academic": {
+        "entityId": "6b41d495-2020-475c-af29-e2abdb09bc16",
         "connections": [],
         "officialCertification": false
       }

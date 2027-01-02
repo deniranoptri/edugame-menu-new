@@ -1,5 +1,5 @@
 {
-  "indexVersion": "2.0.0-local-preview+mc08-8d6c524e",
+  "indexVersion": "2.0.0-local-preview+mc08-6b41d495",
   "invertedIndex": {
     "1": [
       4,
@@ -63,7 +63,8 @@
       117,
       118,
       120,
-      121
+      121,
+      127
     ],
     "6": [
       17,
@@ -92,7 +93,8 @@
     "9": [
       20,
       25,
-      45
+      45,
+      127
     ],
     "10": [
       25,
@@ -316,7 +318,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "abilities.": [
       24
@@ -428,7 +431,8 @@
       120,
       121,
       123,
-      124
+      124,
+      127
     ],
     "activities.": [
       37,
@@ -437,7 +441,8 @@
     "activity": [
       1,
       112,
-      117
+      117,
+      127
     ],
     "adaptive": [
       5,
@@ -477,7 +482,8 @@
       1,
       13,
       19,
-      115
+      115,
+      127
     ],
     "aiming": [
       16
@@ -500,7 +506,8 @@
       36
     ],
     "aligned": [
-      49
+      49,
+      127
     ],
     "all": [
       17,
@@ -609,7 +616,8 @@
       122,
       123,
       124,
-      125
+      125,
+      127
     ],
     "anagram": [
       20
@@ -623,7 +631,8 @@
     ],
     "analyze": [
       40,
-      110
+      110,
+      127
     ],
     "and": [
       0,
@@ -725,7 +734,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "angka": [
       4,
@@ -832,7 +842,8 @@
     ],
     "artificial": [
       13,
-      115
+      115,
+      127
     ],
     "artistic": [
       31,
@@ -855,7 +866,8 @@
       41,
       118,
       119,
-      121
+      121,
+      127
     ],
     "assembly": [
       20,
@@ -988,7 +1000,8 @@
       82,
       96,
       103,
-      120
+      120,
+      127
     ],
     "basic": [
       0,
@@ -1001,7 +1014,8 @@
       35,
       43,
       113,
-      116
+      116,
+      127
     ],
     "basket": [
       1,
@@ -1028,7 +1042,8 @@
     "beginner": [
       23,
       44,
-      104
+      104,
+      127
     ],
     "begins.": [
       59
@@ -1052,7 +1067,8 @@
       113,
       114,
       116,
-      124
+      124,
+      127
     ],
     "biodiversity": [
       38,
@@ -1071,7 +1087,8 @@
       45
     ],
     "block": [
-      2
+      2,
+      127
     ],
     "board": [
       33
@@ -1134,7 +1151,8 @@
       46,
       104,
       116,
-      122
+      122,
+      127
     ],
     "building": [
       20,
@@ -1166,13 +1184,15 @@
       104,
       115,
       121,
-      122
+      122,
+      127
     ],
     "c": [
       19,
       20,
       27,
-      109
+      109,
+      127
     ],
     "calculation": [
       17,
@@ -1193,7 +1213,8 @@
       119,
       120,
       124,
-      126
+      126,
+      127
     ],
     "capacity.": [
       15
@@ -1380,7 +1401,8 @@
       118,
       120,
       121,
-      123
+      123,
+      127
     ],
     "classroom.": [
       66,
@@ -1428,7 +1450,8 @@
     ],
     "coding": [
       19,
-      115
+      115,
+      127
     ],
     "coding.": [
       24
@@ -1453,7 +1476,8 @@
       47,
       56,
       57,
-      87
+      87,
+      127
     ],
     "collision": [
       15
@@ -1487,7 +1511,8 @@
     ],
     "combines": [
       19,
-      100
+      100,
+      127
     ],
     "combining": [
       1,
@@ -1515,7 +1540,8 @@
       120
     ],
     "complex": [
-      89
+      89,
+      127
     ],
     "components.": [
       39
@@ -1540,10 +1566,12 @@
     ],
     "computational": [
       24,
-      36
+      36,
+      127
     ],
     "computer": [
-      1
+      1,
+      127
     ],
     "concentration": [
       11,
@@ -1609,7 +1637,8 @@
     ],
     "content": [
       60,
-      95
+      95,
+      127
     ],
     "contextual": [
       25
@@ -1651,7 +1680,8 @@
       49
     ],
     "correct": [
-      20
+      20,
+      127
     ],
     "correction": [
       22
@@ -1675,11 +1705,13 @@
       114
     ],
     "create": [
-      58
+      58,
+      127
     ],
     "creative": [
       31,
-      118
+      118,
+      127
     ],
     "creativity": [
       13,
@@ -1753,7 +1785,8 @@
     "d": [
       19,
       20,
-      40
+      40,
+      127
     ],
     "daily": [
       2,
@@ -1771,7 +1804,8 @@
       114
     ],
     "debugging": [
-      24
+      24,
+      127
     ],
     "decimals": [
       32,
@@ -1811,7 +1845,8 @@
       121,
       122,
       123,
-      124
+      124,
+      127
     ],
     "desktop": [
       13
@@ -1931,7 +1966,8 @@
       93,
       101,
       103,
-      115
+      115,
+      127
     ],
     "dino": [
       0
@@ -2016,14 +2052,16 @@
     ],
     "drag": [
       10,
-      14
+      14,
+      127
     ],
     "drawing": [
       13
     ],
     "drop": [
       14,
-      15
+      15,
+      127
     ],
     "duel": [
       0,
@@ -2085,7 +2123,8 @@
     ],
     "each": [
       13,
-      119
+      119,
+      127
     ],
     "early": [
       0,
@@ -2188,7 +2227,8 @@
       121,
       122,
       123,
-      124
+      124,
+      127
     ],
     "educational": [
       1,
@@ -2232,7 +2272,8 @@
       116,
       119,
       120,
-      121
+      121,
+      127
     ],
     "edukasi": [
       43
@@ -2309,7 +2350,8 @@
       121,
       124,
       125,
-      126
+      126,
+      127
     ],
     "emergency": [
       2,
@@ -2390,7 +2432,8 @@
       45,
       116,
       121,
-      124
+      124,
+      127
     ],
     "enhance": [
       10,
@@ -2440,7 +2483,8 @@
       31,
       112,
       121,
-      123
+      123,
+      127
     ],
     "exact": [
       22
@@ -2500,7 +2544,8 @@
       119,
       120,
       121,
-      124
+      124,
+      127
     ],
     "exponent": [
       43
@@ -2656,7 +2701,8 @@
       122,
       123,
       124,
-      125
+      125,
+      127
     ],
     "flexible": [
       6
@@ -2758,7 +2804,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "forest": [
       19,
@@ -2833,7 +2880,8 @@
       63,
       102,
       107,
-      108
+      108,
+      127
     ],
     "from": [
       8,
@@ -2847,7 +2895,8 @@
       104,
       109,
       116,
-      126
+      126,
+      127
     ],
     "fruit": [
       3,
@@ -2925,7 +2974,8 @@
       101,
       107,
       121,
-      124
+      124,
+      127
     ],
     "gamification": [
       66
@@ -2994,7 +3044,8 @@
       105,
       106,
       120,
-      121
+      121,
+      127
     ],
     "grammatically": [
       25
@@ -3057,7 +3108,8 @@
       6,
       7,
       103,
-      115
+      115,
+      127
     ],
     "guiding": [
       21
@@ -3104,7 +3156,8 @@
     "hands": [
       13,
       39,
-      118
+      118,
+      127
     ],
     "handwriting.": [
       21
@@ -3146,7 +3199,8 @@
       33,
       94,
       104,
-      119
+      119,
+      127
     ],
     "helping": [
       4,
@@ -3212,7 +3266,8 @@
       108,
       109,
       110,
-      121
+      121,
+      127
     ],
     "huruf": [
       21,
@@ -3246,7 +3301,8 @@
       119,
       120,
       121,
-      124
+      124,
+      127
     ],
     "ifp": [
       4,
@@ -3280,7 +3336,8 @@
       116,
       118,
       124,
-      125
+      125,
+      127
     ],
     "ifp.": [
       51,
@@ -3384,7 +3441,8 @@
       121,
       122,
       124,
-      125
+      125,
+      127
     ],
     "including": [
       8,
@@ -3411,7 +3469,8 @@
     "independent": [
       5,
       120,
-      121
+      121,
+      127
     ],
     "individual": [
       6
@@ -3439,7 +3498,8 @@
       121,
       122,
       124,
-      126
+      126,
+      127
     ],
     "indonesias": [
       17,
@@ -3452,7 +3512,8 @@
       38
     ],
     "input": [
-      27
+      27,
+      127
     ],
     "input.": [
       1
@@ -3487,7 +3548,8 @@
     ],
     "intelligence": [
       13,
-      115
+      115,
+      127
     ],
     "interaction": [
       0,
@@ -3583,7 +3645,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "interactively.": [
       27,
@@ -3626,7 +3689,8 @@
       30,
       35,
       44,
-      47
+      47,
+      127
     ],
     "introduces": [
       30,
@@ -3735,7 +3799,8 @@
       120,
       121,
       123,
-      124
+      124,
+      127
     ],
     "islamic": [
       8,
@@ -3891,7 +3956,8 @@
     "kids": [
       16,
       104,
-      124
+      124,
+      127
     ],
     "kindergarten": [
       0,
@@ -3931,7 +3997,8 @@
     ],
     "kka": [
       19,
-      115
+      115,
+      127
     ],
     "knowledge.": [
       85
@@ -3980,7 +4047,8 @@
     ],
     "languages": [
       5,
-      9
+      9,
+      127
     ],
     "languages.": [
       48
@@ -4005,7 +4073,8 @@
       55,
       66,
       81,
-      121
+      121,
+      127
     ],
     "learners": [
       5,
@@ -4065,7 +4134,8 @@
       120,
       121,
       123,
-      124
+      124,
+      127
     ],
     "learningresource": [
       38
@@ -4086,7 +4156,8 @@
       118,
       120,
       123,
-      124
+      124,
+      127
     ],
     "lessons.": [
       44
@@ -4159,7 +4230,8 @@
       101,
       104,
       119,
-      120
+      120,
+      127
     ],
     "live": [
       1,
@@ -4205,14 +4277,16 @@
       37,
       40,
       48,
-      115
+      115,
+      127
     ],
     "logical": [
       2,
       7,
       11,
       22,
-      24
+      24,
+      127
     ],
     "lomba": [
       47
@@ -4502,7 +4576,8 @@
       42,
       43,
       45,
-      47
+      47,
+      127
     ],
     "millions": [
       32
@@ -4520,7 +4595,8 @@
     "missions": [
       19,
       106,
-      125
+      125,
+      127
     ],
     "missions.": [
       19
@@ -4652,7 +4728,8 @@
     ],
     "multiplayer": [
       23,
-      63
+      63,
+      127
     ],
     "multiplication": [
       17,
@@ -4754,7 +4831,8 @@
       13,
       16,
       107,
-      114
+      114,
+      127
     ],
     "observation": [
       7,
@@ -4799,7 +4877,8 @@
       120,
       121,
       123,
-      124
+      124,
+      127
     ],
     "offer": [
       26
@@ -4826,7 +4905,8 @@
       117,
       118,
       121,
-      123
+      123,
+      127
     ],
     "on.": [
       11
@@ -4874,7 +4954,8 @@
       27,
       37,
       41,
-      102
+      102,
+      127
     ],
     "ordering": [
       42
@@ -4946,7 +5027,8 @@
       122,
       123,
       124,
-      125
+      125,
+      127
     ],
     "panels.": [
       0,
@@ -5005,7 +5087,8 @@
       10,
       35,
       37,
-      46
+      46,
+      127
     ],
     "paud": [
       0,
@@ -5101,7 +5184,8 @@
     "personal": [
       25,
       112,
-      115
+      115,
+      127
     ],
     "petualangan": [
       5,
@@ -5119,7 +5203,8 @@
     "phases": [
       19,
       20,
-      27
+      27,
+      127
     ],
     "photo": [
       37
@@ -5468,7 +5553,8 @@
     "problems": [
       29,
       43,
-      125
+      125,
+      127
     ],
     "problems.": [
       32
@@ -5619,7 +5705,8 @@
       114,
       117,
       121,
-      123
+      123,
+      127
     ],
     "quizzes.": [
       30,
@@ -5701,7 +5788,8 @@
       31,
       34,
       37,
-      119
+      119,
+      127
     ],
     "recognition.": [
       10,
@@ -5787,7 +5875,8 @@
       114,
       115,
       118,
-      119
+      119,
+      127
     ],
     "resources": [
       33,
@@ -5813,7 +5902,8 @@
       89,
       101,
       102,
-      121
+      121,
+      127
     ],
     "response": [
       41,
@@ -5882,7 +5972,8 @@
     ],
     "safety": [
       16,
-      113
+      113,
+      127
     ],
     "sakti": [
       26
@@ -5968,7 +6059,8 @@
       120,
       123,
       124,
-      126
+      126,
+      127
     ],
     "science": [
       7,
@@ -6183,16 +6275,19 @@
       30,
       111,
       119,
-      120
+      120,
+      127
     ],
     "simulation": [
       39,
       93,
-      109
+      109,
+      127
     ],
     "simulator": [
       16,
-      110
+      110,
+      127
     ],
     "simultaneous": [
       17
@@ -6340,7 +6435,8 @@
     ],
     "solve": [
       5,
-      125
+      125,
+      127
     ],
     "solving": [
       2,
@@ -6367,7 +6463,8 @@
       25,
       26,
       119,
-      123
+      123,
+      127
     ],
     "space": [
       43,
@@ -6574,7 +6671,8 @@
       26,
       32,
       33,
-      38
+      38,
+      127
     ],
     "structures.": [
       89
@@ -6628,7 +6726,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "students.": [
       26
@@ -6717,7 +6816,8 @@
       104,
       118,
       119,
-      121
+      121,
+      127
     ],
     "surahs": [
       8
@@ -6828,7 +6928,8 @@
       103,
       106,
       109,
-      124
+      124,
+      127
     ],
     "teachers": [
       33,
@@ -6836,7 +6937,8 @@
       63,
       94,
       101,
-      102
+      102,
+      127
     ],
     "teaching": [
       28,
@@ -6902,7 +7004,8 @@
       87,
       88,
       89,
-      123
+      123,
+      127
     ],
     "tempat": [
       32
@@ -6917,7 +7020,8 @@
     "testing": [
       35,
       51,
-      72
+      72,
+      127
     ],
     "testing.": [
       22
@@ -6988,7 +7092,8 @@
       121,
       123,
       124,
-      125
+      125,
+      127
     ],
     "their": [
       14,
@@ -7015,7 +7120,8 @@
       33,
       36,
       81,
-      120
+      120,
+      127
     ],
     "three": [
       5,
@@ -7058,7 +7164,8 @@
       121,
       123,
       124,
-      125
+      125,
+      127
     ],
     "tickets": [
       33
@@ -7175,7 +7282,8 @@
       120,
       122,
       123,
-      124
+      124,
+      127
     ],
     "toggle.": [
       41
@@ -7258,7 +7366,8 @@
     ],
     "training": [
       22,
-      36
+      36,
+      127
     ],
     "trajectory": [
       16
@@ -7424,7 +7533,8 @@
       89,
       103,
       111,
-      115
+      115,
+      127
     ],
     "value": [
       32,
@@ -7528,7 +7638,8 @@
       107,
       111,
       114,
-      118
+      118,
+      127
     ],
     "visualization.": [
       39
@@ -7668,7 +7779,8 @@
       123,
       124,
       125,
-      126
+      126,
+      127
     ],
     "within": [
       13,
@@ -7680,7 +7792,8 @@
       11,
       24,
       37,
-      123
+      123,
+      127
     ],
     "wonder": [
       49
@@ -7846,17 +7959,20 @@
     "relationships": [
       91,
       110,
-      125
+      125,
+      127
     ],
     "developmentally": [
       91
     ],
     "appropriate": [
       91,
-      114
+      114,
+      127
     ],
     "experiences": [
-      91
+      91,
+      127
     ],
     "sekolah": [
       92
@@ -7884,7 +8000,8 @@
     ],
     "laboratories": [
       93,
-      108
+      108,
+      127
     ],
     "laboratory": [
       93,
@@ -7902,7 +8019,8 @@
       93
     ],
     "variables": [
-      93
+      93,
+      127
     ],
     "observe": [
       93,
@@ -7911,10 +8029,12 @@
     ],
     "outputs": [
       93,
-      115
+      115,
+      127
     ],
     "test": [
-      93
+      93,
+      127
     ],
     "hypotheses": [
       93
@@ -7964,7 +8084,8 @@
     ],
     "design": [
       95,
-      118
+      118,
+      127
     ],
     "functionality": [
       95
@@ -7990,7 +8111,8 @@
       107,
       108,
       113,
-      114
+      114,
+      127
     ],
     "videos": [
       94,
@@ -8011,7 +8133,8 @@
       115,
       118,
       121,
-      125
+      125,
+      127
     ],
     "thematic": [
       96,
@@ -8034,7 +8157,8 @@
     ],
     "evidence": [
       98,
-      115
+      115,
+      127
     ],
     "not": [
       98,
@@ -8070,7 +8194,8 @@
     ],
     "effects": [
       100,
-      123
+      123,
+      127
     ],
     "guarantee": [
       100
@@ -8087,7 +8212,8 @@
       113
     ],
     "include": [
-      101
+      101,
+      127
     ],
     "labs": [
       101
@@ -8114,7 +8240,8 @@
       102
     ],
     "use": [
-      102
+      102,
+      127
     ],
     "04d9597f": [
       103
@@ -8232,7 +8359,8 @@
       104,
       118,
       119,
-      120
+      120,
+      127
     ],
     "schools": [
       104,
@@ -8249,14 +8377,16 @@
     "computers": [
       104,
       121,
-      123
+      123,
+      127
     ],
     "tablets": [
       104,
       116,
       121,
       123,
-      124
+      124,
+      127
     ],
     "enabled": [
       104
@@ -8284,13 +8414,15 @@
     ],
     "experiments": [
       105,
-      108
+      108,
+      127
     ],
     "compare": [
       105,
       109,
       118,
-      126
+      126,
+      127
     ],
     "change": [
       105,
@@ -8310,7 +8442,8 @@
     ],
     "conditions": [
       105,
-      114
+      114,
+      127
     ],
     "battery": [
       105
@@ -8340,11 +8473,13 @@
       112,
       113,
       114,
-      118
+      118,
+      127
     ],
     "materials": [
       105,
-      118
+      118,
+      127
     ],
     "pizza": [
       106
@@ -8377,7 +8512,8 @@
     "indonesia": [
       107,
       114,
-      126
+      126,
+      127
     ],
     "national": [
       107
@@ -8413,7 +8549,8 @@
       126
     ],
     "symbols": [
-      107
+      107,
+      127
     ],
     "houses": [
       107
@@ -8513,7 +8650,8 @@
       110,
       117,
       120,
-      121
+      121,
+      127
     ],
     "affects": [
       109
@@ -8546,7 +8684,8 @@
       110,
       114,
       120,
-      121
+      121,
+      127
     ],
     "food": [
       110,
@@ -8698,7 +8837,8 @@
       112
     ],
     "benefits": [
-      112
+      112,
+      127
     ],
     "importance": [
       112,
@@ -8751,7 +8891,8 @@
       113,
       117,
       118,
-      121
+      121,
+      127
     ],
     "purposes": [
       113
@@ -8787,7 +8928,8 @@
     "system": [
       114,
       117,
-      121
+      121,
+      127
     ],
     "planets": [
       114
@@ -8917,15 +9059,18 @@
       115
     ],
     "information": [
-      115
+      115,
+      127
     ],
     "against": [
-      115
+      115,
+      127
     ],
     "apply": [
       115,
       118,
-      123
+      123,
+      127
     ],
     "demonstrate": [
       115,
@@ -8933,7 +9078,8 @@
       124
     ],
     "responsible": [
-      115
+      115,
+      127
     ],
     "behaviour": [
       115
@@ -8942,10 +9088,12 @@
       115
     ],
     "evaluating": [
-      115
+      115,
+      127
     ],
     "critically": [
-      115
+      115,
+      127
     ],
     "garden": [
       116,
@@ -8989,7 +9137,8 @@
       116
     ],
     "laptops": [
-      116
+      116,
+      127
     ],
     "fresh": [
       116
@@ -9220,7 +9369,8 @@
       118
     ],
     "projects": [
-      118
+      118,
+      127
     ],
     "currently": [
       118,
@@ -9297,7 +9447,8 @@
       120
     ],
     "patterns": [
-      120
+      120,
+      127
     ],
     "sampiran": [
       120
@@ -9381,7 +9532,8 @@
       121
     ],
     "platform": [
-      121
+      121,
+      127
     ],
     "plate": [
       121
@@ -9392,7 +9544,8 @@
     ],
     "smartphones": [
       121,
-      124
+      124,
+      127
     ],
     "created": [
       121
@@ -9407,7 +9560,8 @@
       121
     ],
     "communicate": [
-      121
+      121,
+      127
     ],
     "observations": [
       121
@@ -9422,7 +9576,8 @@
       122
     ],
     "battle": [
-      122
+      122,
+      127
     ],
     "ramadan": [
       122,
@@ -9524,7 +9679,8 @@
       123
     ],
     "programs": [
-      123
+      123,
+      127
     ],
     "competitions": [
       123
@@ -9783,7 +9939,8 @@
       125
     ],
     "errors": [
-      125
+      125,
+      127
     ],
     "accurately": [
       125
@@ -9862,6 +10019,174 @@
     ],
     "layers": [
       126
+    ],
+    "programming": [
+      127
+    ],
+    "outcomes": [
+      127
+    ],
+    "robot": [
+      127
+    ],
+    "typing": [
+      127
+    ],
+    "algorithms": [
+      127
+    ],
+    "navigation": [
+      127
+    ],
+    "loops": [
+      127
+    ],
+    "conditionals": [
+      127
+    ],
+    "decomposition": [
+      127
+    ],
+    "abstraction": [
+      127
+    ],
+    "recognizes": [
+      127
+    ],
+    "classifies": [
+      127
+    ],
+    "learns": [
+      127
+    ],
+    "data": [
+      127
+    ],
+    "makes": [
+      127
+    ],
+    "predictions": [
+      127
+    ],
+    "produce": [
+      127
+    ],
+    "biased": [
+      127
+    ],
+    "results": [
+      127
+    ],
+    "workshop": [
+      127
+    ],
+    "living": [
+      127
+    ],
+    "rover": [
+      127
+    ],
+    "discovery": [
+      127
+    ],
+    "parents": [
+      127
+    ],
+    "demonstrations": [
+      127
+    ],
+    "stem": [
+      127
+    ],
+    "whiteboards": [
+      127
+    ],
+    "interactions": [
+      127
+    ],
+    "animations": [
+      127
+    ],
+    "fullscreen": [
+      127
+    ],
+    "downloadable": [
+      127
+    ],
+    "offline": [
+      127
+    ],
+    "sequences": [
+      127
+    ],
+    "instructions": [
+      127
+    ],
+    "blocks": [
+      127
+    ],
+    "conditional": [
+      127
+    ],
+    "differences": [
+      127
+    ],
+    "intelligent": [
+      127
+    ],
+    "non": [
+      127
+    ],
+    "machines": [
+      127
+    ],
+    "simulate": [
+      127
+    ],
+    "generates": [
+      127
+    ],
+    "examples": [
+      127
+    ],
+    "algorithmic": [
+      127
+    ],
+    "systematically": [
+      127
+    ],
+    "sensors": [
+      127
+    ],
+    "influence": [
+      127
+    ],
+    "decisions": [
+      127
+    ],
+    "quality": [
+      127
+    ],
+    "potential": [
+      127
+    ],
+    "bias": [
+      127
+    ],
+    "risks": [
+      127
+    ],
+    "solutions": [
+      127
+    ],
+    "creatively": [
+      127
+    ],
+    "safely": [
+      127
+    ],
+    "responsibly": [
+      127
     ]
   },
   "locale": "en",
@@ -12083,6 +12408,32 @@
       "gradeDisplay": "",
       "subjectDisplay": "Mathematics, IPAS Science, Social Studies",
       "isAlternateLocaleFallback": false
+    },
+    "6b41d495-2020-475c-af29-e2abdb09bc16": {
+      "locale": "en",
+      "title": "Coding and Artificial Intelligence for Kids – Interactive Learning",
+      "description": "Coding and Artificial Intelligence for Kids is a free interactive educational resource designed to introduce coding, computer programming, computational thinking, digital literacy, and artificial intelligence to elementary and middle school students in Grades 5–9.\n\nAligned with Indonesia's Coding and Artificial Intelligence learning outcomes for Phases C and D, this interactive learning platform combines visual lessons, educational games, robot programming simulations, hands-on experiments, and guided learning activities.\n\nStudents can learn coding without typing complex programming languages through block-based programming, interactive algorithms, robot navigation, pattern recognition, loops, conditionals, functions, variables, and debugging activities.\n\nThe computational thinking activities introduce decomposition, pattern recognition, abstraction, and algorithms. Interactive AI learning experiences help students explore how artificial intelligence recognizes patterns, classifies information, learns from training data, makes predictions, and can produce errors or biased results.\n\nLearning experiences include guided visual lessons, a block coding workshop, an interactive Living Rover robot simulator, logic and pattern laboratories, AI Discovery, AI experiments, creative projects, learning missions, interactive quizzes, and multiplayer Coding Battle activities.\n\nDesigned for teachers, students, and parents, this educational resource supports classroom demonstrations, independent learning, collaborative activities, beginner coding lessons, STEM education, AI literacy, and responsible technology use.\n\nThe platform supports computers, laptops, tablets, smartphones, interactive whiteboards, and Interactive Flat Panels (IFP), with bilingual Indonesian and English content, drag-and-drop interactions, interactive animations, sound effects, fullscreen learning, teacher resources, and downloadable offline learning materials.",
+      "alternateNames": [],
+      "keywords": [],
+      "learningGoals": [
+        "Identify patterns, sequences, and logical relationships in everyday problems.",
+        "Create structured instructions using symbols and visual programming blocks.",
+        "Apply basic algorithms, loops, and conditional logic to robot simulations.",
+        "Identify and correct errors through testing and debugging.",
+        "Explain the benefits of digital technology, personal information safety, and differences between intelligent and non-intelligent machines.",
+        "Simulate how AI recognizes patterns, classifies objects, and generates predictions from input examples.",
+        "Apply decomposition, pattern recognition, abstraction, and algorithmic thinking to solve problems systematically.",
+        "Build and test visual programs using loops, conditions, variables, and functions as appropriate to each activity.",
+        "Analyze how sensors and input data influence decisions and system outputs.",
+        "Compare AI simulation results using different training examples, data quality, and test data.",
+        "Identify potential errors, bias, and risks in AI use by evaluating results against evidence.",
+        "Design simple digital projects and communicate solutions creatively, critically, safely, and responsibly."
+      ],
+      "routePath": "/en/learning/coding-and-ai-for-kids",
+      "observedUrl": "https://papaninteraktif.com/en/learning/coding-and-ai-for-kids",
+      "gradeDisplay": "",
+      "subjectDisplay": "Coding and Artificial Intelligence (KKA)",
+      "isAlternateLocaleFallback": false
     }
   },
   "schemaVersion": "1.0.0-r2",
@@ -12099,7 +12450,9 @@
       "1",
       "2",
       "4",
-      "b"
+      "b",
+      "9",
+      "d"
     ],
     "2": [
       "10",
@@ -12184,7 +12537,8 @@
       "ons",
       "pro",
       "map",
-      "sdn"
+      "sdn",
+      "non"
     ],
     "4": [
       "17an",
@@ -12367,7 +12721,10 @@
       "base",
       "lift",
       "plan",
-      "ifps"
+      "ifps",
+      "data",
+      "stem",
+      "bias"
     ],
     "5": [
       "about",
@@ -12610,7 +12967,12 @@
       "nawin",
       "hilir",
       "ruler",
-      "plans"
+      "plans",
+      "robot",
+      "loops",
+      "makes",
+      "rover",
+      "risks"
     ],
     "6": [
       "20satu",
@@ -12856,7 +13218,13 @@
       "scales",
       "detail",
       "global",
-      "layers"
+      "layers",
+      "typing",
+      "learns",
+      "biased",
+      "living",
+      "blocks",
+      "safely"
     ],
     "7": [
       "20garis",
@@ -13107,7 +13475,13 @@
       "decimal",
       "padding",
       "regency",
-      "factors"
+      "factors",
+      "produce",
+      "results",
+      "parents",
+      "offline",
+      "sensors",
+      "quality"
     ],
     "8": [
       "abstract",
@@ -13347,7 +13721,12 @@
       "diagnose",
       "tabalong",
       "narrator",
-      "province"
+      "province",
+      "outcomes",
+      "workshop",
+      "machines",
+      "simulate",
+      "examples"
     ],
     "9": [
       "accuracy.",
@@ -13523,7 +13902,14 @@
       "navigator",
       "provinces",
       "calculate",
-      "distances"
+      "distances",
+      "discovery",
+      "sequences",
+      "generates",
+      "influence",
+      "decisions",
+      "potential",
+      "solutions"
     ],
     "10": [
       "abilities.",
@@ -13661,7 +14047,14 @@
       "generosity",
       "conversion",
       "estimation",
-      "accurately"
+      "accurately",
+      "algorithms",
+      "navigation",
+      "recognizes",
+      "classifies",
+      "animations",
+      "fullscreen",
+      "creatively"
     ],
     "11": [
       "activities.",
@@ -13761,7 +14154,16 @@
       "icebreakers",
       "collectible",
       "conversions",
-      "calibration"
+      "calibration",
+      "programming",
+      "abstraction",
+      "predictions",
+      "whiteboards",
+      "conditional",
+      "differences",
+      "intelligent",
+      "algorithmic",
+      "responsibly"
     ],
     "12": [
       "appreciation",
@@ -13811,7 +14213,11 @@
       "observations",
       "championship",
       "competitions",
-      "measurements"
+      "measurements",
+      "conditionals",
+      "interactions",
+      "downloadable",
+      "instructions"
     ],
     "13": [
       "brainstorming",
@@ -13842,7 +14248,8 @@
       "supplementary",
       "independently",
       "interactively",
-      "counterweight"
+      "counterweight",
+      "decomposition"
     ],
     "14": [
       "classification",
@@ -13857,7 +14264,9 @@
       "reinforcement.",
       "responsiveness",
       "visualization.",
-      "transportation"
+      "transportation",
+      "demonstrations",
+      "systematically"
     ],
     "15": [
       "classifications",
